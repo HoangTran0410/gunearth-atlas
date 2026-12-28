@@ -1,4 +1,4 @@
 [
-{"id":"st-stephens-cathedral","name":"St. Stephen's Cathedral","vi":"Nhà thờ chính tòa Thánh Stêphanô","lat":48.20849,"lon":16.37312,"model":"st-stephens-cathedral","family":"family-cathedral","size":[107,70],"turn":35,"h":136,"wall":"#b9ad93","roof":"#3f6b52","look":"One very tall south spire, steep roof with zigzag coloured tiles"},
-{"id":"schonbrunn-palace","name":"Schönbrunn Palace","vi":"Cung điện Schönbrunn","lat":48.18486,"lon":16.31222,"model":"schonbrunn-palace","family":"family-palace","size":[180,60],"turn":20,"front":true,"h":30,"wall":"#eac35c","roof":"#7a6a58","look":"Long yellow baroque palace with white trim and a central double stair"}
+{"id":"st-stephens-cathedral","name":"St. Stephen's Cathedral","vi":"Nhà thờ chính tòa Thánh Stêphanô","lat":48.208463,"lon":16.373192,"model":"st-stephens-cathedral","family":"family-cathedral","size":[109.3,71.7],"turn":215.5,"h":136,"wall":"#b9ad93","roof":"#3f6b52","look":"One very tall south spire, steep roof with zigzag coloured tiles","use":"worship"},
+{"id":"schonbrunn-palace","name":"Schönbrunn Palace","vi":"Cung điện Schönbrunn","lat":48.18486,"lon":16.31222,"model":"schonbrunn-palace","family":"family-palace","size":[180,60],"turn":290,"h":30,"wall":"#eac35c","roof":"#7a6a58","look":"Long yellow baroque palace with white trim and a central double stair","use":"museum"}
 ]

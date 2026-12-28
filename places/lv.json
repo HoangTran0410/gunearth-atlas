@@ -1,3 +1,3 @@
 [
-{"id":"freedom-monument-riga","name":"Freedom Monument","vi":"Tượng đài Tự do Riga","lat":56.9515,"lon":24.1133,"model":"freedom-monument-riga","family":"family-column","size":[28,28],"turn":131,"h":42,"wall":"#d8d0bc","roof":"#5c8c78","open":true,"look":"Slim granite column with a green woman holding three gold stars over a carved base"}
+{"id":"freedom-monument-riga","name":"Freedom Monument","vi":"Tượng đài Tự do Riga","lat":56.95151,"lon":24.113351,"model":"freedom-monument-riga","family":"family-column","size":[34.6,28.4],"turn":310.5,"h":42,"wall":"#d8d0bc","roof":"#5c8c78","open":true,"look":"Slim granite column with a green woman holding three gold stars over a carved base","use":"museum"}
 ]

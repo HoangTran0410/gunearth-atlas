@@ -1,4 +1,4 @@
 [
-{"id":"hungarian-parliament","name":"Hungarian Parliament","vi":"Tòa nhà Quốc hội Hungary","lat":47.50709,"lon":19.04566,"model":"hungarian-parliament","size":[268,120],"turn":97,"h":96,"wall":"#e6dcc4","roof":"#9c4a38","look":"Long white neo-gothic pile along the river, big red ribbed dome in the middle, rows of pinnacles"},
-{"id":"fishermans-bastion","name":"Fisherman's Bastion","vi":"Pháo đài Ngư Phủ","lat":47.5022,"lon":19.0348,"model":"fishermans-bastion","family":"family-castle","size":[100,20],"turn":64,"h":25,"wall":"#ece8dc","roof":"#d8d2c2","look":"White terrace with seven pointed conical turrets joined by arcades"}
+{"id":"hungarian-parliament","name":"Hungarian Parliament","vi":"Tòa nhà Quốc hội Hungary","lat":47.507071,"lon":19.045922,"model":"hungarian-parliament","size":[268,120],"turn":276.5,"h":96,"wall":"#e6dcc4","roof":"#9c4a38","look":"Long white neo-gothic pile along the river, big red ribbed dome in the middle, rows of pinnacles","use":"civic"},
+{"id":"fishermans-bastion","name":"Fisherman's Bastion","vi":"Pháo đài Ngư Phủ","lat":47.5022,"lon":19.0348,"model":"fishermans-bastion","family":"family-castle","size":[100,20],"turn":64,"h":25,"wall":"#ece8dc","roof":"#d8d2c2","look":"White terrace with seven pointed conical turrets joined by arcades","use":"museum"}
 ]

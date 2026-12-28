@@ -1,3 +1,3 @@
 [
-{"id":"el-morro-san-juan","name":"Castillo San Felipe del Morro","vi":"Pháo đài El Morro","lat":18.47085,"lon":-66.124,"model":"el-morro-san-juan","family":"family-fort","size":[150,120],"turn":13,"h":30,"wall":"#c8a878","roof":"#b09064","look":"Tan stepped bastion walls on a sea point with round sentry boxes"}
+{"id":"el-morro-san-juan","name":"Castillo San Felipe del Morro","vi":"Pháo đài El Morro","lat":18.470767,"lon":-66.12417,"model":"el-morro-san-juan","family":"family-fort","size":[199.8,176.3],"turn":13,"h":30,"wall":"#c8a878","roof":"#b09064","look":"Tan stepped bastion walls on a sea point with round sentry boxes","use":"museum"}
 ]

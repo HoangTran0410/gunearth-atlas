@@ -1,3 +1,3 @@
 [
-{"id":"et-hem-bey-mosque","name":"Et'hem Bey Mosque","vi":"Nhà thờ Hồi giáo Et'hem Bey","lat":41.3278,"lon":19.81933,"model":"et-hem-bey-mosque","family":"family-mosque","size":[22,20],"turn":84,"h":35,"wall":"#e8dfc4","roof":"#8a9498","look":"Small painted mosque with one dome, arcaded porch and one slim minaret beside a clock tower"}
+{"id":"et-hem-bey-mosque","name":"Et'hem Bey Mosque","vi":"Nhà thờ Hồi giáo Et'hem Bey","lat":41.3278,"lon":19.81933,"model":"et-hem-bey-mosque","family":"family-mosque","size":[22,20],"turn":84,"h":35,"wall":"#e8dfc4","roof":"#8a9498","look":"Small painted mosque with one dome, arcaded porch and one slim minaret beside a clock tower","use":"worship"}
 ]

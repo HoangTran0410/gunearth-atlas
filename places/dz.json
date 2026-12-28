@@ -1,3 +1,3 @@
 [
-{"id":"maqam-echahid","name":"Maqam Echahid","vi":"Đài tưởng niệm Liệt sĩ Algiers","lat":36.7457,"lon":3.0697,"model":"maqam-echahid","family":"family-column","size":[40,40],"turn":109,"h":92,"wall":"#d8d4cc","roof":"#b8b4ac","open":true,"look":"Three huge concrete palm fronds leaning together over a flame."}
+{"id":"maqam-echahid","name":"Maqam Echahid","vi":"Đài tưởng niệm Liệt sĩ Algiers","lat":36.7457,"lon":3.0697,"model":"maqam-echahid","family":"family-column","size":[40,40],"turn":289,"h":92,"wall":"#d8d4cc","roof":"#b8b4ac","open":true,"look":"Three huge concrete palm fronds leaning together over a flame.","use":"museum"}
 ]

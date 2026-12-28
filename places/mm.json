@@ -1,4 +1,4 @@
 [
-{"id":"shwedagon","name":"Shwedagon Pagoda","vi":"Chùa Shwedagon","lat":16.7983,"lon":96.1496,"model":"shwedagon","size":[112,109],"turn":72,"h":99,"wall":"#e6b422","roof":"#d9a21a","look":"Immense golden bell-shaped stupa with a tapering spire, ringed by small shrines."},
-{"id":"ananda-temple","name":"Ananda Temple","vi":"Đền Ananda","lat":21.1708,"lon":94.8678,"model":"ananda-temple","family":"family-hindu-temple","size":[78,77],"turn":120,"h":51,"wall":"#eeeae0","roof":"#d9a62e","look":"White cross-shaped temple with tiered roofs and a golden central spire."}
+{"id":"shwedagon","name":"Shwedagon Pagoda","vi":"Chùa Shwedagon","lat":16.798329,"lon":96.149589,"model":"shwedagon","size":[112,109],"turn":72.5,"h":99,"wall":"#e6b422","roof":"#d9a21a","look":"Immense golden bell-shaped stupa with a tapering spire, ringed by small shrines.","use":"worship"},
+{"id":"ananda-temple","name":"Ananda Temple","vi":"Đền Ananda","lat":21.170838,"lon":94.867694,"model":"ananda-temple","family":"family-hindu-temple","size":[78,77.2],"turn":300,"h":51,"wall":"#eeeae0","roof":"#d9a62e","look":"White cross-shaped temple with tiered roofs and a golden central spire.","use":"worship"}
 ]

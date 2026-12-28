@@ -1168,8 +1168,8 @@
    "name": "Museum of the Future",
    "cc": "ae",
    "size": [
-    80,
-    50
+    139.6,
+    38.6
    ],
    "h": 77,
    "look": "Silver ring-shaped oval with a hollow eye and flowing Arabic calligraphy windows."
@@ -1201,8 +1201,8 @@
    "name": "Yerevan Opera Theatre",
    "cc": "am",
    "size": [
-    100,
-    96
+    99.9,
+    96.5
    ],
    "h": 35,
    "look": "Rounded pinkish-grey tuff theatre with tiers of arches and a shallow round roof"
@@ -1223,8 +1223,8 @@
    "name": "Casa Rosada",
    "cc": "ar",
    "size": [
-    109,
-    80
+    108.7,
+    80.3
    ],
    "h": 28,
    "look": "Pink government palace with a large central arch and balconies"
@@ -1234,8 +1234,8 @@
    "name": "Teatro Colón",
    "cc": "ar",
    "size": [
-    117,
-    60
+    115.1,
+    58.6
    ],
    "h": 43,
    "look": "Ornate tan opera house with a gabled metal roof"
@@ -1245,8 +1245,8 @@
    "name": "St. Stephen's Cathedral",
    "cc": "at",
    "size": [
-    107,
-    70
+    109.3,
+    71.7
    ],
    "h": 136,
    "look": "One very tall south spire, steep roof with zigzag coloured tiles"
@@ -1289,8 +1289,8 @@
    "name": "Parliament House",
    "cc": "au",
    "size": [
-    300,
-    300
+    452.8,
+    335.8
    ],
    "h": 107,
    "look": "Two great curved walls under a grassed roof carrying a huge four-legged steel flagpole."
@@ -1300,8 +1300,8 @@
    "name": "Sarajevo City Hall",
    "cc": "ba",
    "size": [
-    60,
-    55
+    61.1,
+    64.6
    ],
    "h": 35,
    "look": "Triangular moorish revival hall striped yellow and red with a glass dome"
@@ -1322,8 +1322,8 @@
    "name": "National Parliament House",
    "cc": "bd",
    "size": [
-    146,
-    141
+    147.1,
+    139.8
    ],
    "h": 47,
    "look": "Grey concrete drum blocks cut by huge circles and triangles, rising from a lake."
@@ -1333,8 +1333,8 @@
    "name": "Brussels Town Hall",
    "cc": "be",
    "size": [
-    66,
-    50
+    64,
+    37.2
    ],
    "h": 96,
    "look": "Gothic hall around a court with an off-centre lacy tower bearing a gilt archangel"
@@ -1344,8 +1344,8 @@
    "name": "Alexander Nevsky Cathedral",
    "cc": "bg",
    "size": [
-    73,
-    53
+    71.6,
+    55.7
    ],
    "h": 53,
    "look": "Gold central dome over cascading green copper domes, gilded bell tower"
@@ -1377,8 +1377,8 @@
    "name": "Maracanã Stadium",
    "cc": "br",
    "size": [
-    317,
-    279
+    481.9,
+    332.8
    ],
    "h": 32,
    "look": "Huge oval bowl with a white ring roof"
@@ -1388,8 +1388,8 @@
    "name": "São Paulo Museum of Art",
    "cc": "br",
    "size": [
-    74,
-    30
+    78.2,
+    30.2
    ],
    "h": 14,
    "look": "Glass box hung under two giant red concrete beams on four legs, open plaza below"
@@ -1399,8 +1399,8 @@
    "name": "Amazon Theatre",
    "cc": "br",
    "size": [
-    80,
-    40
+    69.5,
+    31
    ],
    "h": 36,
    "look": "Pink opera house with a dome tiled green yellow and blue"
@@ -1410,8 +1410,8 @@
    "name": "Lacerda Elevator",
    "cc": "br",
    "size": [
-    52,
-    8
+    9,
+    9
    ],
    "h": 72,
    "look": "Cream art deco lift tower joined by a bridge to the upper town"
@@ -1443,8 +1443,8 @@
    "name": "Château Frontenac",
    "cc": "ca",
    "size": [
-    130,
-    90
+    159.2,
+    83.4
    ],
    "h": 80,
    "look": "Huge red brick hotel-castle with steep green copper roofs and a tall central tower"
@@ -1454,8 +1454,8 @@
    "name": "Peace Tower, Parliament Hill",
    "cc": "ca",
    "size": [
-    13,
-    13
+    13.2,
+    13.1
    ],
    "h": 92,
    "look": "Slim sandstone gothic clock tower with a steep pointed green copper cap, in the middle of the parliament block"
@@ -1465,8 +1465,8 @@
    "name": "Notre-Dame Basilica of Montreal",
    "cc": "ca",
    "size": [
-    110,
-    47
+    109.9,
+    46.6
    ],
    "h": 69,
    "look": "Grey stone gothic revival front with two square pinnacled towers"
@@ -1487,8 +1487,8 @@
    "name": "Grossmünster",
    "cc": "ch",
    "size": [
-    70,
-    35
+    56.1,
+    28.5
    ],
    "h": 63,
    "look": "Twin square towers with rounded octagonal tops beside the river"
@@ -1509,8 +1509,8 @@
    "name": "Basilica of Our Lady of Peace",
    "cc": "ci",
    "size": [
-    208,
-    152
+    207.6,
+    151.9
    ],
    "h": 158,
    "look": "Gigantic dome fronted by a huge ring of columned arcades."
@@ -1521,7 +1521,7 @@
    "cc": "cl",
    "size": [
     113,
-    104
+    103
    ],
    "h": 18,
    "look": "Long low white neoclassical block with inner courtyards"
@@ -1531,8 +1531,8 @@
    "name": "Gran Torre Santiago",
    "cc": "cl",
    "size": [
-    50,
-    50
+    51.2,
+    51.7
    ],
    "h": 300,
    "look": "Glass square tower tapering to an open lattice crown"
@@ -1543,7 +1543,7 @@
    "cc": "cn",
    "size": [
     67,
-    40
+    39.5
    ],
    "h": 35,
    "look": "Huge red hall with a double golden roof on a three-tier white marble terrace."
@@ -1553,8 +1553,8 @@
    "name": "Tiananmen",
    "cc": "cn",
    "size": [
-    118,
-    39
+    118.3,
+    38.9
    ],
    "h": 35,
    "look": "Long red wall gate with five arches and a golden double-roofed pavilion on top."
@@ -1564,8 +1564,8 @@
    "name": "Shanghai Tower",
    "cc": "cn",
    "size": [
-    80,
-    75
+    93.3,
+    91
    ],
    "h": 632,
    "look": "Twisting rounded-triangle glass tower that tapers to a notched top."
@@ -1575,8 +1575,8 @@
    "name": "Giant Wild Goose Pagoda",
    "cc": "cn",
    "size": [
-    27,
-    27
+    26.7,
+    26.7
    ],
    "h": 64,
    "look": "Square seven-tier tan brick tower narrowing like a stepped pyramid."
@@ -1586,8 +1586,8 @@
    "name": "Xi'an Bell Tower",
    "cc": "cn",
    "size": [
-    40,
-    40
+    40.1,
+    39.6
    ],
    "h": 36,
    "look": "Square brick platform in a roundabout carrying a triple-roofed green-tiled wooden tower."
@@ -1597,8 +1597,8 @@
    "name": "Las Lajas Sanctuary",
    "cc": "co",
    "size": [
-    35,
-    30
+    34.9,
+    31.8
    ],
    "h": 45,
    "look": "White and grey gothic church standing on a tall arched bridge across a gorge"
@@ -1619,8 +1619,8 @@
    "name": "National Theatre of Costa Rica",
    "cc": "cr",
    "size": [
-    45,
-    30
+    72.9,
+    32.6
    ],
    "h": 25,
    "look": "Neoclassical theatre with statues on the pediment and a red metal roof"
@@ -1641,8 +1641,8 @@
    "name": "Morro Castle Havana",
    "cc": "cu",
    "size": [
-    160,
-    150
+    159.1,
+    155.5
    ],
    "h": 30,
    "look": "Angular stone fort on a headland with a white lighthouse tower"
@@ -1652,8 +1652,8 @@
    "name": "St. Vitus Cathedral",
    "cc": "cz",
    "size": [
-    124,
-    60
+    125.5,
+    59.6
    ],
    "h": 102,
    "look": "Dark gothic cathedral inside the castle, twin needle west spires and a taller south tower with a baroque cap"
@@ -1663,8 +1663,8 @@
    "name": "Old Town Hall and Astronomical Clock",
    "cc": "cz",
    "size": [
-    15,
-    15
+    12.2,
+    11.8
    ],
    "h": 70,
    "look": "Square stone tower with a blue and gold astronomical dial, pointed roof with corner turrets"
@@ -1674,8 +1674,8 @@
    "name": "Reichstag Building",
    "cc": "de",
    "size": [
-    137,
-    97
+    137.7,
+    103.9
    ],
    "h": 47,
    "look": "Heavy stone block with four corner towers, columned west front, glass dome in the middle"
@@ -1685,8 +1685,8 @@
    "name": "Frauenkirche Munich",
    "cc": "de",
    "size": [
-    100,
-    40
+    110.7,
+    45.8
    ],
    "h": 99,
    "look": "Red brick hall church with a steep red roof and twin towers capped by green onion domes"
@@ -1696,8 +1696,8 @@
    "name": "Elbphilharmonie",
    "cc": "de",
    "size": [
-    120,
-    80
+    108.3,
+    83.3
    ],
    "h": 110,
    "look": "Brick warehouse base topped by a glass hall with a roof of sharp wave crests"
@@ -1707,8 +1707,8 @@
    "name": "Rosenborg Castle",
    "cc": "dk",
    "size": [
-    50,
-    18
+    47.2,
+    23.5
    ],
    "h": 48,
    "look": "Slender red brick Renaissance castle with three green copper spires"
@@ -1718,8 +1718,8 @@
    "name": "Frederik's Church",
    "cc": "dk",
    "size": [
-    45,
-    40
+    54.2,
+    45
    ],
    "h": 80,
    "look": "Marble rotunda with a very large green copper dome and golden lantern"
@@ -1730,7 +1730,7 @@
    "cc": "do",
    "size": [
     47,
-    18
+    17.6
    ],
    "h": 14,
    "look": "Coral stone palace with two tiers of five arches each"
@@ -1751,8 +1751,8 @@
    "name": "Basilica of the National Vow",
    "cc": "ec",
    "size": [
-    135,
-    37
+    133.4,
+    37.4
    ],
    "h": 115,
    "look": "Grey neo-gothic with two tall clock towers and a rear spire"
@@ -1762,8 +1762,8 @@
    "name": "Alexander Nevsky Cathedral Tallinn",
    "cc": "ee",
    "size": [
-    40,
-    30
+    54.1,
+    38.6
    ],
    "h": 48,
    "look": "White and red-brown orthodox church with five black onion domes and gold crosses"
@@ -1784,8 +1784,8 @@
    "name": "Pyramid of Khafre",
    "cc": "eg",
    "size": [
-    212,
-    211
+    211.6,
+    210.5
    ],
    "h": 136,
    "look": "Pyramid keeping a cap of smooth casing stone at its peak."
@@ -1806,8 +1806,8 @@
    "name": "Mosque of Muhammad Ali",
    "cc": "eg",
    "size": [
-    54,
-    54
+    49.9,
+    49.9
    ],
    "h": 84,
    "look": "Silver domes and two very thin tall minarets on the citadel hill."
@@ -1817,8 +1817,8 @@
    "name": "Egyptian Museum",
    "cc": "eg",
    "size": [
-    130,
-    120
+    125.5,
+    129.4
    ],
    "h": 24,
    "look": "Salmon pink neoclassical museum with an arched entrance and low central dome."
@@ -1905,8 +1905,8 @@
    "name": "Seville Cathedral and Giralda",
    "cc": "es",
    "size": [
-    135,
-    100
+    140.6,
+    161.4
    ],
    "h": 104,
    "look": "Enormous rectangular gothic mass with many pinnacles, tall square former minaret with a bronze figure at one corner"
@@ -1916,8 +1916,8 @@
    "name": "Santiago de Compostela Cathedral",
    "cc": "es",
    "size": [
-    100,
-    70
+    108.3,
+    108.5
    ],
    "h": 74,
    "look": "Ornate baroque granite front with two tall towers, terracotta cross roof"
@@ -1927,8 +1927,8 @@
    "name": "Helsinki Cathedral",
    "cc": "fi",
    "size": [
-    60,
-    55
+    60.7,
+    61.3
    ],
    "h": 62,
    "look": "Pure white neoclassical cross with green domes, high on a wide stair"
@@ -1949,8 +1949,8 @@
    "name": "Palace of Versailles",
    "cc": "fr",
    "size": [
-    420,
-    150
+    422.9,
+    149.7
    ],
    "h": 30,
    "look": "Very long symmetrical wings around a U-shaped forecourt, golden trim, grey-blue mansard roofs"
@@ -1960,8 +1960,8 @@
    "name": "Palais des Papes",
    "cc": "fr",
    "size": [
-    150,
-    100
+    175.9,
+    111.4
    ],
    "h": 50,
    "look": "Blank fortress palace of pale stone with square towers, tall pointed wall arches and crenels"
@@ -1971,8 +1971,8 @@
    "name": "Buckingham Palace",
    "cc": "gb",
    "size": [
-    150,
-    120
+    216.8,
+    143.8
    ],
    "h": 24,
    "look": "Flat cream facade with a central pediment and balcony, hollow courtyard block behind"
@@ -2015,8 +2015,8 @@
    "name": "Holy Trinity Cathedral of Tbilisi",
    "cc": "ge",
    "size": [
-    77,
-    65
+    70.2,
+    63.3
    ],
    "h": 87,
    "look": "Tall tan cross-shaped Georgian church with a pointed conical drum and gilded tip"
@@ -2037,8 +2037,8 @@
    "name": "White Tower of Thessaloniki",
    "cc": "gr",
    "size": [
-    23,
-    23
+    22.4,
+    22.5
    ],
    "h": 34,
    "look": "Single fat round tower with a smaller turret on top, crenels on both"
@@ -2048,8 +2048,8 @@
    "name": "Tikal Temple I",
    "cc": "gt",
    "size": [
-    34,
-    30
+    39.8,
+    40.5
    ],
    "h": 47,
    "look": "Very steep narrow stepped pyramid with a tall roof comb above the temple"
@@ -2059,8 +2059,8 @@
    "name": "Santa Catalina Arch",
    "cc": "gt",
    "size": [
-    12,
-    6
+    10.4,
+    8.7
    ],
    "h": 16,
    "look": "Yellow arch spanning a street with a small clock turret on top"
@@ -2070,8 +2070,8 @@
    "name": "St. George's Cathedral Georgetown",
    "cc": "gy",
    "size": [
-    54,
-    34
+    53.7,
+    34.1
    ],
    "h": 44,
    "look": "Very tall white wooden gothic cathedral with a square pointed tower"
@@ -2081,8 +2081,8 @@
    "name": "Bank of China Tower",
    "cc": "hk",
    "size": [
-    54,
-    54
+    53.7,
+    53.5
    ],
    "h": 367,
    "look": "Square glass tower split into triangular prisms outlined by white diagonal braces, with two antennas."
@@ -2114,8 +2114,8 @@
    "name": "Minčeta Tower",
    "cc": "hr",
    "size": [
-    34,
-    34
+    33.6,
+    33.9
    ],
    "h": 25,
    "look": "Massive round stone tower with a crenellated crown at the high corner of the city walls"
@@ -2125,8 +2125,8 @@
    "name": "St. Mark's Church",
    "cc": "hr",
    "size": [
-    40,
-    22
+    40.3,
+    28.5
    ],
    "h": 40,
    "look": "Steep roof tiled with two large coats of arms in red white and blue, one bell tower"
@@ -2158,8 +2158,8 @@
    "name": "National Monument (Monas)",
    "cc": "id",
    "size": [
-    45,
-    45
+    62.3,
+    63.5
    ],
    "h": 132,
    "look": "Tall white marble obelisk on a square cup platform with a golden flame."
@@ -2180,8 +2180,8 @@
    "name": "Prambanan",
    "cc": "id",
    "size": [
-    33,
-    33
+    32.5,
+    32.5
    ],
    "h": 47,
    "look": "Group of tall pointed dark stone temple towers, the middle one highest."
@@ -2191,8 +2191,8 @@
    "name": "Pura Ulun Danu Bratan",
    "cc": "id",
    "size": [
-    8,
-    8
+    10.6,
+    9.5
    ],
    "h": 20,
    "look": "Black thatched multi-tier meru towers on a tiny lake islet."
@@ -2220,23 +2220,12 @@
    "look": "Open granite bell tower on arches with a small dome and lantern in a college square"
   },
   {
-   "id": "western-wall",
-   "name": "Western Wall",
-   "cc": "il",
-   "size": [
-    57,
-    4
-   ],
-   "h": 19,
-   "look": "Tall wall of huge pale limestone blocks beside an open plaza."
-  },
-  {
    "id": "holy-sepulchre",
    "name": "Church of the Holy Sepulchre",
    "cc": "il",
    "size": [
-    104,
-    77
+    103.5,
+    76.9
    ],
    "h": 30,
    "look": "Dense stone church with two grey domes and a square bell tower."
@@ -2257,8 +2246,8 @@
    "name": "Qutub Minar",
    "cc": "in",
    "size": [
-    15,
-    15
+    13.6,
+    13.6
    ],
    "h": 73,
    "look": "Tapering fluted red sandstone tower ringed by balconies."
@@ -2268,8 +2257,8 @@
    "name": "India Gate",
    "cc": "in",
    "size": [
-    23,
-    10
+    23.1,
+    15.2
    ],
    "h": 42,
    "look": "Single tall sandstone triumphal arch with a stepped attic at the end of a grand avenue."
@@ -2279,8 +2268,8 @@
    "name": "Lotus Temple",
    "cc": "in",
    "size": [
-    70,
-    70
+    68.2,
+    68.7
    ],
    "h": 34,
    "look": "White marble lotus of three rings of curved petals surrounded by blue pools."
@@ -2301,8 +2290,8 @@
    "name": "Gateway of India",
    "cc": "in",
    "size": [
-    44,
-    20
+    43.5,
+    20.1
    ],
    "h": 26,
    "look": "Basalt arch with a central dome and four turrets on the harbour edge."
@@ -2334,8 +2323,8 @@
    "name": "Charminar",
    "cc": "in",
    "size": [
-    30,
-    30
+    28.4,
+    27.8
    ],
    "h": 56,
    "look": "Square four-arched gate with a slim minaret at each corner."
@@ -2356,8 +2345,8 @@
    "name": "Milad Tower",
    "cc": "ir",
    "size": [
-    60,
-    60
+    83.9,
+    84.4
    ],
    "h": 435,
    "look": "Concrete shaft with a large many-storey pod near the top."
@@ -2389,8 +2378,8 @@
    "name": "Victor Emmanuel II Monument",
    "cc": "it",
    "size": [
-    135,
-    120
+    147.4,
+    159.1
    ],
    "h": 81,
    "look": "Blinding white stepped monument with a long curved colonnade and two bronze chariots on the ends"
@@ -2400,8 +2389,8 @@
    "name": "Doge's Palace",
    "cc": "it",
    "size": [
-    100,
-    70
+    145.8,
+    77.2
    ],
    "h": 29,
    "look": "Pink and white diamond patterned upper wall resting on two tiers of pointed arcades"
@@ -2412,7 +2401,7 @@
    "cc": "it",
    "size": [
     48,
-    22
+    22.9
    ],
    "h": 15,
    "look": "White stone single arch carrying two rows of arcaded shops that climb to a central portal"
@@ -2422,8 +2411,8 @@
    "name": "Mole Antonelliana",
    "cc": "it",
    "size": [
-    45,
-    45
+    43.8,
+    50.8
    ],
    "h": 167,
    "look": "Square base, tall square dome and a very thin multi-stage spire"
@@ -2433,8 +2422,8 @@
    "name": "Castel Sant'Angelo",
    "cc": "it",
    "size": [
-    90,
-    90
+    119.7,
+    125.6
    ],
    "h": 48,
    "look": "Big round brick drum inside a square bastioned wall, angel statue on top"
@@ -2444,8 +2433,8 @@
    "name": "Tokyo Skytree",
    "cc": "jp",
    "size": [
-    70,
-    70
+    57.2,
+    65.8
    ],
    "h": 634,
    "look": "Very tall pale blue-white lattice needle with two round decks."
@@ -2455,7 +2444,7 @@
    "name": "Senso-ji Main Hall",
    "cc": "jp",
    "size": [
-    49,
+    48.9,
     48
    ],
    "h": 29,
@@ -2466,8 +2455,8 @@
    "name": "Tokyo Station",
    "cc": "jp",
    "size": [
-    320,
-    40
+    319.4,
+    72
    ],
    "h": 46,
    "look": "Very long red brick station with white bands and black domes at both wings."
@@ -2488,8 +2477,8 @@
    "name": "Kiyomizu-dera",
    "cc": "jp",
    "size": [
-    44,
-    36
+    43.7,
+    36.5
    ],
    "h": 18,
    "look": "Big hall with a bark roof and a wooden stage on tall stilts over a forested slope."
@@ -2499,8 +2488,8 @@
    "name": "Todai-ji Great Buddha Hall",
    "cc": "jp",
    "size": [
-    74,
-    66
+    74.1,
+    65.8
    ],
    "h": 48,
    "look": "Enormous wooden hall with a grey tiled roof and two golden horn ornaments."
@@ -2522,7 +2511,7 @@
    "cc": "jp",
    "size": [
     30,
-    26
+    25.7
    ],
    "h": 46,
    "look": "Brilliant white multi-roofed keep with grey tiles on a stone mound."
@@ -2554,8 +2543,8 @@
    "name": "Bayon",
    "cc": "kh",
    "size": [
-    80,
-    70
+    69,
+    63.7
    ],
    "h": 43,
    "look": "Tight cluster of stone towers carved with giant calm faces."
@@ -2565,8 +2554,8 @@
    "name": "Throne Hall, Royal Palace",
    "cc": "kh",
    "size": [
-    95,
-    44
+    95.1,
+    44.3
    ],
    "h": 59,
    "look": "Yellow cross-plan hall with stacked golden roofs and a central four-faced spire."
@@ -2587,7 +2576,7 @@
    "name": "Geunjeongjeon, Gyeongbokgung",
    "cc": "kr",
    "size": [
-    38,
+    38.4,
     29
    ],
    "h": 23,
@@ -2598,8 +2587,8 @@
    "name": "N Seoul Tower",
    "cc": "kr",
    "size": [
-    16,
-    16
+    16.6,
+    16.4
    ],
    "h": 237,
    "look": "Concrete shaft with a ringed observation pod and antenna on a wooded mountain."
@@ -2609,8 +2598,8 @@
    "name": "Lotte World Tower",
    "cc": "kr",
    "size": [
-    70,
-    70
+    71.4,
+    71.2
    ],
    "h": 555,
    "look": "Sleek pale tapering spindle split by a seam at the top."
@@ -2620,8 +2609,8 @@
    "name": "Baiterek Tower",
    "cc": "kz",
    "size": [
-    30,
-    30
+    21.7,
+    21.6
    ],
    "h": 97,
    "look": "White lattice trunk holding a golden glass sphere like an egg in a tree."
@@ -2631,8 +2620,8 @@
    "name": "Pha That Luang",
    "cc": "la",
    "size": [
-    100,
-    96
+    100.9,
+    95.5
    ],
    "h": 44,
    "look": "Gilded square stupa ringed by dozens of small gold spires around a tall lotus bud."
@@ -2642,8 +2631,8 @@
    "name": "Patuxai",
    "cc": "la",
    "size": [
-    24,
-    24
+    24.9,
+    23.3
    ],
    "h": 55,
    "look": "Square four-way arch with ornate Lao towers on the roof at the end of a boulevard."
@@ -2654,7 +2643,7 @@
    "cc": "la",
    "size": [
     24,
-    17
+    17.2
    ],
    "h": 15,
    "look": "Temple with very low sweeping layered roofs nearly touching the ground, gold on black walls."
@@ -2664,8 +2653,8 @@
    "name": "Lotus Tower",
    "cc": "lk",
    "size": [
-    30,
-    30
+    26.2,
+    26.5
    ],
    "h": 350,
    "look": "Green shaft topped by a purple-pink lotus bud pod."
@@ -2675,8 +2664,8 @@
    "name": "Gediminas Tower",
    "cc": "lt",
    "size": [
-    17,
-    17
+    13.2,
+    13.2
    ],
    "h": 20,
    "look": "Octagonal red brick tower on a green hill with a flag"
@@ -2697,8 +2686,8 @@
    "name": "Freedom Monument",
    "cc": "lv",
    "size": [
-    28,
-    28
+    34.6,
+    28.4
    ],
    "h": 42,
    "look": "Slim granite column with a green woman holding three gold stars over a carved base"
@@ -2708,8 +2697,8 @@
    "name": "Koutoubia Mosque",
    "cc": "ma",
    "size": [
-    95,
-    66
+    94.4,
+    65.7
    ],
    "h": 77,
    "look": "Tall square rose sandstone minaret over a long flat mosque."
@@ -2741,8 +2730,8 @@
    "name": "Kotor Cathedral",
    "cc": "me",
    "size": [
-    35,
-    22
+    33.7,
+    18
    ],
    "h": 35,
    "look": "Two sturdy stone bell towers joined by an arched porch with a rose window"
@@ -2764,7 +2753,7 @@
    "cc": "mm",
    "size": [
     78,
-    77
+    77.2
    ],
    "h": 51,
    "look": "White cross-shaped temple with tiered roofs and a golden central spire."
@@ -2785,8 +2774,8 @@
    "name": "St. John's Co-Cathedral",
    "cc": "mt",
    "size": [
-    70,
-    40
+    63.1,
+    42.6
    ],
    "h": 30,
    "look": "Plain honey limestone front with two squat bell towers, flat vaulted roof"
@@ -2796,8 +2785,8 @@
    "name": "Pyramid of the Sun",
    "cc": "mx",
    "size": [
-    225,
-    225
+    236.2,
+    221.9
    ],
    "h": 65,
    "look": "Vast broad stone pyramid in wide terraces with a double front stair"
@@ -2807,8 +2796,8 @@
    "name": "Angel of Independence",
    "cc": "mx",
    "size": [
-    20,
-    20
+    15.4,
+    15.1
    ],
    "h": 45,
    "look": "Tall column with a golden winged figure on a roundabout"
@@ -2829,8 +2818,8 @@
    "name": "Mexico City Metropolitan Cathedral",
    "cc": "mx",
    "size": [
-    128,
-    60
+    135.5,
+    80.2
    ],
    "h": 67,
    "look": "Wide grey-tan cathedral with two bell-capped towers and a central clock dome"
@@ -2840,8 +2829,8 @@
    "name": "KL Tower",
    "cc": "my",
    "size": [
-    24,
-    24
+    29.4,
+    29.5
    ],
    "h": 421,
    "look": "Slender shaft with a faceted bulb pod and antenna on a forested hill."
@@ -2862,8 +2851,8 @@
    "name": "Abuja National Mosque",
    "cc": "ng",
    "size": [
-    70,
-    70
+    73,
+    72.7
    ],
    "h": 120,
    "look": "Golden dome with four slim minarets."
@@ -2873,8 +2862,8 @@
    "name": "Granada Cathedral",
    "cc": "ni",
    "size": [
-    75,
-    35
+    76,
+    56.7
    ],
    "h": 35,
    "look": "Bright yellow cathedral with white trim, red domes and two towers"
@@ -2884,8 +2873,8 @@
    "name": "Rijksmuseum",
    "cc": "nl",
    "size": [
-    140,
-    100
+    120.6,
+    137.9
    ],
    "h": 55,
    "look": "Red brick museum with two towers flanking a central passage, steep slate roofs, two inner courts"
@@ -2895,8 +2884,8 @@
    "name": "Royal Palace of Amsterdam",
    "cc": "nl",
    "size": [
-    80,
-    58
+    81.2,
+    65.7
    ],
    "h": 52,
    "look": "Solemn sandstone block with a pediment and a domed cupola with a ship weathervane"
@@ -2906,8 +2895,8 @@
    "name": "Oslo Opera House",
    "cc": "no",
    "size": [
-    200,
-    110
+    227.9,
+    122.2
    ],
    "h": 32,
    "look": "White marble roof slopes rising from the water that people walk up, glass hall in the middle"
@@ -2928,8 +2917,8 @@
    "name": "Sky Tower",
    "cc": "nz",
    "size": [
-    30,
-    30
+    39.7,
+    39.6
    ],
    "h": 328,
    "look": "Concrete shaft on flying buttresses with a ringed pod and red-white mast."
@@ -2939,8 +2928,8 @@
    "name": "The Beehive",
    "cc": "nz",
    "size": [
-    71,
-    55
+    70.6,
+    55.5
    ],
    "h": 72,
    "look": "Round stepped drum shaped like a beehive."
@@ -2950,8 +2939,8 @@
    "name": "Sultan Qaboos Grand Mosque",
    "cc": "om",
    "size": [
-    90,
-    80
+    156.4,
+    71.8
    ],
    "h": 90,
    "look": "Sandstone mosque with a latticed golden dome and five minarets."
@@ -2961,8 +2950,8 @@
    "name": "Panama Metropolitan Cathedral",
    "cc": "pa",
    "size": [
-    66,
-    32
+    66.4,
+    31.6
    ],
    "h": 36,
    "look": "Stone front between two white towers with pearly pointed caps"
@@ -2972,8 +2961,8 @@
    "name": "Machu Picchu Temple of the Sun",
    "cc": "pe",
    "size": [
-    12,
-    10
+    8.7,
+    12.2
    ],
    "h": 8,
    "look": "Curved grey Inca stone tower over a rock among roofless terraces"
@@ -2984,7 +2973,7 @@
    "cc": "pe",
    "size": [
     106,
-    78
+    77.3
    ],
    "h": 40,
    "look": "Yellow front with stone portal and two towers with slate spires"
@@ -2994,8 +2983,8 @@
    "name": "Cusco Cathedral",
    "cc": "pe",
    "size": [
-    91,
-    50
+    49.8,
+    90.8
    ],
    "h": 33,
    "look": "Broad reddish stone church with two squat bell towers and terracotta domes"
@@ -3060,8 +3049,8 @@
    "name": "St. Mary's Basilica Kraków",
    "cc": "pl",
    "size": [
-    65,
-    35
+    88.3,
+    40.4
    ],
    "h": 82,
    "look": "Red brick church with two unequal towers, the taller ringed by little spirelets"
@@ -3071,8 +3060,8 @@
    "name": "Castillo San Felipe del Morro",
    "cc": "pr",
    "size": [
-    150,
-    120
+    199.8,
+    176.3
    ],
    "h": 30,
    "look": "Tan stepped bastion walls on a sea point with round sentry boxes"
@@ -3082,8 +3071,8 @@
    "name": "Belém Tower",
    "cc": "pt",
    "size": [
-    30,
-    20
+    25.1,
+    31.6
    ],
    "h": 30,
    "look": "Small white stone tower of four storeys on a bastion in the river, domed corner turrets"
@@ -3115,8 +3104,8 @@
    "name": "Palacio de López",
    "cc": "py",
    "size": [
-    63,
-    45
+    62.6,
+    44.9
    ],
    "h": 30,
    "look": "White U-shaped palace with a central square tower"
@@ -3137,8 +3126,8 @@
    "name": "Bran Castle",
    "cc": "ro",
    "size": [
-    50,
-    35
+    47.7,
+    27.3
    ],
    "h": 40,
    "look": "Tight irregular white castle with red tiled turrets on a rock"
@@ -3148,8 +3137,8 @@
    "name": "Palace of the Parliament",
    "cc": "ro",
    "size": [
-    270,
-    240
+    277,
+    228.5
    ],
    "h": 84,
    "look": "Colossal pale stepped block with endless columns and windows"
@@ -3159,8 +3148,8 @@
    "name": "Church of Saint Sava",
    "cc": "rs",
    "size": [
-    91,
-    81
+    80.6,
+    79.2
    ],
    "h": 79,
    "look": "White marble Byzantine church with a huge green dome, gold cross and four bell towers"
@@ -3170,8 +3159,8 @@
    "name": "Spasskaya Tower",
    "cc": "ru",
    "size": [
-    20,
-    20
+    25.6,
+    18.2
    ],
    "h": 71,
    "look": "Red brick Kremlin gate tower with a clock, white stone trim, green tent spire and red star"
@@ -3192,8 +3181,8 @@
    "name": "Bolshoi Theatre",
    "cc": "ru",
    "size": [
-    80,
-    45
+    45.5,
+    79.6
    ],
    "h": 40,
    "look": "Eight-column portico with a four-horse chariot above, pale walls and stepped pediments"
@@ -3203,8 +3192,8 @@
    "name": "Winter Palace",
    "cc": "ru",
    "size": [
-    230,
-    160
+    225,
+    182.9
    ],
    "h": 30,
    "look": "Long mint-green baroque palace with white columns and gold details around a courtyard"
@@ -3214,8 +3203,8 @@
    "name": "Church of the Savior on Blood",
    "cc": "ru",
    "size": [
-    55,
-    35
+    57.8,
+    39.5
    ],
    "h": 81,
    "look": "Brick church with patterned enamel onion domes, gold dome on the bell tower"
@@ -3225,8 +3214,8 @@
    "name": "Saint Isaac's Cathedral",
    "cc": "ru",
    "size": [
-    111,
-    97
+    94.4,
+    80.8
    ],
    "h": 101,
    "look": "Enormous gilded dome on a colonnade, red granite porticoes on four sides"
@@ -3236,8 +3225,8 @@
    "name": "Kul Sharif Mosque",
    "cc": "ru",
    "size": [
-    45,
-    40
+    43.3,
+    42.6
    ],
    "h": 58,
    "look": "White mosque with a turquoise dome and four tall slim minarets with blue tips"
@@ -3247,8 +3236,8 @@
    "name": "Kingdom Centre",
    "cc": "sa",
    "size": [
-    65,
-    45
+    79.3,
+    44.4
    ],
    "h": 302,
    "look": "Smooth glass tower with a great upside-down parabola opening at the top."
@@ -3280,8 +3269,8 @@
    "name": "Stockholm City Hall",
    "cc": "se",
    "size": [
-    115,
-    80
+    135.7,
+    77.7
    ],
    "h": 106,
    "look": "Dark red brick block with two courts and a square corner tower topped by three golden crowns"
@@ -3313,8 +3302,8 @@
    "name": "Ljubljana Castle",
    "cc": "si",
    "size": [
-    110,
-    70
+    113.7,
+    90.5
    ],
    "h": 30,
    "look": "Ring of pale buildings round a court on a wooded hill with a square viewing tower"
@@ -3324,8 +3313,8 @@
    "name": "Bratislava Castle",
    "cc": "sk",
    "size": [
-    90,
-    80
+    92.4,
+    77.8
    ],
    "h": 47,
    "look": "White square block with four corner towers and red roofs, like an upturned table"
@@ -3346,8 +3335,8 @@
    "name": "Saint Peter and Paul Basilica Paramaribo",
    "cc": "sr",
    "size": [
-    70,
-    26
+    69.8,
+    24.5
    ],
    "h": 44,
    "look": "Large all-wood church in cream with twin pointed towers"
@@ -3357,8 +3346,8 @@
    "name": "San Salvador Cathedral",
    "cc": "sv",
    "size": [
-    80,
-    55
+    79.7,
+    64.3
    ],
    "h": 45,
    "look": "White church with two towers and a yellow tiled dome"
@@ -3379,8 +3368,8 @@
    "name": "Chakri Maha Prasat",
    "cc": "th",
    "size": [
-    87,
-    28
+    86.8,
+    27.7
    ],
    "h": 40,
    "look": "White European-style palace front crowned by three gilded Thai spired roofs."
@@ -3401,8 +3390,8 @@
    "name": "Wat Pho Reclining Buddha Hall",
    "cc": "th",
    "size": [
-    64,
-    28
+    63.9,
+    28.2
    ],
    "h": 20,
    "look": "Long narrow white hall with stacked orange and green tiled roofs."
@@ -3434,7 +3423,7 @@
    "name": "Amphitheatre of El Jem",
    "cc": "tn",
    "size": [
-    147,
+    146.6,
     128
    ],
    "h": 36,
@@ -3445,8 +3434,8 @@
    "name": "Blue Mosque",
    "cc": "tr",
    "size": [
-    115,
-    65
+    114.6,
+    65.4
    ],
    "h": 43,
    "look": "Cascade of grey-blue domes with six slim minarets."
@@ -3457,7 +3446,7 @@
    "cc": "tr",
    "size": [
     17,
-    17
+    16.8
    ],
    "h": 63,
    "look": "Round stone tower with an arched gallery and a pointed conical cap."
@@ -3478,8 +3467,8 @@
    "name": "Chiang Kai-shek Memorial Hall",
    "cc": "tw",
    "size": [
-    60,
-    60
+    54.2,
+    54.2
    ],
    "h": 76,
    "look": "White square hall with a blue octagonal double roof on a high base with a wide stair."
@@ -3489,8 +3478,8 @@
    "name": "Saint Sophia Cathedral",
    "cc": "ua",
    "size": [
-    55,
-    40
+    64.3,
+    44.4
    ],
    "h": 46,
    "look": "White walls with a cluster of green and gold domes, tall separate blue bell tower"
@@ -3500,8 +3489,8 @@
    "name": "Odesa Opera House",
    "cc": "ua",
    "size": [
-    80,
-    50
+    87.9,
+    83.8
    ],
    "h": 35,
    "look": "Curved baroque front with a sculpture group on top and a round domed auditorium"
@@ -3511,8 +3500,8 @@
    "name": "One World Trade Center",
    "cc": "us",
    "size": [
-    62,
-    62
+    65.8,
+    65.2
    ],
    "h": 541,
    "look": "Glass square base twisting into eight tall triangles, square top turned 45 degrees, tall mast"
@@ -3522,8 +3511,8 @@
    "name": "Washington Monument",
    "cc": "us",
    "size": [
-    17,
-    17
+    16.7,
+    16.7
    ],
    "h": 169,
    "look": "Plain tall white marble obelisk with a pointed tip, alone on a lawn"
@@ -3544,8 +3533,8 @@
    "name": "Willis Tower",
    "cc": "us",
    "size": [
-    69,
-    69
+    69.9,
+    70.8
    ],
    "h": 442,
    "look": "Black bundle of square tubes ending at different heights, two white antennas"
@@ -3555,8 +3544,8 @@
    "name": "Griffith Observatory",
    "cc": "us",
    "size": [
-    72,
-    53
+    53.4,
+    71.7
    ],
    "h": 27,
    "look": "White art deco building with a large central dome and two smaller black domes at the ends"
@@ -3566,8 +3555,8 @@
    "name": "Walt Disney Concert Hall",
    "cc": "us",
    "size": [
-    110,
-    90
+    142.3,
+    96.4
    ],
    "h": 40,
    "look": "Billowing curved stainless steel sails"
@@ -3577,8 +3566,8 @@
    "name": "The STRAT Tower",
    "cc": "us",
    "size": [
-    40,
-    40
+    51.6,
+    50.8
    ],
    "h": 350,
    "look": "Three curved concrete legs holding a multi-deck pod with a spire"
@@ -3588,8 +3577,8 @@
    "name": "The Alamo",
    "cc": "us",
    "size": [
-    32,
-    23
+    22.7,
+    32.4
    ],
    "h": 12,
    "look": "Low tan mission chapel with a humped curved parapet over an arched door"
@@ -3599,8 +3588,8 @@
    "name": "Salt Lake Temple",
    "cc": "us",
    "size": [
-    57,
-    36
+    56.1,
+    36.6
    ],
    "h": 64,
    "look": "Grey granite temple with three pointed spires at each end, golden angel on top"
@@ -3610,8 +3599,8 @@
    "name": "Palacio Salvo",
    "cc": "uy",
    "size": [
-    51,
-    36
+    51.1,
+    35.8
    ],
    "h": 95,
    "look": "Eclectic tower with bulbous corner turrets and a domed top over a square"
@@ -3621,8 +3610,8 @@
    "name": "Sher-Dor Madrasa, Registan",
    "cc": "uz",
    "size": [
-    70,
-    55
+    71.8,
+    60.2
    ],
    "h": 36,
    "look": "Tall tiled portal arch between two minarets with ribbed turquoise domes."
@@ -3632,8 +3621,8 @@
    "name": "National Pantheon of Venezuela",
    "cc": "ve",
    "size": [
-    72,
-    40
+    39.5,
+    71.6
    ],
    "h": 48,
    "look": "Pale church-like hall with three towers, a white swooping annex behind"
@@ -3654,8 +3643,8 @@
    "name": "Nhà thờ Lớn Hà Nội",
    "cc": "vn",
    "size": [
-    66,
-    21
+    65.7,
+    20.8
    ],
    "h": 31,
    "look": "Dark grey Gothic church with two square west towers and a long tiled nave."
@@ -3687,8 +3676,8 @@
    "name": "Lotte Center Hà Nội",
    "cc": "vn",
    "size": [
-    50,
-    40
+    88.8,
+    37.9
    ],
    "h": 272,
    "look": "Tall glass tower that waists in gently, with a flat crown holding a rooftop deck."
@@ -3709,8 +3698,8 @@
    "name": "Kỳ Đài Huế",
    "cc": "vn",
    "size": [
-    80,
-    51
+    80.4,
+    50.6
    ],
    "h": 38,
    "look": "Three broad stepped brick terraces with a very tall flagpole and a red flag."
@@ -3731,8 +3720,8 @@
    "name": "Lăng Khải Định",
    "cc": "vn",
    "size": [
-    35,
-    26
+    35.3,
+    26.3
    ],
    "h": 20,
    "look": "Dark grey hillside tomb of steep terraces and stairs, with spiky pillars around the top palace."
@@ -3764,8 +3753,8 @@
    "name": "Nhà thờ Chính tòa Đà Nẵng",
    "cc": "vn",
    "size": [
-    48,
-    22
+    48.4,
+    21.8
    ],
    "h": 70,
    "look": "Pink Gothic church with a single tall pointed front tower topped by a rooster."
@@ -3775,8 +3764,8 @@
    "name": "Tháp Bà Ponagar",
    "cc": "vn",
    "size": [
-    11,
-    11
+    14.6,
+    12.8
    ],
    "h": 23,
    "look": "Red-brick Cham towers with stacked pointed crowns on a small hill by the river mouth."
@@ -3808,8 +3797,8 @@
    "name": "Nhà thờ Con Gà Đà Lạt",
    "cc": "vn",
    "size": [
-    65,
-    22
+    57.6,
+    31.7
    ],
    "h": 47,
    "look": "Salmon pink church with one tall front bell tower carrying a rooster and a red tiled nave."
@@ -3819,8 +3808,8 @@
    "name": "Ga Đà Lạt",
    "cc": "vn",
    "size": [
-    68,
-    20
+    67.7,
+    20.2
    ],
    "h": 11,
    "look": "Yellow station with three steep pointed red gables side by side."
@@ -3830,8 +3819,8 @@
    "name": "Tượng Chúa Kitô Vua",
    "cc": "vn",
    "size": [
-    18,
-    18
+    16.6,
+    13.6
    ],
    "h": 32,
    "look": "White figure of Christ with outstretched arms on a base at the top of a small mountain."
@@ -3841,8 +3830,8 @@
    "name": "Bưu điện Trung tâm Sài Gòn",
    "cc": "vn",
    "size": [
-    70,
-    59
+    58.7,
+    70
    ],
    "h": 18,
    "look": "Yellow French post office with an arched central entrance, big clock and long vaulted hall."
@@ -3863,8 +3852,8 @@
    "name": "Tòa Thánh Tây Ninh",
    "cc": "vn",
    "size": [
-    92,
-    25
+    91.8,
+    24.1
    ],
    "h": 36,
    "look": "Long pastel yellow temple with two square front towers, a dome at the far end and red stepped roofs."
@@ -3874,8 +3863,8 @@
    "name": "Chùa Bái Đính (Bảo tháp)",
    "cc": "vn",
    "size": [
-    22,
-    22
+    24.6,
+    24.6
    ],
    "h": 99,
    "look": "Very tall thirteen-tier brown pagoda tower on a hillside."

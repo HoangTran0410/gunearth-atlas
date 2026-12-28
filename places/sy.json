@@ -1,3 +1,3 @@
 [
-{"id":"umayyad-mosque","name":"Umayyad Mosque","vi":"Thánh đường Umayyad","lat":33.5116,"lon":36.3066,"model":"umayyad-mosque","family":"family-mosque","size":[140,40],"turn":175,"h":45,"wall":"#d8c8a8","roof":"#8a8e94","look":"Long prayer hall with a lead dome, wide marble court and three different minarets."}
+{"id":"umayyad-mosque","name":"Umayyad Mosque","vi":"Thánh đường Umayyad","lat":33.5116,"lon":36.3066,"model":"umayyad-mosque","family":"family-mosque","size":[140,40],"turn":355,"h":45,"wall":"#d8c8a8","roof":"#8a8e94","look":"Long prayer hall with a lead dome, wide marble court and three different minarets.","use":"worship"}
 ]

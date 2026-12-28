@@ -1,3 +1,3 @@
 [
-{"id":"helsinki-cathedral","name":"Helsinki Cathedral","vi":"Nhà thờ chính tòa Helsinki","lat":60.17045,"lon":24.95215,"model":"helsinki-cathedral","family":"family-domed-church","size":[60,55],"turn":87,"h":62,"wall":"#f4f4f0","roof":"#5c8c78","look":"Pure white neoclassical cross with green domes, high on a wide stair"}
+{"id":"helsinki-cathedral","name":"Helsinki Cathedral","vi":"Nhà thờ chính tòa Helsinki","lat":60.170379,"lon":24.952183,"model":"helsinki-cathedral","family":"family-domed-church","size":[60.7,61.3],"turn":267.5,"h":62,"wall":"#f4f4f0","roof":"#5c8c78","look":"Pure white neoclassical cross with green domes, high on a wide stair","use":"worship"}
 ]

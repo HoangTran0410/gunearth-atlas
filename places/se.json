@@ -1,3 +1,3 @@
 [
-{"id":"stockholm-city-hall","name":"Stockholm City Hall","vi":"Tòa thị chính Stockholm","lat":59.3275,"lon":18.0545,"model":"stockholm-city-hall","family":"family-clock-tower","size":[115,80],"turn":173,"h":106,"wall":"#9c4c36","roof":"#4c7a68","look":"Dark red brick block with two courts and a square corner tower topped by three golden crowns"}
+{"id":"stockholm-city-hall","name":"Stockholm City Hall","vi":"Tòa thị chính Stockholm","lat":59.327472,"lon":18.054875,"model":"stockholm-city-hall","family":"family-city-hall","size":[135.7,77.7],"turn":352.5,"h":106,"wall":"#9c4c36","roof":"#4c7a68","look":"Dark red brick block with two courts and a square corner tower topped by three golden crowns","use":"civic"}
 ]

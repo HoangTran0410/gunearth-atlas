@@ -1,3 +1,3 @@
 [
-{"id":"great-zimbabwe","name":"Great Zimbabwe Enclosure","vi":"Di tích Great Zimbabwe","lat":-20.27293,"lon":30.93431,"model":"great-zimbabwe","family":"family-fort","size":[89,70],"turn":0,"h":11,"wall":"#8a8070","roof":"#6a6258","bare":true,"look":"Elliptical dry-stone wall with a solid cone tower inside."}
+{"id":"great-zimbabwe","name":"Great Zimbabwe Enclosure","vi":"Di tích Great Zimbabwe","lat":-20.27293,"lon":30.93431,"model":"great-zimbabwe","family":"family-fort","size":[89,70],"turn":0,"h":11,"wall":"#8a8070","roof":"#6a6258","bare":true,"look":"Elliptical dry-stone wall with a solid cone tower inside.","use":"museum"}
 ]

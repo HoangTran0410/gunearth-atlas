@@ -1,3 +1,3 @@
 [
-{"id":"meskel-st-george-lalibela","name":"Church of Saint George, Lalibela","vi":"Nhà thờ Thánh George Lalibela","lat":12.03163,"lon":39.04114,"model":"meskel-st-george-lalibela","size":[12,12],"turn":0,"h":12,"wall":"#a8604a","roof":"#8a4a38","look":"Cross-shaped church carved down into red rock, seen from above as nested crosses in a pit."}
+{"id":"meskel-st-george-lalibela","name":"Church of Saint George, Lalibela","vi":"Nhà thờ Thánh George Lalibela","lat":12.031627,"lon":39.041143,"model":"meskel-st-george-lalibela","size":[12,12],"turn":6.5,"h":12,"wall":"#a8604a","roof":"#8a4a38","look":"Cross-shaped church carved down into red rock, seen from above as nested crosses in a pit.","use":"worship"}
 ]

@@ -1,3 +1,3 @@
 [
-{"id":"national-library-belarus","name":"National Library of Belarus","vi":"Thư viện Quốc gia Belarus","lat":53.9314,"lon":27.6461,"model":"national-library-belarus","family":"family-modern-hall","size":[70,70],"turn":64,"h":74,"wall":"#5c8098","roof":"#80a8c0","look":"Giant glass rhombicuboctahedron like a cut gem on a low podium"}
+{"id":"national-library-belarus","name":"National Library of Belarus","vi":"Thư viện Quốc gia Belarus","lat":53.9314,"lon":27.6461,"model":"national-library-belarus","family":"family-modern-hall","size":[70,70],"turn":64,"h":74,"wall":"#5c8098","roof":"#80a8c0","look":"Giant glass rhombicuboctahedron like a cut gem on a low podium","use":"museum"}
 ]

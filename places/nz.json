@@ -1,4 +1,4 @@
 [
-{"id":"sky-tower-auckland","name":"Sky Tower","vi":"Tháp Sky Tower Auckland","lat":-36.8485,"lon":174.7622,"model":"sky-tower-auckland","family":"family-tv-tower","size":[30,30],"turn":170,"h":328,"wall":"#d0ccc0","roof":"#8a9aa8","look":"Concrete shaft on flying buttresses with a ringed pod and red-white mast."},
-{"id":"beehive-wellington","name":"The Beehive","vi":"Tổ Ong Wellington","lat":-41.2783,"lon":174.7767,"model":"beehive-wellington","family":"family-modern-hall","size":[71,55],"turn":2,"h":72,"wall":"#b8a888","roof":"#8a6a48","look":"Round stepped drum shaped like a beehive."}
+{"id":"sky-tower-auckland","name":"Sky Tower","vi":"Tháp Sky Tower Auckland","lat":-36.848465,"lon":174.762184,"model":"sky-tower-auckland","family":"family-tv-tower","size":[39.7,39.6],"turn":350.5,"h":328,"wall":"#d0ccc0","roof":"#8a9aa8","look":"Concrete shaft on flying buttresses with a ringed pod and red-white mast.","use":"museum"},
+{"id":"beehive-wellington","name":"The Beehive","vi":"Tổ Ong Wellington","lat":-41.278437,"lon":174.776535,"model":"beehive-wellington","family":"family-modern-hall","size":[70.6,55.5],"turn":2,"h":72,"wall":"#b8a888","roof":"#8a6a48","look":"Round stepped drum shaped like a beehive.","use":"museum"}
 ]

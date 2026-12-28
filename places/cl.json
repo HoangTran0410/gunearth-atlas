@@ -1,4 +1,4 @@
 [
-{"id":"la-moneda","name":"La Moneda Palace","vi":"Dinh La Moneda","lat":-33.4429,"lon":-70.6538,"model":"la-moneda","family":"family-palace","size":[113,104],"turn":352,"front":true,"h":18,"wall":"#e8e4d8","roof":"#b8b4a8","look":"Long low white neoclassical block with inner courtyards"},
-{"id":"costanera-tower","name":"Gran Torre Santiago","vi":"Tháp Gran Torre Santiago","lat":-33.41714,"lon":-70.60674,"model":"costanera-tower","family":"family-skyscraper","size":[50,50],"turn":30,"h":300,"wall":"#98bcd4","roof":"#c0d8e8","look":"Glass square tower tapering to an open lattice crown"}
+{"id":"la-moneda","name":"La Moneda Palace","vi":"Dinh La Moneda","lat":-33.442824,"lon":-70.653859,"model":"la-moneda","family":"family-palace","size":[113,103],"turn":262.5,"h":18,"wall":"#e8e4d8","roof":"#b8b4a8","look":"Long low white neoclassical block with inner courtyards","use":"civic"},
+{"id":"costanera-tower","name":"Gran Torre Santiago","vi":"Tháp Gran Torre Santiago","lat":-33.416931,"lon":-70.606791,"model":"costanera-tower","family":"family-skyscraper","size":[51.2,51.7],"turn":36,"h":300,"wall":"#98bcd4","roof":"#c0d8e8","look":"Glass square tower tapering to an open lattice crown","use":"office"}
 ]

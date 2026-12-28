@@ -1,3 +1,3 @@
 [
-{"id":"granada-cathedral-nicaragua","name":"Granada Cathedral","vi":"Nhà thờ chính tòa Granada","lat":11.9298,"lon":-85.9535,"model":"granada-cathedral-nicaragua","family":"family-cathedral","size":[75,35],"turn":0,"h":35,"wall":"#e8b840","roof":"#b04c34","look":"Bright yellow cathedral with white trim, red domes and two towers"}
+{"id":"granada-cathedral-nicaragua","name":"Granada Cathedral","vi":"Nhà thờ chính tòa Granada","lat":11.929824,"lon":-85.953233,"model":"granada-cathedral-nicaragua","family":"family-cathedral","size":[76,56.7],"turn":180,"h":35,"wall":"#e8b840","roof":"#b04c34","look":"Bright yellow cathedral with white trim, red domes and two towers","use":"worship"}
 ]

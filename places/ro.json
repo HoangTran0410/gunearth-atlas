@@ -1,4 +1,4 @@
 [
-{"id":"bran-castle","name":"Bran Castle","vi":"Lâu đài Bran","lat":45.515,"lon":25.3672,"model":"bran-castle","family":"family-castle","size":[50,35],"turn":39,"h":40,"wall":"#e8e2d0","roof":"#a04c34","look":"Tight irregular white castle with red tiled turrets on a rock"},
-{"id":"palace-of-parliament","name":"Palace of the Parliament","vi":"Cung Nghị viện România","lat":44.4275,"lon":26.0875,"model":"palace-of-parliament","family":"family-palace","size":[270,240],"turn":94,"h":84,"wall":"#e4dccb","roof":"#a8a296","look":"Colossal pale stepped block with endless columns and windows"}
+{"id":"bran-castle","name":"Bran Castle","vi":"Lâu đài Bran","lat":45.515082,"lon":25.367083,"model":"bran-castle","family":"family-castle","size":[47.7,27.3],"turn":38.5,"h":40,"wall":"#e8e2d0","roof":"#a04c34","look":"Tight irregular white castle with red tiled turrets on a rock","use":"museum"},
+{"id":"palace-of-parliament","name":"Palace of the Parliament","vi":"Cung Nghị viện România","lat":44.427495,"lon":26.087405,"model":"palace-of-parliament","family":"family-palace","size":[277,228.5],"turn":273.5,"h":84,"wall":"#e4dccb","roof":"#a8a296","look":"Colossal pale stepped block with endless columns and windows","use":"civic"}
 ]

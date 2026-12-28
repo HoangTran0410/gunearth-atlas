@@ -1,3 +1,3 @@
 [
-{"id":"saint-sava","name":"Church of Saint Sava","vi":"Nhà thờ Thánh Sava","lat":44.79806,"lon":20.46889,"model":"saint-sava","family":"family-domed-church","size":[91,81],"turn":127,"h":79,"wall":"#f0ece2","roof":"#6c9c8a","look":"White marble Byzantine church with a huge green dome, gold cross and four bell towers"}
+{"id":"saint-sava","name":"Church of Saint Sava","vi":"Nhà thờ Thánh Sava","lat":44.798043,"lon":20.469162,"model":"saint-sava","family":"family-domed-church","size":[80.6,79.2],"turn":127,"h":79,"wall":"#f0ece2","roof":"#6c9c8a","look":"White marble Byzantine church with a huge green dome, gold cross and four bell towers","use":"worship"}
 ]

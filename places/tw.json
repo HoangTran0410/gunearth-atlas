@@ -1,4 +1,4 @@
 [
-{"id":"taipei-101","name":"Taipei 101","vi":"Đài Bắc 101","lat":25.0338,"lon":121.5645,"model":"taipei-101","size":[62,62],"turn":91,"h":508,"wall":"#5f9a8a","roof":"#7ab0a0","look":"Green glass tower of eight stacked flaring segments like bamboo joints with a spire."},
-{"id":"chiang-kai-shek-hall","name":"Chiang Kai-shek Memorial Hall","vi":"Đài tưởng niệm Tưởng Giới Thạch","lat":25.0346,"lon":121.5218,"model":"chiang-kai-shek-hall","family":"family-mausoleum","size":[60,60],"turn":180,"h":76,"wall":"#eeece4","roof":"#24408c","look":"White square hall with a blue octagonal double roof on a high base with a wide stair."}
+{"id":"taipei-101","name":"Taipei 101","vi":"Đài Bắc 101","lat":25.0338,"lon":121.5645,"model":"taipei-101","size":[62,62],"turn":271,"h":508,"wall":"#5f9a8a","roof":"#7ab0a0","look":"Green glass tower of eight stacked flaring segments like bamboo joints with a spire.","use":"office"},
+{"id":"chiang-kai-shek-hall","name":"Chiang Kai-shek Memorial Hall","vi":"Đài tưởng niệm Tưởng Giới Thạch","lat":25.034635,"lon":121.521821,"model":"chiang-kai-shek-hall","family":"family-mausoleum","size":[54.2,54.2],"turn":28,"h":76,"wall":"#eeece4","roof":"#24408c","look":"White square hall with a blue octagonal double roof on a high base with a wide stair.","use":"museum"}
 ]

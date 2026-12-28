@@ -1,3 +1,3 @@
 [
-{"id":"paramaribo-cathedral","name":"Saint Peter and Paul Basilica Paramaribo","vi":"Nhà thờ Paramaribo","lat":5.82873,"lon":-55.15394,"model":"paramaribo-cathedral","family":"family-cathedral","size":[70,26],"turn":118,"h":44,"wall":"#e8d8b0","roof":"#a85840","look":"Large all-wood church in cream with twin pointed towers"}
+{"id":"paramaribo-cathedral","name":"Saint Peter and Paul Basilica Paramaribo","vi":"Nhà thờ Paramaribo","lat":5.828737,"lon":-55.153921,"model":"paramaribo-cathedral","family":"family-cathedral","size":[69.8,24.5],"turn":118,"h":44,"wall":"#e8d8b0","roof":"#a85840","look":"Large all-wood church in cream with twin pointed towers","use":"worship"}
 ]

@@ -19,8 +19,9 @@ for (const id of only.length ? only : ids) {
     if (only.length && !e.length) console.log(`ok   ${f}  ${compile(m).tris} triangles`);
   } catch (err) { say(f, [err.message]); }
 }
-const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', front: 'b', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', look: 's' };
-const NEED = ['id', 'name', 'lat', 'lon', 'model', 'size', 'turn', 'h', 'look'];
+const USES = ['worship', 'museum', 'office', 'civic', 'hotel'];
+const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', use: 'u', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', look: 's' };
+const NEED = ['id', 'name', 'lat', 'lon', 'model', 'size', 'turn', 'h', 'look', 'use'];
 const seen = new Map();
 let wanted = 0;
 for (const file of placeFiles()) {
@@ -38,7 +39,7 @@ for (const file of placeFiles()) {
     for (const [k, t] of Object.entries(KEYS)) {
       const v = r[k];
       if (v === undefined) continue;
-      const ok = t === 's' ? typeof v === 'string' && v.length <= 300 && !/[<>{}\\]/.test(v) : t === 'n' ? Number.isFinite(v) : t === 'b' ? typeof v === 'boolean' : t === 'c' ? /^#[0-9a-f]{6}$/i.test(v) : Array.isArray(v) && v.length === 2 && v.every((q) => q > 0 && q <= 600);
+      const ok = t === 's' ? typeof v === 'string' && v.length <= 300 && !/[<>{}\\]/.test(v) : t === 'n' ? Number.isFinite(v) : t === 'b' ? typeof v === 'boolean' : t === 'c' ? /^#[0-9a-f]{6}$/i.test(v) : t === 'u' ? USES.includes(v) : Array.isArray(v) && v.length === 2 && v.every((q) => q > 0 && q <= 600);
       if (!ok) no(`${k} is not valid`);
     }
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.id)) no('id: lower case letters, digits, single dashes');

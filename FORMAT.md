@@ -64,10 +64,11 @@ Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gol
 
 | field | meaning |
 |---|---|
-| `lat`, `lon` | a point inside the building |
+| `lat`, `lon` | the middle of the footprint |
 | `model` | the model's id. If nobody has drawn it yet, `family` is used and the place shows up in `WANTED.md`. |
-| `size`, `h` | real footprint and height; the model is stretched to them |
-| `turn` | degrees clockwise from east of the long side, or, with `"front": true`, the direction the front faces |
+| `size`, `h` | real footprint (along the model's x, along its y) and height; the model is stretched to them |
+| `turn` | direction the model's x axis points in, degrees clockwise from east |
+| `use` | what is inside: `worship`, `museum`, `office`, `civic` or `hotel` |
 | `bare` | OpenStreetMap has no building there |
 | `open` | as above |
 | `wall`, `roof` | colours for a family model |

@@ -1,3 +1,3 @@
 [
-{"id":"gelle-fra","name":"Gëlle Fra Monument","vi":"Tượng đài Gëlle Fra","lat":49.60927,"lon":6.12936,"model":"gelle-fra","family":"family-column","size":[10,10],"turn":0,"h":21,"wall":"#d0c8b4","roof":"#d4af37","bare":true,"open":true,"look":"Tall granite obelisk with a gilded woman holding a wreath"}
+{"id":"gelle-fra","name":"Gëlle Fra Monument","vi":"Tượng đài Gëlle Fra","lat":49.60927,"lon":6.12936,"model":"gelle-fra","family":"family-column","size":[10,10],"turn":0,"h":21,"wall":"#d0c8b4","roof":"#d4af37","bare":true,"open":true,"look":"Tall granite obelisk with a gilded woman holding a wreath","use":"museum"}
 ]

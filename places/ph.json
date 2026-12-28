@@ -1,4 +1,4 @@
 [
-{"id":"manila-cathedral","name":"Manila Cathedral","vi":"Nhà thờ Chính tòa Manila","lat":14.5916,"lon":120.9735,"model":"manila-cathedral","family":"family-domed-church","size":[80,35],"turn":0,"h":45,"wall":"#b8a890","roof":"#8a6a58","look":"Stone Romanesque church with a rose window, a dome over the crossing and a side bell tower."},
-{"id":"rizal-monument","name":"Rizal Monument","vi":"Tượng đài Rizal","lat":14.5817,"lon":120.9769,"model":"rizal-monument","family":"family-obelisk","size":[10,10],"turn":0,"h":13,"wall":"#b8b0a0","roof":"#8a7a60","bare":true,"open":true,"look":"Granite obelisk behind a bronze standing figure in a long park."}
+{"id":"manila-cathedral","name":"Manila Cathedral","vi":"Nhà thờ Chính tòa Manila","lat":14.5916,"lon":120.9735,"model":"manila-cathedral","family":"family-domed-church","size":[80,35],"turn":180,"h":45,"wall":"#b8a890","roof":"#8a6a58","look":"Stone Romanesque church with a rose window, a dome over the crossing and a side bell tower.","use":"worship"},
+{"id":"rizal-monument","name":"Rizal Monument","vi":"Tượng đài Rizal","lat":14.5817,"lon":120.9769,"model":"rizal-monument","family":"family-obelisk","size":[10,10],"turn":0,"h":13,"wall":"#b8b0a0","roof":"#8a7a60","bare":true,"open":true,"look":"Granite obelisk behind a bronze standing figure in a long park.","use":"museum"}
 ]

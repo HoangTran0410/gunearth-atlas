@@ -1,3 +1,3 @@
 [
-{"id":"ljubljana-castle","name":"Ljubljana Castle","vi":"Lâu đài Ljubljana","lat":46.0489,"lon":14.5085,"model":"ljubljana-castle","family":"family-castle","size":[110,70],"turn":119,"h":30,"wall":"#cfc6b0","roof":"#8a5440","look":"Ring of pale buildings round a court on a wooded hill with a square viewing tower"}
+{"id":"ljubljana-castle","name":"Ljubljana Castle","vi":"Lâu đài Ljubljana","lat":46.04881,"lon":14.508474,"model":"ljubljana-castle","family":"family-castle","size":[113.7,90.5],"turn":299,"h":30,"wall":"#cfc6b0","roof":"#8a5440","look":"Ring of pale buildings round a court on a wooded hill with a square viewing tower","use":"museum"}
 ]

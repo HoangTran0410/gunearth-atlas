@@ -1,4 +1,4 @@
 [
-{"id":"rosenborg-castle","name":"Rosenborg Castle","vi":"Lâu đài Rosenborg","lat":55.6858,"lon":12.5773,"model":"rosenborg-castle","family":"family-castle","size":[50,18],"turn":41,"h":48,"wall":"#a85038","roof":"#4f8070","look":"Slender red brick Renaissance castle with three green copper spires"},
-{"id":"frederiks-church","name":"Frederik's Church","vi":"Nhà thờ Frederik","lat":55.685,"lon":12.5894,"model":"frederiks-church","family":"family-domed-church","size":[45,40],"turn":0,"h":80,"wall":"#d8d4c8","roof":"#5a8878","look":"Marble rotunda with a very large green copper dome and golden lantern"}
+{"id":"rosenborg-castle","name":"Rosenborg Castle","vi":"Lâu đài Rosenborg","lat":55.685686,"lon":12.577433,"model":"rosenborg-castle","family":"family-castle","size":[47.2,23.5],"turn":41,"h":48,"wall":"#a85038","roof":"#4f8070","look":"Slender red brick Renaissance castle with three green copper spires","use":"museum"},
+{"id":"frederiks-church","name":"Frederik's Church","vi":"Nhà thờ Frederik","lat":55.684966,"lon":12.589589,"model":"frederiks-church","family":"family-domed-church","size":[54.2,45],"turn":205.5,"h":80,"wall":"#d8d4c8","roof":"#5a8878","look":"Marble rotunda with a very large green copper dome and golden lantern","use":"worship"}
 ]

@@ -1,3 +1,3 @@
 [
-{"id":"national-pantheon-venezuela","name":"National Pantheon of Venezuela","vi":"Đền Pantheon Venezuela","lat":10.51315,"lon":-66.91256,"model":"national-pantheon-venezuela","family":"family-mausoleum","size":[72,40],"turn":103,"front":true,"h":48,"wall":"#f0c8c0","roof":"#c8b8b0","look":"Pale church-like hall with three towers, a white swooping annex behind"}
+{"id":"national-pantheon-venezuela","name":"National Pantheon of Venezuela","vi":"Đền Pantheon Venezuela","lat":10.513152,"lon":-66.912558,"model":"national-pantheon-venezuela","family":"family-mausoleum","size":[39.5,71.6],"turn":12.5,"h":48,"wall":"#f0c8c0","roof":"#c8b8b0","look":"Pale church-like hall with three towers, a white swooping annex behind","use":"museum"}
 ]

@@ -1,3 +1,3 @@
 [
-{"id":"alcazar-de-colon","name":"Alcázar de Colón","vi":"Cung điện Columbus","lat":18.47742,"lon":-69.88271,"model":"alcazar-de-colon","family":"family-palace","size":[47,18],"turn":165,"front":true,"h":14,"wall":"#c8b490","roof":"#a89474","look":"Coral stone palace with two tiers of five arches each"}
+{"id":"alcazar-de-colon","name":"Alcázar de Colón","vi":"Cung điện Columbus","lat":18.477422,"lon":-69.882712,"model":"alcazar-de-colon","family":"family-palace","size":[47,17.6],"turn":75,"h":14,"wall":"#c8b490","roof":"#a89474","look":"Coral stone palace with two tiers of five arches each","use":"museum"}
 ]
