@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "id": "family-lattice-tower",
+  "name": "Lattice tower (family)",
+  "note": "Four braced steel legs, one platform with a cabin, a small top room and a mast. Used for any lattice tower without a model of its own.",
+  "size": [30, 30],
+  "height": 100,
+  "open": true,
+  "solids": [{"pts": [[-15, -15], [-11.2, -15], [-11.2, -11.2], [-15, -11.2]]}, {"pts": [[-15, 11.2], [-11.2, 11.2], [-11.2, 15], [-15, 15]]}, {"pts": [[11.2, -15], [15, -15], [15, -11.2], [11.2, -11.2]]}, {"pts": [[11.2, 11.2], [15, 11.2], [15, 15], [11.2, 15]]}, {"pts": [[-3.5, -3.5], [3.5, -3.5], [3.5, 3.5], [-3.5, 3.5]]}],
+  "parts": [
+    {"t": "group", "repeat": {"ring": 4}, "parts": [{"t": "beam", "color": "$wall", "mat": "metal", "a": [13.9, 13.9, 1], "b": [2.6, 2.6, 90], "w": 1.3, "w2": 0.8}]},
+    {"t": "group", "repeat": {"ring": 4}, "parts": [{"t": "beam", "color": "$wall", "mat": "metal", "a": [-13.9, 13.9, 1], "b": [12.2, 12.2, 14], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [13.9, 13.9, 1], "b": [-12.2, 12.2, 14], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-12.2, 12.2, 14], "b": [12.2, 12.2, 14], "w": 0.6}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-12.2, 12.2, 14], "b": [10.6, 10.6, 27], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [12.2, 12.2, 14], "b": [-10.6, 10.6, 27], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-10.6, 10.6, 27], "b": [10.6, 10.6, 27], "w": 0.6}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-10.6, 10.6, 27], "b": [8.9, 8.9, 40], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [10.6, 10.6, 27], "b": [-8.9, 8.9, 40], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-8.9, 8.9, 40], "b": [8.9, 8.9, 40], "w": 0.6}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-8.9, 8.9, 40], "b": [7.3, 7.3, 53], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [8.9, 8.9, 40], "b": [-7.3, 7.3, 53], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-7.3, 7.3, 53], "b": [7.3, 7.3, 53], "w": 0.6}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-7.3, 7.3, 53], "b": [5.6, 5.6, 66], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [7.3, 7.3, 53], "b": [-5.6, 5.6, 66], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-5.6, 5.6, 66], "b": [5.6, 5.6, 66], "w": 0.6}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-5.6, 5.6, 66], "b": [4.1, 4.1, 78], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [5.6, 5.6, 66], "b": [-4.1, 4.1, 78], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-4.1, 4.1, 78], "b": [4.1, 4.1, 78], "w": 0.6}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-4.1, 4.1, 78], "b": [2.6, 2.6, 90], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [4.1, 4.1, 78], "b": [-2.6, 2.6, 90], "w": 0.5}, {"t": "beam", "color": "$wall", "mat": "metal", "a": [-2.6, 2.6, 90], "b": [2.6, 2.6, 90], "w": 0.6}]},
+    {"t": "box", "color": "#b5afa0", "mat": "stone", "at": [-13.2, -13.2, 0], "size": [3.6, 3.6, 1.6]},
+    {"t": "box", "color": "#b5afa0", "mat": "stone", "at": [-13.2, 13.2, 0], "size": [3.6, 3.6, 1.6]},
+    {"t": "box", "color": "#b5afa0", "mat": "stone", "at": [13.2, -13.2, 0], "size": [3.6, 3.6, 1.6]},
+    {"t": "box", "color": "#b5afa0", "mat": "stone", "at": [13.2, 13.2, 0], "size": [3.6, 3.6, 1.6]},
+    {"t": "box", "color": "$roof", "mat": "metal", "at": [0, 0, 52.6], "size": [21, 21, 1], "top": "#b5afa0"},
+    {"t": "group", "repeat": {"ring": 4}, "parts": [{"t": "box", "color": "$roof", "at": [0, 9.9, 53.6], "size": [21, 1.2, 0.1]}]},
+    {"t": "group", "repeat": {"ring": 4}, "parts": [{"t": "beam", "color": "#4a463f", "mat": "metal", "a": [-10.5, 10.5, 55], "b": [10.5, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [-10.5, 10.5, 53.6], "b": [-10.5, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [-7, 10.5, 53.6], "b": [-7, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [-3.5, 10.5, 53.6], "b": [-3.5, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [0, 10.5, 53.6], "b": [0, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [3.5, 10.5, 53.6], "b": [3.5, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [7, 10.5, 53.6], "b": [7, 10.5, 55], "w": 0.2}, {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [10.5, 10.5, 53.6], "b": [10.5, 10.5, 55], "w": 0.2}]},
+    {"t": "box", "color": "#d8d2c2", "mat": "windows", "at": [0, 0, 53.6], "size": [7, 7, 3.2], "storey": 3.2},
+    {"t": "roof", "color": "$roof", "mat": "metal", "at": [0, 0, 56.8], "size": [8.4, 8.4], "h": 2.4, "kind": "pyramid"},
+    {"t": "box", "color": "#4a463f", "mat": "metal", "at": [0, 0, 89.5], "size": [8, 8, 0.8]},
+    {"t": "box", "color": "#d8d2c2", "mat": "windows", "at": [0, 0, 90.3], "size": [4.4, 4.4, 2.8], "storey": 2.8},
+    {"t": "roof", "color": "$roof", "mat": "metal", "at": [0, 0, 93.1], "size": [5.4, 5.4], "h": 1.8, "kind": "pyramid"},
+    {"t": "cyl", "color": "#c8352e", "mat": "metal", "at": [0, 0, 93.5], "r": 0.5, "h": 6.5, "r2": 0.1, "sides": 6},
+    {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [-1.8, 0, 95.5], "b": [1.8, 0, 95.5], "w": 0.2},
+    {"t": "box", "color": "#d8d2c2", "mat": "windows", "at": [0, 0, 0], "size": [7, 7, 3.4], "storey": 3.4},
+    {"t": "roof", "color": "$roof", "mat": "metal", "at": [0, 0, 3.4], "size": [8.4, 8.4], "h": 2.2, "kind": "hip"},
+    {"t": "beam", "color": "#4a463f", "mat": "metal", "a": [0, 0, 5], "b": [0, 0, 52.6], "w": 0.9},
+    {"t": "cyl", "color": "#e8e6e0", "mat": "metal", "at": [2.6, 0, 58], "r": 0.9, "h": 0.5, "sides": 10, "repeat": {"ring": 3}}
+  ]
+}

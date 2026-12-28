@@ -1,0 +1,6 @@
+[
+{"id":"angkor-wat","name":"Angkor Wat","lat":13.41247,"lon":103.86699,"model":"angkor-wat","size":[120,115],"turn":0,"h":65,"wall":"#8a8276","roof":"#6e675c","look":"Five lotus-bud grey stone towers in a quincunx on stacked square galleries."},
+{"id":"bayon","name":"Bayon","vi":"Đền Bayon","lat":13.44125,"lon":103.8589,"model":"bayon","family":"family-hindu-temple","size":[80,70],"turn":0,"h":43,"wall":"#8a8474","roof":"#6a6456","look":"Tight cluster of stone towers carved with giant calm faces."},
+{"id":"phnom-penh-royal-palace","name":"Throne Hall, Royal Palace","vi":"Hoàng cung Phnom Penh","lat":11.5638,"lon":104.931,"model":"phnom-penh-royal-palace","family":"family-thai-temple","size":[95,44],"turn":147,"h":59,"wall":"#e8c86a","roof":"#e0902e","look":"Yellow cross-plan hall with stacked golden roofs and a central four-faced spire."},
+{"id":"independence-monument-phnom-penh","name":"Independence Monument","vi":"Đài Độc Lập Phnom Penh","lat":11.5564,"lon":104.9282,"model":"independence-monument-phnom-penh","family":"family-column","size":[20,20],"turn":75,"h":37,"wall":"#a5503c","roof":"#8a3f30","bare":true,"open":true,"look":"Red-brown lotus shaped Khmer tower on open arches in a roundabout."}
+]

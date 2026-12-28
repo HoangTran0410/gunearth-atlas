@@ -1,6 +1,294 @@
 {
  "models": [
   {
+   "id": "al-khazneh",
+   "name": "Al-Khazneh (Petra Treasury)",
+   "size": [
+    28,
+    12
+   ],
+   "height": 40
+  },
+  {
+   "id": "angkor-wat",
+   "name": "Angkor Wat",
+   "size": [
+    120,
+    115
+   ],
+   "height": 65
+  },
+  {
+   "id": "arc-de-triomphe",
+   "name": "Arc de Triomphe",
+   "size": [
+    45,
+    22
+   ],
+   "height": 50
+  },
+  {
+   "id": "atomium",
+   "name": "Atomium",
+   "size": [
+    80,
+    80
+   ],
+   "height": 102
+  },
+  {
+   "id": "azadi-tower",
+   "name": "Azadi Tower",
+   "size": [
+    69,
+    40
+   ],
+   "height": 45
+  },
+  {
+   "id": "berlin-tv-tower",
+   "name": "Berlin TV Tower",
+   "size": [
+    32,
+    32
+   ],
+   "height": 368
+  },
+  {
+   "id": "big-ben",
+   "name": "Big Ben",
+   "size": [
+    15,
+    15
+   ],
+   "height": 96
+  },
+  {
+   "id": "birds-nest",
+   "name": "Beijing National Stadium (Bird's Nest)",
+   "size": [
+    331,
+    277
+   ],
+   "height": 69
+  },
+  {
+   "id": "bitexco",
+   "name": "Tòa nhà Bitexco Financial",
+   "size": [
+    45,
+    40
+   ],
+   "height": 262
+  },
+  {
+   "id": "borobudur",
+   "name": "Borobudur",
+   "size": [
+    127,
+    126
+   ],
+   "height": 35
+  },
+  {
+   "id": "boudhanath",
+   "name": "Boudhanath Stupa",
+   "size": [
+    90,
+    90
+   ],
+   "height": 36
+  },
+  {
+   "id": "brandenburg-gate",
+   "name": "Brandenburg Gate",
+   "size": [
+    63,
+    12
+   ],
+   "height": 26
+  },
+  {
+   "id": "burj-al-arab",
+   "name": "Burj Al Arab",
+   "size": [
+    100,
+    80
+   ],
+   "height": 321
+  },
+  {
+   "id": "burj-khalifa",
+   "name": "Burj Khalifa",
+   "size": [
+    110,
+    100
+   ],
+   "height": 828
+  },
+  {
+   "id": "canton-tower",
+   "name": "Canton Tower",
+   "size": [
+    80,
+    60
+   ],
+   "height": 600
+  },
+  {
+   "id": "cathedral-of-brasilia",
+   "name": "Cathedral of Brasília",
+   "size": [
+    70,
+    70
+   ],
+   "height": 40
+  },
+  {
+   "id": "cau-vang",
+   "name": "Cầu Vàng",
+   "size": [
+    150,
+    36
+   ],
+   "height": 20
+  },
+  {
+   "id": "cctv-headquarters",
+   "name": "CCTV Headquarters",
+   "size": [
+    160,
+    140
+   ],
+   "height": 234
+  },
+  {
+   "id": "chichen-itza-castillo",
+   "name": "El Castillo, Chichén Itzá",
+   "size": [
+    55,
+    55
+   ],
+   "height": 30
+  },
+  {
+   "id": "cho-ben-thanh",
+   "name": "Chợ Bến Thành",
+   "size": [
+    138,
+    100
+   ],
+   "height": 28
+  },
+  {
+   "id": "christ-the-redeemer",
+   "name": "Christ the Redeemer",
+   "size": [
+    28,
+    10
+   ],
+   "height": 38
+  },
+  {
+   "id": "chrysler-building",
+   "name": "Chrysler Building",
+   "size": [
+    62,
+    60
+   ],
+   "height": 319
+  },
+  {
+   "id": "chua-cau-hoi-an",
+   "name": "Chùa Cầu",
+   "size": [
+    18,
+    6
+   ],
+   "height": 7
+  },
+  {
+   "id": "chua-mot-cot",
+   "name": "Chùa Một Cột",
+   "size": [
+    7,
+    7
+   ],
+   "height": 8
+  },
+  {
+   "id": "cn-tower",
+   "name": "CN Tower",
+   "size": [
+    60,
+    60
+   ],
+   "height": 553
+  },
+  {
+   "id": "cologne-cathedral",
+   "name": "Cologne Cathedral",
+   "size": [
+    144,
+    86
+   ],
+   "height": 157
+  },
+  {
+   "id": "colosseum",
+   "name": "Colosseum",
+   "size": [
+    188,
+    156
+   ],
+   "height": 48
+  },
+  {
+   "id": "cot-co-ha-noi",
+   "name": "Cột cờ Hà Nội",
+   "size": [
+    41,
+    41
+   ],
+   "height": 41
+  },
+  {
+   "id": "dinh-doc-lap",
+   "name": "Dinh Độc Lập",
+   "size": [
+    86,
+    77
+   ],
+   "height": 26
+  },
+  {
+   "id": "djenne-mosque",
+   "name": "Great Mosque of Djenne",
+   "size": [
+    75,
+    75
+   ],
+   "height": 20
+  },
+  {
+   "id": "dome-of-the-rock",
+   "name": "Dome of the Rock",
+   "size": [
+    49,
+    49
+   ],
+   "height": 36
+  },
+  {
+   "id": "dubai-frame",
+   "name": "Dubai Frame",
+   "size": [
+    105,
+    16
+   ],
+   "height": 150
+  },
+  {
    "id": "eiffel-tower",
    "name": "Eiffel Tower",
    "size": [
@@ -10,6 +298,240 @@
    "height": 330
   },
   {
+   "id": "empire-state-building",
+   "name": "Empire State Building",
+   "size": [
+    130,
+    60
+   ],
+   "height": 443
+  },
+  {
+   "id": "family-arch",
+   "name": "Triumphal arch (family)",
+   "size": [
+    30,
+    12
+   ],
+   "height": 28
+  },
+  {
+   "id": "family-arena",
+   "name": "Stadium (family)",
+   "size": [
+    200,
+    160
+   ],
+   "height": 35
+  },
+  {
+   "id": "family-castle",
+   "name": "Castle (family)",
+   "size": [
+    70,
+    55
+   ],
+   "height": 32
+  },
+  {
+   "id": "family-cathedral",
+   "name": "Gothic cathedral (family)",
+   "size": [
+    100,
+    45
+   ],
+   "height": 70
+  },
+  {
+   "id": "family-church",
+   "name": "Parish church (family)",
+   "size": [
+    32,
+    14
+   ],
+   "height": 30
+  },
+  {
+   "id": "family-city-hall",
+   "name": "Town hall (family)",
+   "size": [
+    50,
+    24
+   ],
+   "height": 55
+  },
+  {
+   "id": "family-classic-hall",
+   "name": "Classical hall (family)",
+   "size": [
+    70,
+    45
+   ],
+   "height": 24
+  },
+  {
+   "id": "family-clock-tower",
+   "name": "Clock tower (family)",
+   "size": [
+    9,
+    9
+   ],
+   "height": 45
+  },
+  {
+   "id": "family-column",
+   "name": "Victory column (family)",
+   "size": [
+    8,
+    8
+   ],
+   "height": 40
+  },
+  {
+   "id": "family-column-temple",
+   "name": "Classical column temple (family)",
+   "size": [
+    50,
+    24
+   ],
+   "height": 16
+  },
+  {
+   "id": "family-domed-church",
+   "name": "Domed church (family)",
+   "size": [
+    60,
+    45
+   ],
+   "height": 55
+  },
+  {
+   "id": "family-ferris-wheel",
+   "name": "Ferris wheel (family)",
+   "size": [
+    60,
+    14
+   ],
+   "height": 65
+  },
+  {
+   "id": "family-fort",
+   "name": "Star fort (family)",
+   "size": [
+    100,
+    100
+   ],
+   "height": 14
+  },
+  {
+   "id": "family-gate-tower",
+   "name": "Fortified city gate (family)",
+   "size": [
+    26,
+    14
+   ],
+   "height": 24
+  },
+  {
+   "id": "family-gopuram",
+   "name": "South Indian gopuram (family)",
+   "size": [
+    30,
+    20
+   ],
+   "height": 45
+  },
+  {
+   "id": "family-hindu-temple",
+   "name": "North Indian temple (family)",
+   "size": [
+    40,
+    22
+   ],
+   "height": 32
+  },
+  {
+   "id": "family-japanese-castle",
+   "name": "Japanese castle keep (family)",
+   "size": [
+    30,
+    26
+   ],
+   "height": 40
+  },
+  {
+   "id": "family-lattice-tower",
+   "name": "Lattice tower (family)",
+   "size": [
+    30,
+    30
+   ],
+   "height": 100
+  },
+  {
+   "id": "family-lighthouse",
+   "name": "Lighthouse (family)",
+   "size": [
+    9,
+    9
+   ],
+   "height": 32
+  },
+  {
+   "id": "family-mausoleum",
+   "name": "Domed mausoleum (family)",
+   "size": [
+    40,
+    40
+   ],
+   "height": 35
+  },
+  {
+   "id": "family-modern-hall",
+   "name": "Modern hall (family)",
+   "size": [
+    80,
+    55
+   ],
+   "height": 26
+  },
+  {
+   "id": "family-monument",
+   "name": "Modern memorial (family)",
+   "size": [
+    20,
+    14
+   ],
+   "height": 18
+  },
+  {
+   "id": "family-mosque",
+   "name": "Domed mosque (family)",
+   "size": [
+    60,
+    50
+   ],
+   "height": 45
+  },
+  {
+   "id": "family-obelisk",
+   "name": "Obelisk (family)",
+   "size": [
+    8,
+    8
+   ],
+   "height": 26
+  },
+  {
+   "id": "family-onion-church",
+   "name": "Orthodox onion-dome church (family)",
+   "size": [
+    30,
+    26
+   ],
+   "height": 40
+  },
+  {
    "id": "family-pagoda-tower",
    "name": "Pagoda tower (family)",
    "size": [
@@ -17,7 +539,3368 @@
     16
    ],
    "height": 46
+  },
+  {
+   "id": "family-palace",
+   "name": "Palace (family)",
+   "size": [
+    110,
+    50
+   ],
+   "height": 26
+  },
+  {
+   "id": "family-pyramid",
+   "name": "Pyramid (family)",
+   "size": [
+    100,
+    100
+   ],
+   "height": 62
+  },
+  {
+   "id": "family-rider-statue",
+   "name": "Equestrian statue (family)",
+   "size": [
+    7,
+    3.5
+   ],
+   "height": 8
+  },
+  {
+   "id": "family-skyscraper",
+   "name": "Skyscraper (family)",
+   "size": [
+    45,
+    40
+   ],
+   "height": 220
+  },
+  {
+   "id": "family-statue",
+   "name": "Standing statue (family)",
+   "size": [
+    8,
+    8
+   ],
+   "height": 16
+  },
+  {
+   "id": "family-step-pyramid",
+   "name": "Step pyramid (family)",
+   "size": [
+    50,
+    50
+   ],
+   "height": 28
+  },
+  {
+   "id": "family-stones",
+   "name": "Stone circle (family)",
+   "size": [
+    30,
+    30
+   ],
+   "height": 5
+  },
+  {
+   "id": "family-stupa",
+   "name": "Stupa (family)",
+   "size": [
+    40,
+    40
+   ],
+   "height": 40
+  },
+  {
+   "id": "family-temple-hall",
+   "name": "East Asian temple hall (family)",
+   "size": [
+    34,
+    22
+   ],
+   "height": 20
+  },
+  {
+   "id": "family-thai-temple",
+   "name": "Thai temple hall (family)",
+   "size": [
+    36,
+    16
+   ],
+   "height": 22
+  },
+  {
+   "id": "family-torii",
+   "name": "Torii gate (family)",
+   "size": [
+    12,
+    3
+   ],
+   "height": 9
+  },
+  {
+   "id": "family-tv-tower",
+   "name": "TV tower (family)",
+   "size": [
+    28,
+    28
+   ],
+   "height": 220
+  },
+  {
+   "id": "family-windmill",
+   "name": "Windmill (family)",
+   "size": [
+    10,
+    10
+   ],
+   "height": 22
+  },
+  {
+   "id": "flatiron-building",
+   "name": "Flatiron Building",
+   "size": [
+    58,
+    27
+   ],
+   "height": 87
+  },
+  {
+   "id": "florence-cathedral",
+   "name": "Florence Cathedral",
+   "size": [
+    153,
+    90
+   ],
+   "height": 114
+  },
+  {
+   "id": "gateway-arch",
+   "name": "Gateway Arch",
+   "size": [
+    192,
+    17
+   ],
+   "height": 192
+  },
+  {
+   "id": "golden-temple",
+   "name": "Golden Temple",
+   "size": [
+    20,
+    20
+   ],
+   "height": 19
+  },
+  {
+   "id": "great-sphinx",
+   "name": "Great Sphinx",
+   "size": [
+    73,
+    19
+   ],
+   "height": 20
+  },
+  {
+   "id": "guggenheim-bilbao",
+   "name": "Guggenheim Museum Bilbao",
+   "size": [
+    160,
+    90
+   ],
+   "height": 50
+  },
+  {
+   "id": "hagia-sophia",
+   "name": "Hagia Sophia",
+   "size": [
+    82,
+    73
+   ],
+   "height": 55
+  },
+  {
+   "id": "hallgrimskirkja",
+   "name": "Hallgrímskirkja",
+   "size": [
+    70,
+    35
+   ],
+   "height": 75
+  },
+  {
+   "id": "hawa-mahal",
+   "name": "Hawa Mahal",
+   "size": [
+    36,
+    10
+   ],
+   "height": 15
+  },
+  {
+   "id": "hungarian-parliament",
+   "name": "Hungarian Parliament",
+   "size": [
+    268,
+    120
+   ],
+   "height": 96
+  },
+  {
+   "id": "itsukushima-torii",
+   "name": "Itsukushima Shrine Torii",
+   "size": [
+    24,
+    6
+   ],
+   "height": 17
+  },
+  {
+   "id": "khue-van-cac",
+   "name": "Khuê Văn Các",
+   "size": [
+    7,
+    7
+   ],
+   "height": 9
+  },
+  {
+   "id": "kinkaku-ji",
+   "name": "Kinkaku-ji",
+   "size": [
+    12,
+    9
+   ],
+   "height": 12
+  },
+  {
+   "id": "kuwait-towers",
+   "name": "Kuwait Towers",
+   "size": [
+    90,
+    40
+   ],
+   "height": 187
+  },
+  {
+   "id": "landmark-81",
+   "name": "Landmark 81",
+   "size": [
+    60,
+    55
+   ],
+   "height": 461
+  },
+  {
+   "id": "lang-bac",
+   "name": "Lăng Chủ tịch Hồ Chí Minh",
+   "size": [
+    41,
+    36
+   ],
+   "height": 22
+  },
+  {
+   "id": "leaning-tower-of-pisa",
+   "name": "Leaning Tower of Pisa",
+   "size": [
+    16,
+    16
+   ],
+   "height": 56
+  },
+  {
+   "id": "lincoln-memorial",
+   "name": "Lincoln Memorial",
+   "size": [
+    58,
+    36
+   ],
+   "height": 30
+  },
+  {
+   "id": "london-eye",
+   "name": "London Eye",
+   "size": [
+    120,
+    20
+   ],
+   "height": 135
+  },
+  {
+   "id": "louvre-pyramid",
+   "name": "Louvre Pyramid",
+   "size": [
+    35,
+    35
+   ],
+   "height": 22
+  },
+  {
+   "id": "marina-bay-sands",
+   "name": "Marina Bay Sands",
+   "size": [
+    342,
+    59
+   ],
+   "height": 200
+  },
+  {
+   "id": "masjid-al-haram",
+   "name": "The Kaaba",
+   "size": [
+    13,
+    11
+   ],
+   "height": 13
+  },
+  {
+   "id": "meskel-st-george-lalibela",
+   "name": "Church of Saint George, Lalibela",
+   "size": [
+    12,
+    12
+   ],
+   "height": 12
+  },
+  {
+   "id": "milan-cathedral",
+   "name": "Milan Cathedral",
+   "size": [
+    158,
+    93
+   ],
+   "height": 108
+  },
+  {
+   "id": "mont-saint-michel",
+   "name": "Mont Saint-Michel Abbey",
+   "size": [
+    80,
+    50
+   ],
+   "height": 92
+  },
+  {
+   "id": "national-congress-brasilia",
+   "name": "National Congress of Brazil",
+   "size": [
+    200,
+    80
+   ],
+   "height": 100
+  },
+  {
+   "id": "neuschwanstein",
+   "name": "Neuschwanstein Castle",
+   "size": [
+    135,
+    40
+   ],
+   "height": 80
+  },
+  {
+   "id": "ngo-mon",
+   "name": "Ngọ Môn",
+   "size": [
+    56,
+    26
+   ],
+   "height": 17
+  },
+  {
+   "id": "nha-tho-duc-ba",
+   "name": "Nhà thờ Đức Bà Sài Gòn",
+   "size": [
+    89,
+    34
+   ],
+   "height": 58
+  },
+  {
+   "id": "notre-dame-de-paris",
+   "name": "Notre-Dame de Paris",
+   "size": [
+    128,
+    48
+   ],
+   "height": 96
+  },
+  {
+   "id": "oriental-pearl-tower",
+   "name": "Oriental Pearl Tower",
+   "size": [
+    60,
+    60
+   ],
+   "height": 468
+  },
+  {
+   "id": "pantheon",
+   "name": "Pantheon",
+   "size": [
+    84,
+    58
+   ],
+   "height": 43
+  },
+  {
+   "id": "parthenon",
+   "name": "Parthenon",
+   "size": [
+    70,
+    31
+   ],
+   "height": 18
+  },
+  {
+   "id": "petronas-towers",
+   "name": "Petronas Towers",
+   "size": [
+    110,
+    50
+   ],
+   "height": 452
+  },
+  {
+   "id": "potala-palace",
+   "name": "Potala Palace",
+   "size": [
+    380,
+    104
+   ],
+   "height": 117
+  },
+  {
+   "id": "sacre-coeur",
+   "name": "Sacré-Coeur Basilica",
+   "size": [
+    85,
+    50
+   ],
+   "height": 83
+  },
+  {
+   "id": "sagrada-familia",
+   "name": "Sagrada Família",
+   "size": [
+    120,
+    80
+   ],
+   "height": 172
+  },
+  {
+   "id": "saint-basils-cathedral",
+   "name": "Saint Basil's Cathedral",
+   "size": [
+    45,
+    40
+   ],
+   "height": 65
+  },
+  {
+   "id": "shwedagon",
+   "name": "Shwedagon Pagoda",
+   "size": [
+    112,
+    109
+   ],
+   "height": 99
+  },
+  {
+   "id": "space-needle",
+   "name": "Space Needle",
+   "size": [
+    42,
+    42
+   ],
+   "height": 184
+  },
+  {
+   "id": "st-marks-basilica",
+   "name": "St Mark's Basilica",
+   "size": [
+    76,
+    62
+   ],
+   "height": 43
+  },
+  {
+   "id": "st-pauls-cathedral",
+   "name": "St Paul's Cathedral",
+   "size": [
+    158,
+    75
+   ],
+   "height": 111
+  },
+  {
+   "id": "st-peters-basilica",
+   "name": "St. Peter's Basilica",
+   "size": [
+    220,
+    150
+   ],
+   "height": 137
+  },
+  {
+   "id": "statue-of-liberty",
+   "name": "Statue of Liberty",
+   "size": [
+    47,
+    47
+   ],
+   "height": 93
+  },
+  {
+   "id": "stonehenge",
+   "name": "Stonehenge",
+   "size": [
+    33,
+    33
+   ],
+   "height": 7
+  },
+  {
+   "id": "sydney-opera-house",
+   "name": "Sydney Opera House",
+   "size": [
+    170,
+    115
+   ],
+   "height": 65
+  },
+  {
+   "id": "taipei-101",
+   "name": "Taipei 101",
+   "size": [
+    62,
+    62
+   ],
+   "height": 508
+  },
+  {
+   "id": "taj-mahal",
+   "name": "Taj Mahal",
+   "size": [
+    95,
+    95
+   ],
+   "height": 73
+  },
+  {
+   "id": "temple-of-heaven",
+   "name": "Temple of Heaven",
+   "size": [
+    36,
+    36
+   ],
+   "height": 38
+  },
+  {
+   "id": "thap-rua",
+   "name": "Tháp Rùa",
+   "size": [
+    7,
+    5
+   ],
+   "height": 9
+  },
+  {
+   "id": "tokyo-tower",
+   "name": "Tokyo Tower",
+   "size": [
+    90,
+    90
+   ],
+   "height": 333
+  },
+  {
+   "id": "tower-bridge",
+   "name": "Tower Bridge",
+   "size": [
+    244,
+    32
+   ],
+   "height": 65
+  },
+  {
+   "id": "transamerica-pyramid",
+   "name": "Transamerica Pyramid",
+   "size": [
+    53,
+    53
+   ],
+   "height": 260
+  },
+  {
+   "id": "us-capitol",
+   "name": "United States Capitol",
+   "size": [
+    229,
+    107
+   ],
+   "height": 88
+  },
+  {
+   "id": "wat-arun",
+   "name": "Wat Arun",
+   "size": [
+    56,
+    55
+   ],
+   "height": 82
+  },
+  {
+   "id": "white-house",
+   "name": "The White House",
+   "size": [
+    52,
+    26
+   ],
+   "height": 21
   }
  ],
- "wanted": []
+ "wanted": [
+  {
+   "id": "museum-of-the-future",
+   "name": "Museum of the Future",
+   "cc": "ae",
+   "size": [
+    80,
+    50
+   ],
+   "h": 77,
+   "look": "Silver ring-shaped oval with a hollow eye and flowing Arabic calligraphy windows."
+  },
+  {
+   "id": "sheikh-zayed-mosque",
+   "name": "Sheikh Zayed Grand Mosque",
+   "cc": "ae",
+   "size": [
+    120,
+    60
+   ],
+   "h": 85,
+   "look": "Pure white mosque of many bulbous domes, four tall minarets and a vast arcaded courtyard."
+  },
+  {
+   "id": "et-hem-bey-mosque",
+   "name": "Et'hem Bey Mosque",
+   "cc": "al",
+   "size": [
+    22,
+    20
+   ],
+   "h": 35,
+   "look": "Small painted mosque with one dome, arcaded porch and one slim minaret beside a clock tower"
+  },
+  {
+   "id": "yerevan-opera",
+   "name": "Yerevan Opera Theatre",
+   "cc": "am",
+   "size": [
+    100,
+    96
+   ],
+   "h": 35,
+   "look": "Rounded pinkish-grey tuff theatre with tiers of arches and a shallow round roof"
+  },
+  {
+   "id": "obelisco-buenos-aires",
+   "name": "Obelisco de Buenos Aires",
+   "cc": "ar",
+   "size": [
+    7,
+    7
+   ],
+   "h": 68,
+   "look": "White pointed obelisk in the middle of a very wide avenue"
+  },
+  {
+   "id": "casa-rosada",
+   "name": "Casa Rosada",
+   "cc": "ar",
+   "size": [
+    109,
+    80
+   ],
+   "h": 28,
+   "look": "Pink government palace with a large central arch and balconies"
+  },
+  {
+   "id": "teatro-colon",
+   "name": "Teatro Colón",
+   "cc": "ar",
+   "size": [
+    117,
+    60
+   ],
+   "h": 43,
+   "look": "Ornate tan opera house with a gabled metal roof"
+  },
+  {
+   "id": "st-stephens-cathedral",
+   "name": "St. Stephen's Cathedral",
+   "cc": "at",
+   "size": [
+    107,
+    70
+   ],
+   "h": 136,
+   "look": "One very tall south spire, steep roof with zigzag coloured tiles"
+  },
+  {
+   "id": "schonbrunn-palace",
+   "name": "Schönbrunn Palace",
+   "cc": "at",
+   "size": [
+    180,
+    60
+   ],
+   "h": 30,
+   "look": "Long yellow baroque palace with white trim and a central double stair"
+  },
+  {
+   "id": "sydney-tower",
+   "name": "Sydney Tower",
+   "cc": "au",
+   "size": [
+    25,
+    25
+   ],
+   "h": 309,
+   "look": "Thin cabled shaft with a golden turret."
+  },
+  {
+   "id": "flinders-street-station",
+   "name": "Flinders Street Station",
+   "cc": "au",
+   "size": [
+    130,
+    30
+   ],
+   "h": 40,
+   "look": "Mustard yellow and red station with a copper dome and a row of clocks at the corner entrance."
+  },
+  {
+   "id": "parliament-house-canberra",
+   "name": "Parliament House",
+   "cc": "au",
+   "size": [
+    300,
+    300
+   ],
+   "h": 107,
+   "look": "Two great curved walls under a grassed roof carrying a huge four-legged steel flagpole."
+  },
+  {
+   "id": "sarajevo-city-hall",
+   "name": "Sarajevo City Hall",
+   "cc": "ba",
+   "size": [
+    60,
+    55
+   ],
+   "h": 35,
+   "look": "Triangular moorish revival hall striped yellow and red with a glass dome"
+  },
+  {
+   "id": "bridgetown-parliament",
+   "name": "Parliament Buildings Bridgetown",
+   "cc": "bb",
+   "size": [
+    40,
+    15
+   ],
+   "h": 30,
+   "look": "Grey coral stone gothic block with a clock tower and red roof"
+  },
+  {
+   "id": "sangsad-bhaban",
+   "name": "National Parliament House",
+   "cc": "bd",
+   "size": [
+    146,
+    141
+   ],
+   "h": 47,
+   "look": "Grey concrete drum blocks cut by huge circles and triangles, rising from a lake."
+  },
+  {
+   "id": "brussels-town-hall",
+   "name": "Brussels Town Hall",
+   "cc": "be",
+   "size": [
+    66,
+    50
+   ],
+   "h": 96,
+   "look": "Gothic hall around a court with an off-centre lacy tower bearing a gilt archangel"
+  },
+  {
+   "id": "alexander-nevsky-sofia",
+   "name": "Alexander Nevsky Cathedral",
+   "cc": "bg",
+   "size": [
+    73,
+    53
+   ],
+   "h": 53,
+   "look": "Gold central dome over cascading green copper domes, gilded bell tower"
+  },
+  {
+   "id": "omar-ali-saifuddien-mosque",
+   "name": "Omar Ali Saifuddien Mosque",
+   "cc": "bn",
+   "size": [
+    68,
+    42
+   ],
+   "h": 52,
+   "look": "White mosque with a golden dome and tall minaret, set in a lagoon."
+  },
+  {
+   "id": "san-francisco-la-paz",
+   "name": "Basilica of San Francisco La Paz",
+   "cc": "bo",
+   "size": [
+    64,
+    31
+   ],
+   "h": 35,
+   "look": "Carved mestizo stone front with one bell tower and tiled roof"
+  },
+  {
+   "id": "maracana",
+   "name": "Maracanã Stadium",
+   "cc": "br",
+   "size": [
+    317,
+    279
+   ],
+   "h": 32,
+   "look": "Huge oval bowl with a white ring roof"
+  },
+  {
+   "id": "masp",
+   "name": "São Paulo Museum of Art",
+   "cc": "br",
+   "size": [
+    74,
+    30
+   ],
+   "h": 14,
+   "look": "Glass box hung under two giant red concrete beams on four legs, open plaza below"
+  },
+  {
+   "id": "amazon-theatre",
+   "name": "Amazon Theatre",
+   "cc": "br",
+   "size": [
+    80,
+    40
+   ],
+   "h": 36,
+   "look": "Pink opera house with a dome tiled green yellow and blue"
+  },
+  {
+   "id": "elevador-lacerda",
+   "name": "Lacerda Elevator",
+   "cc": "br",
+   "size": [
+    52,
+    8
+   ],
+   "h": 72,
+   "look": "Cream art deco lift tower joined by a bridge to the upper town"
+  },
+  {
+   "id": "paro-taktsang",
+   "name": "Paro Taktsang",
+   "cc": "bt",
+   "size": [
+    40,
+    20
+   ],
+   "h": 20,
+   "look": "White monastery blocks with red and gold roofs clinging to a sheer cliff."
+  },
+  {
+   "id": "national-library-belarus",
+   "name": "National Library of Belarus",
+   "cc": "by",
+   "size": [
+    70,
+    70
+   ],
+   "h": 74,
+   "look": "Giant glass rhombicuboctahedron like a cut gem on a low podium"
+  },
+  {
+   "id": "chateau-frontenac",
+   "name": "Château Frontenac",
+   "cc": "ca",
+   "size": [
+    130,
+    90
+   ],
+   "h": 80,
+   "look": "Huge red brick hotel-castle with steep green copper roofs and a tall central tower"
+  },
+  {
+   "id": "peace-tower",
+   "name": "Peace Tower, Parliament Hill",
+   "cc": "ca",
+   "size": [
+    13,
+    13
+   ],
+   "h": 92,
+   "look": "Slim sandstone gothic clock tower with a steep pointed green copper cap, in the middle of the parliament block"
+  },
+  {
+   "id": "notre-dame-montreal",
+   "name": "Notre-Dame Basilica of Montreal",
+   "cc": "ca",
+   "size": [
+    110,
+    47
+   ],
+   "h": 69,
+   "look": "Grey stone gothic revival front with two square pinnacled towers"
+  },
+  {
+   "id": "canada-place",
+   "name": "Canada Place",
+   "cc": "ca",
+   "size": [
+    220,
+    60
+   ],
+   "h": 40,
+   "look": "Pier building roofed by five white fabric sails like a ship"
+  },
+  {
+   "id": "grossmunster",
+   "name": "Grossmünster",
+   "cc": "ch",
+   "size": [
+    70,
+    35
+   ],
+   "h": 63,
+   "look": "Twin square towers with rounded octagonal tops beside the river"
+  },
+  {
+   "id": "chillon-castle",
+   "name": "Chillon Castle",
+   "cc": "ch",
+   "size": [
+    110,
+    45
+   ],
+   "h": 25,
+   "look": "Oval island castle of pale walls, round towers and brown pointed roofs on a lake shore"
+  },
+  {
+   "id": "basilica-yamoussoukro",
+   "name": "Basilica of Our Lady of Peace",
+   "cc": "ci",
+   "size": [
+    208,
+    152
+   ],
+   "h": 158,
+   "look": "Gigantic dome fronted by a huge ring of columned arcades."
+  },
+  {
+   "id": "la-moneda",
+   "name": "La Moneda Palace",
+   "cc": "cl",
+   "size": [
+    113,
+    104
+   ],
+   "h": 18,
+   "look": "Long low white neoclassical block with inner courtyards"
+  },
+  {
+   "id": "costanera-tower",
+   "name": "Gran Torre Santiago",
+   "cc": "cl",
+   "size": [
+    50,
+    50
+   ],
+   "h": 300,
+   "look": "Glass square tower tapering to an open lattice crown"
+  },
+  {
+   "id": "forbidden-city-taihe",
+   "name": "Hall of Supreme Harmony",
+   "cc": "cn",
+   "size": [
+    67,
+    40
+   ],
+   "h": 35,
+   "look": "Huge red hall with a double golden roof on a three-tier white marble terrace."
+  },
+  {
+   "id": "tiananmen",
+   "name": "Tiananmen",
+   "cc": "cn",
+   "size": [
+    118,
+    39
+   ],
+   "h": 35,
+   "look": "Long red wall gate with five arches and a golden double-roofed pavilion on top."
+  },
+  {
+   "id": "shanghai-tower",
+   "name": "Shanghai Tower",
+   "cc": "cn",
+   "size": [
+    80,
+    75
+   ],
+   "h": 632,
+   "look": "Twisting rounded-triangle glass tower that tapers to a notched top."
+  },
+  {
+   "id": "giant-wild-goose-pagoda",
+   "name": "Giant Wild Goose Pagoda",
+   "cc": "cn",
+   "size": [
+    27,
+    27
+   ],
+   "h": 64,
+   "look": "Square seven-tier tan brick tower narrowing like a stepped pyramid."
+  },
+  {
+   "id": "xian-bell-tower",
+   "name": "Xi'an Bell Tower",
+   "cc": "cn",
+   "size": [
+    40,
+    40
+   ],
+   "h": 36,
+   "look": "Square brick platform in a roundabout carrying a triple-roofed green-tiled wooden tower."
+  },
+  {
+   "id": "las-lajas",
+   "name": "Las Lajas Sanctuary",
+   "cc": "co",
+   "size": [
+    35,
+    30
+   ],
+   "h": 45,
+   "look": "White and grey gothic church standing on a tall arched bridge across a gorge"
+  },
+  {
+   "id": "cartagena-clock-tower",
+   "name": "Cartagena Clock Tower",
+   "cc": "co",
+   "size": [
+    20,
+    10
+   ],
+   "h": 30,
+   "look": "Yellow gate in the city wall with a tiered white-trimmed clock spire"
+  },
+  {
+   "id": "national-theatre-costa-rica",
+   "name": "National Theatre of Costa Rica",
+   "cc": "cr",
+   "size": [
+    45,
+    30
+   ],
+   "h": 25,
+   "look": "Neoclassical theatre with statues on the pediment and a red metal roof"
+  },
+  {
+   "id": "el-capitolio",
+   "name": "El Capitolio",
+   "cc": "cu",
+   "size": [
+    207,
+    97
+   ],
+   "h": 92,
+   "look": "Long pale capitol with a tall slender dome and a broad front stair"
+  },
+  {
+   "id": "morro-castle-havana",
+   "name": "Morro Castle Havana",
+   "cc": "cu",
+   "size": [
+    160,
+    150
+   ],
+   "h": 30,
+   "look": "Angular stone fort on a headland with a white lighthouse tower"
+  },
+  {
+   "id": "prague-st-vitus",
+   "name": "St. Vitus Cathedral",
+   "cc": "cz",
+   "size": [
+    124,
+    60
+   ],
+   "h": 102,
+   "look": "Dark gothic cathedral inside the castle, twin needle west spires and a taller south tower with a baroque cap"
+  },
+  {
+   "id": "prague-astronomical-clock",
+   "name": "Old Town Hall and Astronomical Clock",
+   "cc": "cz",
+   "size": [
+    15,
+    15
+   ],
+   "h": 70,
+   "look": "Square stone tower with a blue and gold astronomical dial, pointed roof with corner turrets"
+  },
+  {
+   "id": "reichstag",
+   "name": "Reichstag Building",
+   "cc": "de",
+   "size": [
+    137,
+    97
+   ],
+   "h": 47,
+   "look": "Heavy stone block with four corner towers, columned west front, glass dome in the middle"
+  },
+  {
+   "id": "frauenkirche-munich",
+   "name": "Frauenkirche Munich",
+   "cc": "de",
+   "size": [
+    100,
+    40
+   ],
+   "h": 99,
+   "look": "Red brick hall church with a steep red roof and twin towers capped by green onion domes"
+  },
+  {
+   "id": "elbphilharmonie",
+   "name": "Elbphilharmonie",
+   "cc": "de",
+   "size": [
+    120,
+    80
+   ],
+   "h": 110,
+   "look": "Brick warehouse base topped by a glass hall with a roof of sharp wave crests"
+  },
+  {
+   "id": "rosenborg-castle",
+   "name": "Rosenborg Castle",
+   "cc": "dk",
+   "size": [
+    50,
+    18
+   ],
+   "h": 48,
+   "look": "Slender red brick Renaissance castle with three green copper spires"
+  },
+  {
+   "id": "frederiks-church",
+   "name": "Frederik's Church",
+   "cc": "dk",
+   "size": [
+    45,
+    40
+   ],
+   "h": 80,
+   "look": "Marble rotunda with a very large green copper dome and golden lantern"
+  },
+  {
+   "id": "alcazar-de-colon",
+   "name": "Alcázar de Colón",
+   "cc": "do",
+   "size": [
+    47,
+    18
+   ],
+   "h": 14,
+   "look": "Coral stone palace with two tiers of five arches each"
+  },
+  {
+   "id": "maqam-echahid",
+   "name": "Maqam Echahid",
+   "cc": "dz",
+   "size": [
+    40,
+    40
+   ],
+   "h": 92,
+   "look": "Three huge concrete palm fronds leaning together over a flame."
+  },
+  {
+   "id": "basilica-del-voto-nacional",
+   "name": "Basilica of the National Vow",
+   "cc": "ec",
+   "size": [
+    135,
+    37
+   ],
+   "h": 115,
+   "look": "Grey neo-gothic with two tall clock towers and a rear spire"
+  },
+  {
+   "id": "tallinn-alexander-nevsky",
+   "name": "Alexander Nevsky Cathedral Tallinn",
+   "cc": "ee",
+   "size": [
+    40,
+    30
+   ],
+   "h": 48,
+   "look": "White and red-brown orthodox church with five black onion domes and gold crosses"
+  },
+  {
+   "id": "great-pyramid",
+   "name": "Great Pyramid of Giza",
+   "cc": "eg",
+   "size": [
+    232,
+    225
+   ],
+   "h": 139,
+   "look": "Largest smooth-sided sandstone pyramid with a flat broken tip."
+  },
+  {
+   "id": "khafre-pyramid",
+   "name": "Pyramid of Khafre",
+   "cc": "eg",
+   "size": [
+    212,
+    211
+   ],
+   "h": 136,
+   "look": "Pyramid keeping a cap of smooth casing stone at its peak."
+  },
+  {
+   "id": "cairo-tower",
+   "name": "Cairo Tower",
+   "cc": "eg",
+   "size": [
+    14,
+    14
+   ],
+   "h": 187,
+   "look": "Concrete lattice tube like a lotus stem with a flared top."
+  },
+  {
+   "id": "muhammad-ali-mosque",
+   "name": "Mosque of Muhammad Ali",
+   "cc": "eg",
+   "size": [
+    54,
+    54
+   ],
+   "h": 84,
+   "look": "Silver domes and two very thin tall minarets on the citadel hill."
+  },
+  {
+   "id": "egyptian-museum",
+   "name": "Egyptian Museum",
+   "cc": "eg",
+   "size": [
+    130,
+    120
+   ],
+   "h": 24,
+   "look": "Salmon pink neoclassical museum with an arched entrance and low central dome."
+  },
+  {
+   "id": "karnak",
+   "name": "Karnak Temple",
+   "cc": "eg",
+   "size": [
+    105,
+    55
+   ],
+   "h": 24,
+   "look": "Forest of huge sandstone columns behind massive pylons."
+  },
+  {
+   "id": "luxor-temple",
+   "name": "Luxor Temple",
+   "cc": "eg",
+   "size": [
+    190,
+    55
+   ],
+   "h": 24,
+   "look": "Long sandstone colonnades with a pylon front, one obelisk and seated colossi."
+  },
+  {
+   "id": "hatshepsut-temple",
+   "name": "Temple of Hatshepsut",
+   "cc": "eg",
+   "size": [
+    100,
+    40
+   ],
+   "h": 30,
+   "look": "Three colonnaded terraces with a central ramp against a sheer cliff."
+  },
+  {
+   "id": "abu-simbel",
+   "name": "Abu Simbel",
+   "cc": "eg",
+   "size": [
+    38,
+    10
+   ],
+   "h": 33,
+   "look": "Four colossal seated kings carved into a sandstone cliff front."
+  },
+  {
+   "id": "royal-palace-madrid",
+   "name": "Royal Palace of Madrid",
+   "cc": "es",
+   "size": [
+    170,
+    160
+   ],
+   "h": 34,
+   "look": "Square white-grey block around a central courtyard, regular tall windows, balustrade on top"
+  },
+  {
+   "id": "puerta-de-alcala",
+   "name": "Puerta de Alcalá",
+   "cc": "es",
+   "size": [
+    44,
+    10
+   ],
+   "h": 22,
+   "look": "Neoclassical granite gate with three round arches and two square side openings, sculpted top"
+  },
+  {
+   "id": "alhambra",
+   "name": "Alhambra, Nasrid Palaces",
+   "cc": "es",
+   "size": [
+    120,
+    70
+   ],
+   "h": 30,
+   "look": "Red-ochre walls, square towers, terracotta tile roofs around long pools and courtyards"
+  },
+  {
+   "id": "seville-cathedral",
+   "name": "Seville Cathedral and Giralda",
+   "cc": "es",
+   "size": [
+    135,
+    100
+   ],
+   "h": 104,
+   "look": "Enormous rectangular gothic mass with many pinnacles, tall square former minaret with a bronze figure at one corner"
+  },
+  {
+   "id": "santiago-de-compostela-cathedral",
+   "name": "Santiago de Compostela Cathedral",
+   "cc": "es",
+   "size": [
+    100,
+    70
+   ],
+   "h": 74,
+   "look": "Ornate baroque granite front with two tall towers, terracotta cross roof"
+  },
+  {
+   "id": "helsinki-cathedral",
+   "name": "Helsinki Cathedral",
+   "cc": "fi",
+   "size": [
+    60,
+    55
+   ],
+   "h": 62,
+   "look": "Pure white neoclassical cross with green domes, high on a wide stair"
+  },
+  {
+   "id": "chateau-de-chambord",
+   "name": "Château de Chambord",
+   "cc": "fr",
+   "size": [
+    155,
+    115
+   ],
+   "h": 56,
+   "look": "White Renaissance keep with four fat round towers, a forest of slate cones and chimneys on the roof"
+  },
+  {
+   "id": "palace-of-versailles",
+   "name": "Palace of Versailles",
+   "cc": "fr",
+   "size": [
+    420,
+    150
+   ],
+   "h": 30,
+   "look": "Very long symmetrical wings around a U-shaped forecourt, golden trim, grey-blue mansard roofs"
+  },
+  {
+   "id": "palais-des-papes",
+   "name": "Palais des Papes",
+   "cc": "fr",
+   "size": [
+    150,
+    100
+   ],
+   "h": 50,
+   "look": "Blank fortress palace of pale stone with square towers, tall pointed wall arches and crenels"
+  },
+  {
+   "id": "buckingham-palace",
+   "name": "Buckingham Palace",
+   "cc": "gb",
+   "size": [
+    150,
+    120
+   ],
+   "h": 24,
+   "look": "Flat cream facade with a central pediment and balcony, hollow courtyard block behind"
+  },
+  {
+   "id": "the-shard",
+   "name": "The Shard",
+   "cc": "gb",
+   "size": [
+    60,
+    45
+   ],
+   "h": 310,
+   "look": "Tall glass spike of separate slanted shards that do not meet at the tip"
+  },
+  {
+   "id": "edinburgh-castle",
+   "name": "Edinburgh Castle",
+   "cc": "gb",
+   "size": [
+    220,
+    110
+   ],
+   "h": 35,
+   "look": "Dark stone walls and barracks on a crag, curved half-moon battery facing the town"
+  },
+  {
+   "id": "windsor-castle",
+   "name": "Windsor Castle",
+   "cc": "gb",
+   "size": [
+    300,
+    130
+   ],
+   "h": 45,
+   "look": "Long walled castle with a huge round keep on a mound in the middle"
+  },
+  {
+   "id": "holy-trinity-tbilisi",
+   "name": "Holy Trinity Cathedral of Tbilisi",
+   "cc": "ge",
+   "size": [
+    77,
+    65
+   ],
+   "h": 87,
+   "look": "Tall tan cross-shaped Georgian church with a pointed conical drum and gilded tip"
+  },
+  {
+   "id": "kwame-nkrumah-mausoleum",
+   "name": "Kwame Nkrumah Mausoleum",
+   "cc": "gh",
+   "size": [
+    30,
+    30
+   ],
+   "h": 27,
+   "look": "Grey granite flared tree-stump shape amid fountains."
+  },
+  {
+   "id": "white-tower-thessaloniki",
+   "name": "White Tower of Thessaloniki",
+   "cc": "gr",
+   "size": [
+    23,
+    23
+   ],
+   "h": 34,
+   "look": "Single fat round tower with a smaller turret on top, crenels on both"
+  },
+  {
+   "id": "tikal-temple-i",
+   "name": "Tikal Temple I",
+   "cc": "gt",
+   "size": [
+    34,
+    30
+   ],
+   "h": 47,
+   "look": "Very steep narrow stepped pyramid with a tall roof comb above the temple"
+  },
+  {
+   "id": "santa-catalina-arch",
+   "name": "Santa Catalina Arch",
+   "cc": "gt",
+   "size": [
+    12,
+    6
+   ],
+   "h": 16,
+   "look": "Yellow arch spanning a street with a small clock turret on top"
+  },
+  {
+   "id": "st-georges-cathedral-georgetown",
+   "name": "St. George's Cathedral Georgetown",
+   "cc": "gy",
+   "size": [
+    54,
+    34
+   ],
+   "h": 44,
+   "look": "Very tall white wooden gothic cathedral with a square pointed tower"
+  },
+  {
+   "id": "hong-kong-bank-of-china",
+   "name": "Bank of China Tower",
+   "cc": "hk",
+   "size": [
+    54,
+    54
+   ],
+   "h": 367,
+   "look": "Square glass tower split into triangular prisms outlined by white diagonal braces, with two antennas."
+  },
+  {
+   "id": "tian-tan-buddha",
+   "name": "Tian Tan Buddha",
+   "cc": "hk",
+   "size": [
+    30,
+    30
+   ],
+   "h": 34,
+   "look": "Seated bronze Buddha on a round three-tier altar at the top of a long stair."
+  },
+  {
+   "id": "copan-ruins",
+   "name": "Copán Temple 11",
+   "cc": "hn",
+   "size": [
+    30,
+    20
+   ],
+   "h": 15,
+   "look": "Weathered grey-green stepped platform with carved stairs"
+  },
+  {
+   "id": "dubrovnik-minceta",
+   "name": "Minčeta Tower",
+   "cc": "hr",
+   "size": [
+    34,
+    34
+   ],
+   "h": 25,
+   "look": "Massive round stone tower with a crenellated crown at the high corner of the city walls"
+  },
+  {
+   "id": "st-marks-church-zagreb",
+   "name": "St. Mark's Church",
+   "cc": "hr",
+   "size": [
+    40,
+    22
+   ],
+   "h": 40,
+   "look": "Steep roof tiled with two large coats of arms in red white and blue, one bell tower"
+  },
+  {
+   "id": "citadelle-laferriere",
+   "name": "Citadelle Laferrière",
+   "cc": "ht",
+   "size": [
+    180,
+    100
+   ],
+   "h": 40,
+   "look": "Mountaintop fortress with a sharp prow-like wall"
+  },
+  {
+   "id": "fishermans-bastion",
+   "name": "Fisherman's Bastion",
+   "cc": "hu",
+   "size": [
+    100,
+    20
+   ],
+   "h": 25,
+   "look": "White terrace with seven pointed conical turrets joined by arcades"
+  },
+  {
+   "id": "monas",
+   "name": "National Monument (Monas)",
+   "cc": "id",
+   "size": [
+    45,
+    45
+   ],
+   "h": 132,
+   "look": "Tall white marble obelisk on a square cup platform with a golden flame."
+  },
+  {
+   "id": "istiqlal-mosque",
+   "name": "Istiqlal Mosque",
+   "cc": "id",
+   "size": [
+    120,
+    100
+   ],
+   "h": 45,
+   "look": "Very large white square prayer hall with one big dome and a single slim minaret."
+  },
+  {
+   "id": "prambanan",
+   "name": "Prambanan",
+   "cc": "id",
+   "size": [
+    33,
+    33
+   ],
+   "h": 47,
+   "look": "Group of tall pointed dark stone temple towers, the middle one highest."
+  },
+  {
+   "id": "pura-ulun-danu-bratan",
+   "name": "Pura Ulun Danu Bratan",
+   "cc": "id",
+   "size": [
+    8,
+    8
+   ],
+   "h": 20,
+   "look": "Black thatched multi-tier meru towers on a tiny lake islet."
+  },
+  {
+   "id": "tanah-lot",
+   "name": "Pura Tanah Lot",
+   "cc": "id",
+   "size": [
+    12,
+    12
+   ],
+   "h": 15,
+   "look": "Dark thatched shrine towers on a black rock cut off by the surf."
+  },
+  {
+   "id": "trinity-college-campanile",
+   "name": "Trinity College Campanile",
+   "cc": "ie",
+   "size": [
+    8,
+    8
+   ],
+   "h": 30,
+   "look": "Open granite bell tower on arches with a small dome and lantern in a college square"
+  },
+  {
+   "id": "western-wall",
+   "name": "Western Wall",
+   "cc": "il",
+   "size": [
+    57,
+    4
+   ],
+   "h": 19,
+   "look": "Tall wall of huge pale limestone blocks beside an open plaza."
+  },
+  {
+   "id": "holy-sepulchre",
+   "name": "Church of the Holy Sepulchre",
+   "cc": "il",
+   "size": [
+    104,
+    77
+   ],
+   "h": 30,
+   "look": "Dense stone church with two grey domes and a square bell tower."
+  },
+  {
+   "id": "red-fort",
+   "name": "Red Fort Lahori Gate",
+   "cc": "in",
+   "size": [
+    50,
+    23
+   ],
+   "h": 33,
+   "look": "Red sandstone gate with two octagonal towers and a row of small white domes."
+  },
+  {
+   "id": "qutub-minar",
+   "name": "Qutub Minar",
+   "cc": "in",
+   "size": [
+    15,
+    15
+   ],
+   "h": 73,
+   "look": "Tapering fluted red sandstone tower ringed by balconies."
+  },
+  {
+   "id": "india-gate",
+   "name": "India Gate",
+   "cc": "in",
+   "size": [
+    23,
+    10
+   ],
+   "h": 42,
+   "look": "Single tall sandstone triumphal arch with a stepped attic at the end of a grand avenue."
+  },
+  {
+   "id": "lotus-temple",
+   "name": "Lotus Temple",
+   "cc": "in",
+   "size": [
+    70,
+    70
+   ],
+   "h": 34,
+   "look": "White marble lotus of three rings of curved petals surrounded by blue pools."
+  },
+  {
+   "id": "amber-fort",
+   "name": "Amber Fort",
+   "cc": "in",
+   "size": [
+    150,
+    100
+   ],
+   "h": 40,
+   "look": "Honey and white palace fort stepping along a ridge with domed pavilions."
+  },
+  {
+   "id": "gateway-of-india",
+   "name": "Gateway of India",
+   "cc": "in",
+   "size": [
+    44,
+    20
+   ],
+   "h": 26,
+   "look": "Basalt arch with a central dome and four turrets on the harbour edge."
+  },
+  {
+   "id": "cst-mumbai",
+   "name": "Chhatrapati Shivaji Terminus",
+   "cc": "in",
+   "size": [
+    100,
+    30
+   ],
+   "h": 55,
+   "look": "Victorian Gothic station with turrets, arches and a big ribbed central dome."
+  },
+  {
+   "id": "meenakshi-temple",
+   "name": "Meenakshi Temple South Tower",
+   "cc": "in",
+   "size": [
+    34,
+    15
+   ],
+   "h": 52,
+   "look": "Steep towering gate pyramid covered in thousands of painted figures."
+  },
+  {
+   "id": "charminar",
+   "name": "Charminar",
+   "cc": "in",
+   "size": [
+    30,
+    30
+   ],
+   "h": 56,
+   "look": "Square four-arched gate with a slim minaret at each corner."
+  },
+  {
+   "id": "malwiya-minaret",
+   "name": "Malwiya Minaret",
+   "cc": "iq",
+   "size": [
+    33,
+    33
+   ],
+   "h": 52,
+   "look": "Sand-coloured cone with an outside ramp spiralling to the top."
+  },
+  {
+   "id": "milad-tower",
+   "name": "Milad Tower",
+   "cc": "ir",
+   "size": [
+    60,
+    60
+   ],
+   "h": 435,
+   "look": "Concrete shaft with a large many-storey pod near the top."
+  },
+  {
+   "id": "shah-mosque-isfahan",
+   "name": "Shah Mosque",
+   "cc": "ir",
+   "size": [
+    110,
+    90
+   ],
+   "h": 52,
+   "look": "Turquoise tiled dome and four minarets, turned at an angle from the square gateway."
+  },
+  {
+   "id": "persepolis",
+   "name": "Persepolis (Apadana)",
+   "cc": "ir",
+   "size": [
+    110,
+    110
+   ],
+   "h": 20,
+   "look": "Stone terrace with a few very tall slender columns and carved stairways."
+  },
+  {
+   "id": "altare-della-patria",
+   "name": "Victor Emmanuel II Monument",
+   "cc": "it",
+   "size": [
+    135,
+    120
+   ],
+   "h": 81,
+   "look": "Blinding white stepped monument with a long curved colonnade and two bronze chariots on the ends"
+  },
+  {
+   "id": "doges-palace",
+   "name": "Doge's Palace",
+   "cc": "it",
+   "size": [
+    100,
+    70
+   ],
+   "h": 29,
+   "look": "Pink and white diamond patterned upper wall resting on two tiers of pointed arcades"
+  },
+  {
+   "id": "rialto-bridge",
+   "name": "Rialto Bridge",
+   "cc": "it",
+   "size": [
+    48,
+    22
+   ],
+   "h": 15,
+   "look": "White stone single arch carrying two rows of arcaded shops that climb to a central portal"
+  },
+  {
+   "id": "mole-antonelliana",
+   "name": "Mole Antonelliana",
+   "cc": "it",
+   "size": [
+    45,
+    45
+   ],
+   "h": 167,
+   "look": "Square base, tall square dome and a very thin multi-stage spire"
+  },
+  {
+   "id": "castel-santangelo",
+   "name": "Castel Sant'Angelo",
+   "cc": "it",
+   "size": [
+    90,
+    90
+   ],
+   "h": 48,
+   "look": "Big round brick drum inside a square bastioned wall, angel statue on top"
+  },
+  {
+   "id": "tokyo-skytree",
+   "name": "Tokyo Skytree",
+   "cc": "jp",
+   "size": [
+    70,
+    70
+   ],
+   "h": 634,
+   "look": "Very tall pale blue-white lattice needle with two round decks."
+  },
+  {
+   "id": "senso-ji",
+   "name": "Senso-ji Main Hall",
+   "cc": "jp",
+   "size": [
+    49,
+    48
+   ],
+   "h": 29,
+   "look": "Red hall with a very big steep grey tiled roof behind a gate with a giant lantern."
+  },
+  {
+   "id": "tokyo-station",
+   "name": "Tokyo Station",
+   "cc": "jp",
+   "size": [
+    320,
+    40
+   ],
+   "h": 46,
+   "look": "Very long red brick station with white bands and black domes at both wings."
+  },
+  {
+   "id": "national-diet",
+   "name": "National Diet Building",
+   "cc": "jp",
+   "size": [
+    207,
+    102
+   ],
+   "h": 65,
+   "look": "Long symmetrical granite block with a central stepped pyramid tower."
+  },
+  {
+   "id": "kiyomizu-dera",
+   "name": "Kiyomizu-dera",
+   "cc": "jp",
+   "size": [
+    44,
+    36
+   ],
+   "h": 18,
+   "look": "Big hall with a bark roof and a wooden stage on tall stilts over a forested slope."
+  },
+  {
+   "id": "todai-ji",
+   "name": "Todai-ji Great Buddha Hall",
+   "cc": "jp",
+   "size": [
+    74,
+    66
+   ],
+   "h": 48,
+   "look": "Enormous wooden hall with a grey tiled roof and two golden horn ornaments."
+  },
+  {
+   "id": "osaka-castle",
+   "name": "Osaka Castle",
+   "cc": "jp",
+   "size": [
+    42,
+    37
+   ],
+   "h": 55,
+   "look": "White keep with green copper roofs and gold trim on a high stone base."
+  },
+  {
+   "id": "himeji-castle",
+   "name": "Himeji Castle",
+   "cc": "jp",
+   "size": [
+    30,
+    26
+   ],
+   "h": 46,
+   "look": "Brilliant white multi-roofed keep with grey tiles on a stone mound."
+  },
+  {
+   "id": "kicc-nairobi",
+   "name": "Kenyatta Convention Centre",
+   "cc": "ke",
+   "size": [
+    40,
+    40
+   ],
+   "h": 105,
+   "look": "Terracotta ribbed round tower with a flat saucer on top beside a cone-shaped hall."
+  },
+  {
+   "id": "fort-jesus",
+   "name": "Fort Jesus",
+   "cc": "ke",
+   "size": [
+    120,
+    90
+   ],
+   "h": 15,
+   "look": "Coral stone star-like fort with angled bastions on the harbour."
+  },
+  {
+   "id": "bayon",
+   "name": "Bayon",
+   "cc": "kh",
+   "size": [
+    80,
+    70
+   ],
+   "h": 43,
+   "look": "Tight cluster of stone towers carved with giant calm faces."
+  },
+  {
+   "id": "phnom-penh-royal-palace",
+   "name": "Throne Hall, Royal Palace",
+   "cc": "kh",
+   "size": [
+    95,
+    44
+   ],
+   "h": 59,
+   "look": "Yellow cross-plan hall with stacked golden roofs and a central four-faced spire."
+  },
+  {
+   "id": "independence-monument-phnom-penh",
+   "name": "Independence Monument",
+   "cc": "kh",
+   "size": [
+    20,
+    20
+   ],
+   "h": 37,
+   "look": "Red-brown lotus shaped Khmer tower on open arches in a roundabout."
+  },
+  {
+   "id": "gyeongbokgung",
+   "name": "Geunjeongjeon, Gyeongbokgung",
+   "cc": "kr",
+   "size": [
+    38,
+    29
+   ],
+   "h": 23,
+   "look": "Two-tier grey-roofed throne hall with green and red eaves on a stone terrace."
+  },
+  {
+   "id": "n-seoul-tower",
+   "name": "N Seoul Tower",
+   "cc": "kr",
+   "size": [
+    16,
+    16
+   ],
+   "h": 237,
+   "look": "Concrete shaft with a ringed observation pod and antenna on a wooded mountain."
+  },
+  {
+   "id": "lotte-world-tower",
+   "name": "Lotte World Tower",
+   "cc": "kr",
+   "size": [
+    70,
+    70
+   ],
+   "h": 555,
+   "look": "Sleek pale tapering spindle split by a seam at the top."
+  },
+  {
+   "id": "bayterek",
+   "name": "Baiterek Tower",
+   "cc": "kz",
+   "size": [
+    30,
+    30
+   ],
+   "h": 97,
+   "look": "White lattice trunk holding a golden glass sphere like an egg in a tree."
+  },
+  {
+   "id": "pha-that-luang",
+   "name": "Pha That Luang",
+   "cc": "la",
+   "size": [
+    100,
+    96
+   ],
+   "h": 44,
+   "look": "Gilded square stupa ringed by dozens of small gold spires around a tall lotus bud."
+  },
+  {
+   "id": "patuxai",
+   "name": "Patuxai",
+   "cc": "la",
+   "size": [
+    24,
+    24
+   ],
+   "h": 55,
+   "look": "Square four-way arch with ornate Lao towers on the roof at the end of a boulevard."
+  },
+  {
+   "id": "wat-xieng-thong",
+   "name": "Wat Xieng Thong",
+   "cc": "la",
+   "size": [
+    24,
+    17
+   ],
+   "h": 15,
+   "look": "Temple with very low sweeping layered roofs nearly touching the ground, gold on black walls."
+  },
+  {
+   "id": "lotus-tower-colombo",
+   "name": "Lotus Tower",
+   "cc": "lk",
+   "size": [
+    30,
+    30
+   ],
+   "h": 350,
+   "look": "Green shaft topped by a purple-pink lotus bud pod."
+  },
+  {
+   "id": "gediminas-tower",
+   "name": "Gediminas Tower",
+   "cc": "lt",
+   "size": [
+    17,
+    17
+   ],
+   "h": 20,
+   "look": "Octagonal red brick tower on a green hill with a flag"
+  },
+  {
+   "id": "gelle-fra",
+   "name": "Gëlle Fra Monument",
+   "cc": "lu",
+   "size": [
+    10,
+    10
+   ],
+   "h": 21,
+   "look": "Tall granite obelisk with a gilded woman holding a wreath"
+  },
+  {
+   "id": "freedom-monument-riga",
+   "name": "Freedom Monument",
+   "cc": "lv",
+   "size": [
+    28,
+    28
+   ],
+   "h": 42,
+   "look": "Slim granite column with a green woman holding three gold stars over a carved base"
+  },
+  {
+   "id": "koutoubia",
+   "name": "Koutoubia Mosque",
+   "cc": "ma",
+   "size": [
+    95,
+    66
+   ],
+   "h": 77,
+   "look": "Tall square rose sandstone minaret over a long flat mosque."
+  },
+  {
+   "id": "hassan-ii-mosque",
+   "name": "Hassan II Mosque",
+   "cc": "ma",
+   "size": [
+    200,
+    100
+   ],
+   "h": 210,
+   "look": "Enormous square minaret and long green-tiled roofs on the ocean edge."
+  },
+  {
+   "id": "chisinau-triumphal-arch",
+   "name": "Triumphal Arch Chișinău",
+   "cc": "md",
+   "size": [
+    8,
+    8
+   ],
+   "h": 13,
+   "look": "Small square white arch with a clock in its upper tier"
+  },
+  {
+   "id": "kotor-cathedral",
+   "name": "Kotor Cathedral",
+   "cc": "me",
+   "size": [
+    35,
+    22
+   ],
+   "h": 35,
+   "look": "Two sturdy stone bell towers joined by an arched porch with a rose window"
+  },
+  {
+   "id": "porta-macedonia",
+   "name": "Porta Macedonia",
+   "cc": "mk",
+   "size": [
+    18,
+    10
+   ],
+   "h": 21,
+   "look": "White carved triumphal arch on a city square"
+  },
+  {
+   "id": "ananda-temple",
+   "name": "Ananda Temple",
+   "cc": "mm",
+   "size": [
+    78,
+    77
+   ],
+   "h": 51,
+   "look": "White cross-shaped temple with tiered roofs and a golden central spire."
+  },
+  {
+   "id": "ruins-of-st-pauls",
+   "name": "Ruins of Saint Paul's",
+   "cc": "mo",
+   "size": [
+    24,
+    4
+   ],
+   "h": 26,
+   "look": "A lone carved stone church facade standing free at the top of a broad stair."
+  },
+  {
+   "id": "st-johns-co-cathedral",
+   "name": "St. John's Co-Cathedral",
+   "cc": "mt",
+   "size": [
+    70,
+    40
+   ],
+   "h": 30,
+   "look": "Plain honey limestone front with two squat bell towers, flat vaulted roof"
+  },
+  {
+   "id": "pyramid-of-the-sun",
+   "name": "Pyramid of the Sun",
+   "cc": "mx",
+   "size": [
+    225,
+    225
+   ],
+   "h": 65,
+   "look": "Vast broad stone pyramid in wide terraces with a double front stair"
+  },
+  {
+   "id": "angel-of-independence",
+   "name": "Angel of Independence",
+   "cc": "mx",
+   "size": [
+    20,
+    20
+   ],
+   "h": 45,
+   "look": "Tall column with a golden winged figure on a roundabout"
+  },
+  {
+   "id": "palacio-de-bellas-artes",
+   "name": "Palacio de Bellas Artes",
+   "cc": "mx",
+   "size": [
+    117,
+    87
+   ],
+   "h": 50,
+   "look": "White marble palace with an orange and yellow tiled dome"
+  },
+  {
+   "id": "mexico-city-cathedral",
+   "name": "Mexico City Metropolitan Cathedral",
+   "cc": "mx",
+   "size": [
+    128,
+    60
+   ],
+   "h": 67,
+   "look": "Wide grey-tan cathedral with two bell-capped towers and a central clock dome"
+  },
+  {
+   "id": "kl-tower",
+   "name": "KL Tower",
+   "cc": "my",
+   "size": [
+    24,
+    24
+   ],
+   "h": 421,
+   "look": "Slender shaft with a faceted bulb pod and antenna on a forested hill."
+  },
+  {
+   "id": "batu-caves-murugan",
+   "name": "Murugan Statue, Batu Caves",
+   "cc": "my",
+   "size": [
+    10,
+    10
+   ],
+   "h": 43,
+   "look": "Giant gold standing figure with a spear beside a steep rainbow stair into a limestone cliff."
+  },
+  {
+   "id": "national-mosque-abuja",
+   "name": "Abuja National Mosque",
+   "cc": "ng",
+   "size": [
+    70,
+    70
+   ],
+   "h": 120,
+   "look": "Golden dome with four slim minarets."
+  },
+  {
+   "id": "granada-cathedral-nicaragua",
+   "name": "Granada Cathedral",
+   "cc": "ni",
+   "size": [
+    75,
+    35
+   ],
+   "h": 35,
+   "look": "Bright yellow cathedral with white trim, red domes and two towers"
+  },
+  {
+   "id": "rijksmuseum",
+   "name": "Rijksmuseum",
+   "cc": "nl",
+   "size": [
+    140,
+    100
+   ],
+   "h": 55,
+   "look": "Red brick museum with two towers flanking a central passage, steep slate roofs, two inner courts"
+  },
+  {
+   "id": "royal-palace-amsterdam",
+   "name": "Royal Palace of Amsterdam",
+   "cc": "nl",
+   "size": [
+    80,
+    58
+   ],
+   "h": 52,
+   "look": "Solemn sandstone block with a pediment and a domed cupola with a ship weathervane"
+  },
+  {
+   "id": "oslo-opera-house",
+   "name": "Oslo Opera House",
+   "cc": "no",
+   "size": [
+    200,
+    110
+   ],
+   "h": 32,
+   "look": "White marble roof slopes rising from the water that people walk up, glass hall in the middle"
+  },
+  {
+   "id": "kathmandu-taleju",
+   "name": "Taleju Temple, Durbar Square",
+   "cc": "np",
+   "size": [
+    22,
+    22
+   ],
+   "h": 35,
+   "look": "Three golden roofs stacked over a tall stepped brick plinth."
+  },
+  {
+   "id": "sky-tower-auckland",
+   "name": "Sky Tower",
+   "cc": "nz",
+   "size": [
+    30,
+    30
+   ],
+   "h": 328,
+   "look": "Concrete shaft on flying buttresses with a ringed pod and red-white mast."
+  },
+  {
+   "id": "beehive-wellington",
+   "name": "The Beehive",
+   "cc": "nz",
+   "size": [
+    71,
+    55
+   ],
+   "h": 72,
+   "look": "Round stepped drum shaped like a beehive."
+  },
+  {
+   "id": "sultan-qaboos-mosque",
+   "name": "Sultan Qaboos Grand Mosque",
+   "cc": "om",
+   "size": [
+    90,
+    80
+   ],
+   "h": 90,
+   "look": "Sandstone mosque with a latticed golden dome and five minarets."
+  },
+  {
+   "id": "metropolitan-cathedral-panama",
+   "name": "Panama Metropolitan Cathedral",
+   "cc": "pa",
+   "size": [
+    66,
+    32
+   ],
+   "h": 36,
+   "look": "Stone front between two white towers with pearly pointed caps"
+  },
+  {
+   "id": "machu-picchu-sun-temple",
+   "name": "Machu Picchu Temple of the Sun",
+   "cc": "pe",
+   "size": [
+    12,
+    10
+   ],
+   "h": 8,
+   "look": "Curved grey Inca stone tower over a rock among roofless terraces"
+  },
+  {
+   "id": "lima-cathedral",
+   "name": "Lima Cathedral",
+   "cc": "pe",
+   "size": [
+    106,
+    78
+   ],
+   "h": 40,
+   "look": "Yellow front with stone portal and two towers with slate spires"
+  },
+  {
+   "id": "cusco-cathedral",
+   "name": "Cusco Cathedral",
+   "cc": "pe",
+   "size": [
+    91,
+    50
+   ],
+   "h": 33,
+   "look": "Broad reddish stone church with two squat bell towers and terracotta domes"
+  },
+  {
+   "id": "manila-cathedral",
+   "name": "Manila Cathedral",
+   "cc": "ph",
+   "size": [
+    80,
+    35
+   ],
+   "h": 45,
+   "look": "Stone Romanesque church with a rose window, a dome over the crossing and a side bell tower."
+  },
+  {
+   "id": "rizal-monument",
+   "name": "Rizal Monument",
+   "cc": "ph",
+   "size": [
+    10,
+    10
+   ],
+   "h": 13,
+   "look": "Granite obelisk behind a bronze standing figure in a long park."
+  },
+  {
+   "id": "badshahi-mosque",
+   "name": "Badshahi Mosque",
+   "cc": "pk",
+   "size": [
+    90,
+    30
+   ],
+   "h": 50,
+   "look": "Red sandstone mosque with three white marble domes and tall corner minarets around a vast court."
+  },
+  {
+   "id": "faisal-mosque",
+   "name": "Faisal Mosque",
+   "cc": "pk",
+   "size": [
+    90,
+    90
+   ],
+   "h": 90,
+   "look": "Angular white tent-shaped roof with four pencil minarets below green hills."
+  },
+  {
+   "id": "palace-of-culture-warsaw",
+   "name": "Palace of Culture and Science",
+   "cc": "pl",
+   "size": [
+    120,
+    100
+   ],
+   "h": 237,
+   "look": "Stepped Stalinist tower with a spire and clock faces, low wings and corner turrets"
+  },
+  {
+   "id": "st-marys-basilica-krakow",
+   "name": "St. Mary's Basilica Kraków",
+   "cc": "pl",
+   "size": [
+    65,
+    35
+   ],
+   "h": 82,
+   "look": "Red brick church with two unequal towers, the taller ringed by little spirelets"
+  },
+  {
+   "id": "el-morro-san-juan",
+   "name": "Castillo San Felipe del Morro",
+   "cc": "pr",
+   "size": [
+    150,
+    120
+   ],
+   "h": 30,
+   "look": "Tan stepped bastion walls on a sea point with round sentry boxes"
+  },
+  {
+   "id": "belem-tower",
+   "name": "Belém Tower",
+   "cc": "pt",
+   "size": [
+    30,
+    20
+   ],
+   "h": 30,
+   "look": "Small white stone tower of four storeys on a bastion in the river, domed corner turrets"
+  },
+  {
+   "id": "jeronimos-monastery",
+   "name": "Jerónimos Monastery",
+   "cc": "pt",
+   "size": [
+    165,
+    70
+   ],
+   "h": 50,
+   "look": "Long low honey-white wing with lacy carving, church with a domed tower at one end, square cloister"
+  },
+  {
+   "id": "pena-palace",
+   "name": "Pena Palace",
+   "cc": "pt",
+   "size": [
+    90,
+    50
+   ],
+   "h": 40,
+   "look": "Hilltop fantasy castle painted bright yellow and red with domes, turrets and crenels"
+  },
+  {
+   "id": "palacio-de-lopez",
+   "name": "Palacio de López",
+   "cc": "py",
+   "size": [
+    63,
+    45
+   ],
+   "h": 30,
+   "look": "White U-shaped palace with a central square tower"
+  },
+  {
+   "id": "museum-of-islamic-art",
+   "name": "Museum of Islamic Art",
+   "cc": "qa",
+   "size": [
+    80,
+    70
+   ],
+   "h": 45,
+   "look": "Cream stacked geometric blocks on its own small island."
+  },
+  {
+   "id": "bran-castle",
+   "name": "Bran Castle",
+   "cc": "ro",
+   "size": [
+    50,
+    35
+   ],
+   "h": 40,
+   "look": "Tight irregular white castle with red tiled turrets on a rock"
+  },
+  {
+   "id": "palace-of-parliament",
+   "name": "Palace of the Parliament",
+   "cc": "ro",
+   "size": [
+    270,
+    240
+   ],
+   "h": 84,
+   "look": "Colossal pale stepped block with endless columns and windows"
+  },
+  {
+   "id": "saint-sava",
+   "name": "Church of Saint Sava",
+   "cc": "rs",
+   "size": [
+    91,
+    81
+   ],
+   "h": 79,
+   "look": "White marble Byzantine church with a huge green dome, gold cross and four bell towers"
+  },
+  {
+   "id": "spasskaya-tower",
+   "name": "Spasskaya Tower",
+   "cc": "ru",
+   "size": [
+    20,
+    20
+   ],
+   "h": 71,
+   "look": "Red brick Kremlin gate tower with a clock, white stone trim, green tent spire and red star"
+  },
+  {
+   "id": "moscow-state-university",
+   "name": "Moscow State University",
+   "cc": "ru",
+   "size": [
+    230,
+    140
+   ],
+   "h": 240,
+   "look": "Symmetrical Stalinist tower with a star spire and lower wings with smaller towers"
+  },
+  {
+   "id": "bolshoi-theatre",
+   "name": "Bolshoi Theatre",
+   "cc": "ru",
+   "size": [
+    80,
+    45
+   ],
+   "h": 40,
+   "look": "Eight-column portico with a four-horse chariot above, pale walls and stepped pediments"
+  },
+  {
+   "id": "winter-palace",
+   "name": "Winter Palace",
+   "cc": "ru",
+   "size": [
+    230,
+    160
+   ],
+   "h": 30,
+   "look": "Long mint-green baroque palace with white columns and gold details around a courtyard"
+  },
+  {
+   "id": "church-on-spilled-blood",
+   "name": "Church of the Savior on Blood",
+   "cc": "ru",
+   "size": [
+    55,
+    35
+   ],
+   "h": 81,
+   "look": "Brick church with patterned enamel onion domes, gold dome on the bell tower"
+  },
+  {
+   "id": "saint-isaacs-cathedral",
+   "name": "Saint Isaac's Cathedral",
+   "cc": "ru",
+   "size": [
+    111,
+    97
+   ],
+   "h": 101,
+   "look": "Enormous gilded dome on a colonnade, red granite porticoes on four sides"
+  },
+  {
+   "id": "kazan-kul-sharif",
+   "name": "Kul Sharif Mosque",
+   "cc": "ru",
+   "size": [
+    45,
+    40
+   ],
+   "h": 58,
+   "look": "White mosque with a turquoise dome and four tall slim minarets with blue tips"
+  },
+  {
+   "id": "kingdom-centre",
+   "name": "Kingdom Centre",
+   "cc": "sa",
+   "size": [
+    65,
+    45
+   ],
+   "h": 302,
+   "look": "Smooth glass tower with a great upside-down parabola opening at the top."
+  },
+  {
+   "id": "abraj-al-bait",
+   "name": "Makkah Royal Clock Tower",
+   "cc": "sa",
+   "size": [
+    80,
+    80
+   ],
+   "h": 601,
+   "look": "Colossal tower with huge clock faces and a golden crescent spire."
+  },
+  {
+   "id": "prophets-mosque",
+   "name": "Al-Masjid an-Nabawi",
+   "cc": "sa",
+   "size": [
+    130,
+    90
+   ],
+   "h": 105,
+   "look": "Wide arcaded mosque with a green dome and many tall minarets."
+  },
+  {
+   "id": "stockholm-city-hall",
+   "name": "Stockholm City Hall",
+   "cc": "se",
+   "size": [
+    115,
+    80
+   ],
+   "h": 106,
+   "look": "Dark red brick block with two courts and a square corner tower topped by three golden crowns"
+  },
+  {
+   "id": "merlion",
+   "name": "Merlion",
+   "cc": "sg",
+   "size": [
+    4,
+    4
+   ],
+   "h": 9,
+   "look": "White lion-headed fish spouting water into the bay."
+  },
+  {
+   "id": "singapore-flyer",
+   "name": "Singapore Flyer",
+   "cc": "sg",
+   "size": [
+    150,
+    28
+   ],
+   "h": 165,
+   "look": "Giant observation wheel with capsules on a low terminal building."
+  },
+  {
+   "id": "ljubljana-castle",
+   "name": "Ljubljana Castle",
+   "cc": "si",
+   "size": [
+    110,
+    70
+   ],
+   "h": 30,
+   "look": "Ring of pale buildings round a court on a wooded hill with a square viewing tower"
+  },
+  {
+   "id": "bratislava-castle",
+   "name": "Bratislava Castle",
+   "cc": "sk",
+   "size": [
+    90,
+    80
+   ],
+   "h": 47,
+   "look": "White square block with four corner towers and red roofs, like an upturned table"
+  },
+  {
+   "id": "african-renaissance-monument",
+   "name": "African Renaissance Monument",
+   "cc": "sn",
+   "size": [
+    30,
+    20
+   ],
+   "h": 52,
+   "look": "Giant bronze family group reaching up from a hill by the sea."
+  },
+  {
+   "id": "paramaribo-cathedral",
+   "name": "Saint Peter and Paul Basilica Paramaribo",
+   "cc": "sr",
+   "size": [
+    70,
+    26
+   ],
+   "h": 44,
+   "look": "Large all-wood church in cream with twin pointed towers"
+  },
+  {
+   "id": "san-salvador-cathedral",
+   "name": "San Salvador Cathedral",
+   "cc": "sv",
+   "size": [
+    80,
+    55
+   ],
+   "h": 45,
+   "look": "White church with two towers and a yellow tiled dome"
+  },
+  {
+   "id": "umayyad-mosque",
+   "name": "Umayyad Mosque",
+   "cc": "sy",
+   "size": [
+    140,
+    40
+   ],
+   "h": 45,
+   "look": "Long prayer hall with a lead dome, wide marble court and three different minarets."
+  },
+  {
+   "id": "grand-palace-bangkok",
+   "name": "Chakri Maha Prasat",
+   "cc": "th",
+   "size": [
+    87,
+    28
+   ],
+   "h": 40,
+   "look": "White European-style palace front crowned by three gilded Thai spired roofs."
+  },
+  {
+   "id": "wat-phra-kaew",
+   "name": "Temple of the Emerald Buddha",
+   "cc": "th",
+   "size": [
+    54,
+    34
+   ],
+   "h": 28,
+   "look": "Gold and mosaic hall with steep stacked orange and green roofs."
+  },
+  {
+   "id": "wat-pho",
+   "name": "Wat Pho Reclining Buddha Hall",
+   "cc": "th",
+   "size": [
+    64,
+    28
+   ],
+   "h": 20,
+   "look": "Long narrow white hall with stacked orange and green tiled roofs."
+  },
+  {
+   "id": "wat-chedi-luang",
+   "name": "Wat Chedi Luang",
+   "cc": "th",
+   "size": [
+    59,
+    58
+   ],
+   "h": 60,
+   "look": "Huge broken-topped red brick chedi with stairs and elephant heads."
+  },
+  {
+   "id": "wat-rong-khun",
+   "name": "Wat Rong Khun",
+   "cc": "th",
+   "size": [
+    30,
+    12
+   ],
+   "h": 25,
+   "look": "All-white temple with mirror glitter, sharp flame-like roof ornaments and a bridge."
+  },
+  {
+   "id": "el-jem",
+   "name": "Amphitheatre of El Jem",
+   "cc": "tn",
+   "size": [
+    147,
+    128
+   ],
+   "h": 36,
+   "look": "Oval Roman amphitheatre of tawny arcades towering over a low town."
+  },
+  {
+   "id": "blue-mosque",
+   "name": "Blue Mosque",
+   "cc": "tr",
+   "size": [
+    115,
+    65
+   ],
+   "h": 43,
+   "look": "Cascade of grey-blue domes with six slim minarets."
+  },
+  {
+   "id": "galata-tower",
+   "name": "Galata Tower",
+   "cc": "tr",
+   "size": [
+    17,
+    17
+   ],
+   "h": 63,
+   "look": "Round stone tower with an arched gallery and a pointed conical cap."
+  },
+  {
+   "id": "anitkabir",
+   "name": "Anıtkabir",
+   "cc": "tr",
+   "size": [
+    72,
+    52
+   ],
+   "h": 21,
+   "look": "Severe rectangular tan stone hall with square columns on a large paved court."
+  },
+  {
+   "id": "chiang-kai-shek-hall",
+   "name": "Chiang Kai-shek Memorial Hall",
+   "cc": "tw",
+   "size": [
+    60,
+    60
+   ],
+   "h": 76,
+   "look": "White square hall with a blue octagonal double roof on a high base with a wide stair."
+  },
+  {
+   "id": "saint-sophia-kyiv",
+   "name": "Saint Sophia Cathedral",
+   "cc": "ua",
+   "size": [
+    55,
+    40
+   ],
+   "h": 46,
+   "look": "White walls with a cluster of green and gold domes, tall separate blue bell tower"
+  },
+  {
+   "id": "odesa-opera",
+   "name": "Odesa Opera House",
+   "cc": "ua",
+   "size": [
+    80,
+    50
+   ],
+   "h": 35,
+   "look": "Curved baroque front with a sculpture group on top and a round domed auditorium"
+  },
+  {
+   "id": "one-world-trade-center",
+   "name": "One World Trade Center",
+   "cc": "us",
+   "size": [
+    62,
+    62
+   ],
+   "h": 541,
+   "look": "Glass square base twisting into eight tall triangles, square top turned 45 degrees, tall mast"
+  },
+  {
+   "id": "washington-monument",
+   "name": "Washington Monument",
+   "cc": "us",
+   "size": [
+    17,
+    17
+   ],
+   "h": 169,
+   "look": "Plain tall white marble obelisk with a pointed tip, alone on a lawn"
+  },
+  {
+   "id": "independence-hall",
+   "name": "Independence Hall",
+   "cc": "us",
+   "size": [
+    33,
+    14
+   ],
+   "h": 51,
+   "look": "Red brick Georgian hall with a white tiered bell steeple"
+  },
+  {
+   "id": "willis-tower",
+   "name": "Willis Tower",
+   "cc": "us",
+   "size": [
+    69,
+    69
+   ],
+   "h": 442,
+   "look": "Black bundle of square tubes ending at different heights, two white antennas"
+  },
+  {
+   "id": "griffith-observatory",
+   "name": "Griffith Observatory",
+   "cc": "us",
+   "size": [
+    72,
+    53
+   ],
+   "h": 27,
+   "look": "White art deco building with a large central dome and two smaller black domes at the ends"
+  },
+  {
+   "id": "walt-disney-concert-hall",
+   "name": "Walt Disney Concert Hall",
+   "cc": "us",
+   "size": [
+    110,
+    90
+   ],
+   "h": 40,
+   "look": "Billowing curved stainless steel sails"
+  },
+  {
+   "id": "las-vegas-stratosphere",
+   "name": "The STRAT Tower",
+   "cc": "us",
+   "size": [
+    40,
+    40
+   ],
+   "h": 350,
+   "look": "Three curved concrete legs holding a multi-deck pod with a spire"
+  },
+  {
+   "id": "alamo",
+   "name": "The Alamo",
+   "cc": "us",
+   "size": [
+    32,
+    23
+   ],
+   "h": 12,
+   "look": "Low tan mission chapel with a humped curved parapet over an arched door"
+  },
+  {
+   "id": "salt-lake-temple",
+   "name": "Salt Lake Temple",
+   "cc": "us",
+   "size": [
+    57,
+    36
+   ],
+   "h": 64,
+   "look": "Grey granite temple with three pointed spires at each end, golden angel on top"
+  },
+  {
+   "id": "palacio-salvo",
+   "name": "Palacio Salvo",
+   "cc": "uy",
+   "size": [
+    51,
+    36
+   ],
+   "h": 95,
+   "look": "Eclectic tower with bulbous corner turrets and a domed top over a square"
+  },
+  {
+   "id": "registan-sher-dor",
+   "name": "Sher-Dor Madrasa, Registan",
+   "cc": "uz",
+   "size": [
+    70,
+    55
+   ],
+   "h": 36,
+   "look": "Tall tiled portal arch between two minarets with ribbed turquoise domes."
+  },
+  {
+   "id": "national-pantheon-venezuela",
+   "name": "National Pantheon of Venezuela",
+   "cc": "ve",
+   "size": [
+    72,
+    40
+   ],
+   "h": 48,
+   "look": "Pale church-like hall with three towers, a white swooping annex behind"
+  },
+  {
+   "id": "nha-hat-lon-ha-noi",
+   "name": "Nhà hát Lớn Hà Nội",
+   "cc": "vn",
+   "size": [
+    80,
+    41
+   ],
+   "h": 34,
+   "look": "Yellow French opera house with a columned front, two small grey domes and a steep slate roof."
+  },
+  {
+   "id": "nha-tho-lon-ha-noi",
+   "name": "Nhà thờ Lớn Hà Nội",
+   "cc": "vn",
+   "size": [
+    66,
+    21
+   ],
+   "h": 31,
+   "look": "Dark grey Gothic church with two square west towers and a long tiled nave."
+  },
+  {
+   "id": "chua-tran-quoc",
+   "name": "Chùa Trấn Quốc",
+   "cc": "vn",
+   "size": [
+    10,
+    10
+   ],
+   "h": 15,
+   "look": "Slim red hexagonal tower of eleven tiers with white statues in arched niches, on a lake islet."
+  },
+  {
+   "id": "keangnam-landmark-72",
+   "name": "Keangnam Landmark 72",
+   "cc": "vn",
+   "size": [
+    60,
+    45
+   ],
+   "h": 329,
+   "look": "Very tall blue-grey glass slab tower with softly folded corners, far above its neighbours."
+  },
+  {
+   "id": "lotte-center-ha-noi",
+   "name": "Lotte Center Hà Nội",
+   "cc": "vn",
+   "size": [
+    50,
+    40
+   ],
+   "h": 272,
+   "look": "Tall glass tower that waists in gently, with a flat crown holding a rooftop deck."
+  },
+  {
+   "id": "dien-thai-hoa",
+   "name": "Điện Thái Hòa",
+   "cc": "vn",
+   "size": [
+    45,
+    34
+   ],
+   "h": 12,
+   "look": "Long low red-columned throne hall with a double yellow tiled roof."
+  },
+  {
+   "id": "ky-dai-hue",
+   "name": "Kỳ Đài Huế",
+   "cc": "vn",
+   "size": [
+    80,
+    51
+   ],
+   "h": 38,
+   "look": "Three broad stepped brick terraces with a very tall flagpole and a red flag."
+  },
+  {
+   "id": "chua-thien-mu",
+   "name": "Chùa Thiên Mụ (Tháp Phước Duyên)",
+   "cc": "vn",
+   "size": [
+    7,
+    7
+   ],
+   "h": 21,
+   "look": "Seven-storey pink-brown octagonal tower above the Perfume River."
+  },
+  {
+   "id": "lang-khai-dinh",
+   "name": "Lăng Khải Định",
+   "cc": "vn",
+   "size": [
+    35,
+    26
+   ],
+   "h": 20,
+   "look": "Dark grey hillside tomb of steep terraces and stairs, with spiky pillars around the top palace."
+  },
+  {
+   "id": "my-son",
+   "name": "Thánh địa Mỹ Sơn",
+   "cc": "vn",
+   "size": [
+    18,
+    14
+   ],
+   "h": 18,
+   "look": "Cluster of weathered red-brick Cham towers with pointed tiered tops in a green valley."
+  },
+  {
+   "id": "linh-ung-son-tra",
+   "name": "Tượng Quán Thế Âm chùa Linh Ứng",
+   "cc": "vn",
+   "size": [
+    35,
+    35
+   ],
+   "h": 67,
+   "look": "Tall white standing Bodhisattva figure on a lotus base above the sea."
+  },
+  {
+   "id": "da-nang-cathedral",
+   "name": "Nhà thờ Chính tòa Đà Nẵng",
+   "cc": "vn",
+   "size": [
+    48,
+    22
+   ],
+   "h": 70,
+   "look": "Pink Gothic church with a single tall pointed front tower topped by a rooster."
+  },
+  {
+   "id": "thap-ba-ponagar",
+   "name": "Tháp Bà Ponagar",
+   "cc": "vn",
+   "size": [
+    11,
+    11
+   ],
+   "h": 23,
+   "look": "Red-brick Cham towers with stacked pointed crowns on a small hill by the river mouth."
+  },
+  {
+   "id": "thap-tram-huong",
+   "name": "Tháp Trầm Hương",
+   "cc": "vn",
+   "size": [
+    15,
+    15
+   ],
+   "h": 30,
+   "look": "Pink lotus bud shaped tower of curved petals on the beachfront square."
+  },
+  {
+   "id": "thap-nhan",
+   "name": "Tháp Nhạn",
+   "cc": "vn",
+   "size": [
+    11,
+    11
+   ],
+   "h": 24,
+   "look": "Single square red-brick Cham tower on a hill above the Đà Rằng river."
+  },
+  {
+   "id": "nha-tho-con-ga-da-lat",
+   "name": "Nhà thờ Con Gà Đà Lạt",
+   "cc": "vn",
+   "size": [
+    65,
+    22
+   ],
+   "h": 47,
+   "look": "Salmon pink church with one tall front bell tower carrying a rooster and a red tiled nave."
+  },
+  {
+   "id": "ga-da-lat",
+   "name": "Ga Đà Lạt",
+   "cc": "vn",
+   "size": [
+    68,
+    20
+   ],
+   "h": 11,
+   "look": "Yellow station with three steep pointed red gables side by side."
+  },
+  {
+   "id": "tuong-chua-vung-tau",
+   "name": "Tượng Chúa Kitô Vua",
+   "cc": "vn",
+   "size": [
+    18,
+    18
+   ],
+   "h": 32,
+   "look": "White figure of Christ with outstretched arms on a base at the top of a small mountain."
+  },
+  {
+   "id": "buu-dien-sai-gon",
+   "name": "Bưu điện Trung tâm Sài Gòn",
+   "cc": "vn",
+   "size": [
+    70,
+    59
+   ],
+   "h": 18,
+   "look": "Yellow French post office with an arched central entrance, big clock and long vaulted hall."
+  },
+  {
+   "id": "ubnd-tphcm",
+   "name": "Trụ sở UBND Thành phố Hồ Chí Minh",
+   "cc": "vn",
+   "size": [
+    80,
+    40
+   ],
+   "h": 30,
+   "look": "Ornate yellow and white French city hall with a central clock belfry and red roofs."
+  },
+  {
+   "id": "toa-thanh-tay-ninh",
+   "name": "Tòa Thánh Tây Ninh",
+   "cc": "vn",
+   "size": [
+    92,
+    25
+   ],
+   "h": 36,
+   "look": "Long pastel yellow temple with two square front towers, a dome at the far end and red stepped roofs."
+  },
+  {
+   "id": "chua-bai-dinh",
+   "name": "Chùa Bái Đính (Bảo tháp)",
+   "cc": "vn",
+   "size": [
+    22,
+    22
+   ],
+   "h": 99,
+   "look": "Very tall thirteen-tier brown pagoda tower on a hillside."
+  },
+  {
+   "id": "union-buildings",
+   "name": "Union Buildings",
+   "cc": "za",
+   "size": [
+    282,
+    86
+   ],
+   "h": 60,
+   "look": "Curved sandstone crescent with two domed clock towers and red roofs on a hill."
+  },
+  {
+   "id": "great-zimbabwe",
+   "name": "Great Zimbabwe Enclosure",
+   "cc": "zw",
+   "size": [
+    89,
+    70
+   ],
+   "h": 11,
+   "look": "Elliptical dry-stone wall with a solid cone tower inside."
+  }
+ ]
 }

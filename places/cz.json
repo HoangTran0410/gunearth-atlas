@@ -1,0 +1,4 @@
+[
+{"id":"prague-st-vitus","name":"St. Vitus Cathedral","vi":"Nhà thờ chính tòa Thánh Vitus","lat":50.09085,"lon":14.40052,"model":"prague-st-vitus","family":"family-cathedral","size":[124,60],"turn":160,"h":102,"wall":"#8a8070","roof":"#4a5660","look":"Dark gothic cathedral inside the castle, twin needle west spires and a taller south tower with a baroque cap"},
+{"id":"prague-astronomical-clock","name":"Old Town Hall and Astronomical Clock","vi":"Đồng hồ thiên văn Praha","lat":50.08703,"lon":14.4207,"model":"prague-astronomical-clock","family":"family-clock-tower","size":[15,15],"turn":156,"h":70,"wall":"#c0ac88","roof":"#8a5440","look":"Square stone tower with a blue and gold astronomical dial, pointed roof with corner turrets"}
+]

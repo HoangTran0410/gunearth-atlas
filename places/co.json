@@ -1,0 +1,4 @@
+[
+{"id":"las-lajas","name":"Las Lajas Sanctuary","vi":"Đền thánh Las Lajas","lat":0.80559,"lon":-77.58603,"model":"las-lajas","family":"family-cathedral","size":[35,30],"turn":129,"h":45,"wall":"#c8c4b8","roof":"#8c8c88","look":"White and grey gothic church standing on a tall arched bridge across a gorge"},
+{"id":"cartagena-clock-tower","name":"Cartagena Clock Tower","vi":"Tháp đồng hồ Cartagena","lat":10.42304,"lon":-75.54922,"model":"cartagena-clock-tower","family":"family-gate-tower","size":[20,10],"turn":125,"h":30,"wall":"#e8c050","roof":"#c89c38","look":"Yellow gate in the city wall with a tiered white-trimmed clock spire"}
+]

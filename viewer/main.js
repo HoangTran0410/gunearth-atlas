@@ -3,7 +3,7 @@ import { validate } from '../lib/validate.js';
 
 const $ = (id) => document.getElementById(id);
 const canvas = $('c');
-const gl = canvas.getContext('webgl2', { antialias: true });
+const gl = canvas.getContext('webgl2', { antialias: true, alpha: false });
 if (!gl) $('errors').textContent = 'This browser has no WebGL 2.';
 
 const VERT = `#version 300 es

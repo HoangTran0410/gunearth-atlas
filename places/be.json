@@ -1,0 +1,4 @@
+[
+{"id":"atomium","name":"Atomium","lat":50.89494,"lon":4.34158,"model":"atomium","size":[80,80],"turn":0,"h":102,"wall":"#c8d0d8","roof":"#aab4be","open":true,"look":"Nine large shiny steel spheres joined by tubes as a cube standing on one corner"},
+{"id":"brussels-town-hall","name":"Brussels Town Hall","vi":"Tòa thị chính Brussels","lat":50.84654,"lon":4.35194,"model":"brussels-town-hall","family":"family-clock-tower","size":[66,50],"turn":51,"h":96,"wall":"#cbbd98","roof":"#5a6068","look":"Gothic hall around a court with an off-centre lacy tower bearing a gilt archangel"}
+]

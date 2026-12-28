@@ -1,0 +1,4 @@
+[
+{"id":"parthenon","name":"Parthenon","vi":"Đền Parthenon","lat":37.97153,"lon":23.72668,"model":"parthenon","size":[70,31],"turn":167,"h":18,"wall":"#e8dcc0","roof":"#d4c6a6","look":"Roofless rectangle of weathered marble columns with partial pediments on a flat rock"},
+{"id":"white-tower-thessaloniki","name":"White Tower of Thessaloniki","vi":"Tháp Trắng Thessaloniki","lat":40.62633,"lon":22.94838,"model":"white-tower-thessaloniki","family":"family-castle","size":[23,23],"turn":0,"h":34,"wall":"#d8ceb4","roof":"#bcb098","look":"Single fat round tower with a smaller turret on top, crenels on both"}
+]

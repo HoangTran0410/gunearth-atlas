@@ -1,0 +1,4 @@
+[
+{"id":"el-capitolio","name":"El Capitolio","vi":"Tòa nhà Capitolio","lat":23.1351,"lon":-82.3596,"model":"el-capitolio","family":"family-classic-hall","size":[207,97],"turn":79,"front":true,"h":92,"wall":"#e8e0c8","roof":"#c8b888","look":"Long pale capitol with a tall slender dome and a broad front stair"},
+{"id":"morro-castle-havana","name":"Morro Castle Havana","vi":"Pháo đài Morro","lat":23.15062,"lon":-82.35658,"model":"morro-castle-havana","family":"family-lighthouse","size":[160,150],"turn":61,"h":30,"wall":"#c4a880","roof":"#a88c68","look":"Angular stone fort on a headland with a white lighthouse tower"}
+]

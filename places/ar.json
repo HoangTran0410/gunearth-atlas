@@ -1,0 +1,5 @@
+[
+{"id":"obelisco-buenos-aires","name":"Obelisco de Buenos Aires","vi":"Tháp bia Buenos Aires","lat":-34.60374,"lon":-58.38157,"model":"obelisco-buenos-aires","family":"family-obelisk","size":[7,7],"turn":0,"h":68,"wall":"#f0f0e8","roof":"#d8d8d0","bare":true,"open":true,"look":"White pointed obelisk in the middle of a very wide avenue"},
+{"id":"casa-rosada","name":"Casa Rosada","vi":"Dinh Hồng","lat":-34.60805,"lon":-58.3703,"model":"casa-rosada","family":"family-palace","size":[109,80],"turn":178,"front":true,"h":28,"wall":"#e09c90","roof":"#8c8884","look":"Pink government palace with a large central arch and balconies"},
+{"id":"teatro-colon","name":"Teatro Colón","vi":"Nhà hát Colón","lat":-34.6011,"lon":-58.3832,"model":"teatro-colon","family":"family-classic-hall","size":[117,60],"turn":177,"h":43,"wall":"#d8c8a4","roof":"#8c8c88","look":"Ornate tan opera house with a gabled metal roof"}
+]

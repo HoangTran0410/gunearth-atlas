@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "masjid-al-haram",
+  "name": "The Kaaba",
+  "size": [13, 11],
+  "height": 13,
+  "note": "The Kaaba alone: the black-draped cube with its gold band on a low marble base.",
+  "colors": {"cloth": "#17171a", "marble": "#e4ded0", "gold": "#d9ac38", "fold": "#202025"},
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [13, 11, 0.9], "taper": [0.9, 0.9], "color": "$marble", "mat": "stone"},
+    {"t": "box", "at": [0, 0, 0.9], "size": [11.8, 9.8, 6.7], "color": "$cloth"},
+    {"t": "box", "at": [0, 0, 7.6], "size": [11.8, 9.8, 0.8], "color": "$cloth"},
+    {"t": "box", "at": [0, 0, 8.4], "size": [12, 10, 1.1], "top": "#222226", "color": "$gold", "mat": "gold"},
+    {"t": "box", "at": [0, 0, 9.5], "size": [11.8, 9.8, 3.5], "top": "#222226", "color": "$cloth"},
+    {"t": "box", "at": [0, 0, 7.6], "size": [11.9, 9.9, 0.2], "top": "#222226", "color": "$gold", "mat": "gold"}
+  ]
+}

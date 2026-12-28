@@ -1,0 +1,4 @@
+[
+{"id":"rijksmuseum","name":"Rijksmuseum","vi":"Bảo tàng Rijksmuseum","lat":52.35999,"lon":4.88528,"model":"rijksmuseum","family":"family-classic-hall","size":[140,100],"turn":270,"h":55,"wall":"#a8573c","roof":"#4c5058","look":"Red brick museum with two towers flanking a central passage, steep slate roofs, two inner courts"},
+{"id":"royal-palace-amsterdam","name":"Royal Palace of Amsterdam","vi":"Cung điện Hoàng gia Amsterdam","lat":52.37321,"lon":4.89141,"model":"royal-palace-amsterdam","family":"family-palace","size":[80,58],"turn":0,"front":true,"h":52,"wall":"#cbc3ac","roof":"#6c6f72","look":"Solemn sandstone block with a pediment and a domed cupola with a ship weathervane"}
+]

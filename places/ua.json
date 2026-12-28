@@ -1,0 +1,4 @@
+[
+{"id":"saint-sophia-kyiv","name":"Saint Sophia Cathedral","vi":"Nhà thờ Thánh Sophia Kyiv","lat":50.45287,"lon":30.51434,"model":"saint-sophia-kyiv","family":"family-onion-church","size":[55,40],"turn":56,"h":46,"wall":"#f0ece0","roof":"#3f7c5c","look":"White walls with a cluster of green and gold domes, tall separate blue bell tower"},
+{"id":"odesa-opera","name":"Odesa Opera House","vi":"Nhà hát Opera Odesa","lat":46.4854,"lon":30.741,"model":"odesa-opera","family":"family-classic-hall","size":[80,50],"turn":180,"front":true,"h":35,"wall":"#e8dcc0","roof":"#6c7878","look":"Curved baroque front with a sculpture group on top and a round domed auditorium"}
+]
