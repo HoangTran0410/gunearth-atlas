@@ -1,0 +1,23 @@
+{
+ "models": [
+  {
+   "id": "eiffel-tower",
+   "name": "Eiffel Tower",
+   "size": [
+    125,
+    125
+   ],
+   "height": 330
+  },
+  {
+   "id": "family-pagoda-tower",
+   "name": "Pagoda tower (family)",
+   "size": [
+    16,
+    16
+   ],
+   "height": 46
+  }
+ ],
+ "wanted": []
+}

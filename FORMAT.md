@@ -1,0 +1,74 @@
+# Model format
+
+One JSON file per model: `models/<id>.json`. No code, no textures. `lib/validate.js` is the exact rule book, `npm run check` runs it.
+
+Units are **metres**. `x` runs along the building, `y` across it (**+y points down the screen**, towards the viewer), `z` is up. The middle of the footprint is `[0, 0]`, the ground is `z = 0`. The main front faces `+y` unless `"front": "+x"`.
+
+```json
+{
+  "format": 1,
+  "id": "my-tower",
+  "name": "My Tower",
+  "size": [20, 20],
+  "height": 45,
+  "colors": { "stone": "#cfc6b0" },
+  "parts": [
+    { "t": "box", "size": [20, 20, 30], "color": "$stone", "mat": "stone" },
+    { "t": "roof", "at": [0, 0, 30], "size": [21, 21], "h": 15, "kind": "pyramid", "color": "#7a4030", "mat": "tiles" }
+  ]
+}
+```
+
+## Top level
+
+| field | meaning |
+|---|---|
+| `size`, `height` | real footprint `[length, width]` and height. The parts must match them. |
+| `colors` | names for colours, used as `"$name"`. `$wall` and `$roof` are filled in by the place (family models use them). |
+| `open` | people walk under or through it (arches, towers on legs, statues on a square). Then list `solids`. |
+| `solids` | what blocks a person: `{ "pts": [[x, y], ...] }` or `{ "at": [x, y], "r": n }`. Without it the whole footprint does. |
+| `footprint` | outline `[[x, y], ...]` when it is not a rectangle. |
+| `author`, `source`, `note` | plain text. |
+
+## Parts
+
+| `t` | own fields |
+|---|---|
+| `box` | `size: [x, y, z]`, `taper` (size of the top: `0` a point, `1` straight, or `[x, y]`), `top` (colour of the top) |
+| `poly` | `pts`, `h`, `taper`, `top`: any outline pulled up |
+| `cyl` | `r`, `r2` (top radius), `h`, `sides` |
+| `dome` | `r`, `h`, `kind`: `half`, `onion`, `pointed`, `bell`; `sides` |
+| `lathe` | `profile: [[radius, z], ...]` from bottom to top, `sides` |
+| `roof` | `size: [x, y]`, `h`, `kind`: `gable` (ridge along x), `hip`, `pyramid`, `sweep` (curved, corners up: East Asia); `ridge` (0 to 1), `up`, `gable` (colour) |
+| `beam` | `a`, `b` (two points), `w`, `w2`: a square bar, for lattices, cables, masts |
+| `slab` | `pts: [[x, z], ...]`, `d`: an upright outline, `d` thick |
+| `arch` | `size: [x, y, z]`, `open: [width, height]`, `count`, `flat`: a wall with round (or flat) openings |
+| `mesh` | `verts: [[x, y, z], ...]`, `faces: [[i, j, k, ...], ...]`: free shapes. Points of a face run clockwise when seen from outside on the screen; if a face is missing in the picture, turn its order round. |
+| `group` | `parts`: move, turn or copy several parts together |
+
+Every part may have `at: [x, y, z]`, `turn` (degrees, clockwise on the screen), `scale`, `color`, `mat`, `storey` (metres per floor for `windows` / `glass`), `note`, and copies:
+
+- `"mirror": "x"`, `"y"` or `"xy"`: also at the mirrored place.
+- `"repeat": { "ring": 8 }`: copies around the origin (`from`, `arc` in degrees). The part's own `at` is its place in the first copy.
+- `"repeat": { "grid": [6, 4], "step": [5, 5], "hollow": true }`: rows, centred on the origin (`hollow` = only the outer ones: colonnades).
+
+Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gold`, `wood`, `grass`, `water`.
+
+## Limits
+
+9,000 triangles, 60 kB, 1,500 parts. Most models need 300 to 3,000 triangles.
+
+## Places
+
+`places/<country code>.json` lists where models stand:
+
+| field | meaning |
+|---|---|
+| `lat`, `lon` | a point inside the building |
+| `model` | the model's id. If nobody has drawn it yet, `family` is used and the place shows up in `WANTED.md`. |
+| `size`, `h` | real footprint and height; the model is stretched to them |
+| `turn` | degrees clockwise from east of the long side, or, with `"front": true`, the direction the front faces |
+| `bare` | OpenStreetMap has no building there |
+| `open` | as above |
+| `wall`, `roof` | colours for a family model |
+| `look` | what makes it recognisable |

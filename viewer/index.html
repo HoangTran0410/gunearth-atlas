@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessrift landmarks</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --ink: #1f2420; --line: #c9cec2; --page: #f2f3ec; --go: #28633f; color-scheme: light; font: 15px/1.45 system-ui, sans-serif; color: var(--ink); }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100dvh; display: grid; grid-template: 1fr / 300px 1fr; background: var(--page); }
+  aside { overflow: auto; padding: 16px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
+  h1 { font-size: 18px; margin: 0; }
+  p { margin: 0; }
+  main { position: relative; min-width: 0; min-height: 0; }
+  canvas { width: 100%; height: 100%; display: block; touch-action: none; outline-offset: -3px; }
+  input, select, button { font: inherit; color: inherit; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  button { cursor: pointer; }
+  button[aria-pressed='true'] { background: var(--go); border-color: var(--go); color: #fff; }
+  :focus-visible { outline: 3px solid #d98a1f; outline-offset: 1px; }
+  .row { display: flex; gap: 6px; }
+  .row > * { flex: 1; min-width: 0; }
+  label.file { display: grid; place-items: center; min-height: 44px; border: 1px dashed #8d957f; border-radius: 6px; cursor: pointer; }
+  label.file:focus-within { outline: 3px solid #d98a1f; }
+  label.file input { position: absolute; opacity: 0; width: 1px; min-height: 0; height: 1px; }
+  #info { white-space: pre-line; }
+  #errors { color: #a02c1c; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #hint { position: absolute; left: 12px; bottom: 12px; max-width: calc(100% - 24px); padding: 6px 10px; background: #fffffff0; border-radius: 6px; pointer-events: none; }
+  @media (max-width: 760px) { body { grid-template: minmax(0, 1fr) auto / 1fr; } main { order: -1; } aside { max-height: 45dvh; border-right: 0; border-top: 1px solid var(--line); } }
+</style>
+<body>
+<aside>
+  <h1>Tessrift landmarks</h1>
+  <select id="pick" aria-label="Model"></select>
+  <label class="file"><input id="file" type="file" accept=".json,application/json"><span>Open or drop a model file</span></label>
+  <div class="row" role="group" aria-label="Camera">
+    <button data-mode="walk" aria-pressed="false">Walk</button>
+    <button data-mode="orbit" aria-pressed="true">Orbit</button>
+  </div>
+  <div class="row">
+    <input id="wall" type="color" value="#d8cfbd" aria-label="Wall colour" title="$wall">
+    <input id="roof" type="color" value="#a5533c" aria-label="Roof colour" title="$roof">
+  </div>
+  <p id="info"></p>
+  <p id="errors" role="alert"></p>
+  <p><a href="https://github.com/HoangTran0410/tessrift-landmarks">How to add a landmark</a></p>
+</aside>
+<main><canvas id="c" tabindex="0" aria-label="Model view"></canvas><p id="hint"></p></main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
