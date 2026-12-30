@@ -4,7 +4,7 @@ import { gallery } from './gallery.js';
 
 const $ = (id) => document.getElementById(id);
 const canvas = $('c');
-const gl = canvas.getContext('webgl2', { antialias: true, alpha: false });
+const gl = canvas.getContext('webgl2', { antialias: true, alpha: new URLSearchParams(location.search).has('thumbs') });
 if (!gl) $('errors').textContent = 'This browser has no WebGL 2.'; // the pictures still work
 
 const VERT = `#version 300 es
@@ -129,7 +129,6 @@ let fit = null; // { at: [x, y, z], dist } of the orbit camera; null = frame the
 let shift = [0, 0, 0]; // how far the look-at point was dragged from there
 // ?thumbs: the page only draws pictures for the grid (tools/thumbs.mjs calls window.thumbnail)
 const thumbs = new URLSearchParams(location.search).has('thumbs');
-const PLAIN = [0.91, 0.92, 0.88]; // the colour of an empty tile
 const keys = new Set(); // e.code of the keys that are held
 let goal = null;
 
@@ -263,7 +262,7 @@ function draw(dt) {
   const under = mode === 'walk' && model && Math.abs(me.x) < a + 1 && Math.abs(me.y) < b + 1;
   alpha += ((rooms && under ? 0.28 : 1) - alpha) * Math.min(1, dt * 8);
   gl.viewport(0, 0, canvas.width, canvas.height);
-  gl.clearColor(...(thumbs ? PLAIN : orbit ? [0.8, 0.85, 0.87] : [0.49, 0.555, 0.42]), 1);
+  gl.clearColor(...(thumbs ? [0, 0, 0, 0] : orbit ? [0.8, 0.85, 0.87, 1] : [0.49, 0.555, 0.42, 1]));
   gl.enable(gl.DEPTH_TEST);
   gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
   gl.useProgram(prog);
@@ -305,7 +304,7 @@ function draw(dt) {
     put(mesh, al, 0, 2);
     gl.colorMask(true, true, true, true);
     gl.enable(gl.BLEND);
-    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.depthFunc(gl.LEQUAL);
     put(mesh, al, 0, 2);
     gl.disable(gl.BLEND);

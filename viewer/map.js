@@ -19,7 +19,25 @@ const el = (tag, props, ...kids) => {
 };
 const empty = { type: 'FeatureCollection', features: [] };
 
-/** The picture of a marker: a framed thumbnail with a tip, or the orange "?" of a place that waits for a model. */
+/** The building alone, as large as fits, standing on the lower edge, with a thin light rim so that a dark one shows on any map. */
+function drawTrimmed(g, img, w, h) {
+  const c = Object.assign(document.createElement('canvas'), { width: img.width, height: img.height });
+  const p = c.getContext('2d', { willReadFrequently: true });
+  p.drawImage(img, 0, 0);
+  const d = p.getImageData(0, 0, c.width, c.height).data;
+  let [x0, y0, x1, y1] = [c.width, c.height, 0, 0];
+  for (let y = 0; y < c.height; y++)
+    for (let x = 0; x < c.width; x++)
+      if (d[(y * c.width + x) * 4 + 3] > 40) [x0, y0, x1, y1] = [Math.min(x0, x), Math.min(y0, y), Math.max(x1, x + 1), Math.max(y1, y + 1)];
+  if (x1 <= x0) return;
+  const k = Math.min((w - 8) / (x1 - x0), (h - 8) / (y1 - y0));
+  const [tw, th] = [(x1 - x0) * k, (y1 - y0) * k];
+  g.shadowColor = '#fff';
+  g.shadowBlur = 3;
+  for (let i = 0; i < 3; i++) g.drawImage(img, x0, y0, x1 - x0, y1 - y0, (w - tw) / 2, h - 4 - th, tw, th);
+}
+
+/** The picture of a marker: the building itself, or the orange "?" of a place that waits for a model. */
 function markerCanvas(img) {
   const [w, h] = img === 'wanted' ? [52, 64] : [112, 96];
   const c = Object.assign(document.createElement('canvas'), { width: w, height: h });
@@ -39,16 +57,7 @@ function markerCanvas(img) {
     g.textAlign = 'center';
     g.fillText('?', 26, 36);
   } else {
-    g.fillStyle = g.strokeStyle = '#28633f';
-    g.beginPath();
-    g.roundRect(2, 2, w - 4, 82, 12);
-    g.moveTo(w / 2 - 10, 84);
-    g.lineTo(w / 2, h);
-    g.lineTo(w / 2 + 10, 84);
-    g.fill();
-    g.fillStyle = '#e8ebe0';
-    g.fillRect(6, 6, w - 12, 74);
-    if (img) g.drawImage(img, 7, 6, 98, 74);
+    if (img) drawTrimmed(g, img, w, h);
   }
   return g.getImageData(0, 0, w, h);
 }
