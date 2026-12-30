@@ -59,9 +59,12 @@
     {"kind": "wheat", "w": 1}
   ],
   "home": [
-    {"kind": "altar", "room": "any", "w": 2},
+    {"kind": "ancestorAltar", "room": "any", "w": 3},
     {"kind": "floorCushions", "room": "living", "w": 2},
-    {"kind": "rug", "room": "living", "w": 1}
+    {"kind": "rug", "room": "living", "w": 2},
+    {"kind": "lowTable", "room": "living", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 4}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Newar_architecture", "https://en.wikipedia.org/wiki/Newar_window", "https://www.wikipedia.org/wiki/Bhaktapur"]
 }

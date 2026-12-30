@@ -43,5 +43,12 @@
     {"kind": "sunflower", "w": 3},
     {"kind": "wheat", "w": 2}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 3},
+    {"kind": "armchair", "room": "living", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "wardrobe", "room": "bed", "w": 3},
+    {"kind": "table", "room": "kitchen", "w": 5}
+  ],
   "sources": ["https://en.wikipedia.com/wiki/Architecture_of_Provence", "https://Www.wikipedia.org/wiki/Mas_(Mediterranean_farmhouse)", "https://perfectlyprovence.co/stone-traditional-architecture-provence/"]
 }

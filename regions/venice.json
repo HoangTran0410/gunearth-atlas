@@ -38,5 +38,13 @@
     {"kind": "cafeTable", "w": 3},
     {"kind": "streetLight", "w": 2}
   ],
+  "home": [
+    {"kind": "armchair", "room": "living", "w": 3},
+    {"kind": "piano", "room": "living", "w": 1},
+    {"kind": "bookcase", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 2},
+    {"kind": "wardrobe", "room": "bed", "w": 3},
+    {"kind": "table", "room": "kitchen", "w": 4}
+  ],
   "sources": ["https://www.meetingvenice.it/en/art-and-history/laguna/bricole-and-paline", "https://museodelcamminare.org/progetti/pietre_venezia/introduzione_en.html", "https://en.wikipedia.org/wiki/Istrian_stone"]
 }

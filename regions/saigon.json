@@ -50,9 +50,13 @@
     {"kind": "waterTank", "w": 5}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 8},
+    {"kind": "ancestorAltar", "room": "living", "w": 8},
     {"kind": "plankBed", "room": "living", "w": 2},
-    {"kind": "hammock", "room": "living", "w": 2}
+    {"kind": "hammock", "room": "living", "w": 3},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "lowTable", "room": "kitchen", "w": 2},
+    {"kind": "claypotStove", "room": "kitchen", "w": 1},
+    {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
   "sources": ["https://news.tuoitre.vn/age-old-trees-add-unique-touch-to-saigon-streets-photos-10343940.htm", "https://news.tuoitre.vn/tamarinds-an-integrated-part-of-saigon-10347658.htm", "https://en.wikipedia.org/wiki/Tube_house"]
 }

@@ -52,9 +52,12 @@
     {"kind": "waterTank", "w": 1}
   ],
   "home": [
-    {"kind": "roundTable", "room": "kitchen", "w": 2},
     {"kind": "sofa", "room": "living", "w": 3},
-    {"kind": "bookcase", "room": "living", "w": 2}
+    {"kind": "bookcase", "room": "living", "w": 2},
+    {"kind": "fireplace", "room": "living", "w": 2},
+    {"kind": "roundTable", "room": "kitchen", "w": 3},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
   "sources": ["https://buenosaires.gob.ar/noticias/radiografia-del-arbolado-en-buenos-aires", "https://buenosaires.gob.ar/gcaba_historico/nuestras-obras/algunos-componentes-del-espacio-publico", "https://mininterior.gov.ar/licitaciones/descargar.php?i=37141", "https://barbecuebible.com/2021/04/27/how-to-throw-a-traditional-argentinian-asado-brought-to-you-by-the-new-nuke-puma-grill/"]
 }

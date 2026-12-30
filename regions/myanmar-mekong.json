@@ -53,9 +53,12 @@
     {"kind": "cornStalks", "w": 1}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 6},
+    {"kind": "ancestorAltar", "room": "living", "w": 6},
     {"kind": "hammock", "room": "living", "w": 3},
-    {"kind": "lowTable", "room": "living", "w": 3}
+    {"kind": "lowTable", "room": "living", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 4},
+    {"kind": "plankBed", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 4}
   ],
   "sources": ["https://wmf.org/projects/traditional-burmese-teak-farmhouses", "https://en.wikipedia.com/wiki/Rural_Khmer_house", "https://seasite.niu.edu/lao/culture/LuangPrabang/woodenhome.htm", "https://science.nasa.gov/earth/earth-observatory/the-land-of-ten-thousand-temples-146332/"]
 }

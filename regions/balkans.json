@@ -42,5 +42,13 @@
     {"kind": "wheat", "w": 3},
     {"kind": "vineRow", "w": 2}
   ],
+  "home": [
+    {"kind": "lowDivan", "room": "living", "w": 4},
+    {"kind": "rug", "room": "living", "w": 4},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "coffeeSet", "room": "living", "w": 3},
+    {"kind": "tiledStove", "room": "living", "w": 1},
+    {"kind": "roundTable", "room": "kitchen", "w": 2}
+  ],
   "sources": ["https://eprints.unite.edu.mk/1483/1/JAS%20SUT%202023%20Final%2031.10.2023-126-135.pdf", "https://whc.unesco.org/ES/list/569", "https://EN.wikipedia.com/wiki/Albanian_architecture"]
 }

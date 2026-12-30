@@ -1,0 +1,18 @@
+{
+  "id": "shojiScreen",
+  "name": "Paper screen",
+  "vi": "Bình phong giấy",
+  "group": "home",
+  "size": [
+    1.8,
+    0.3,
+    1.7
+  ],
+  "colors": [
+    "#f1ead8",
+    "#6b4a2f"
+  ],
+  "look": "folding screen of wooden lattice panels covered with white paper, standing in a zigzag",
+  "above": "a thin zigzag of wood and white",
+  "rank": 2
+}

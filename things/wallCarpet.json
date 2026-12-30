@@ -1,0 +1,18 @@
+{
+  "id": "wallCarpet",
+  "name": "Carpet on the wall",
+  "vi": "Thảm treo tường",
+  "group": "home",
+  "size": [
+    1.8,
+    0.1,
+    1.3
+  ],
+  "colors": [
+    "#9c2f2a",
+    "#d8b46a"
+  ],
+  "look": "patterned red carpet hung flat on the wall, medallion in the middle, fringe below",
+  "above": "a narrow patterned red strip along a wall",
+  "rank": 2
+}

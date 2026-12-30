@@ -1,0 +1,18 @@
+{
+  "id": "futon",
+  "name": "Futon bedding",
+  "vi": "Nệm futon trải sàn",
+  "group": "home",
+  "size": [
+    1.0,
+    2.1,
+    0.15
+  ],
+  "colors": [
+    "#e8e2d4",
+    "#41527a"
+  ],
+  "look": "thin mattress laid straight on the floor, folded quilt over the lower half and a small pillow",
+  "above": "flat soft rectangle with a pillow at the head",
+  "rank": 1
+}

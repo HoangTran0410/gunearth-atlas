@@ -59,5 +59,13 @@
     {"kind": "sunflower", "w": 1},
     {"kind": "vineRow", "w": 0.5}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 3},
+    {"kind": "rug", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 3},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 2},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 1},
+    {"kind": "table", "room": "living", "w": 3}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Rondavel", "https://sahistory.org.za/francofrescura/indiginous-southern-african-regions.html", "https://www.npr.org/2025/11/05/g-s1-95193/jacaranda-trees-south-africa-johannesburg"]
 }

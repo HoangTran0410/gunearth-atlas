@@ -58,7 +58,10 @@
   "home": [
     {"kind": "lowTable", "room": "living", "w": 2},
     {"kind": "sofa", "room": "living", "w": 3},
-    {"kind": "tv", "room": "living", "w": 4}
+    {"kind": "tv", "room": "living", "w": 4},
+    {"kind": "carvedScreen", "room": "living", "w": 1},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
+    {"kind": "wokStove", "room": "kitchen", "w": 4}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Joglo", "https://indonesiadesign.com/story/the-history-of-java-vernacular-residential-architecture-simplified", "https://en.wikipedia.org/wiki/Javanese_architecture"]
 }

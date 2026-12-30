@@ -62,7 +62,10 @@
   "home": [
     {"kind": "armchair", "room": "living", "w": 3},
     {"kind": "coffeeTable", "room": "living", "w": 2},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
     {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 4},
     {"kind": "crate", "room": "kitchen", "w": 2}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Danfo", "https://atlasofpopulartransport.mit.edu/lagos", "https://www.sah.org/publications/sah-blog/sah-blog/2014/11/07/greater-accra-and-cape-coast"]

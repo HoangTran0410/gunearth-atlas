@@ -34,5 +34,13 @@
     {"kind": "dryStoneWall", "w": 5},
     {"kind": "wheelieBin", "w": 3}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 6},
+    {"kind": "armchair", "room": "living", "w": 5},
+    {"kind": "rockingChair", "room": "living", "w": 1},
+    {"kind": "spinningWheel", "room": "living", "w": 1},
+    {"kind": "woodenChest", "room": "bed", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 4}
+  ],
   "sources": ["https://en.wikipedia.com/wiki/Scottish_Vernacular", "https://wikipedia.com/wiki/Scottish_architect", "https://flemish.wp.st-andrews.ac.uk/2013/12/06/crowsteps-in-fife-the-flemish-connection-part-1/"]
 }

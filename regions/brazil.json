@@ -49,10 +49,12 @@
     {"kind": "waterTank", "w": 3}
   ],
   "home": [
-    {"kind": "hammock", "room": "living", "w": 2},
-    {"kind": "clayWaterFilter", "room": "kitchen", "w": 3},
     {"kind": "sofa", "room": "living", "w": 4},
-    {"kind": "tv", "room": "living", "w": 3}
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "hammock", "room": "living", "w": 2},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4}
   ],
   "sources": ["https://www.archdaily.com/912905/brazilian-houses-16-projects-with-tile-roofs", "https://repositorio.ufpe.br/jspui/bitstream/123456789/17323/1/Disserta%c3%a7%c3%a3o%20corrigida.pdf", "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140083/1/Especies-Arboreas-Brasileiras-vol-1-Ipe-Amarelo.pdf"]
 }

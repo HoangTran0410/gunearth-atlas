@@ -1,0 +1,18 @@
+{
+  "id": "charcoalBrazier",
+  "name": "Charcoal brazier",
+  "vi": "Lò than",
+  "group": "home",
+  "size": [
+    0.6,
+    0.6,
+    0.35
+  ],
+  "colors": [
+    "#4a4440",
+    "#ff7a2a"
+  ],
+  "look": "round metal or clay pan on short legs filled with glowing charcoal",
+  "above": "dark ring with orange embers",
+  "rank": 2
+}

@@ -29,5 +29,13 @@
     {"kind": "dryStoneWall", "w": 5},
     {"kind": "wheelieBin", "w": 4}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 6},
+    {"kind": "armchair", "room": "living", "w": 5},
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "piano", "room": "living", "w": 1},
+    {"kind": "wardrobe", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://www.self-build.co.uk/vernacular-house-design-northern-england/", "https://heritagecalling.com/2019/11/15/a-brief-introduction-to-terraced-housing", "https://etheses.whiterose.ac.uk/32589/20/Harrison_109040101_Thesis.pdf"]
 }

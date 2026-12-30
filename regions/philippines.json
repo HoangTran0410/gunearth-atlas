@@ -58,7 +58,10 @@
     {"kind": "altar", "room": "living", "w": 3},
     {"kind": "sofa", "room": "living", "w": 4},
     {"kind": "tv", "room": "living", "w": 4},
-    {"kind": "hammock", "room": "living", "w": 1}
+    {"kind": "hammock", "room": "living", "w": 1},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Jeepney", "https://en.wikipedia.org/wiki/Nipa_hut", "https://business.inquirer.net/350677/designing-all-weather-homes-in-a-tropical-country"]
 }

@@ -60,9 +60,13 @@
     {"kind": "ricePaddy", "w": 2}
   ],
   "home": [
+    {"kind": "lowDivan", "room": "living", "w": 3},
     {"kind": "sofa", "room": "living", "w": 4},
     {"kind": "rug", "room": "living", "w": 3},
     {"kind": "trayTable", "room": "living", "w": 2},
+    {"kind": "hookah", "room": "living", "w": 2},
+    {"kind": "carvedScreen", "room": "living", "w": 1},
+    {"kind": "wardrobe", "room": "bed", "w": 3},
     {"kind": "tv", "room": "living", "w": 2}
   ],
   "sources": ["https://archis.org/volume/a-ring-road-with-a-view-cairos-red-brick-neighborhoods/", "https://www.scientificamerican.com/article/nile-river-delta-under-threat-from-illegal-building/", "https://escholarship.org/uc/item/23v065j5"]

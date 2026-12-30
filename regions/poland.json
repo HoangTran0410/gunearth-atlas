@@ -39,7 +39,12 @@
     {"kind": "cornStalks", "w": 3}
   ],
   "home": [
-    {"kind": "tiledStove", "room": "living", "w": 3}
+    {"kind": "tiledStove", "room": "living", "w": 3},
+    {"kind": "wallCarpet", "room": "living", "w": 1},
+    {"kind": "bookcase", "room": "living", "w": 3},
+    {"kind": "wardrobe", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 4},
+    {"kind": "sofa", "room": "living", "w": 3}
   ],
   "sources": ["https://www.euronatur.org/en/what-we-do/news/record-in-polish-stork-village", "https://www.gulf-times.com/story/554881/polands-love-affair-with-the-white-stork-every-summer/amp", "https://link.springer.com/10.1186/s13002-024-00689-6"]
 }

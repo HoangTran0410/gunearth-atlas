@@ -59,9 +59,12 @@
     {"kind": "cornStalks", "w": 1}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 8},
-    {"kind": "plankBed", "room": "living", "w": 3},
-    {"kind": "lowTable", "room": "kitchen", "w": 2}
+    {"kind": "ancestorAltar", "room": "living", "w": 8},
+    {"kind": "plankBed", "room": "living", "w": 4},
+    {"kind": "lowTable", "room": "living", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 3},
+    {"kind": "lowTable", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Tube_house", "https://en.vietnamplus.vn/unique-ancient-houses-in-red-river-delta-post205823.vnp", "https://repositum.tuwien.at/handle/20.500.12708/182970"]
 }

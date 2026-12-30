@@ -52,5 +52,13 @@
     {"kind": "vineRow", "w": 7},
     {"kind": "wheat", "w": 1}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 2},
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "bookcase", "room": "living", "w": 2},
+    {"kind": "rug", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://www.wikipedia.org/wiki/Bo-Kaap", "https://www.capetown.travel/bo-kaap/", "https://sahistory.org.za/node/65909"]
 }

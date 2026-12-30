@@ -44,9 +44,12 @@
     {"kind": "ricePaddy", "w": 3}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "ancestorAltar", "room": "living", "w": 3},
     {"kind": "roundTable", "room": "living", "w": 4},
-    {"kind": "sofa", "room": "living", "w": 2}
+    {"kind": "sofa", "room": "living", "w": 2},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "wokStove", "room": "kitchen", "w": 5}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Qilou", "https://en.wikipedia.org/wiki/Tong_lau", "https://www.scmp.com/news/hong-kong/society/article/3217222/bright-future-hong-kongs-signboard-culture-businesses-replace-old-neon-designs-smaller-legal-ones"]
 }

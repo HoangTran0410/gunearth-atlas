@@ -47,8 +47,11 @@
   ],
   "home": [
     {"kind": "lowTable", "room": "living", "w": 4},
-    {"kind": "altar", "room": "living", "w": 3},
-    {"kind": "bed", "room": "any", "w": 5}
+    {"kind": "ancestorAltar", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "living", "w": 3},
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "bed", "room": "any", "w": 5},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 2}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Yurt", "https://wikiwand.com/en/Ger_district", "https://en.wikipedia.org/wiki/Ovoo"]
 }

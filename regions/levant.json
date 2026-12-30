@@ -55,10 +55,14 @@
     {"kind": "wheat", "w": 1}
   ],
   "home": [
-    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "lowDivan", "room": "living", "w": 4},
+    {"kind": "sofa", "room": "living", "w": 3},
     {"kind": "floorCushions", "room": "living", "w": 2},
     {"kind": "trayTable", "room": "living", "w": 2},
-    {"kind": "rug", "room": "living", "w": 2}
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "coffeeSet", "room": "living", "w": 3},
+    {"kind": "hookah", "room": "living", "w": 2},
+    {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Liwan", "https://www.wikipedia.org/wiki/Palestinian_architecture", "https://en.wikipedia.org/wiki/Lebanese_architecture"]
 }

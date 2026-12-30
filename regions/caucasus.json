@@ -44,5 +44,13 @@
     {"kind": "wheat", "w": 2},
     {"kind": "cornStalks", "w": 2}
   ],
+  "home": [
+    {"kind": "wallCarpet", "room": "living", "w": 5},
+    {"kind": "wallCarpet", "room": "bed", "w": 3},
+    {"kind": "rug", "room": "living", "w": 4},
+    {"kind": "samovar", "room": "kitchen", "w": 2},
+    {"kind": "lowDivan", "room": "living", "w": 2},
+    {"kind": "table", "room": "living", "w": 4}
+  ],
   "sources": ["https://en.wikipedia.com/wiki/Old_Tbilisi", "https://www.inyourpocket.com/georgia/tbilisi/venues/old-town", "https://mg.co.za/thought-leader/the-diplomat/2025-10-30-tbilisi-s-top-sights-and-hidden-treasures/"]
 }

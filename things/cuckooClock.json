@@ -1,0 +1,18 @@
+{
+  "id": "cuckooClock",
+  "name": "Cuckoo clock",
+  "vi": "Đồng hồ chim cúc cu",
+  "group": "home",
+  "size": [
+    0.35,
+    0.2,
+    0.6
+  ],
+  "colors": [
+    "#5a3a22",
+    "#efe6d0"
+  ],
+  "look": "carved wooden clock shaped like a little house with a white dial and two hanging pine-cone weights",
+  "above": "tiny dark gable on the wall",
+  "rank": 3
+}

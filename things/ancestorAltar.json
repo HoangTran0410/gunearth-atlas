@@ -1,0 +1,18 @@
+{
+  "id": "ancestorAltar",
+  "name": "Home altar",
+  "vi": "Bàn thờ trong nhà",
+  "group": "home",
+  "size": [
+    1.6,
+    0.6,
+    1.3
+  ],
+  "colors": [
+    "#8c2f22",
+    "#d9a93a"
+  ],
+  "look": "red or dark lacquer table against the wall, an incense bowl with sticks between two candles, a plate of fruit, a framed picture or tablet behind",
+  "above": "a red bar with gold dots and thin incense sticks",
+  "rank": 1
+}

@@ -50,9 +50,12 @@
     {"kind": "teaBush", "w": 2}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 5},
+    {"kind": "ancestorAltar", "room": "living", "w": 5},
     {"kind": "roundTable", "room": "kitchen", "w": 3},
-    {"kind": "sofa", "room": "living", "w": 3}
+    {"kind": "sofa", "room": "living", "w": 3},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "wokStove", "room": "kitchen", "w": 4}
   ],
   "sources": ["https://www.taiwannews.com.tw/news/4873533", "https://oic.nccu.edu.tw/Post/15722", "https://madoken.jp/en/series/16198/"]
 }

@@ -62,10 +62,12 @@
     {"kind": "cornStalks", "w": 1}
   ],
   "home": [
-    {"kind": "bed", "room": "bed", "w": 2},
-    {"kind": "altar", "room": "any", "w": 2},
-    {"kind": "crate", "room": "kitchen", "w": 1},
-    {"kind": "tv", "room": "living", "w": 1}
+    {"kind": "ancestorAltar", "room": "any", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 3},
+    {"kind": "spinningWheel", "room": "living", "w": 1},
+    {"kind": "tv", "room": "living", "w": 2}
   ],
   "sources": ["https://wheki-dev.globalquakemodel.org/reports/report_20", "https://en.wikipedia.org/wiki/Charpai"]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "carvedScreen",
+  "name": "Carved wooden screen",
+  "vi": "Bình phong gỗ chạm",
+  "group": "home",
+  "size": [
+    1.8,
+    0.3,
+    1.8
+  ],
+  "colors": [
+    "#6e3f22",
+    "#a9713c"
+  ],
+  "look": "folding wooden panels pierced with small geometric openings",
+  "above": "a thin zigzag of dark wood full of holes",
+  "rank": 3
+}

@@ -37,5 +37,12 @@
     {"kind": "newsKiosk", "w": 2},
     {"kind": "bench", "w": 3}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "piano", "room": "living", "w": 1},
+    {"kind": "bookcase", "room": "living", "w": 3},
+    {"kind": "wardrobe", "room": "bed", "w": 3},
+    {"kind": "roundTable", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Panot", "https://bcnroc.ajuntament.barcelona.cat/jspui/handle/11703/73724", "https://www.wikipedia.org/wiki/Street_furniture_in_Barcelona"]
 }

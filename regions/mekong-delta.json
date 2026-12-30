@@ -54,8 +54,11 @@
   ],
   "home": [
     {"kind": "hammock", "room": "living", "w": 8},
-    {"kind": "altar", "room": "living", "w": 6},
-    {"kind": "plankBed", "room": "living", "w": 4}
+    {"kind": "ancestorAltar", "room": "living", "w": 6},
+    {"kind": "plankBed", "room": "living", "w": 4},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 5},
+    {"kind": "claypotStove", "room": "kitchen", "w": 4},
+    {"kind": "lowTable", "room": "kitchen", "w": 2}
   ],
   "sources": ["https://vietnam.travel/things-to-do/towns-mekong-delta", "https://e.vnexpress.net/news/travel/travel-guide/mekong-delta-4838695.html", "https://www.nationalgeographic.com/travel/article/waterways-islands-southern-vietnam"]
 }

@@ -43,9 +43,14 @@
     {"kind": "bikeRack", "w": 1}
   ],
   "home": [
-    {"kind": "lowTable", "room": "living", "w": 6},
+    {"kind": "tatami", "room": "living", "w": 8},
+    {"kind": "tatami", "room": "bed", "w": 7},
+    {"kind": "futon", "room": "bed", "w": 7},
+    {"kind": "shojiScreen", "room": "living", "w": 4},
     {"kind": "kotatsu", "room": "living", "w": 4},
-    {"kind": "altar", "room": "living", "w": 3}
+    {"kind": "lowTable", "room": "living", "w": 5},
+    {"kind": "ancestorAltar", "room": "living", "w": 3},
+    {"kind": "lowTable", "room": "kitchen", "w": 2}
   ],
   "sources": ["https://www.nippon.com/en/guide-to-japan/gu900011/", "https://www.mlit.go.jp/tagengo-db/en/R3-00667.html", "https://en.wikipedia.org/wiki/Machiya"]
 }

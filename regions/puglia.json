@@ -36,5 +36,12 @@
   "yard": [
     {"kind": "dryStoneWall", "w": 9}
   ],
+  "home": [
+    {"kind": "woodenChest", "room": "bed", "w": 4},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "altar", "room": "living", "w": 1},
+    {"kind": "table", "room": "kitchen", "w": 5},
+    {"kind": "fireplace", "room": "kitchen", "w": 2}
+  ],
   "sources": ["https://whc.unesco.org/en/list/787", "https://www.nationalgeographic.com/travel/article/see-beautiful-architecture-trulli-houses-unesco-world-heritage"]
 }

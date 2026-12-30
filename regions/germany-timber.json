@@ -22,7 +22,12 @@
     {"kind": "villa", "w": 3, "lot": [9, 13, 9, 12], "floors": [2, 2], "gap": 3, "look": "plain detached house with a steep roof"}
   ],
   "home": [
-    {"kind": "tiledStove", "room": "living", "w": 4}
+    {"kind": "tiledStove", "room": "living", "w": 4},
+    {"kind": "cuckooClock", "room": "living", "w": 2},
+    {"kind": "bench", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "table", "room": "kitchen", "w": 4},
+    {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
   "sources": ["https://www.deutsche-fachwerkstrasse.de/en/Homepage/Portraet.html", "https://www.germany.travel/en/cities-culture/half-timbered-architectural-towns.html", "https://collections.vam.ac.uk/item/O70748"]
 }

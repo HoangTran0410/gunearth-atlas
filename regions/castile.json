@@ -40,5 +40,12 @@
     {"kind": "vineRow", "w": 3},
     {"kind": "sunflower", "w": 2}
   ],
+  "home": [
+    {"kind": "charcoalBrazier", "room": "living", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "armchair", "room": "living", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 4},
+    {"kind": "wardrobe", "room": "bed", "w": 3}
+  ],
   "sources": ["https://www.spain.info/en/discover-spain/spanish-villages-castilla-mancha/", "https://dialnet.unirioja.es/descarga/articulo/7667668.pdf", "https://en.wikipedia.com/wiki/Castile-La Mancha"]
 }

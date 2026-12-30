@@ -41,5 +41,13 @@
     {"kind": "chiliRistra", "w": 3},
     {"kind": "hornoOven", "w": 1}
   ],
+  "home": [
+    {"kind": "rug", "room": "living", "w": 4},
+    {"kind": "fireplace", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "rockingChair", "room": "living", "w": 1},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 3}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Pueblo_Revival_architecture", "https://www.nps.gov/subjects/architecture/pueblo.htm", "https://www.nps.gov/petr/learn/historyculture/chile.htm", "https://www.nps.gov/petr/planyourvisit/hornos.htm"]
 }

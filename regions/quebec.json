@@ -41,5 +41,13 @@
   "yard": [
     {"kind": "woodPile", "w": 3}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 3},
+    {"kind": "rockingChair", "room": "living", "w": 4},
+    {"kind": "piano", "room": "living", "w": 1},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "spinningWheel", "room": "living", "w": 1},
+    {"kind": "table", "room": "kitchen", "w": 4}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Quebec", "https://www.ville.quebec.qc.ca/en/citoyens/patrimoine/quartiers/vieux_quebec/interet/maison_type_du_vieux_quebec.aspx", "https://atlasobscura.com/articles/montreal-plexes-outdoor-staircases"]
 }

@@ -50,9 +50,13 @@
     {"kind": "lotusPond", "w": 2}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 8},
-    {"kind": "plankBed", "room": "living", "w": 3},
-    {"kind": "lowTable", "room": "living", "w": 2}
+    {"kind": "ancestorAltar", "room": "living", "w": 8},
+    {"kind": "plankBed", "room": "bed", "w": 4},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
+    {"kind": "lowTable", "room": "living", "w": 2},
+    {"kind": "carvedScreen", "room": "living", "w": 2},
+    {"kind": "claypotStove", "room": "kitchen", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 2}
   ],
   "sources": ["https://vietnam.travel/things-to-do/hoi-ans-top-5-most-instagrammable-spots", "https://heritagevietnamairlines.com/en/the-colors-of-hoi-an/", "https://en.vietnamplus.vn/nha-vuon-fabulous-architecture-of-hue-post192783.vnp"]
 }

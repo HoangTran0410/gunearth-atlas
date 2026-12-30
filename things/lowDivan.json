@@ -1,0 +1,18 @@
+{
+  "id": "lowDivan",
+  "name": "Low divan",
+  "vi": "Ghế phản dài kê sát tường",
+  "group": "home",
+  "size": [
+    2.2,
+    0.85,
+    0.7
+  ],
+  "colors": [
+    "#8d2f3a",
+    "#d9b25f"
+  ],
+  "look": "long low bench seat along the wall with a flat mattress and a row of cushions at the back",
+  "above": "long low band with a row of square cushions",
+  "rank": 1
+}

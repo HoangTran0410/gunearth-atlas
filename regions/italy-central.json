@@ -44,5 +44,13 @@
     {"kind": "wheat", "w": 3},
     {"kind": "sunflower", "w": 2}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "wardrobe", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 5},
+    {"kind": "armchair", "room": "living", "w": 3},
+    {"kind": "piano", "room": "living", "w": 1}
+  ],
   "sources": ["https://www.turismoroma.it/en/page/nasoni-fountains-rome", "https://www.wantedinrome.com/news/sampietrini-the-story-of-romes-iconic-cobblestones.html", "https://engineeringrome.org/present-day-roads-of-rome-the-sampietrini/"]
 }

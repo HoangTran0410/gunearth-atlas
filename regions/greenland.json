@@ -39,5 +39,13 @@
     {"kind": "dogSled", "w": 3},
     {"kind": "fishDryingRack", "w": 3}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "bookcase", "room": "living", "w": 2},
+    {"kind": "armchair", "room": "living", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 4},
+    {"kind": "tv", "room": "living", "w": 3}
+  ],
   "sources": ["https://visitgreenland.com/activities/architecture/", "https://explorersweb.com/greenlands-color-coded-houses/", "https://www.nationalgeographic.com/travel/article/what-its-like-to-live-in-greenland"]
 }

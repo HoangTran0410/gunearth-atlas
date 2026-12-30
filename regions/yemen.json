@@ -48,8 +48,11 @@
   ],
   "home": [
     {"kind": "floorCushions", "room": "living", "w": 8},
+    {"kind": "lowDivan", "room": "living", "w": 5},
     {"kind": "rug", "room": "living", "w": 4},
-    {"kind": "trayTable", "room": "living", "w": 3}
+    {"kind": "trayTable", "room": "living", "w": 3},
+    {"kind": "hookah", "room": "living", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3}
   ],
   "sources": ["https://en.wikipedia.com/wiki/Architecture_of_Yemen", "https://archive.aramcoworld.com/issue/200601/sana.a.rising.htm", "https://cales.arizona.edu/OALS/ALN/aln28/jeffery.html"]
 }

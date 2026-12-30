@@ -1,0 +1,18 @@
+{
+  "id": "spinningWheel",
+  "name": "Spinning wheel",
+  "vi": "Guồng quay sợi",
+  "group": "home",
+  "size": [
+    1.0,
+    0.45,
+    1.0
+  ],
+  "colors": [
+    "#8a5a34",
+    "#e8e2d4"
+  ],
+  "look": "wooden wheel on a slanted bench with a spindle and a tuft of wool",
+  "above": "a spoked wheel seen on edge beside a small bench",
+  "rank": 3
+}

@@ -55,9 +55,12 @@
     {"kind": "sunflower", "w": 1}
   ],
   "home": [
-    {"kind": "kotatsu", "room": "living", "w": 3},
+    {"kind": "kotatsu", "room": "living", "w": 5},
     {"kind": "sofa", "room": "living", "w": 3},
-    {"kind": "fireplace", "room": "living", "w": 2}
+    {"kind": "tatami", "room": "living", "w": 2},
+    {"kind": "futon", "room": "bed", "w": 4},
+    {"kind": "fireplace", "room": "living", "w": 1},
+    {"kind": "table", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://www.sapporo.travel/en/bunkazaisanpo/sekisetsukanreitoshi/", "https://www.visit-hokkaido.jp/en/spot/detail_13160.html", "https://www.mlit.go.jp/tagengo-db/en/R2-00525.html"]
 }

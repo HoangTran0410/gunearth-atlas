@@ -49,8 +49,12 @@
     {"kind": "cornStalks", "w": 2}
   ],
   "home": [
-    {"kind": "masonryStove", "room": "kitchen", "w": 2},
-    {"kind": "rug", "room": "living", "w": 4}
+    {"kind": "masonryStove", "room": "kitchen", "w": 3},
+    {"kind": "rug", "room": "living", "w": 4},
+    {"kind": "wallCarpet", "room": "living", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "bench", "room": "kitchen", "w": 3},
+    {"kind": "table", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Ukrainian_khata", "https://www.encyclopediaofukraine.com/pages%5CF%5CO%5CFolkarchitecture.htm"]
 }

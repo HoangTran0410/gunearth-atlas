@@ -53,10 +53,14 @@
     {"kind": "ricePaddy", "w": 1}
   ],
   "home": [
+    {"kind": "lowDivan", "room": "living", "w": 2},
     {"kind": "bed", "room": "bed", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 4},
+    {"kind": "carvedScreen", "room": "living", "w": 2},
     {"kind": "rug", "room": "living", "w": 3},
     {"kind": "bench", "room": "living", "w": 2},
-    {"kind": "trayTable", "room": "living", "w": 1}
+    {"kind": "trayTable", "room": "living", "w": 1},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 4}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Swahili_architecture", "https://whc.unesco.org/en/urban-heritage-atlas/stone-town", "https://www.archnet.org/sites/6076"]
 }

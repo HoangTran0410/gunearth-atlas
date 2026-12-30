@@ -1,0 +1,18 @@
+{
+  "id": "hookah",
+  "name": "Water pipe",
+  "vi": "Điếu cày ống mềm",
+  "group": "home",
+  "size": [
+    0.4,
+    0.4,
+    0.8
+  ],
+  "colors": [
+    "#3a7f86",
+    "#c9a13b"
+  ],
+  "look": "glass base with water, a metal stem with a bowl on top and a long cloth-covered hose",
+  "above": "small round base and a looping hose",
+  "rank": 3
+}

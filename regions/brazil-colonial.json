@@ -36,5 +36,13 @@
     {"kind": "streetLight", "w": 2},
     {"kind": "streetFood", "w": 1}
   ],
+  "home": [
+    {"kind": "rockingChair", "room": "living", "w": 3},
+    {"kind": "hammock", "room": "bed", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 2},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "altar", "room": "living", "w": 2}
+  ],
   "sources": ["https://en.wikivoyage.org/wiki/Ouro_Preto", "https://en.wikipedia.org/wiki/Colonial_architecture_of_Brazil", "https://artsandculture.google.com/story/historic-town-of-ouro-preto-brazil-unesco/pgUhKzLZOMHvKg?hl=en"]
 }

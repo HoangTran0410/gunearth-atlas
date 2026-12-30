@@ -38,5 +38,13 @@
     {"kind": "streetFood", "w": 2},
     {"kind": "streetSign", "w": 2}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 5},
+    {"kind": "bookcase", "room": "living", "w": 4},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "piano", "room": "living", "w": 1},
+    {"kind": "wardrobe", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://www.nyc.gov/assets/lpc/downloads/pdf/lp_rhmanual.pdf", "https://www.vitalcitynyc.org/nyc-wooden-water-tanks-architecture-history/", "https://www.redfin.com/blog/brownstone-house/"]
 }

@@ -42,5 +42,13 @@
     {"kind": "autoRickshaw", "w": 1},
     {"kind": "utilityPole", "w": 2}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "wardrobe", "room": "bed", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "altar", "room": "living", "w": 1},
+    {"kind": "table", "room": "kitchen", "w": 4}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Balconies_of_Lima", "https://aramcoworld.com/articles/2022/the-box-balconies-of-lima"]
 }

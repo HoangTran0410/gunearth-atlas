@@ -1,0 +1,18 @@
+{
+  "id": "wokStove",
+  "name": "Wok stove",
+  "vi": "Bếp chảo gang",
+  "group": "home",
+  "size": [
+    1.4,
+    0.8,
+    0.8
+  ],
+  "colors": [
+    "#b9b2a6",
+    "#2e2c2a"
+  ],
+  "look": "masonry counter with a round opening holding a big black wok",
+  "above": "grey block with one big dark round pan",
+  "rank": 1
+}

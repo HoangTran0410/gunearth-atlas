@@ -1,0 +1,18 @@
+{
+  "id": "tatami",
+  "name": "Tatami mats",
+  "vi": "Chiếu tatami",
+  "group": "home",
+  "size": [
+    1.8,
+    1.8,
+    0.06
+  ],
+  "colors": [
+    "#b9b36e",
+    "#3f5a3a"
+  ],
+  "look": "pale green-gold woven straw mats about 1.8 by 0.9 m, dark cloth borders along the long sides",
+  "above": "two or more straw rectangles edged with dark bands",
+  "rank": 1
+}

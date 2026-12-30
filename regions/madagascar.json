@@ -56,5 +56,13 @@
     {"kind": "ricePaddy", "w": 8},
     {"kind": "cornStalks", "w": 1}
   ],
+  "home": [
+    {"kind": "bench", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 3},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 4},
+    {"kind": "claypotStove", "room": "kitchen", "w": 3},
+    {"kind": "table", "room": "living", "w": 3}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Madagascar", "https://en.wikipedia.org/wiki/Ravenala_madagascariensis", "https://roughguides.com/madagascar/antananarivo-around"]
 }

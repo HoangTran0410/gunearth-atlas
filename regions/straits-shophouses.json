@@ -45,8 +45,12 @@
     {"kind": "trashCan", "w": 1}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 5},
-    {"kind": "roundTable", "room": "kitchen", "w": 4}
+    {"kind": "ancestorAltar", "room": "living", "w": 5},
+    {"kind": "roundTable", "room": "kitchen", "w": 4},
+    {"kind": "carvedScreen", "room": "living", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 2},
+    {"kind": "wokStove", "room": "kitchen", "w": 4}
   ],
   "sources": ["https://www.ura.gov.sg/conservation/conservation-resources/understanding-the-shophouse/", "https://www.roots.gov.sg/en/stories-landing/stories/singapore-shophouses/story", "https://buildingconservation.blogspot.com/2009/01/building-elements-and-materials-of.html"]
 }

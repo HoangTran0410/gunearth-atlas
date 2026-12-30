@@ -30,5 +30,13 @@
     {"kind": "woodPile", "w": 5},
     {"kind": "picnicTable", "w": 2}
   ],
+  "home": [
+    {"kind": "tiledStove", "room": "living", "w": 2},
+    {"kind": "fireplace", "room": "living", "w": 2},
+    {"kind": "rockingChair", "room": "living", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "bench", "room": "kitchen", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 4}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Falu_red", "https://www.smithsonianmag.com/travel/why-are-all-swedish-cottages-painted-red-180975914/", "https://www.routesnorth.com/language-and-culture/swedish-cottage-colors-that-never-date/"]
 }

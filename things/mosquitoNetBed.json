@@ -1,0 +1,18 @@
+{
+  "id": "mosquitoNetBed",
+  "name": "Bed with a mosquito net",
+  "vi": "Giường mắc màn",
+  "group": "home",
+  "size": [
+    1.6,
+    2.1,
+    2.0
+  ],
+  "colors": [
+    "#e9eee8",
+    "#7a5232"
+  ],
+  "look": "wooden bed with four posts and a thin white net hung over the frame",
+  "above": "bed seen through a pale veil with four posts",
+  "rank": 1
+}

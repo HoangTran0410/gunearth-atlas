@@ -1,0 +1,18 @@
+{
+  "id": "woodenChest",
+  "name": "Wooden chest",
+  "vi": "Rương gỗ",
+  "group": "home",
+  "size": [
+    1.1,
+    0.55,
+    0.6
+  ],
+  "colors": [
+    "#7d4f2b",
+    "#c9a13b"
+  ],
+  "look": "long wooden chest with a flat lid, metal bands and painted or carved front",
+  "above": "brown rectangle with two metal bands",
+  "rank": 2
+}

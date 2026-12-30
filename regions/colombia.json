@@ -45,5 +45,13 @@
     {"kind": "utilityPole", "w": 3},
     {"kind": "bench", "w": 1}
   ],
+  "home": [
+    {"kind": "rockingChair", "room": "living", "w": 3},
+    {"kind": "hammock", "room": "living", "w": 2},
+    {"kind": "sofa", "room": "living", "w": 3},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://colombia.travel/en/salento", "https://archdaily.com/939644/11-colombian-houses-that-feature-exposed-brick", "https://www.archdaily.com/1114037/bahareque-an-earthquake-resistant-construction-technique-in-colombia"]
 }

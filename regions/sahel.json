@@ -54,7 +54,10 @@
     {"kind": "rug", "room": "living", "w": 3},
     {"kind": "crate", "room": "kitchen", "w": 2},
     {"kind": "bed", "room": "bed", "w": 2},
-    {"kind": "trayTable", "room": "living", "w": 1}
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
+    {"kind": "trayTable", "room": "living", "w": 2},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 4},
+    {"kind": "claypotStove", "room": "kitchen", "w": 2}
   ],
   "sources": ["https://www.wikipedia.org/wiki/Sudano-Sahelian", "https://smarthistory.org/?p=1976", "https://www.si.edu/object/archives/components/sova-eepa-1973-001-ref7793"]
 }

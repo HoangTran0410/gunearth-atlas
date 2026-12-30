@@ -61,9 +61,11 @@
     {"kind": "teaBush", "w": 2}
   ],
   "home": [
-    {"kind": "coffeeSet", "room": "living", "w": 4},
+    {"kind": "coffeeSet", "room": "living", "w": 5},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 4},
     {"kind": "bench", "room": "living", "w": 2},
-    {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 2},
     {"kind": "crate", "room": "kitchen", "w": 1}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea", "https://en.wikipedia.org/wiki/African_round_hut", "https://www.csmonitor.com/World/2026/0701/nairobi-kenya-minibuses-matatus", "https://qz.com/africa/805631/photos-nairobis-jacarandas-are-a-reminder-of-the-citys-beauty-and-the-need-to-protect-it"]

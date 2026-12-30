@@ -40,5 +40,13 @@
     {"kind": "cornStalks", "w": 3},
     {"kind": "wheat", "w": 2}
   ],
+  "home": [
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 4},
+    {"kind": "spinningWheel", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "bench", "room": "living", "w": 2}
+  ],
   "sources": ["https://www.salkantaytrekking.com/blog/?p=12567", "https://www.smartcitiesdive.com/ex/sustainablecitiescollective/three-architectural-periods-peru/1063941/", "https://www.worldhistory.org/Inca_Architecture"]
 }

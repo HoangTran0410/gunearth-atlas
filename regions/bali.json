@@ -49,9 +49,12 @@
     {"kind": "ricePaddy", "w": 9}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "lowDivan", "room": "living", "w": 3},
+    {"kind": "ancestorAltar", "room": "living", "w": 3},
     {"kind": "lowTable", "room": "living", "w": 2},
-    {"kind": "bed", "room": "bed", "w": 4}
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 4},
+    {"kind": "carvedScreen", "room": "bed", "w": 2},
+    {"kind": "wokStove", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Balinese_architecture", "https://en.wikipedia.org/wiki/Candi_bentar", "https://en.wikipedia.org/wiki/Penjor"]
 }

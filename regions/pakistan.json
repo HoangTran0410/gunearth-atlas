@@ -54,10 +54,13 @@
     {"kind": "ricePaddy", "w": 1}
   ],
   "home": [
-    {"kind": "bed", "room": "bed", "w": 2},
     {"kind": "rug", "room": "living", "w": 3},
     {"kind": "floorCushions", "room": "living", "w": 2},
-    {"kind": "crate", "room": "kitchen", "w": 1}
+    {"kind": "bed", "room": "bed", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 2},
+    {"kind": "trayTable", "room": "kitchen", "w": 2},
+    {"kind": "samovar", "room": "kitchen", "w": 1}
   ],
   "sources": ["https://core.ac.uk/download/33355221.pdf", "https://www.wikipedia.org/wiki/Pakistani_architecture", "https://en.wikipedia.org/wiki/Charpai"]
 }

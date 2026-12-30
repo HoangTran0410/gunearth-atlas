@@ -22,5 +22,13 @@
     {"kind": "royalPalm", "w": 2},
     {"kind": "flameTree", "w": 1}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "tv", "room": "living", "w": 4},
+    {"kind": "hammock", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Portuguese_pavement", "https://riomemorias.com.br/?p=20867", "https://www.neh.gov/article/making-promenade-modern-0"]
 }

@@ -26,5 +26,13 @@
     {"kind": "block", "w": 6, "lot": [15, 25, 20, 35], "floors": [8, 25], "gap": 3, "look": "tall slim residential towers behind gates"},
     {"kind": "rowHouse", "w": 4, "lot": [4, 6, 12, 25], "floors": [2, 3], "gap": 0, "look": "narrow two-floor house with garage gate"}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "tv", "room": "living", "w": 4},
+    {"kind": "bookcase", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 3},
+    {"kind": "table", "room": "kitchen", "w": 3}
+  ],
   "sources": ["https://jornal.usp.br/?p=961723", "https://saopaulosecreto.com/historia-calcada-sao-paulo/", "https://pdf.blucher.com.br/designproceedings/cidi2025/1091392.pdf"]
 }

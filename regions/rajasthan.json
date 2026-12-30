@@ -49,8 +49,11 @@
   "home": [
     {"kind": "floorCushions", "room": "living", "w": 3},
     {"kind": "rug", "room": "living", "w": 2},
-    {"kind": "altar", "room": "any", "w": 2},
-    {"kind": "bed", "room": "bed", "w": 2}
+    {"kind": "lowDivan", "room": "living", "w": 2},
+    {"kind": "carvedScreen", "room": "living", "w": 1},
+    {"kind": "ancestorAltar", "room": "any", "w": 2},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://artsandculture.google.com/story/tQXR32-tnkRzKA", "https://amp.cnn.com/cnn/travel/article/rajasthan-india-color-cities", "https://www.cathaypacific.com/cx/en_GB/inspiration/travel/places-visit-rajasthan-colour-cities.html"]
 }

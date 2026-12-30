@@ -52,5 +52,14 @@
   "crops": [
     {"kind": "cornStalks", "w": 5}
   ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "tv", "room": "living", "w": 3},
+    {"kind": "hammock", "room": "bed", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 4}
+  ],
   "sources": ["https://www.juliusbaer.com/en/insights/future-cities/running-out-of-water-in-a-liquid-paradise/", "https://mexiconewsdaily.com/news/jacarandas-are-blooming-in-mexico-city", "https://mexconnect.com/?p=3564"]
 }

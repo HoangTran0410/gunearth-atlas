@@ -42,5 +42,13 @@
     {"kind": "streetLight", "w": 2},
     {"kind": "bikeRack", "w": 1}
   ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 5},
+    {"kind": "tv", "room": "living", "w": 4},
+    {"kind": "rockingChair", "room": "living", "w": 1},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "armchair", "room": "living", "w": 2}
+  ],
   "sources": ["https://www.miamibeachfl.gov/art-deco", "https://www.pbs.org/wgbh/americanexperience/features/miami-beach-deco/", "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"]
 }

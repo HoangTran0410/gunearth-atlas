@@ -42,9 +42,12 @@
     {"kind": "waterTank", "w": 1}
   ],
   "home": [
-    {"kind": "hammock", "room": "bed", "w": 6},
-    {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
-    {"kind": "crate", "room": "any", "w": 2}
+    {"kind": "hammock", "room": "bed", "w": 8},
+    {"kind": "hammock", "room": "living", "w": 4},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 3},
+    {"kind": "claypotStove", "room": "kitchen", "w": 3},
+    {"kind": "mosquitoNetBed", "room": "bed", "w": 2},
+    {"kind": "table", "room": "kitchen", "w": 2}
   ],
   "sources": ["https://amazoniafluvial.mit.edu/palafitas", "https://www.holcimfoundation.org/media/articles/2024/building-with-nature", "https://www.holcimfoundation.org/media/articles/life-on-the-amazon-waters"]
 }

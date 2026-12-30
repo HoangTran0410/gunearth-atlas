@@ -50,9 +50,12 @@
     {"kind": "ricePaddy", "w": 1}
   ],
   "home": [
-    {"kind": "altar", "room": "living", "w": 3},
-    {"kind": "plankBed", "room": "living", "w": 4},
-    {"kind": "hammock", "room": "living", "w": 3}
+    {"kind": "ancestorAltar", "room": "living", "w": 3},
+    {"kind": "plankBed", "room": "bed", "w": 4},
+    {"kind": "hammock", "room": "living", "w": 3},
+    {"kind": "woodenChest", "room": "living", "w": 2},
+    {"kind": "charcoalBrazier", "room": "kitchen", "w": 4},
+    {"kind": "rug", "room": "living", "w": 2}
   ],
   "sources": ["https://heritagevietnamairlines.com/en/a-love-story-of-trees-and-soil/", "https://www.gcrmag.com/vietnam-buon-ma-thuot-a-coffee-success-story", "https://www.aciar.gov.au/media-search/news/insights-soil-health-help-sustainable-farming-vietnams-central-highlands"]
 }

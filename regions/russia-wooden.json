@@ -38,8 +38,14 @@
     {"kind": "haybale", "w": 1}
   ],
   "home": [
-    {"kind": "masonryStove", "room": "kitchen", "w": 4},
-    {"kind": "rug", "room": "living", "w": 3}
+    {"kind": "masonryStove", "room": "kitchen", "w": 5},
+    {"kind": "masonryStove", "room": "living", "w": 2},
+    {"kind": "samovar", "room": "kitchen", "w": 4},
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "wallCarpet", "room": "living", "w": 3},
+    {"kind": "wallCarpet", "room": "bed", "w": 2},
+    {"kind": "bench", "room": "kitchen", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3}
   ],
   "sources": ["https://gw2ru.com/arts/72909-russian-window-decoration-nalichniki", "https://www.themoscowtimes.com/2021/07/22/ivan-khafizov-is-a-man-on-a-mission-to-save-nalichniki-a74585/pdf", "https://www.nalichniki.com/?lang=en"]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "samovar",
+  "name": "Samovar",
+  "vi": "Ấm samovar",
+  "group": "home",
+  "size": [
+    0.5,
+    0.5,
+    0.6
+  ],
+  "colors": [
+    "#c9922e",
+    "#7a4a1f"
+  ],
+  "look": "tall brass urn with two handles and a tap, a small teapot sitting on top, on a little table",
+  "above": "gold circle with two handles on a small round table",
+  "rank": 2
+}

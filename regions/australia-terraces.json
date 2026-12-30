@@ -40,5 +40,13 @@
     {"kind": "pillarBox", "w": 1},
     {"kind": "bikeRack", "w": 1}
   ],
+  "home": [
+    {"kind": "fireplace", "room": "living", "w": 3},
+    {"kind": "sofa", "room": "living", "w": 5},
+    {"kind": "rockingChair", "room": "living", "w": 1},
+    {"kind": "bed", "room": "bed", "w": 4},
+    {"kind": "table", "room": "kitchen", "w": 3},
+    {"kind": "tv", "room": "living", "w": 3}
+  ],
   "sources": ["https://en.wikipedia.org/wiki/Terrace_houses_in_Australia", "https://apps.environment.nsw.gov.au/dpcheritageapp/ViewHeritageItemDetails.aspx?ID=2421493", "https://chatterton.com.au/victorian-filligree-terraces-of-darlinghurst-and-paddington-nsw/"]
 }

@@ -49,8 +49,11 @@
   ],
   "home": [
     {"kind": "kang", "room": "bed", "w": 6},
+    {"kind": "kang", "room": "living", "w": 3},
     {"kind": "roundTable", "room": "living", "w": 3},
-    {"kind": "altar", "room": "living", "w": 1}
+    {"kind": "ancestorAltar", "room": "living", "w": 1},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "wokStove", "room": "kitchen", "w": 5}
   ],
   "sources": ["https://en.wikipedia.org/wiki/Beijing_siheyuan", "https://en.wikipedia.org/wiki/Siheyuan", "https://en.wikipedia.org/wiki/Kang_(heated_platform)"]
 }

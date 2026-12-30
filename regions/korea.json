@@ -50,8 +50,12 @@
   ],
   "home": [
     {"kind": "lowTable", "room": "living", "w": 5},
+    {"kind": "floorCushions", "room": "living", "w": 2},
     {"kind": "sofa", "room": "living", "w": 3},
-    {"kind": "tv", "room": "living", "w": 4}
+    {"kind": "tv", "room": "living", "w": 4},
+    {"kind": "futon", "room": "bed", "w": 3},
+    {"kind": "woodenChest", "room": "bed", "w": 3},
+    {"kind": "lowTable", "room": "kitchen", "w": 3}
   ],
   "sources": ["https://partners.shuttledelivery.co.kr/blog-posts/why-are-so-many-roofs-in-south-korea-green", "https://www.wikiwand.com/en/articles/Hanok", "https://en.wikipedia.org/wiki/Jangdokdae"]
 }

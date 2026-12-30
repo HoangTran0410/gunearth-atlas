@@ -1,0 +1,18 @@
+{
+  "id": "claypotStove",
+  "name": "Clay stove",
+  "vi": "Bếp lò đất",
+  "group": "home",
+  "size": [
+    0.6,
+    0.5,
+    0.35
+  ],
+  "colors": [
+    "#a5603c",
+    "#3a302a"
+  ],
+  "look": "low fired-clay stove with a mouth for wood or charcoal and a pot sitting on it",
+  "above": "terracotta ring with a dark pot in the middle",
+  "rank": 1
+}
