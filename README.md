@@ -2,7 +2,7 @@
 
 Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gunearth.pages.dev), a top-down game that you can play on the real map of the Earth. A model is one small JSON file. The game puts it at the real place.
 
-**[Open the viewer](https://hoangtran0410.github.io/globe-atlas/viewer/)** and walk round a model with the game's camera.
+**[Open the viewer](https://hoangtran0410.github.io/gunearth-atlas/viewer/)** and walk round a model with the game's camera.
 
 
 `regions/` and `things/` say what makes each part of the world look like itself away from the landmarks (ground, houses, roofs, trees, street things, homes): see [REGIONS.md](REGIONS.md).
