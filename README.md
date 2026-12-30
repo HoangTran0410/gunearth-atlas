@@ -1,4 +1,4 @@
-# Globe atlas
+# GunEarth atlas
 
 Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gunearth.pages.dev), a top-down game that you can play on the real map of the Earth. A model is one small JSON file. The game puts it at the real place.
 
