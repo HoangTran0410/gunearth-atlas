@@ -138,7 +138,7 @@ body.exploring #hero { opacity: 0; visibility: hidden; transform: translateX(-24
 .links small { font-size: 12px; color: var(--muted); }
 
 /* gallery */
-body:not(.mapping) #gallery { display: block; overflow: auto; scroll-padding-top: 90px; }
+body.gallery:not(.mapping) #gallery { display: block; overflow: auto; scroll-padding-top: 90px; }
 body:not(.mapping) .bar { position: sticky; top: 0; }
 #pictures { max-width: 1440px; margin: 0 auto; padding: 28px 24px 64px; }
 .shelf { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-bottom: 14px; }

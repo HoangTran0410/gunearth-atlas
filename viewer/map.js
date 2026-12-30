@@ -223,7 +223,7 @@ export async function createMap({ places, loadModels }) {
     const box = $('map').getBoundingClientRect();
     const hero = $('hero');
     let padding = { top: 0, bottom: 0, left: 0, right: 0 };
-    if (sheet()) padding = { ...padding, top: document.querySelector('.bar').offsetHeight, bottom: hero.offsetHeight - 36 };
+    if (sheet()) padding = { ...padding, top: document.querySelector('.bar').offsetHeight, bottom: Math.max(0, hero.offsetHeight - 36) };
     else padding = { ...padding, top: 56, left: hero.offsetWidth + 24 };
     const room = Math.min(box.width - padding.left, box.height - padding.top - padding.bottom);
     const lat = 24;
