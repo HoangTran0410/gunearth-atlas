@@ -30,6 +30,7 @@ const seen = new Map();
 const usedIn = new Map(); // model id -> the cells whose places name it
 const byModel = new Map(); // model id -> the rows before this one that name it
 const metres = (a, b) => Math.hypot(a.lat - b.lat, (((a.lon - b.lon + 540) % 360) - 180) * Math.cos((a.lat * Math.PI) / 180)) * 111200;
+const openModel = (id) => { try { return load(modelPath(id)).open === true; } catch { return true; } };
 let wanted = 0;
 for (const [dir, hasPlaces] of tree.cells) {
   const file = `${dir}/places.json`;
@@ -65,6 +66,7 @@ for (const [dir, hasPlaces] of tree.cells) {
     if (r.family && !ids.has(r.family)) no(`there is no family model "${r.family}"`);
     if (!usedIn.has(r.model)) usedIn.set(r.model, new Set());
     usedIn.get(r.model).add(dir);
+    if (r.open && ids.has(r.model) && !openModel(r.model)) no(`"open" here, but the model "${r.model}" is not: give the model "open" and "solids", or drop it here`);
     if (!ids.has(r.model)) { wanted++; if (!r.family) no(`no model "${r.model}" yet: give a family to use until then`); }
   });
   say(file, e);

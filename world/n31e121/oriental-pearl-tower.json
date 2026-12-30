@@ -4,6 +4,8 @@
   "name": "Oriental Pearl Tower",
   "size": [60, 60],
   "height": 468,
+  "open": true,
+  "solids": [{"at": [0, 0], "r": 24}, {"at": [0, 27], "r": 2.6}, {"at": [-23.4, -13.5], "r": 2.6}, {"at": [23.4, -13.5], "r": 2.6}],
   "colors": {"pave": "#b4aea4", "glass": "#7d97a8", "white": "#e8e4e0", "conc": "#cfc9c2", "pink": "#c4507a", "red": "#c0392b"},
   "parts": [
     {"t": "cyl", "at": [0, 0, 0], "r": 30, "h": 1, "sides": 36, "color": "$pave", "mat": "stone"},

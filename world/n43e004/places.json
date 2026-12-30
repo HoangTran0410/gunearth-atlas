@@ -1,3 +1,4 @@
 [
-{"id":"palais-des-papes","name":"Palais des Papes","vi":"Dinh Giáo hoàng Avignon","lat":43.950792,"lon":4.807584,"model":"palais-des-papes","family":"family-castle","size":[175.9,111.4],"turn":292,"h":50,"wall":"#d9c9a3","roof":"#b08b66","look":"Blank fortress palace of pale stone with square towers, tall pointed wall arches and crenels","use":"museum"}
+{"id":"palais-des-papes","name":"Palais des Papes","vi":"Dinh Giáo hoàng Avignon","lat":43.950792,"lon":4.807584,"model":"palais-des-papes","family":"family-castle","size":[175.9,111.4],"turn":292,"h":50,"wall":"#d9c9a3","roof":"#b08b66","look":"Blank fortress palace of pale stone with square towers, tall pointed wall arches and crenels","use":"museum"},
+{"id":"pont-du-gard","name":"Pont du Gard","vi":"Cầu máng Pont du Gard","lat":43.94726,"lon":4.535312,"model":"pont-du-gard","family":"family-arch","size":[275,70],"turn":42,"h":49,"wall":"#d4b987","roof":"#c4a878","bare":true,"open":true,"look":"Roman aqueduct of honey stone: three tiers of arches, the top one a row of many small ones","use":"museum"}
 ]

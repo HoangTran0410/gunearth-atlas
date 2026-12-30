@@ -4,6 +4,8 @@
   "name": "Chùa Một Cột",
   "size": [7, 7],
   "height": 8,
+  "open": true,
+  "solids": [{"pts": [[-3.5, -3.5], [3.5, -3.5], [3.5, 3.5], [-3.5, 3.5]]}],
   "colors": {"water": "#3f6b5a", "brick": "#a5563c", "cap": "#b9ad97", "stone": "#a8a294", "wood": "#6b3a24", "red": "#8a3a24", "dred": "#6e2416", "dark": "#2e1a12", "gold": "#d4a83c", "tile": "#7a3f2c", "ridge": "#4f3428", "leaf": "#4f8a3c"},
   "parts": [
     {"t": "box", "at": [0, 0, 0], "size": [6.6, 6.6, 0.15], "color": "$water", "mat": "water"},

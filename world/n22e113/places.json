@@ -1,4 +1,4 @@
 [
-{"id":"tian-tan-buddha","name":"Tian Tan Buddha","vi":"Đại Phật Thiên Đàn","lat":22.254,"lon":113.905,"model":"tian-tan-buddha","family":"family-statue","size":[30,30],"turn":0,"h":34,"wall":"#7a6a48","roof":"#5a5040","open":true,"look":"Seated bronze Buddha on a round three-tier altar at the top of a long stair.","use":"museum"},
+{"id":"tian-tan-buddha","name":"Tian Tan Buddha","vi":"Đại Phật Thiên Đàn","lat":22.254,"lon":113.905,"model":"tian-tan-buddha","family":"family-statue","size":[30,30],"turn":180,"h":34,"wall":"#7a6a48","roof":"#5a5040","open":true,"look":"Seated bronze Buddha on a round three-tier altar at the top of a long stair.","use":"museum"},
 {"id":"ruins-of-st-pauls","name":"Ruins of Saint Paul's","vi":"Tàn tích nhà thờ Thánh Phaolô","lat":22.1976,"lon":113.5409,"model":"ruins-of-st-pauls","family":"family-column-temple","size":[24,4],"turn":90,"h":26,"wall":"#b8a688","roof":"#8a7c64","bare":true,"open":true,"look":"A lone carved stone church facade standing free at the top of a broad stair.","use":"museum"}
 ]

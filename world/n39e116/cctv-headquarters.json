@@ -4,6 +4,7 @@
   "name": "CCTV Headquarters",
   "size": [160, 140],
   "height": 234,
+  "footprint": [[-78, -68], [78, -68], [78, 68], [30, 68], [30, -20], [-78, -20]],
   "colors": {"pave": "#b4b0a8", "glass": "#3f4b57", "glassd": "#4c5864", "roofc": "#59626c", "line": "#b9c0c6"},
   "parts": [
     {"t": "box", "at": [0, 0, 0], "size": [160, 140, 0.6], "color": "$pave", "mat": "stone"},

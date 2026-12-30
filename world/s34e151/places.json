@@ -1,4 +1,5 @@
 [
 {"id":"sydney-opera-house","name":"Sydney Opera House","vi":"Nhà hát Con Sò","lat":-33.85678,"lon":151.2153,"model":"sydney-opera-house","size":[170,115],"turn":283,"h":65,"wall":"#c8b8a0","roof":"#f4f0e4","look":"Clusters of white shell-shaped sails on a tan stepped podium jutting into the harbour.","use":"museum"},
-{"id":"sydney-tower","name":"Sydney Tower","vi":"Tháp Sydney","lat":-33.8704,"lon":151.2089,"model":"sydney-tower","family":"family-tv-tower","size":[25,25],"turn":0,"h":309,"wall":"#c8a860","roof":"#d9b23a","look":"Thin cabled shaft with a golden turret.","use":"museum"}
+{"id":"sydney-tower","name":"Sydney Tower","vi":"Tháp Sydney","lat":-33.8704,"lon":151.2089,"model":"sydney-tower","family":"family-tv-tower","size":[25,25],"turn":0,"h":309,"wall":"#c8a860","roof":"#d9b23a","look":"Thin cabled shaft with a golden turret.","use":"museum"},
+{"id":"sydney-harbour-bridge","name":"Sydney Harbour Bridge","vi":"Cầu cảng Sydney","lat":-33.852348,"lon":151.210847,"model":"sydney-harbour-bridge","family":"family-arch","size":[600,49],"turn":117,"h":134,"wall":"#6f7478","roof":"#6f7478","open":true,"look":"Huge grey steel through arch with cross braces, two pairs of granite pylons at its ends","use":"museum"}
 ]

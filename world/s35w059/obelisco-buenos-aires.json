@@ -1,0 +1,10 @@
+{"format":1,"id":"obelisco-buenos-aires","name":"Obelisco de Buenos Aires","size":[7,7],"height":68,"open":true,"solids":[{"pts":[[-3.5,-3.5],[3.5,-3.5],[3.5,3.5],[-3.5,3.5]]}],"parts":[
+{"t":"box","at":[0,0,0],"size":[6.8,6.8,61],"taper":0.52,"color":"#f2f0e8","mat":"stone"},
+{"t":"box","at":[0,0,61],"size":[3.5,3.5,6.5],"taper":0,"color":"#dcdcd4","mat":"stone"},
+{"t":"box","at":[0,3.45,0],"size":[1.6,0.5,2.6],"color":"#4a3c30","mat":"wood"},
+{"t":"box","at":[0,-1.82,56],"size":[0.9,0.5,1.6],"color":"#3a3a40"},
+{"t":"box","at":[-1.82,0,56],"size":[0.5,0.9,1.6],"color":"#3a3a40"},
+{"t":"box","at":[0,1.82,56],"size":[0.9,0.5,1.6],"color":"#3a3a40"},
+{"t":"box","at":[1.82,0,56],"size":[0.5,0.9,1.6],"color":"#3a3a40"},
+{"t":"box","at":[0,3.3,4],"size":[4,0.5,2.2],"color":"#d4d0c4","mat":"stone"}
+]}

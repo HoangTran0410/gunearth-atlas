@@ -1,3 +1,3 @@
 [
-{"id":"flinders-street-station","name":"Flinders Street Station","vi":"Ga Flinders Street","lat":-37.81829,"lon":144.96732,"model":"flinders-street-station","family":"family-city-hall","size":[130,30],"turn":0,"h":40,"wall":"#d8a83a","roof":"#8a4a38","look":"Mustard yellow and red station with a copper dome and a row of clocks at the corner entrance.","use":"civic"}
+{"id":"flinders-street-station","name":"Flinders Street Station","vi":"Ga Flinders Street","lat":-37.81829,"lon":144.96732,"model":"flinders-street-station","family":"family-city-hall","size":[130,30],"turn":160,"h":40,"wall":"#d8a83a","roof":"#8a4a38","look":"Mustard yellow and red station with a copper dome and a row of clocks at the corner entrance.","use":"civic"}
 ]

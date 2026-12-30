@@ -1,5 +1,5 @@
 [
-{"id":"kiyomizu-dera","name":"Kiyomizu-dera","vi":"Chùa Thanh Thủy","lat":34.994822,"lon":135.78497,"model":"kiyomizu-dera","family":"family-temple-hall","size":[43.7,36.5],"turn":351,"h":18,"wall":"#7a4a30","roof":"#6a5848","look":"Big hall with a bark roof and a wooden stage on tall stilts over a forested slope.","use":"worship"},
+{"id":"kiyomizu-dera","name":"Kiyomizu-dera","vi":"Chùa Thanh Thủy","lat":34.994822,"lon":135.78497,"model":"kiyomizu-dera","family":"family-temple-hall","size":[43.7,36.5],"turn":351,"h":28,"wall":"#7a4a30","roof":"#6a5848","look":"Big hall with a bark roof and a wooden stage on tall stilts over a forested slope.","use":"worship"},
 {"id":"todai-ji","name":"Todai-ji Great Buddha Hall","vi":"Chùa Todaiji","lat":34.688994,"lon":135.839872,"model":"todai-ji","family":"family-temple-hall","size":[74.1,65.8],"turn":0,"h":48,"wall":"#8a6a50","roof":"#55585a","look":"Enormous wooden hall with a grey tiled roof and two golden horn ornaments.","use":"worship"},
 {"id":"osaka-castle","name":"Osaka Castle","vi":"Thành Osaka","lat":34.6873,"lon":135.5259,"model":"osaka-castle","family":"family-japanese-castle","size":[42,37],"turn":275,"h":55,"wall":"#eeeae0","roof":"#3f7a68","look":"White keep with green copper roofs and gold trim on a high stone base.","use":"museum"}
 ]
