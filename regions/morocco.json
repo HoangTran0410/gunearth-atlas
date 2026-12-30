@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "id": "morocco",
+  "name": "Moroccan medinas and the Atlas",
+  "vi": "Phố cổ Morocco và núi Atlas",
+  "base": "arab",
+  "area": [[[35.9, -5.9], [35.2, -2.2], [32.1, -1.2], [29.5, -5], [27.7, -8.7], [27.7, -13.2], [31.5, -9.9], [34, -6.9]]],
+  "tell": ["red ochre earth walls", "flat roof terraces", "courtyard riads with coloured tiles", "brass tea trays", "prickly pear hedges"],
+  "paves": [
+    {"kind": "dust", "colors": ["#bd8f6c"], "w": 5},
+    {"kind": "setts", "colors": ["#998a78"], "w": 4, "where": "lane"},
+    {"kind": "smallTiles", "colors": ["#b9a58a"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#c0745a", "skin": "plaster", "w": 5},
+    {"color": "#b5805c", "skin": "mud", "w": 3},
+    {"color": "#d9a878", "skin": "plaster", "w": 2},
+    {"color": "#eae3d3", "skin": "plaster", "w": 3},
+    {"color": "#6f9fc6", "skin": "plaster", "w": 1},
+    {"color": "#3f8f88", "skin": "tiles", "w": 0.5}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#b98a6a", "#c49c78"], "slope": 0, "w": 7},
+    {"kind": "flat", "cover": "concrete", "colors": ["#b7a291"], "slope": 0, "w": 2},
+    {"kind": "pyramid", "cover": "clayTiles", "colors": ["#4f7f5a"], "slope": 0.6, "w": 0.4}
+  ],
+  "homes": [
+    {"kind": "courtyardHouse", "w": 7, "lot": [7, 12, 8, 14], "floors": [2, 3], "gap": 0, "look": "riad with garden in the middle"},
+    {"kind": "rowHouse", "w": 3, "lot": [4, 8, 8, 12], "floors": [2, 4], "gap": 0, "look": "narrow lane house"}
+  ],
+  "windows": ["arch", "small", "mashrabiya"],
+  "trees": [
+    {"kind": "datePalm", "w": 4},
+    {"kind": "oliveTree", "w": 4},
+    {"kind": "cypress", "w": 1},
+    {"kind": "tree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "pricklyPear", "w": 4},
+    {"kind": "bougainvillea", "w": 2},
+    {"kind": "agave", "w": 2}
+  ],
+  "street": [
+    {"kind": "spiceStall", "w": 5},
+    {"kind": "streetFood", "w": 2},
+    {"kind": "motorbike", "w": 3},
+    {"kind": "fountain", "w": 1}
+  ],
+  "yard": [
+    {"kind": "satelliteDish", "w": 3},
+    {"kind": "waterJar", "w": 2}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 2}
+  ],
+  "home": [
+    {"kind": "floorCushions", "room": "living", "w": 6},
+    {"kind": "trayTable", "room": "living", "w": 6},
+    {"kind": "rug", "room": "living", "w": 4}
+  ],
+  "sources": ["https://en.wikipedia.com/wiki/Moroccan_Riad", "https://www.villanovo.com/magazine/morocco/marrakech/article-why-is-marrakech-called-the-red-city", "https://www.lejardinsecretmarrakech.com/en/blog/zellige-and-carved-plaster-the-art-of-detail-in-moroccan-architecture/37/"]
+}

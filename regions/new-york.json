@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "new-york",
+  "name": "New York City",
+  "vi": "Thành phố New York",
+  "base": "usEast",
+  "area": [[[40.92, -74.08], [40.92, -73.75], [40.55, -73.75], [40.55, -74.08]]],
+  "tell": ["brownstone rows with front stoops", "zigzag fire escapes", "big plane trees", "hydrants and tall buildings"],
+  "paves": [
+    {"kind": "slab", "colors": ["#a8a59e", "#949089"], "w": 10},
+    {"kind": "setts", "colors": ["#6c6964"], "w": 0.5, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#7b4a3a", "skin": "stone", "w": 4},
+    {"color": "#9a4b38", "skin": "brick", "w": 5},
+    {"color": "#c4a57e", "skin": "brick", "w": 2},
+    {"color": "#c9c2b4", "skin": "stone", "w": 2},
+    {"color": "#6f8799", "skin": "glass", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#6f6c67", "#8f8a82", "#4f4c48"], "slope": 0, "w": 10}
+  ],
+  "homes": [
+    {"kind": "brownstone", "w": 5, "lot": [5, 7, 15, 30], "floors": [3, 4], "gap": 0, "look": "stoop up to the parlour floor, iron railings, small areaway"},
+    {"kind": "block", "w": 5, "lot": [15, 30, 25, 30], "floors": [5, 30], "gap": 0, "look": "brick apartment or office block, wooden water tank on top"}
+  ],
+  "windows": ["fireEscape", "plain"],
+  "trees": [
+    {"kind": "planeTree", "w": 6},
+    {"kind": "ginkgo", "w": 2},
+    {"kind": "tree", "w": 2}
+  ],
+  "street": [
+    {"kind": "hydrant", "w": 4},
+    {"kind": "trashCan", "w": 4},
+    {"kind": "streetLight", "w": 3},
+    {"kind": "blueMailbox", "w": 2},
+    {"kind": "streetFood", "w": 2},
+    {"kind": "streetSign", "w": 2}
+  ],
+  "sources": ["https://www.nyc.gov/assets/lpc/downloads/pdf/lp_rhmanual.pdf", "https://www.vitalcitynyc.org/nyc-wooden-water-tanks-architecture-history/", "https://www.redfin.com/blog/brownstone-house/"]
+}

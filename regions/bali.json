@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "id": "bali",
+  "name": "Bali",
+  "vi": "Đảo Bali",
+  "base": "thai",
+  "area": [[[-8.05, 114.42], [-8.05, 115.72], [-8.88, 115.72], [-8.88, 114.42]]],
+  "tell": ["split gates", "walled compounds with small pavilions", "tall bending penjor poles", "red brick and grey carved stone", "frangipani and rice terraces"],
+  "paves": [
+    {"kind": "slab", "colors": ["#8c8a84", "#7a7870"], "w": 4},
+    {"kind": "brick", "colors": ["#a45c48"], "w": 3, "where": "yard"},
+    {"kind": "concrete", "colors": ["#9a968e"], "w": 3, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#a65a44", "skin": "brick", "w": 6},
+    {"color": "#8c8578", "skin": "stone", "w": 5},
+    {"color": "#d9cfb8", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "thatch", "colors": ["#5a4a38", "#6e5a40"], "slope": 0.8, "w": 4},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#a4533a", "#7a463a"], "slope": 0.7, "w": 6}
+  ],
+  "homes": [
+    {"kind": "baliPavilion", "w": 8, "lot": [10, 18, 12, 24], "floors": [1, 1], "gap": 0, "look": "family compound behind a brick wall"},
+    {"kind": "rowHouse", "w": 2, "lot": [5, 8, 8, 14], "floors": [1, 2], "gap": 1, "look": "shop house with carved stone trim"}
+  ],
+  "windows": ["shutters"],
+  "trees": [
+    {"kind": "frangipani", "w": 7},
+    {"kind": "palm", "w": 4},
+    {"kind": "banyan", "w": 2},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 3},
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "flower", "w": 2},
+    {"kind": "bamboo", "w": 1}
+  ],
+  "street": [
+    {"kind": "penjor", "w": 8},
+    {"kind": "motorbike", "w": 7},
+    {"kind": "incenseAltar", "w": 4}
+  ],
+  "yard": [
+    {"kind": "splitGate", "w": 8}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 9}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "lowTable", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Balinese_architecture", "https://en.wikipedia.org/wiki/Candi_bentar", "https://en.wikipedia.org/wiki/Penjor"]
+}

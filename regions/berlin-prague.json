@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "berlin-prague",
+  "name": "Berlin, Saxony and Prague",
+  "vi": "Berlin, Dresden và Praha",
+  "base": "german",
+  "area": [[[52.68, 13.08], [52.68, 13.77], [52.33, 13.77], [52.33, 13.08]], [[50.18, 14.22], [50.18, 14.72], [49.95, 14.72], [49.95, 14.22]], [[51.15, 13.55], [51.15, 13.95], [50.95, 13.95], [50.95, 13.55]], [[51.43, 12.25], [51.43, 12.52], [51.26, 12.52], [51.26, 12.25]]],
+  "tell": ["slab pavements with tiny stone borders", "tall pastel apartment houses", "cast iron street pumps"],
+  "paves": [
+    {"kind": "mosaicCobble", "colors": ["#97948e", "#7c7a75"], "w": 9},
+    {"kind": "setts", "colors": ["#6e6c68"], "w": 3, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#e0cfa8", "skin": "plaster", "w": 5},
+    {"color": "#d9a78c", "skin": "plaster", "w": 3},
+    {"color": "#c8c6bd", "skin": "plaster", "w": 4},
+    {"color": "#b9c4ab", "skin": "plaster", "w": 2},
+    {"color": "#e8e2d2", "skin": "plaster", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#9a4c38", "#7d4a3e"], "slope": 0.8, "w": 5},
+    {"kind": "flat", "cover": "concrete", "colors": ["#77767a"], "slope": 0.0, "w": 3},
+    {"kind": "mansard", "cover": "slate", "colors": ["#4b4e54"], "slope": 1.2, "w": 2}
+  ],
+  "homes": [
+    {"kind": "block", "w": 9, "lot": [14, 24, 12, 18], "floors": [4, 6], "gap": 0, "look": "old apartment house with tall windows and stucco, built wall to wall"}
+  ],
+  "windows": ["plain", "balcony"],
+  "trees": [
+    {"kind": "tree", "w": 7},
+    {"kind": "planeTree", "w": 3},
+    {"kind": "birchTree", "w": 1}
+  ],
+  "street": [
+    {"kind": "handPump", "w": 2},
+    {"kind": "morrisColumn", "w": 2},
+    {"kind": "bikeRack", "w": 4},
+    {"kind": "streetLight", "w": 3}
+  ],
+  "home": [
+    {"kind": "tiledStove", "room": "living", "w": 2}
+  ],
+  "sources": ["https://www.the-berliner.com/berlin/pavement-pattern-bishops-hat-bernburger-mosaik-object-lesson/", "https://www.berliner-mieterverein.de/magazin/online/mm0513/berliner-gehwegpflaster-buergersteige-und-pflasterung-051322.htm", "https://wiki.openstreetmap.org/wiki/User:Supaplex030/Berliner_Pumpen"]
+}

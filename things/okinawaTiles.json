@@ -1,0 +1,11 @@
+{
+  "id": "okinawaTiles",
+  "name": "Ryukyu red tiles",
+  "vi": "Ngói đỏ Okinawa",
+  "group": "roof",
+  "size": [0.25, 0.3],
+  "colors": ["#b5563a", "#e8e2d2"],
+  "look": "orange-red clay tiles whose joints are sealed with thick bands of white plaster, low heavy hip roof",
+  "above": "orange-red roof striped with bright white mortar lines",
+  "rank": 1
+}

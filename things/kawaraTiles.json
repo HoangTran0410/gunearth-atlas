@@ -1,0 +1,11 @@
+{
+  "id": "kawaraTiles",
+  "name": "Japanese kawara tiles",
+  "vi": "Ngói kawara Nhật",
+  "group": "roof",
+  "size": [0.3, 0.3],
+  "colors": ["#5c6166", "#737a80"],
+  "look": "silver-grey fired clay tiles in a regular wavy pattern, thick ridge of stacked tiles and a straight eave edge",
+  "above": "even silver-grey waves with a heavy raised ridge line",
+  "rank": 1
+}

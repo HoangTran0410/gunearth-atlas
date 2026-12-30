@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "rio-de-janeiro",
+  "name": "Rio de Janeiro",
+  "vi": "Rio de Janeiro",
+  "base": "brazil",
+  "area": [[[-22.75, -43.8], [-22.75, -43.1], [-23.08, -43.1], [-23.08, -43.8]]],
+  "tell": ["black and white wave pavement along the beach only", "Portuguese stone pavements", "tall apartment fronts facing the sea"],
+  "paves": [
+    {"kind": "waves", "colors": ["#e3ddcf", "#2f2d2a"], "w": 10, "where": "seafront"},
+    {"kind": "calcada", "colors": ["#ddd6c6", "#3c3935"], "w": 5},
+    {"kind": "concrete", "colors": ["#b3ada2"], "w": 2}
+  ],
+  "homes": [
+    {"kind": "block", "w": 6, "lot": [12, 22, 20, 30], "floors": [6, 12], "gap": 0, "look": "continuous wall of pale apartment buildings with balconies, shops at ground level"},
+    {"kind": "rowHouse", "w": 2, "lot": [5, 8, 12, 25], "floors": [2, 3], "gap": 0, "look": "old painted house with tall shuttered windows"},
+    {"kind": "villa", "w": 1, "lot": [8, 12, 15, 30], "floors": [1, 2], "gap": 1, "look": "walled house with a tile roof on the slope"}
+  ],
+  "trees": [
+    {"kind": "palm", "w": 3},
+    {"kind": "tree", "w": 3},
+    {"kind": "royalPalm", "w": 2},
+    {"kind": "flameTree", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Portuguese_pavement", "https://riomemorias.com.br/?p=20867", "https://www.neh.gov/article/making-promenade-modern-0"]
+}

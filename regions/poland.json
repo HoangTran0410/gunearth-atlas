@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "poland",
+  "name": "Poland",
+  "vi": "Ba Lan",
+  "base": "german",
+  "area": [[[54.3, 14.2], [54.8, 18.3], [54.4, 22.8], [52.3, 23.6], [50.4, 24.0], [49.1, 22.8], [49.6, 18.6], [50.9, 14.9], [52.8, 14.2]]],
+  "tell": ["stork nests on poles", "pastel town houses", "red tile roofs", "fields in long strips"],
+  "walls": [
+    {"color": "#e6d3a3", "skin": "plaster", "w": 4},
+    {"color": "#d99c85", "skin": "plaster", "w": 3},
+    {"color": "#b7c4a6", "skin": "plaster", "w": 2},
+    {"color": "#e8e4d8", "skin": "plaster", "w": 4},
+    {"color": "#a4533d", "skin": "brick", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a84f38", "#8c4334"], "slope": 0.9, "w": 6},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#8a3f35", "#6d7275"], "slope": 0.8, "w": 3},
+    {"kind": "flat", "cover": "concrete", "colors": ["#77767a"], "slope": 0.0, "w": 1}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 5, "lot": [8, 12, 8, 11], "floors": [1, 2], "gap": 4, "look": "detached house with a steep roof and attic windows"},
+    {"kind": "rowHouse", "w": 2, "lot": [5, 8, 10, 14], "floors": [2, 4], "gap": 0, "look": "colourful old town house with a shaped gable"},
+    {"kind": "block", "w": 4, "lot": [30, 60, 11, 13], "floors": [4, 11], "gap": 10, "look": "long concrete panel block repainted in pastel stripes"}
+  ],
+  "trees": [
+    {"kind": "tree", "w": 5},
+    {"kind": "birchTree", "w": 4},
+    {"kind": "pine", "w": 5},
+    {"kind": "poplar", "w": 1}
+  ],
+  "street": [
+    {"kind": "storkNest", "w": 2},
+    {"kind": "utilityPole", "w": 3},
+    {"kind": "bench", "w": 2}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 6},
+    {"kind": "cornStalks", "w": 3}
+  ],
+  "home": [
+    {"kind": "tiledStove", "room": "living", "w": 3}
+  ],
+  "sources": ["https://www.euronatur.org/en/what-we-do/news/record-in-polish-stork-village", "https://www.gulf-times.com/story/554881/polands-love-affair-with-the-white-stork-every-summer/amp", "https://link.springer.com/10.1186/s13002-024-00689-6"]
+}

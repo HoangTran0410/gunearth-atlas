@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "id": "saigon",
+  "name": "Ho Chi Minh City and the southern towns",
+  "vi": "Sài Gòn và vùng đô thị phía Nam",
+  "base": "vietnam",
+  "area": [[[11.15, 106.45], [11.15, 107.0], [10.62, 107.0], [10.62, 106.45]]],
+  "tell": ["tall narrow houses with iron grilles", "rivers of motorbikes", "metal roof terraces", "tall straight trees on old streets", "alleys full of food carts"],
+  "paves": [
+    {"kind": "smallTiles", "colors": ["#b0705c", "#8f8a84"], "w": 4},
+    {"kind": "slab", "colors": ["#a9a49b"], "w": 4},
+    {"kind": "concrete", "colors": ["#9f9c96"], "w": 4, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#d9d2c3", "skin": "plaster", "w": 4},
+    {"color": "#e6c98a", "skin": "plaster", "w": 3},
+    {"color": "#a9ccd0", "skin": "plaster", "w": 2},
+    {"color": "#e0a98f", "skin": "plaster", "w": 2},
+    {"color": "#b9c8a0", "skin": "plaster", "w": 2},
+    {"color": "#c8ccca", "skin": "tiles", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#9a968e", "#b0aba2"], "slope": 0, "w": 5},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#b0473a", "#4f7896", "#4f8a6a", "#a0a6a8"], "slope": 0.25, "w": 6}
+  ],
+  "homes": [
+    {"kind": "tubeHouse", "w": 8, "lot": [3, 5, 10, 22], "floors": [2, 5], "gap": 0, "look": "house in a narrow alley, roller door below, caged balconies and a metal roof over the top terrace"},
+    {"kind": "block", "w": 1, "lot": [20, 30, 15, 20], "floors": [5, 20], "gap": 6, "look": "apartment block with rows of small balconies"}
+  ],
+  "windows": ["ironGrille", "balcony"],
+  "trees": [
+    {"kind": "tree", "w": 5},
+    {"kind": "flameTree", "w": 2},
+    {"kind": "frangipani", "w": 1},
+    {"kind": "arecaPalm", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "planter", "w": 4},
+    {"kind": "banana", "w": 1}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 10},
+    {"kind": "streetFood", "w": 5},
+    {"kind": "banhMiCart", "w": 4},
+    {"kind": "plasticStools", "w": 5},
+    {"kind": "tangledPole", "w": 6}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 5}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 8},
+    {"kind": "plankBed", "room": "living", "w": 2},
+    {"kind": "hammock", "room": "living", "w": 2}
+  ],
+  "sources": ["https://news.tuoitre.vn/age-old-trees-add-unique-touch-to-saigon-streets-photos-10343940.htm", "https://news.tuoitre.vn/tamarinds-an-integrated-part-of-saigon-10347658.htm", "https://en.wikipedia.org/wiki/Tube_house"]
+}

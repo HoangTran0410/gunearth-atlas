@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "new-orleans",
+  "name": "New Orleans and south Louisiana",
+  "vi": "New Orleans",
+  "base": "usSuburb",
+  "area": [[[30.5, -91.5], [30.5, -89.6], [29.5, -89.6], [29.5, -91.5]]],
+  "tell": ["lacy iron galleries over the pavement", "long narrow shotgun houses", "huge mossy oaks"],
+  "paves": [
+    {"kind": "brick", "colors": ["#9b5b47", "#87513f"], "w": 5},
+    {"kind": "slab", "colors": ["#a5a198"], "w": 4}
+  ],
+  "walls": [
+    {"color": "#7fae9e", "skin": "boards", "w": 3},
+    {"color": "#e6cf87", "skin": "boards", "w": 3},
+    {"color": "#b7a2c4", "skin": "boards", "w": 3},
+    {"color": "#eee8da", "skin": "boards", "w": 3},
+    {"color": "#c9735c", "skin": "boards", "w": 3},
+    {"color": "#a35843", "skin": "brick", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "slate", "colors": ["#5d6064", "#71706c"], "slope": 0.55, "w": 4},
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#8d918f", "#8a4436"], "slope": 0.45, "w": 3},
+    {"kind": "flat", "cover": "concrete", "colors": ["#8f8a82"], "slope": 0, "w": 2}
+  ],
+  "homes": [
+    {"kind": "shotgunHouse", "w": 6, "lot": [5, 6, 25, 40], "floors": [1, 1], "gap": 1, "look": "porch, shutters and bracketed eave, rooms in a single line"},
+    {"kind": "ironLaceHouse", "w": 3, "lot": [6, 10, 15, 30], "floors": [2, 3], "gap": 0, "look": "townhouse with iron galleries"},
+    {"kind": "villa", "w": 2, "lot": [12, 20, 20, 40], "floors": [2, 2], "gap": 4, "look": "white columned house in a leafy garden"}
+  ],
+  "windows": ["shutters", "balcony"],
+  "trees": [
+    {"kind": "liveOak", "w": 6},
+    {"kind": "palm", "w": 1},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 2},
+    {"kind": "fern", "w": 2},
+    {"kind": "flower", "w": 2}
+  ],
+  "street": [
+    {"kind": "streetLight", "w": 3},
+    {"kind": "bollard", "w": 1},
+    {"kind": "bench", "w": 2},
+    {"kind": "utilityPole", "w": 2}
+  ],
+  "home": [
+    {"kind": "rockingChair", "room": "living", "w": 3},
+    {"kind": "fireplace", "room": "living", "w": 1},
+    {"kind": "piano", "room": "living", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Gallery_(New_Orleans)", "https://richcampanella.com/wp-content/uploads/2020/02/Advocate_Geographies_2018_12_Iron-Galleries-Campanella.pdf", "https://en.wikipedia.org/wiki/Buildings_and_architecture_of_New_Orleans"]
+}

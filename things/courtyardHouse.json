@@ -1,0 +1,12 @@
+{
+  "id": "courtyardHouse",
+  "name": "Courtyard house",
+  "vi": "Nhà có sân trong khép kín",
+  "group": "homes",
+  "size": [10, 12, 6],
+  "colors": ["#c9ad85", "#e6dccb"],
+  "look": "blank outer walls, one wooden door, rooms around an inner court with a small tree or basin, flat roof",
+  "above": "a flat roof ring around a square open court with a green or blue spot",
+  "solid": true,
+  "rank": 1
+}

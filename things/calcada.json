@@ -1,0 +1,11 @@
+{
+  "id": "calcada",
+  "name": "Portuguese mosaic pavement",
+  "vi": "Vỉa hè đá khảm Bồ Đào Nha",
+  "group": "pave",
+  "size": [0.06, 0.06],
+  "colors": ["#e3ddcf", "#35332f"],
+  "look": "tiny rough cubes of pale limestone set by hand, with black basalt cubes drawing waves, borders and rosettes",
+  "above": "cream ground with flowing black bands",
+  "rank": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "brownstone",
+  "name": "Brownstone row house",
+  "vi": "Nhà liền kề đá nâu",
+  "group": "homes",
+  "size": [6, 14, 13],
+  "colors": ["#7b4a3a", "#2b2b2b"],
+  "look": "three or four floors of chocolate-brown stone, a high front stair (stoop) with black iron rails up to the door, heavy cornice on a flat roof",
+  "above": "a long row of flat roofs with stairs sticking out onto the pavement",
+  "solid": true,
+  "rank": 1
+}

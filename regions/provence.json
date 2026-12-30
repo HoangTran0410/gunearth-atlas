@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "provence",
+  "name": "Provence, Languedoc and the Riviera",
+  "vi": "Provence và miền nam nước Pháp",
+  "base": "mediterranean",
+  "area": [[[44.4, 3.0], [44.4, 6.6], [43.9, 7.55], [43.2, 6.7], [43.0, 5.3], [43.2, 3.0]]],
+  "tell": ["ochre and pink walls", "curved terracotta roof tiles", "coloured shutters", "lavender and umbrella pines"],
+  "paves": [
+    {"kind": "setts", "colors": ["#a89c88"], "w": 4, "where": "lane"},
+    {"kind": "slab", "colors": ["#c8bba2"], "w": 5},
+    {"kind": "gravel", "colors": ["#d3c29c"], "w": 4, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#dcab6a", "skin": "plaster", "w": 5},
+    {"color": "#d99a86", "skin": "plaster", "w": 3},
+    {"color": "#e9d9b4", "skin": "plaster", "w": 4},
+    {"color": "#c7b393", "skin": "stone", "w": 5},
+    {"color": "#c97c52", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#c07b50", "#b5694a", "#cf9a6c"], "slope": 0.35, "w": 9},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b97350"], "slope": 0.35, "w": 2}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 5, "lot": [4, 8, 7, 12], "floors": [2, 4], "gap": 0, "look": "tall narrow village house"},
+    {"kind": "villa", "w": 5, "lot": [12, 22, 8, 14], "floors": [1, 2], "gap": 7, "look": "stone farmhouse facing south, few windows on the north side"}
+  ],
+  "windows": ["shutters"],
+  "trees": [
+    {"kind": "planeTree", "w": 5},
+    {"kind": "stonePine", "w": 4},
+    {"kind": "oliveTree", "w": 4},
+    {"kind": "cypress", "w": 4}
+  ],
+  "shrubs": [
+    {"kind": "lavender", "w": 5},
+    {"kind": "bougainvillea", "w": 1},
+    {"kind": "planter", "w": 2}
+  ],
+  "crops": [
+    {"kind": "vineRow", "w": 6},
+    {"kind": "sunflower", "w": 3},
+    {"kind": "wheat", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.com/wiki/Architecture_of_Provence", "https://Www.wikipedia.org/wiki/Mas_(Mediterranean_farmhouse)", "https://perfectlyprovence.co/stone-traditional-architecture-provence/"]
+}

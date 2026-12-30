@@ -1,0 +1,11 @@
+{
+  "id": "shophouse",
+  "name": "Arcade shophouse",
+  "vi": "Nhà phố có hàng hiên",
+  "group": "homes",
+  "size": [5, 18, 9],
+  "colors": ["#e9d9a8", "#9ec4c0", "#e3a9a0"],
+  "look": "two or three floors in a joined row, ground floor set back to leave a covered walkway behind square pillars, tall shuttered windows above, pitched tile roof and a light well",
+  "above": "long joined tile roofs with square light wells and party walls between",
+  "rank": 1
+}

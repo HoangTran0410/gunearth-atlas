@@ -1,0 +1,12 @@
+{
+  "id": "sugarMaple",
+  "name": "Sugar maple",
+  "vi": "Cây phong lá đỏ",
+  "group": "tree",
+  "size": [11, 11, 18],
+  "colors": ["#c4552a", "#5f7f3c"],
+  "look": "dense oval crown, green in summer and orange to red in autumn",
+  "above": "a round orange-red crown",
+  "solid": true,
+  "rank": 2
+}

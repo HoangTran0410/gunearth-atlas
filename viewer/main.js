@@ -463,7 +463,7 @@ function page(grid) {
   keys.clear();
   goal = null;
   fingers.clear();
-  if (grid) document.title = 'Tessrift landmarks';
+  if (grid) document.title = 'Globe atlas';
 }
 function forget() {
   free(mesh);
@@ -526,7 +526,7 @@ async function route() {
     $('busy').hidden = false;
     poll(true);
   }
-  document.title = `${list.models.find((m) => m.id === id)?.name ?? id} · Tessrift landmarks`;
+  document.title = `${list.models.find((m) => m.id === id)?.name ?? id} · Globe atlas`;
   canvas.focus();
 }
 // a file opened from the first page leaves the address as it was: no hashchange would bring the page back

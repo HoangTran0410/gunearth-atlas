@@ -1,0 +1,11 @@
+{
+  "id": "chorten",
+  "name": "Small stupa",
+  "vi": "Tháp nhỏ (bảo tháp)",
+  "group": "street",
+  "size": [2.5, 2.5, 4],
+  "colors": ["#ece8dc", "#c9a13b", "#a8623f"],
+  "look": "stepped square base, rounded dome, thin tapering spire with a gilded tip, whitewashed or brick",
+  "above": "white square with a circle inside and a gold point",
+  "rank": 2
+}

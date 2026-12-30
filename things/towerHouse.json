@@ -1,0 +1,12 @@
+{
+  "id": "towerHouse",
+  "name": "Tower house",
+  "vi": "Nhà tháp nhiều tầng",
+  "group": "homes",
+  "size": [7, 8, 20],
+  "colors": ["#9a6446", "#f0ebe0"],
+  "look": "tall narrow house of five to seven floors, stone base, brown baked brick above, white gypsum bands and window frames",
+  "above": "a tall brown block with white edging and a flat rim",
+  "solid": true,
+  "rank": 1
+}

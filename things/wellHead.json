@@ -1,0 +1,12 @@
+{
+  "id": "wellHead",
+  "name": "Stone wellhead",
+  "vi": "Thành giếng đá cổ",
+  "group": "street",
+  "size": [1.6, 1.6, 1.1],
+  "colors": ["#d9d4c6", "#8d877b"],
+  "look": "waist-high carved white stone drum with a metal lid, on a low round step in a square",
+  "above": "pale ring with a dark round lid",
+  "solid": true,
+  "rank": 2
+}

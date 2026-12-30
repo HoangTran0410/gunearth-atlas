@@ -1,0 +1,11 @@
+{
+  "id": "boxBalcony",
+  "name": "Closed wooden box balcony",
+  "vi": "Ban công gỗ đóng kín",
+  "group": "window",
+  "size": [3, 0.9, 2.5],
+  "colors": ["#5a3a27", "#35584a"],
+  "look": "a long enclosed wooden balcony of carved panels and lattice hung out over the street",
+  "above": "a dark wooden box with its own little lid jutting from the wall",
+  "rank": 1
+}

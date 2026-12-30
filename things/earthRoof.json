@@ -1,0 +1,12 @@
+{
+  "id": "earthRoof",
+  "name": "Packed earth roof",
+  "vi": "Mái bằng đắp đất",
+  "group": "roof",
+  "size": [1, 1],
+  "colors": ["#b79a73", "#c4ab86"],
+  "look": "smooth mud plaster, seamless, low parapet and short wooden or clay spouts",
+  "above": "a flat tan surface with a raised rim and a few patches",
+  "solid": false,
+  "rank": 1
+}

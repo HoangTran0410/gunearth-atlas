@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "italy-central",
+  "name": "Italy: Tuscany, Rome and the peninsula",
+  "vi": "Ý: Toscana, Rome và miền trung",
+  "base": "mediterranean",
+  "area": [[[45.8, 7.0], [45.9, 13.6], [44.0, 12.7], [42.0, 15.2], [40.0, 18.5], [37.9, 16.1], [36.6, 15.1], [37.9, 12.3], [40.0, 14.5], [43.8, 7.5]]],
+  "tell": ["ochre and rust walls", "terracotta tile roofs", "cypresses and umbrella pines", "running iron drinking fountains"],
+  "paves": [
+    {"kind": "setts", "colors": ["#4f4d4a", "#5e5b56"], "w": 6, "where": "lane"},
+    {"kind": "setts", "colors": ["#56534f"], "w": 5, "where": "square"},
+    {"kind": "slab", "colors": ["#b3a999"], "w": 4}
+  ],
+  "walls": [
+    {"color": "#d59a52", "skin": "plaster", "w": 5},
+    {"color": "#b9654a", "skin": "plaster", "w": 4},
+    {"color": "#e2c58c", "skin": "plaster", "w": 4},
+    {"color": "#b7a183", "skin": "stone", "w": 3},
+    {"color": "#eadfc6", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b56a48", "#a15a40", "#c4845a"], "slope": 0.4, "w": 9},
+    {"kind": "flat", "cover": "concrete", "colors": ["#b0a595"], "slope": 0.0, "w": 1}
+  ],
+  "homes": [
+    {"kind": "block", "w": 5, "lot": [12, 22, 10, 16], "floors": [3, 6], "gap": 1, "look": "ochre apartment house with green shutters"},
+    {"kind": "rowHouse", "w": 4, "lot": [5, 9, 8, 12], "floors": [2, 4], "gap": 0, "look": "stone village house"},
+    {"kind": "villa", "w": 3, "lot": [10, 18, 9, 14], "floors": [2, 2], "gap": 8, "look": "square farmhouse on a hill with a cypress drive"}
+  ],
+  "windows": ["shutters", "arch"],
+  "trees": [
+    {"kind": "cypress", "w": 6},
+    {"kind": "stonePine", "w": 6},
+    {"kind": "oliveTree", "w": 5},
+    {"kind": "planeTree", "w": 2}
+  ],
+  "street": [
+    {"kind": "noseFountain", "w": 2},
+    {"kind": "motorbike", "w": 5},
+    {"kind": "cafeTable", "w": 3}
+  ],
+  "crops": [
+    {"kind": "vineRow", "w": 6},
+    {"kind": "wheat", "w": 3},
+    {"kind": "sunflower", "w": 2}
+  ],
+  "sources": ["https://www.turismoroma.it/en/page/nasoni-fountains-rome", "https://www.wantedinrome.com/news/sampietrini-the-story-of-romes-iconic-cobblestones.html", "https://engineeringrome.org/present-day-roads-of-rome-the-sampietrini/"]
+}

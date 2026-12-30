@@ -1,0 +1,12 @@
+{
+  "id": "trayTable",
+  "name": "Brass tray tea table",
+  "vi": "Bàn trà mâm đồng",
+  "group": "home",
+  "size": [0.8, 0.8, 0.55],
+  "colors": ["#c9a13b", "#5a3a26"],
+  "look": "round engraved brass tray on a folding wooden stand, tall teapot and small glasses",
+  "above": "a shiny gold circle with small dots",
+  "solid": true,
+  "rank": 2
+}

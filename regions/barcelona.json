@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "barcelona",
+  "name": "Barcelona and urban Catalonia",
+  "vi": "Barcelona và đô thị Catalonia",
+  "base": "mediterranean",
+  "area": [[[41.65, 1.9], [41.65, 2.35], [41.45, 2.3], [41.25, 2.05], [41.35, 1.9]]],
+  "tell": ["grey flower pavement tiles", "long balconied apartment blocks", "plane tree avenues"],
+  "paves": [
+    {"kind": "panotFlower", "colors": ["#a7a49d", "#8b8881"], "w": 9},
+    {"kind": "slab", "colors": ["#b7afa0"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#d9c29a", "skin": "plaster", "w": 5},
+    {"color": "#c9a58a", "skin": "plaster", "w": 3},
+    {"color": "#e8ddc4", "skin": "stone", "w": 4},
+    {"color": "#b77b5c", "skin": "brick", "w": 2},
+    {"color": "#a9a590", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#b4735a", "#a9a49a"], "slope": 0.0, "w": 9},
+    {"kind": "flat", "cover": "clayTiles", "colors": ["#b26a4a"], "slope": 0.0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "block", "w": 9, "lot": [14, 24, 14, 24], "floors": [5, 8], "gap": 0, "look": "tall block with cut corners, a balcony at every window, roof terraces"},
+    {"kind": "rowHouse", "w": 2, "lot": [5, 8, 10, 15], "floors": [2, 4], "gap": 0, "look": "older narrow house with shutters"}
+  ],
+  "windows": ["balcony", "shutters"],
+  "trees": [
+    {"kind": "planeTree", "w": 9},
+    {"kind": "palm", "w": 2},
+    {"kind": "orangeTree", "w": 1}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 4},
+    {"kind": "cafeTable", "w": 3},
+    {"kind": "newsKiosk", "w": 2},
+    {"kind": "bench", "w": 3}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Panot", "https://bcnroc.ajuntament.barcelona.cat/jspui/handle/11703/73724", "https://www.wikipedia.org/wiki/Street_furniture_in_Barcelona"]
+}

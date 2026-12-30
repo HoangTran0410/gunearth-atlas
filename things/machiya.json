@@ -1,0 +1,11 @@
+{
+  "id": "machiya",
+  "name": "Machiya townhouse",
+  "vi": "Nhà phố gỗ Nhật (machiya)",
+  "group": "homes",
+  "size": [6, 18, 6],
+  "colors": ["#4a3a2e", "#e6dfcd", "#5c6166"],
+  "look": "two low floors of dark wood, fine vertical lattice across the ground floor, small barred windows in plaster above, grey tile roof with a second narrow eave",
+  "above": "narrow deep grey tile roofs side by side with a tiny inner garden",
+  "rank": 1
+}

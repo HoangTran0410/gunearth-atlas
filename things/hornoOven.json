@@ -1,0 +1,12 @@
+{
+  "id": "hornoOven",
+  "name": "Adobe beehive oven",
+  "vi": "Lò đất hình tổ ong",
+  "group": "yard",
+  "size": [1.5, 1.5, 1],
+  "colors": ["#b07a53", "#2e2620"],
+  "look": "rounded mud dome with a small dark arched mouth and a smoke hole",
+  "above": "a round earthen dome with one dark notch",
+  "solid": true,
+  "rank": 2
+}

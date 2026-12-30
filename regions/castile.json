@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "castile",
+  "name": "Inland and northern Spain",
+  "vi": "Nội địa và miền bắc Tây Ban Nha",
+  "base": "mediterranean",
+  "area": [[[43.7, -9.3], [43.4, -1.7], [42.4, 3.3], [39.5, -0.3], [37.7, -0.8], [36.1, -5.4], [37.2, -7.2], [41.8, -6.6], [42.0, -9.0]]],
+  "tell": ["ochre brick and adobe villages", "brown clay roofs", "holm oaks on dry pasture"],
+  "paves": [
+    {"kind": "slab", "colors": ["#bdb3a0"], "w": 5},
+    {"kind": "setts", "colors": ["#97907f"], "w": 3, "where": "lane"},
+    {"kind": "dust", "colors": ["#c2a77c"], "w": 2, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#c9a06c", "skin": "mud", "w": 4},
+    {"color": "#b56f4a", "skin": "brick", "w": 5},
+    {"color": "#c8bba0", "skin": "stone", "w": 4},
+    {"color": "#ece6d6", "skin": "plaster", "w": 4},
+    {"color": "#d8b48a", "skin": "plaster", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a5603f", "#8f5a42", "#b9794f"], "slope": 0.4, "w": 9},
+    {"kind": "gable", "cover": "slate", "colors": ["#4f5359"], "slope": 0.6, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 7, "lot": [6, 10, 8, 14], "floors": [2, 3], "gap": 0, "look": "plain brick or earth house with a big wooden door"},
+    {"kind": "block", "w": 3, "lot": [12, 20, 10, 14], "floors": [4, 7], "gap": 2, "look": "brick apartment block with awnings"},
+    {"kind": "villa", "w": 1, "lot": [12, 20, 10, 16], "floors": [1, 2], "gap": 5, "look": "farmhouse with a walled yard"}
+  ],
+  "windows": ["shutters", "balcony", "small"],
+  "trees": [
+    {"kind": "holmOak", "w": 7},
+    {"kind": "pine", "w": 3},
+    {"kind": "oliveTree", "w": 3},
+    {"kind": "poplar", "w": 2},
+    {"kind": "planeTree", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 6},
+    {"kind": "vineRow", "w": 3},
+    {"kind": "sunflower", "w": 2}
+  ],
+  "sources": ["https://www.spain.info/en/discover-spain/spanish-villages-castilla-mancha/", "https://dialnet.unirioja.es/descarga/articulo/7667668.pdf", "https://en.wikipedia.com/wiki/Castile-La Mancha"]
+}

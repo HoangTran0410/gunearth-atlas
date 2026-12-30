@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "southern-africa",
+  "name": "Southern Africa",
+  "vi": "Miền nam châu Phi",
+  "base": "africa",
+  "area": [[[-8.5, 25], [-9.5, 33], [-10.5, 40], [-20, 35.5], [-26, 33.3], [-30, 31.5], [-34, 26.5], [-34.8, 19.5], [-29, 16.5], [-17.3, 11.7], [-12, 23]]],
+  "tell": ["round thatched rondavels", "corrugated iron verandah roofs", "jacaranda streets", "white minibus taxis", "dry red-brown veld"],
+  "paves": [
+    {"kind": "dust", "colors": ["#b07a50", "#b9955f"], "w": 6},
+    {"kind": "concrete", "colors": ["#9b978f"], "w": 2},
+    {"kind": "brick", "colors": ["#a06452"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#e0d3b6", "skin": "plaster", "w": 4},
+    {"color": "#a5543f", "skin": "brick", "w": 4},
+    {"color": "#c98f62", "skin": "mud", "w": 2},
+    {"color": "#ece9df", "skin": "plaster", "w": 2},
+    {"color": "#8fb0b8", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#9aa0a2", "#8f4a3c", "#4f6f58"], "slope": 0.35, "w": 4},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#aeb3b4", "#94705a"], "slope": 0.3, "w": 3},
+    {"kind": "cone", "cover": "thatch", "colors": ["#a8905c", "#8d7748"], "slope": 0.7, "w": 2},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#a0503a", "#6f5a4e"], "slope": 0.45, "w": 3}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 6, "lot": [8, 14, 8, 14], "floors": [1, 1], "gap": 5, "look": "one floor house with a verandah and a fenced yard"},
+    {"kind": "roundHut", "w": 3, "lot": [4, 7, 4, 7], "floors": [1, 1], "gap": 4, "look": "rondavel, sometimes painted"},
+    {"kind": "block", "w": 1, "lot": [12, 22, 12, 18], "floors": [3, 8], "gap": 3, "look": "city block"}
+  ],
+  "windows": ["wide", "plain", "small"],
+  "trees": [
+    {"kind": "jacaranda", "w": 3},
+    {"kind": "acacia", "w": 5},
+    {"kind": "tree", "w": 3},
+    {"kind": "eucalyptus", "w": 1},
+    {"kind": "baobab", "w": 0.5}
+  ],
+  "shrubs": [
+    {"kind": "agave", "w": 2},
+    {"kind": "bush", "w": 3},
+    {"kind": "bougainvillea", "w": 1}
+  ],
+  "street": [
+    {"kind": "minibusTaxi", "w": 4},
+    {"kind": "streetFood", "w": 1},
+    {"kind": "streetLight", "w": 2},
+    {"kind": "wheelieBin", "w": 1}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 3},
+    {"kind": "woodPile", "w": 1},
+    {"kind": "well", "w": 0.5},
+    {"kind": "satelliteDish", "w": 1}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 6},
+    {"kind": "sunflower", "w": 1},
+    {"kind": "vineRow", "w": 0.5}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Rondavel", "https://sahistory.org.za/francofrescura/indiginous-southern-african-regions.html", "https://www.npr.org/2025/11/05/g-s1-95193/jacaranda-trees-south-africa-johannesburg"]
+}

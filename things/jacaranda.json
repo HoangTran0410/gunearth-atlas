@@ -1,0 +1,12 @@
+{
+  "id": "jacaranda",
+  "name": "Jacaranda",
+  "vi": "Cây phượng tím",
+  "group": "tree",
+  "size": [9, 9, 10],
+  "colors": ["#8f7cc4", "#6f8a4a"],
+  "look": "wide loose crown covered in violet blue flowers, fallen petals under it",
+  "above": "a soft violet cloud with violet dots on the ground",
+  "solid": true,
+  "rank": 1
+}

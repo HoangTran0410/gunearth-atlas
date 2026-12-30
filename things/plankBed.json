@@ -1,0 +1,11 @@
+{
+  "id": "plankBed",
+  "name": "Wooden plank daybed",
+  "vi": "Bộ ván gỗ",
+  "group": "home",
+  "size": [2.2, 1.6, 0.45],
+  "colors": ["#5a3320", "#7a4a2c"],
+  "look": "thick dark polished hardwood planks on short legs, no mattress, used for sitting and napping",
+  "above": "glossy dark brown rectangle with long plank lines",
+  "rank": 2
+}

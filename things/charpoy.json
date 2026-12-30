@@ -1,0 +1,12 @@
+{
+  "id": "charpoy",
+  "name": "Woven rope cot",
+  "vi": "Giường dây đan",
+  "group": "yard",
+  "size": [1.9, 0.9, 0.55],
+  "colors": ["#8a5a3a", "#cdb58a"],
+  "look": "four turned wooden legs, wooden frame, webbing of rope or jute woven in diamonds, used outdoors",
+  "above": "a tan woven rectangle with a dark wooden frame",
+  "solid": true,
+  "rank": 2
+}

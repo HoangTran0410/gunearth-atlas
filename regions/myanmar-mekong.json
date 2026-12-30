@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "myanmar-mekong",
+  "name": "Myanmar, Cambodia and Laos countryside",
+  "vi": "Làng quê Myanmar, Campuchia và Lào",
+  "base": "thai",
+  "area": [[[27.5, 97.0], [25.0, 98.3], [21.8, 100.5], [19.0, 97.8], [15.0, 98.5], [10.0, 98.5], [15.8, 94.5], [20.5, 92.3], [24.0, 94.0], [27.0, 95.5]], [[22.4, 101.0], [21.0, 103.0], [18.0, 105.7], [15.5, 107.4], [12.3, 107.5], [10.5, 104.5], [12.0, 102.8], [14.3, 102.6], [16.0, 105.0], [19.8, 100.6]]],
+  "tell": ["wooden houses on tall stilts", "red earth roads", "white and gold small stupas", "tall toddy palms"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a9603f", "#b07a54"], "w": 7, "where": "lane"},
+    {"kind": "dust", "colors": ["#b08a64"], "w": 4, "where": "yard"},
+    {"kind": "concrete", "colors": ["#a39e96"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#7a5638", "skin": "boards", "w": 6},
+    {"color": "#b59a6a", "skin": "boards", "w": 3},
+    {"color": "#d9d2c3", "skin": "plaster", "w": 2},
+    {"color": "#8fb0b8", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9aa0a3", "#8a5a44", "#4f7896"], "slope": 0.55, "w": 6},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8c7a54", "#9a8a62"], "slope": 0.7, "w": 3},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#9a4e38"], "slope": 0.7, "w": 2}
+  ],
+  "homes": [
+    {"kind": "stiltHouse", "w": 8, "lot": [6, 10, 7, 12], "floors": [1, 1], "gap": 5, "look": "teak or bamboo house on posts, stairs to a veranda, cattle cart or hammock below"},
+    {"kind": "shophouse", "w": 2, "lot": [4, 6, 12, 20], "floors": [2, 3], "gap": 0, "look": "old town row with wooden shutters and a shaded front"}
+  ],
+  "windows": ["shutters"],
+  "trees": [
+    {"kind": "palm", "w": 6},
+    {"kind": "tree", "w": 4},
+    {"kind": "banyan", "w": 2},
+    {"kind": "frangipani", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 4},
+    {"kind": "bamboo", "w": 3}
+  ],
+  "street": [
+    {"kind": "chorten", "w": 3},
+    {"kind": "motorbike", "w": 5},
+    {"kind": "buffaloCart", "w": 2},
+    {"kind": "spiritHouse", "w": 1}
+  ],
+  "yard": [
+    {"kind": "waterJar", "w": 5},
+    {"kind": "strawStack", "w": 3},
+    {"kind": "pirogue", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 8},
+    {"kind": "cornStalks", "w": 1}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 6},
+    {"kind": "hammock", "room": "living", "w": 3},
+    {"kind": "lowTable", "room": "living", "w": 3}
+  ],
+  "sources": ["https://wmf.org/projects/traditional-burmese-teak-farmhouses", "https://en.wikipedia.com/wiki/Rural_Khmer_house", "https://seasite.niu.edu/lao/culture/LuangPrabang/woodenhome.htm", "https://science.nasa.gov/earth/earth-observatory/the-land-of-ten-thousand-temples-146332/"]
+}

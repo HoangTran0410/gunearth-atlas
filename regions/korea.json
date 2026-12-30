@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "id": "korea",
+  "name": "South Korea towns and cities",
+  "vi": "Hàn Quốc",
+  "base": "korea",
+  "area": [[[38.6, 128.35], [37.0, 129.45], [35.5, 129.45], [34.9, 128.9], [34.3, 126.2], [36.8, 126.1], [37.8, 126.6], [38.3, 127.2]]],
+  "tell": ["green painted flat roofs", "tall apartment towers in rows", "red brick low houses", "dark tile hanok quarters", "storage jars on terraces"],
+  "paves": [
+    {"kind": "smallTiles", "colors": ["#a9a49a", "#a2705c"], "w": 5},
+    {"kind": "concrete", "colors": ["#9d9b95"], "w": 3, "where": "lane"},
+    {"kind": "slab", "colors": ["#b3aea4"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#a05a44", "skin": "brick", "w": 5},
+    {"color": "#e3ded0", "skin": "panel", "w": 4},
+    {"color": "#c9bda8", "skin": "stone", "w": 2},
+    {"color": "#8f9aa5", "skin": "panel", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#4f8a5c", "#5a9a68"], "slope": 0, "w": 7},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a5a198"], "slope": 0, "w": 3},
+    {"kind": "hip", "cover": "kawaraTiles", "colors": ["#45484d", "#55585e"], "slope": 0.55, "w": 2}
+  ],
+  "homes": [
+    {"kind": "block", "w": 5, "lot": [30, 60, 12, 16], "floors": [10, 25], "gap": 20, "look": "identical slab towers in a row, pale with a coloured stripe"},
+    {"kind": "rowHouse", "w": 4, "lot": [8, 12, 10, 14], "floors": [2, 4], "gap": 1, "look": "red brick walk-up with a green roof and a water tank"},
+    {"kind": "hanok", "w": 2, "lot": [8, 14, 8, 14], "floors": [1, 1], "gap": 0, "look": "tile roofed courtyard house behind a stone and clay wall"}
+  ],
+  "windows": ["wide", "plain"],
+  "trees": [
+    {"kind": "ginkgo", "w": 5},
+    {"kind": "pine", "w": 4},
+    {"kind": "sakura", "w": 2},
+    {"kind": "tree", "w": 2}
+  ],
+  "street": [
+    {"kind": "tangledPole", "w": 4},
+    {"kind": "vending", "w": 1},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "streetSign", "w": 2}
+  ],
+  "yard": [
+    {"kind": "waterJar", "w": 6},
+    {"kind": "waterTank", "w": 4}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 6},
+    {"kind": "cornStalks", "w": 1}
+  ],
+  "home": [
+    {"kind": "lowTable", "room": "living", "w": 5},
+    {"kind": "sofa", "room": "living", "w": 3},
+    {"kind": "tv", "room": "living", "w": 4}
+  ],
+  "sources": ["https://partners.shuttledelivery.co.kr/blog-posts/why-are-so-many-roofs-in-south-korea-green", "https://www.wikiwand.com/en/articles/Hanok", "https://en.wikipedia.org/wiki/Jangdokdae"]
+}

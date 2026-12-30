@@ -1,0 +1,11 @@
+{
+  "id": "baliPavilion",
+  "name": "Balinese compound pavilion",
+  "vi": "Nhà trong khuôn viên kiểu Bali",
+  "group": "homes",
+  "size": [12, 14, 6],
+  "colors": ["#a65a44", "#8c8578", "#5a4a38"],
+  "look": "walled yard holding several small open pavilions on raised stone bases with carved posts and tall thatch or tile roofs, a small shrine in one corner",
+  "above": "several separate small hip roofs inside one rectangle of wall",
+  "rank": 1
+}

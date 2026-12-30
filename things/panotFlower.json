@@ -1,0 +1,11 @@
+{
+  "id": "panotFlower",
+  "name": "Barcelona flower tile",
+  "vi": "Gạch vỉa hè hoa Barcelona",
+  "group": "pave",
+  "size": [0.2, 0.2],
+  "colors": ["#a7a49d", "#8b8881"],
+  "look": "square grey cement tiles 20 cm wide, each pressed with a round four-petal flower inside a ring",
+  "above": "grey grid with a small flower in every square",
+  "rank": 1
+}

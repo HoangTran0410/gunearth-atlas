@@ -1,0 +1,12 @@
+{
+  "id": "tarpStall",
+  "name": "Tarp-covered food stall",
+  "vi": "Sạp đồ ăn che bạt",
+  "group": "street",
+  "size": [2.5, 1.8, 2.4],
+  "colors": ["#2f62b0", "#c9c9c4"],
+  "look": "metal cart counter with a griddle under a flat tarp on thin poles, plastic stools around",
+  "above": "a bright blue rectangle of tarp with stool dots beside it",
+  "solid": true,
+  "rank": 2
+}

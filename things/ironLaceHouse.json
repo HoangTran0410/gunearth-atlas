@@ -1,0 +1,12 @@
+{
+  "id": "ironLaceHouse",
+  "name": "Iron lace balcony house",
+  "vi": "Nhà ban công sắt uốn hoa văn",
+  "group": "homes",
+  "size": [6, 14, 9],
+  "colors": ["#d9cbb4", "#2f3a33"],
+  "look": "two or three floors with a full width verandah or gallery on thin iron posts, railings and brackets of lace-like cast iron",
+  "above": "a roof with a second lower verandah roof or balcony strip along the whole front",
+  "solid": true,
+  "rank": 1
+}

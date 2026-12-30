@@ -1,0 +1,12 @@
+{
+  "id": "tiledStove",
+  "name": "Tiled stove",
+  "vi": "Lò sưởi ốp gạch men",
+  "group": "home",
+  "size": [1.0, 0.7, 2.0],
+  "colors": ["#3f6b52", "#e8e2d0"],
+  "look": "tall block of glazed green or white tiles with a small iron door and often a bench beside it",
+  "above": "glossy green or white rectangle with a tile grid",
+  "solid": true,
+  "rank": 2
+}

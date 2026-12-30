@@ -1,0 +1,11 @@
+{
+  "id": "hanok",
+  "name": "Hanok house",
+  "vi": "Nhà hanok Hàn Quốc",
+  "group": "homes",
+  "size": [10, 9, 5],
+  "colors": ["#4f5258", "#e9e2d0", "#7a5539"],
+  "look": "one-storey L or U shaped house on a stone base, brown timber posts, white paper-screen doors, dark grey tile roof with upturned eave corners, small yard inside",
+  "above": "dark grey L-shaped roof with lifted corners round a pale yard",
+  "rank": 1
+}

@@ -1,0 +1,11 @@
+{
+  "id": "siheyuanHouse",
+  "name": "Siheyuan courtyard house",
+  "vi": "Tứ hợp viện",
+  "group": "homes",
+  "size": [15, 18, 5],
+  "colors": ["#8a8a86", "#6f716f", "#8c2f24"],
+  "look": "four single-storey grey brick wings with grey tile roofs round a square court with a tree, one red double door off centre in the outer wall",
+  "above": "grey square frame of pitched roofs with a green tree in the middle",
+  "rank": 1
+}

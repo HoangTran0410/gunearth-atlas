@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "id": "scotland",
+  "name": "Scotland",
+  "vi": "Scotland",
+  "base": "britain",
+  "area": [[[54.9, -5.2], [55.8, -2.0], [57.7, -1.7], [60.9, -0.7], [58.7, -7.8], [56.5, -7.8], [55.3, -6.4]]],
+  "tell": ["sandstone tenements", "grey granite and white harled cottages", "dark slate roofs"],
+  "paves": [
+    {"kind": "slab", "colors": ["#8e8b85"], "w": 7},
+    {"kind": "setts", "colors": ["#66645f"], "w": 4, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#c8ab7c", "skin": "stone", "w": 6},
+    {"color": "#9a5d4a", "skin": "stone", "w": 4},
+    {"color": "#9d9d9a", "skin": "stone", "w": 4},
+    {"color": "#ebe9e2", "skin": "plaster", "w": 4}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "slate", "colors": ["#444a52", "#565a60"], "slope": 0.8, "w": 9},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#b0603f"], "slope": 0.8, "w": 1}
+  ],
+  "homes": [
+    {"kind": "tenementBlock", "w": 5, "lot": [15, 24, 10, 14], "floors": [3, 4], "gap": 0, "look": "stone tenement with bay windows and a shared stair"},
+    {"kind": "villa", "w": 5, "lot": [7, 14, 6, 9], "floors": [1, 2], "gap": 4, "look": "low stone or white cottage with a chimney at each gable end"}
+  ],
+  "windows": ["plain", "small"],
+  "trees": [
+    {"kind": "tree", "w": 5},
+    {"kind": "pine", "w": 4},
+    {"kind": "birchTree", "w": 3}
+  ],
+  "yard": [
+    {"kind": "dryStoneWall", "w": 5},
+    {"kind": "wheelieBin", "w": 3}
+  ],
+  "sources": ["https://en.wikipedia.com/wiki/Scottish_Vernacular", "https://wikipedia.com/wiki/Scottish_architect", "https://flemish.wp.st-andrews.ac.uk/2013/12/06/crowsteps-in-fife-the-flemish-connection-part-1/"]
+}

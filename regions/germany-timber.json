@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "germany-timber",
+  "name": "Half-timbered Germany",
+  "vi": "Nước Đức nhà khung gỗ",
+  "base": "german",
+  "area": [[[52.2, 8.0], [52.2, 11.3], [50.5, 11.4], [49.0, 11.0], [48.6, 9.0], [50.0, 7.6], [51.3, 8.0]]],
+  "tell": ["half-timbered house fronts", "steep red-brown tile roofs", "tiled stoves indoors"],
+  "walls": [
+    {"color": "#eee8d8", "skin": "plaster", "w": 7},
+    {"color": "#d9b36a", "skin": "plaster", "w": 2},
+    {"color": "#c98d74", "skin": "plaster", "w": 2},
+    {"color": "#9a5240", "skin": "brick", "w": 1},
+    {"color": "#8b8378", "skin": "stone", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a0503a", "#86473a", "#6f4a40"], "slope": 1.1, "w": 9},
+    {"kind": "gable", "cover": "slate", "colors": ["#46494f"], "slope": 1.1, "w": 2}
+  ],
+  "homes": [
+    {"kind": "timberFrameHouse", "w": 7, "lot": [7, 11, 8, 12], "floors": [2, 4], "gap": 0, "look": "gable to the street, dark beams on pale plaster"},
+    {"kind": "villa", "w": 3, "lot": [9, 13, 9, 12], "floors": [2, 2], "gap": 3, "look": "plain detached house with a steep roof"}
+  ],
+  "home": [
+    {"kind": "tiledStove", "room": "living", "w": 4}
+  ],
+  "sources": ["https://www.deutsche-fachwerkstrasse.de/en/Homepage/Portraet.html", "https://www.germany.travel/en/cities-culture/half-timbered-architectural-towns.html", "https://collections.vam.ac.uk/item/O70748"]
+}

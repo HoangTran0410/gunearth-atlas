@@ -1,0 +1,11 @@
+{
+  "id": "yinYangTiles",
+  "name": "Yin-yang clay tiles",
+  "vi": "Ngói âm dương",
+  "group": "roof",
+  "size": [0.2, 0.25],
+  "colors": ["#6e4a3c", "#57504a"],
+  "look": "small curved clay tiles laid alternately face up and face down, making close round ribs running down the slope, dark with moss",
+  "above": "fine close ribs from ridge to eave, mottled dark brown with green moss",
+  "rank": 1
+}

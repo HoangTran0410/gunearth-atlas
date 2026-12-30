@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "id": "levant",
+  "name": "The Levant",
+  "vi": "Vùng Cận Đông ven Địa Trung Hải",
+  "base": "arab",
+  "area": [[[37, 35.8], [36.8, 39], [33.5, 39], [31, 37.5], [29.3, 35.2], [31.2, 34.2], [34, 35.4], [36.2, 35.7]]],
+  "tell": ["cream limestone houses", "flat roofs with water tanks", "olive trees", "triple arched windows", "red tiled old houses"],
+  "paves": [
+    {"kind": "slab", "colors": ["#cfc3a8"], "w": 5, "where": "lane"},
+    {"kind": "concrete", "colors": ["#a8a49a"], "w": 3},
+    {"kind": "dust", "colors": ["#bda987"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#ddcfae", "skin": "stone", "w": 7},
+    {"color": "#cdbb93", "skin": "stone", "w": 4},
+    {"color": "#e8e2d2", "skin": "plaster", "w": 3},
+    {"color": "#c9b28c", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#c2bbab", "#aea696"], "slope": 0, "w": 8},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b5563c"], "slope": 0.45, "w": 1.5},
+    {"kind": "dome", "cover": "concrete", "colors": ["#d3cab4"], "slope": 0.4, "w": 0.3}
+  ],
+  "homes": [
+    {"kind": "block", "w": 5, "lot": [10, 18, 10, 16], "floors": [3, 5], "gap": 3, "look": "stone faced flats with balconies"},
+    {"kind": "villa", "w": 3, "lot": [9, 14, 9, 14], "floors": [1, 3], "gap": 3, "look": "stone house, three arches in front"},
+    {"kind": "courtyardHouse", "w": 1, "lot": [9, 14, 9, 14], "floors": [1, 2], "gap": 0, "look": "old town house round a court"}
+  ],
+  "windows": ["arch", "balcony", "shutters", "small"],
+  "trees": [
+    {"kind": "oliveTree", "w": 6},
+    {"kind": "cypress", "w": 3},
+    {"kind": "pine", "w": 2},
+    {"kind": "datePalm", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "pricklyPear", "w": 2},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "spiceStall", "w": 2},
+    {"kind": "cafeTable", "w": 2},
+    {"kind": "utilityPole", "w": 2},
+    {"kind": "trashCan", "w": 1}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 6},
+    {"kind": "satelliteDish", "w": 4},
+    {"kind": "waterJar", "w": 1}
+  ],
+  "crops": [
+    {"kind": "vineRow", "w": 2},
+    {"kind": "wheat", "w": 1}
+  ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "floorCushions", "room": "living", "w": 2},
+    {"kind": "trayTable", "room": "living", "w": 2},
+    {"kind": "rug", "room": "living", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Liwan", "https://www.wikipedia.org/wiki/Palestinian_architecture", "https://en.wikipedia.org/wiki/Lebanese_architecture"]
+}

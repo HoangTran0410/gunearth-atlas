@@ -1,0 +1,12 @@
+{
+  "id": "shotgunHouse",
+  "name": "Shotgun house",
+  "vi": "Nhà ống gỗ kiểu New Orleans",
+  "group": "homes",
+  "size": [4.5, 16, 5],
+  "colors": ["#7fae9e", "#e9d9a6"],
+  "look": "narrow one-floor painted wooden house raised on brick piers, a porch with a bracketed eave over tall shuttered doors",
+  "above": "a very long thin gable roof, short porch at the street end",
+  "solid": true,
+  "rank": 1
+}

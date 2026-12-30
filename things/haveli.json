@@ -1,0 +1,12 @@
+{
+  "id": "haveli",
+  "name": "Haveli courtyard mansion",
+  "vi": "Dinh thự haveli có sân trong",
+  "group": "homes",
+  "size": [12, 14, 9],
+  "colors": ["#d1a46a", "#c97f68"],
+  "look": "two or three storeys of carved sandstone around a square open court, projecting stone balconies on the front, flat terrace",
+  "above": "a flat roof with a square hole for the courtyard and small domed corner kiosks",
+  "solid": true,
+  "rank": 2
+}

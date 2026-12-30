@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "pakistan",
+  "name": "Pakistan: Punjab and Sindh",
+  "vi": "Pakistan, vùng Punjab và Sindh",
+  "base": "india",
+  "area": [[[35, 71.5], [34, 74], [31, 74.6], [28, 71], [24, 70.5], [23.8, 68], [25, 66.5], [29, 67], [32, 69.5]]],
+  "tell": ["tan brick walls", "flat roofs with parapets", "wooden balcony windows", "rope cots in courtyards", "clay ovens"],
+  "paves": [
+    {"kind": "dust", "colors": ["#bea581"], "w": 6},
+    {"kind": "brick", "colors": ["#a9785c"], "w": 3, "where": "lane"},
+    {"kind": "concrete", "colors": ["#a39e94"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#b98562", "skin": "brick", "w": 5},
+    {"color": "#dcc9a4", "skin": "plaster", "w": 4},
+    {"color": "#a96a50", "skin": "brick", "w": 2},
+    {"color": "#e9e3d4", "skin": "plaster", "w": 2},
+    {"color": "#9fbcae", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#b9a07c"], "slope": 0, "w": 5},
+    {"kind": "flat", "cover": "concrete", "colors": ["#b6ad9c"], "slope": 0, "w": 5}
+  ],
+  "homes": [
+    {"kind": "courtyardHouse", "w": 5, "lot": [7, 12, 8, 15], "floors": [1, 2], "gap": 0, "look": "high wall, gate, open yard"},
+    {"kind": "rowHouse", "w": 4, "lot": [4, 7, 8, 14], "floors": [2, 3], "gap": 0, "look": "narrow old town house with a balcony"},
+    {"kind": "haveli", "w": 1, "lot": [10, 16, 10, 18], "floors": [2, 3], "gap": 0, "look": "old carved mansion"}
+  ],
+  "windows": ["jharokha", "shutters", "small", "arch"],
+  "trees": [
+    {"kind": "tree", "w": 5},
+    {"kind": "acacia", "w": 2},
+    {"kind": "datePalm", "w": 1},
+    {"kind": "eucalyptus", "w": 2},
+    {"kind": "banyan", "w": 0.5}
+  ],
+  "street": [
+    {"kind": "autoRickshaw", "w": 5},
+    {"kind": "motorbike", "w": 6},
+    {"kind": "streetFood", "w": 2},
+    {"kind": "tangledPole", "w": 3},
+    {"kind": "buffaloCart", "w": 1}
+  ],
+  "yard": [
+    {"kind": "charpoy", "w": 6},
+    {"kind": "tandoor", "w": 3},
+    {"kind": "waterTank", "w": 2},
+    {"kind": "waterJar", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 5},
+    {"kind": "cornStalks", "w": 1},
+    {"kind": "ricePaddy", "w": 1}
+  ],
+  "home": [
+    {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "floorCushions", "room": "living", "w": 2},
+    {"kind": "crate", "room": "kitchen", "w": 1}
+  ],
+  "sources": ["https://core.ac.uk/download/33355221.pdf", "https://www.wikipedia.org/wiki/Pakistani_architecture", "https://en.wikipedia.org/wiki/Charpai"]
+}

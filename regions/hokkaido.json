@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "hokkaido",
+  "name": "Hokkaido",
+  "vi": "Hokkaido",
+  "base": "japan",
+  "area": [[[45.6, 141.9], [44.4, 143.2], [44.4, 145.4], [43.3, 145.9], [41.9, 143.2], [41.3, 140.0], [43.3, 139.9]]],
+  "tell": ["coloured metal roofs", "farm silos and red barns", "birch and fir", "wide open fields"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#a3a29d"], "w": 6},
+    {"kind": "smallTiles", "colors": ["#a06a58", "#96928a"], "w": 2},
+    {"kind": "gravel", "colors": ["#9c9688"], "w": 3, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#d8d5cc", "skin": "panel", "w": 4},
+    {"color": "#8a8f94", "skin": "metal", "w": 3},
+    {"color": "#b9a68a", "skin": "panel", "w": 3},
+    {"color": "#a8483a", "skin": "boards", "w": 2},
+    {"color": "#5f6a78", "skin": "panel", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a8423a", "#3f6896", "#3f7a5a", "#5a5e62"], "slope": 0.7, "w": 7},
+    {"kind": "shed", "cover": "metalSheet", "colors": ["#5a5e62", "#6a3a36"], "slope": 0.2, "w": 3},
+    {"kind": "flat", "cover": "metalSheet", "colors": ["#8a8f94"], "slope": 0, "w": 2}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 7, "lot": [8, 12, 9, 13], "floors": [2, 2], "gap": 4, "look": "compact well sealed house with a raised entrance porch and a tank by the wall"},
+    {"kind": "block", "w": 1, "lot": [20, 40, 10, 15], "floors": [3, 10], "gap": 8, "look": "plain apartment block"}
+  ],
+  "windows": ["small", "wide"],
+  "trees": [
+    {"kind": "birchTree", "w": 6},
+    {"kind": "snowSpruce", "w": 3},
+    {"kind": "pine", "w": 3},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "lavender", "w": 2},
+    {"kind": "flowerBed", "w": 2},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "vending", "w": 3},
+    {"kind": "utilityPole", "w": 3},
+    {"kind": "streetLight", "w": 3}
+  ],
+  "yard": [
+    {"kind": "silo", "w": 4},
+    {"kind": "haybale", "w": 4},
+    {"kind": "woodPile", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 4},
+    {"kind": "cornStalks", "w": 4},
+    {"kind": "sunflower", "w": 1}
+  ],
+  "home": [
+    {"kind": "kotatsu", "room": "living", "w": 3},
+    {"kind": "sofa", "room": "living", "w": 3},
+    {"kind": "fireplace", "room": "living", "w": 2}
+  ],
+  "sources": ["https://www.sapporo.travel/en/bunkazaisanpo/sekisetsukanreitoshi/", "https://www.visit-hokkaido.jp/en/spot/detail_13160.html", "https://www.mlit.go.jp/tagengo-db/en/R2-00525.html"]
+}

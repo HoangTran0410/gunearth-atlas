@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "id": "swahili-coast",
+  "name": "Swahili coast",
+  "vi": "Bờ biển Swahili",
+  "base": "africa",
+  "area": [[[2.3, 45.5], [1.8, 45.6], [-4.5, 40], [-5, 39], [-10.5, 39.8], [-15.2, 40.9], [-15, 40], [-10.5, 39], [-7, 38.6], [-4, 39], [-1.5, 40.5]]],
+  "tell": ["white coral stone houses", "palm thatch roofs", "coconut palms on pale sand", "wooden boats", "carved wooden balconies"],
+  "paves": [
+    {"kind": "dust", "colors": ["#d8c8a6"], "w": 6},
+    {"kind": "slab", "colors": ["#b9ad96"], "w": 3, "where": "lane"},
+    {"kind": "dust", "colors": ["#e2d4b0"], "w": 3, "where": "seafront"}
+  ],
+  "walls": [
+    {"color": "#ece7da", "skin": "plaster", "w": 5},
+    {"color": "#cbbfa6", "skin": "stone", "w": 4},
+    {"color": "#b88a62", "skin": "mud", "w": 2},
+    {"color": "#d9c48e", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "thatch", "colors": ["#9a8258", "#7d6a45"], "slope": 0.7, "w": 4},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9a5f43", "#a3a5a2"], "slope": 0.35, "w": 4},
+    {"kind": "flat", "cover": "concrete", "colors": ["#d0c9b8"], "slope": 0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "courtyardHouse", "w": 4, "lot": [7, 12, 9, 16], "floors": [2, 3], "gap": 0, "look": "stone town house, carved door, stone bench by it"},
+    {"kind": "villa", "w": 5, "lot": [6, 10, 7, 12], "floors": [1, 1], "gap": 3, "look": "mud house with palm thatch"}
+  ],
+  "windows": ["mashrabiya", "shutters", "arch", "small"],
+  "trees": [
+    {"kind": "palm", "w": 8},
+    {"kind": "tree", "w": 3},
+    {"kind": "baobab", "w": 1},
+    {"kind": "frangipani", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 3},
+    {"kind": "bougainvillea", "w": 2}
+  ],
+  "street": [
+    {"kind": "autoRickshaw", "w": 3},
+    {"kind": "motorbike", "w": 3},
+    {"kind": "streetFood", "w": 2},
+    {"kind": "spiceStall", "w": 2}
+  ],
+  "yard": [
+    {"kind": "pirogue", "w": 3},
+    {"kind": "waterJar", "w": 2},
+    {"kind": "woodPile", "w": 1}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 2},
+    {"kind": "ricePaddy", "w": 1}
+  ],
+  "home": [
+    {"kind": "bed", "room": "bed", "w": 3},
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "bench", "room": "living", "w": 2},
+    {"kind": "trayTable", "room": "living", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Swahili_architecture", "https://whc.unesco.org/en/urban-heritage-atlas/stone-town", "https://www.archnet.org/sites/6076"]
+}

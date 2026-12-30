@@ -1,0 +1,13 @@
+{
+  "bases": ["vietnam", "thai", "japan", "korea", "china", "india", "gulf", "turkey", "greek", "arab", "africa", "alpine", "mediterranean", "britain", "dutch", "paris", "german", "nordic", "soviet", "usWest", "usEast", "usSuburb", "latin", "oceania", "polar"],
+  "pave": ["slab", "smallTiles", "setts", "brick", "concrete", "dust", "waves", "hex", "gravel"],
+  "roof": ["clayTiles", "slate", "concrete", "metalSheet"],
+  "homes": ["rowHouse", "villa", "block"],
+  "window": ["plain", "shutters", "balcony", "wide", "arch", "small"],
+  "tree": ["acacia", "arecaPalm", "banyan", "baobab", "birchTree", "cypress", "datePalm", "eucalyptus", "flameTree", "frangipani", "ginkgo", "oliveTree", "palm", "pine", "planeTree", "sakura", "snowSpruce", "tree"],
+  "shrub": ["agave", "bamboo", "banana", "bougainvillea", "bush", "fern", "flower", "flowerBed", "hedge", "joshuaTree", "lavender", "planter", "saguaro", "snowDrift", "tulipBed"],
+  "street": ["autoRickshaw", "banhMiCart", "bench", "bikeRack", "blueMailbox", "bollard", "buffaloCart", "busShelter", "cafeTable", "festivalFlag", "fountain", "hatStall", "hydrant", "incenseAltar", "lanterns", "mailbox", "morrisColumn", "motorbike", "newsKiosk", "phoneBox", "pillarBox", "schoolBusStop", "spiceStall", "spiritHouse", "stoneLantern", "streetFood", "streetLight", "streetSign", "tangledPole", "trashCan", "utilityPole", "vending", "waterTank", "wheelieBin"],
+  "yard": ["haybale", "picnicTable", "satelliteDish", "strawStack", "waterJar", "well", "woodPile"],
+  "crop": ["cornStalks", "ricePaddy", "sunflower", "teaBush", "vineRow", "wheat"],
+  "home": ["altar", "armchair", "bathtub", "bed", "bench", "bookcase", "coffeeTable", "counter", "crate", "desk", "fireplace", "floorLamp", "fridge", "kitchenSink", "nightstand", "piano", "roundTable", "rug", "shelf", "sofa", "table", "toilet", "tv", "wardrobe", "washbasin", "washer"]
+}

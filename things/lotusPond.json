@@ -1,0 +1,11 @@
+{
+  "id": "lotusPond",
+  "name": "Lotus pond",
+  "vi": "Đầm sen",
+  "group": "crop",
+  "size": [3, 3, 1],
+  "colors": ["#5f8f4a", "#e28aa6", "#5d7a78"],
+  "look": "shallow water covered with big round leaves on stalks and a few pink flowers",
+  "above": "overlapping green discs on water with pink dots",
+  "rank": 2
+}

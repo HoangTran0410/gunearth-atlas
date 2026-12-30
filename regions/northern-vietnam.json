@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "id": "northern-vietnam",
+  "name": "Hanoi and the Red River delta",
+  "vi": "Hà Nội và đồng bằng sông Hồng",
+  "base": "vietnam",
+  "area": [[[21.6, 105.3], [21.4, 106.4], [21.1, 107.0], [20.5, 106.7], [19.9, 106.1], [20.2, 105.6], [21.0, 105.3]]],
+  "tell": ["narrow tube houses", "motorbikes everywhere", "low plastic stools on the pavement", "red tile village courtyards", "lotus ponds and rice"],
+  "paves": [
+    {"kind": "slab", "colors": ["#a59f95", "#8f897f"], "w": 5},
+    {"kind": "smallTiles", "colors": ["#a8705c", "#9a9288"], "w": 3},
+    {"kind": "brick", "colors": ["#a4553f"], "w": 4, "where": "yard"},
+    {"kind": "concrete", "colors": ["#a9a6a0"], "w": 4, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#e3c877", "skin": "plaster", "w": 4},
+    {"color": "#d9d2c3", "skin": "plaster", "w": 4},
+    {"color": "#c9b08a", "skin": "plaster", "w": 2},
+    {"color": "#a9c2b4", "skin": "plaster", "w": 1},
+    {"color": "#a65a44", "skin": "brick", "w": 3},
+    {"color": "#c8ccca", "skin": "tiles", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#9a968e", "#b0aba2"], "slope": 0, "w": 4},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a4503a", "#8a4636"], "slope": 0.6, "w": 5},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#b0473a", "#4f7896", "#9aa0a3"], "slope": 0.3, "w": 4}
+  ],
+  "homes": [
+    {"kind": "tubeHouse", "w": 6, "lot": [3, 5, 12, 30], "floors": [2, 5], "gap": 0, "look": "shop or motorbikes at street level, balconies above"},
+    {"kind": "rowHouse", "w": 3, "lot": [6, 10, 6, 10], "floors": [1, 1], "gap": 2, "look": "old village house of three or five bays with a brick yard and a pond in front"}
+  ],
+  "windows": ["balcony", "shutters"],
+  "trees": [
+    {"kind": "banyan", "w": 2},
+    {"kind": "arecaPalm", "w": 3},
+    {"kind": "flameTree", "w": 2},
+    {"kind": "tree", "w": 3}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 3},
+    {"kind": "bamboo", "w": 3},
+    {"kind": "planter", "w": 2}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 9},
+    {"kind": "plasticStools", "w": 5},
+    {"kind": "streetFood", "w": 4},
+    {"kind": "tangledPole", "w": 5},
+    {"kind": "incenseAltar", "w": 1}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 4},
+    {"kind": "waterJar", "w": 2},
+    {"kind": "strawStack", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 8},
+    {"kind": "lotusPond", "w": 2},
+    {"kind": "cornStalks", "w": 1}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 8},
+    {"kind": "plankBed", "room": "living", "w": 3},
+    {"kind": "lowTable", "room": "kitchen", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Tube_house", "https://en.vietnamplus.vn/unique-ancient-houses-in-red-river-delta-post205823.vnp", "https://repositum.tuwien.at/handle/20.500.12708/182970"]
+}

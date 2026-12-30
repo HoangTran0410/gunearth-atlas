@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "queensland",
+  "name": "Queensland and the Australian tropics",
+  "vi": "Queensland, Úc",
+  "base": "oceania",
+  "area": [[[-10.5, 142], [-16.5, 146.2], [-21, 150], [-24.5, 153.5], [-30, 153.7], [-30, 150], [-22, 147], [-18, 144]]],
+  "tell": ["timber houses high on stumps with verandahs", "corrugated metal roofs", "mango and red flame trees", "rotary clothes lines"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#b7b2a7"], "w": 7},
+    {"kind": "dust", "colors": ["#b47c52"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#ece5d3", "skin": "boards", "w": 3},
+    {"color": "#a9c4c0", "skin": "boards", "w": 3},
+    {"color": "#d9c08a", "skin": "boards", "w": 3},
+    {"color": "#8d9fae", "skin": "boards", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#b9bdbc", "#8f4a3b", "#66727a"], "slope": 0.45, "w": 9},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a9adac"], "slope": 0.45, "w": 2}
+  ],
+  "homes": [
+    {"kind": "queenslanderHouse", "w": 8, "lot": [15, 20, 25, 40], "floors": [1, 1], "gap": 4, "look": "raised timber house, stair to the verandah"},
+    {"kind": "villa", "w": 3, "lot": [15, 18, 25, 35], "floors": [1, 1], "gap": 3, "look": "low brick house with lawn"},
+    {"kind": "block", "w": 1, "lot": [20, 30, 25, 40], "floors": [8, 30], "gap": 6, "look": "beach apartment tower"}
+  ],
+  "windows": ["shutters", "wide"],
+  "trees": [
+    {"kind": "flameTree", "w": 3},
+    {"kind": "jacaranda", "w": 3},
+    {"kind": "eucalyptus", "w": 4},
+    {"kind": "palm", "w": 3},
+    {"kind": "frangipani", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 2},
+    {"kind": "bougainvillea", "w": 2},
+    {"kind": "fern", "w": 1}
+  ],
+  "yard": [
+    {"kind": "hillsHoist", "w": 5},
+    {"kind": "waterTank", "w": 3}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Queenslander_(architecture)", "https://theconversation.com/sublime-design-the-queenslander-27225", "https://www.wikipedia.org/wiki/Hills_Hoist"]
+}

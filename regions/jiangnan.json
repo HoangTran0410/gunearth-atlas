@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "id": "jiangnan",
+  "name": "Jiangnan water towns",
+  "vi": "Cổ trấn sông nước Giang Nam",
+  "base": "china",
+  "area": [[[32.0, 118.8], [32.0, 121.0], [30.8, 121.9], [29.8, 121.6], [29.5, 119.5], [29.7, 117.8], [30.5, 118.2]]],
+  "tell": ["white walls with black tile roofs", "stone slab lanes beside canals", "weeping willows", "small wooden boats"],
+  "paves": [
+    {"kind": "stoneSlabs", "colors": ["#8f8d86", "#a09e96"], "w": 6, "where": "lane"},
+    {"kind": "slab", "colors": ["#a9a69e"], "w": 4},
+    {"kind": "setts", "colors": ["#8a8880"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#e8e6de", "skin": "plaster", "w": 9},
+    {"color": "#c9c6bc", "skin": "plaster", "w": 3},
+    {"color": "#6b4a34", "skin": "boards", "w": 2},
+    {"color": "#8a8a86", "skin": "brick", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "yinYangTiles", "colors": ["#3e4144", "#4c5054"], "slope": 0.55, "w": 9}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 7, "lot": [4, 8, 10, 20], "floors": [1, 2], "gap": 0, "look": "white house on the water with black tiles and stepped horse-head gable walls"},
+    {"kind": "block", "w": 3, "lot": [30, 50, 12, 16], "floors": [6, 18], "gap": 14, "look": "apartment slab"}
+  ],
+  "windows": ["woodLattice", "shutters"],
+  "trees": [
+    {"kind": "weepingWillow", "w": 7},
+    {"kind": "planeTree", "w": 2},
+    {"kind": "ginkgo", "w": 2},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "bamboo", "w": 3},
+    {"kind": "planter", "w": 2},
+    {"kind": "flower", "w": 1}
+  ],
+  "street": [
+    {"kind": "lanterns", "w": 5},
+    {"kind": "motorbike", "w": 3},
+    {"kind": "cafeTable", "w": 2}
+  ],
+  "yard": [
+    {"kind": "pirogue", "w": 5},
+    {"kind": "waterJar", "w": 3}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 5},
+    {"kind": "lotusPond", "w": 3},
+    {"kind": "teaBush", "w": 2}
+  ],
+  "home": [
+    {"kind": "roundTable", "room": "living", "w": 4},
+    {"kind": "altar", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 4}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Water_town_(China)", "https://www.lonelyplanet.com/articles/eastern-china-water-towns", "https://en.wikipedia.org/wiki/Hui_Style_architecture"]
+}

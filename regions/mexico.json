@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "mexico",
+  "name": "Mexico",
+  "vi": "Mexico",
+  "base": "latin",
+  "area": [[[32.6, -117.1], [31.3, -111], [31.8, -106.5], [29.5, -101], [26, -97.1], [21, -97], [18.7, -92], [21.3, -90.4], [21.7, -86.7], [18.2, -87.6], [17.8, -89.2], [17.8, -91], [14.5, -92.2], [15.6, -97], [20, -106], [23, -110], [28, -114]]],
+  "tell": ["flat roofs with black water tanks", "strong painted block walls", "purple jacarandas", "food stalls under tarps"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#aea89c"], "w": 7},
+    {"kind": "slab", "colors": ["#9e968a"], "w": 2, "where": "square"},
+    {"kind": "dust", "colors": ["#b19670"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#d96a45", "skin": "plaster", "w": 3},
+    {"color": "#e5b23f", "skin": "plaster", "w": 3},
+    {"color": "#4a93a6", "skin": "plaster", "w": 3},
+    {"color": "#c94f7c", "skin": "plaster", "w": 3},
+    {"color": "#e9e1cf", "skin": "plaster", "w": 3},
+    {"color": "#a6a39b", "skin": "stone", "w": 2},
+    {"color": "#b0654a", "skin": "brick", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#b6ada0", "#a44e38"], "slope": 0, "w": 9},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a9593a"], "slope": 0.4, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 7, "lot": [5, 9, 12, 20], "floors": [1, 3], "gap": 0, "look": "box house of painted block, barred windows, metal garage door, tanks on the roof"},
+    {"kind": "block", "w": 2, "lot": [15, 25, 15, 30], "floors": [4, 10], "gap": 2, "look": "apartment block"},
+    {"kind": "villa", "w": 1, "lot": [10, 18, 15, 30], "floors": [1, 2], "gap": 2, "look": "walled house with a garden"}
+  ],
+  "windows": ["plain", "balcony", "arch"],
+  "trees": [
+    {"kind": "jacaranda", "w": 4},
+    {"kind": "tree", "w": 3},
+    {"kind": "palm", "w": 2},
+    {"kind": "flameTree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "agave", "w": 3}
+  ],
+  "street": [
+    {"kind": "tarpStall", "w": 5},
+    {"kind": "utilityPole", "w": 4},
+    {"kind": "streetFood", "w": 2},
+    {"kind": "trashCan", "w": 1}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 6}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 5}
+  ],
+  "sources": ["https://www.juliusbaer.com/en/insights/future-cities/running-out-of-water-in-a-liquid-paradise/", "https://mexiconewsdaily.com/news/jacarandas-are-blooming-in-mexico-city", "https://mexconnect.com/?p=3564"]
+}

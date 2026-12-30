@@ -1,0 +1,12 @@
+{
+  "id": "rockingChair",
+  "name": "Rocking chair",
+  "vi": "Ghế bập bênh",
+  "group": "home",
+  "size": [0.7, 1, 1.1],
+  "colors": ["#7a4f2e", "#cfae78"],
+  "look": "wooden chair on curved runners with a slatted or cane back",
+  "above": "a chair with two curved rails under it",
+  "solid": true,
+  "rank": 2
+}

@@ -1,0 +1,12 @@
+{
+  "id": "teaPlatform",
+  "name": "Raised tea platform",
+  "vi": "Sập uống trà ngoài sân",
+  "group": "yard",
+  "size": [2.2, 1.8, 1.2],
+  "colors": ["#7a5238", "#a8323a"],
+  "look": "wooden platform with low rails on three sides, red patterned mattresses and a low table in the middle",
+  "above": "a square frame with red cushions round a small table",
+  "solid": true,
+  "rank": 1
+}

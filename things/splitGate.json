@@ -1,0 +1,11 @@
+{
+  "id": "splitGate",
+  "name": "Balinese split gate",
+  "vi": "Cổng chẻ đôi kiểu Bali",
+  "group": "yard",
+  "size": [3, 1, 4],
+  "colors": ["#a65a44", "#8c8578"],
+  "look": "two mirrored stepped towers of red brick and grey carved stone with flat inner faces and an open gap between them, joined to the yard wall",
+  "above": "two narrow stepped blocks with a gap in a long wall",
+  "rank": 1
+}

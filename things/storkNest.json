@@ -1,0 +1,12 @@
+{
+  "id": "storkNest",
+  "name": "Stork nest on a pole",
+  "vi": "Tổ cò trên cột",
+  "group": "street",
+  "size": [1.6, 1.6, 8],
+  "colors": ["#8a7252", "#f4f2ec"],
+  "look": "tall pole topped by a wide flat nest of sticks with a white stork standing in it",
+  "above": "brown ring of sticks with a white bird",
+  "solid": true,
+  "rank": 1
+}

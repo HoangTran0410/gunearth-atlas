@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "id": "madagascar",
+  "name": "Madagascar highlands and coast",
+  "vi": "Madagascar",
+  "base": "africa",
+  "area": [[[-11.8, 49.2], [-15.5, 50.7], [-25, 47.2], [-25.8, 45], [-22, 43], [-16, 44.2], [-13, 48]]],
+  "tell": ["tall red brick houses with verandas", "steep tiled roofs", "cobbled hill streets", "fan shaped traveller trees", "rice paddies in red earth"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a85538", "#9d5036"], "w": 6},
+    {"kind": "setts", "colors": ["#8c8078"], "w": 3, "where": "lane"},
+    {"kind": "setts", "colors": ["#948880"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#a85a3f", "skin": "brick", "w": 6},
+    {"color": "#c4795a", "skin": "mud", "w": 2},
+    {"color": "#e3c9a4", "skin": "plaster", "w": 2},
+    {"color": "#d9a3a0", "skin": "plaster", "w": 1},
+    {"color": "#8a6a48", "skin": "boards", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#9a4c38", "#7e4a3c"], "slope": 0.9, "w": 5},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#94705a", "#a7a9a6"], "slope": 0.6, "w": 2},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8d7748"], "slope": 0.9, "w": 2}
+  ],
+  "homes": [
+    {"kind": "merinaHouse", "w": 7, "lot": [6, 10, 6, 9], "floors": [2, 3], "gap": 3, "look": "brick with a pillared veranda"},
+    {"kind": "villa", "w": 3, "lot": [4, 8, 4, 8], "floors": [1, 1], "gap": 4, "look": "small wood or thatch house"}
+  ],
+  "windows": ["shutters", "small"],
+  "trees": [
+    {"kind": "ravenala", "w": 3},
+    {"kind": "jacaranda", "w": 2},
+    {"kind": "palm", "w": 2},
+    {"kind": "eucalyptus", "w": 3},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 3},
+    {"kind": "pricklyPear", "w": 2},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "cycleRickshaw", "w": 3},
+    {"kind": "buffaloCart", "w": 2},
+    {"kind": "minibusTaxi", "w": 2},
+    {"kind": "spiceStall", "w": 1}
+  ],
+  "yard": [
+    {"kind": "strawStack", "w": 2},
+    {"kind": "woodPile", "w": 2},
+    {"kind": "waterJar", "w": 1},
+    {"kind": "pirogue", "w": 0.5}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 8},
+    {"kind": "cornStalks", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Madagascar", "https://en.wikipedia.org/wiki/Ravenala_madagascariensis", "https://roughguides.com/madagascar/antananarivo-around"]
+}

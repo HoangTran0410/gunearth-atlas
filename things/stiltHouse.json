@@ -1,0 +1,11 @@
+{
+  "id": "stiltHouse",
+  "name": "Stilt house",
+  "vi": "Nhà sàn",
+  "group": "homes",
+  "size": [8, 7, 6],
+  "colors": ["#8a6a4a", "#9aa0a3", "#5f7f8a"],
+  "look": "wooden house raised about two metres on posts, open space underneath, steps or ladder up to a veranda, gable roof of metal or thatch",
+  "above": "gable roof with a veranda deck and post tops showing round the edge",
+  "rank": 1
+}

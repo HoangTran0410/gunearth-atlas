@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "balkans",
+  "name": "Balkan mountain towns",
+  "vi": "Phố núi vùng Balkan",
+  "base": "turkey",
+  "area": [[[45.9, 15.0], [45.3, 19.0], [44.5, 22.5], [44.2, 27.5], [42.0, 28.0], [41.2, 26.3], [40.9, 23.5], [40.2, 21.0], [39.7, 20.1], [42.5, 17.8], [44.5, 14.5]]],
+  "tell": ["white upper floors jutting over stone bases", "stone slab and red tile roofs", "vine pergolas"],
+  "paves": [
+    {"kind": "setts", "colors": ["#a59f92", "#8c877c"], "w": 6, "where": "lane"},
+    {"kind": "slab", "colors": ["#aca69a"], "w": 5}
+  ],
+  "walls": [
+    {"color": "#eeebe0", "skin": "plaster", "w": 7},
+    {"color": "#b8ad97", "skin": "stone", "w": 4},
+    {"color": "#d9b074", "skin": "plaster", "w": 2},
+    {"color": "#b9705a", "skin": "brick", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b0623f", "#954f3a"], "slope": 0.5, "w": 7},
+    {"kind": "hip", "cover": "stoneSlates", "colors": ["#8a8a86", "#6b6a66"], "slope": 0.5, "w": 3}
+  ],
+  "homes": [
+    {"kind": "balconyHouse", "w": 4, "lot": [8, 12, 8, 12], "floors": [2, 3], "gap": 2, "look": "stone ground floor, wider white upper floor with many windows and deep eaves"},
+    {"kind": "villa", "w": 4, "lot": [8, 13, 8, 11], "floors": [1, 3], "gap": 3, "look": "family house with a tiled roof and yard"},
+    {"kind": "block", "w": 2, "lot": [15, 30, 10, 14], "floors": [4, 8], "gap": 5, "look": "socialist-era apartment block"}
+  ],
+  "windows": ["plain", "small", "balcony"],
+  "trees": [
+    {"kind": "tree", "w": 7},
+    {"kind": "pine", "w": 3},
+    {"kind": "poplar", "w": 1}
+  ],
+  "yard": [
+    {"kind": "grapePergola", "w": 4},
+    {"kind": "woodPile", "w": 3},
+    {"kind": "haybale", "w": 1}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 4},
+    {"kind": "sunflower", "w": 3},
+    {"kind": "wheat", "w": 3},
+    {"kind": "vineRow", "w": 2}
+  ],
+  "sources": ["https://eprints.unite.edu.mk/1483/1/JAS%20SUT%202023%20Final%2031.10.2023-126-135.pdf", "https://whc.unesco.org/ES/list/569", "https://EN.wikipedia.com/wiki/Albanian_architecture"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "handPump",
+  "name": "Cast iron street pump",
+  "vi": "Máy bơm tay bằng gang",
+  "group": "street",
+  "size": [0.6, 1.0, 2],
+  "colors": ["#35412e", "#565f4d"],
+  "look": "ornate dark green iron post with a long curved handle and an animal-head spout",
+  "above": "dark green dot with a curved bar",
+  "solid": true,
+  "rank": 2
+}

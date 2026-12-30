@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "id": "yemen",
+  "name": "Yemen highland tower towns",
+  "vi": "Phố nhà tháp ở Yemen",
+  "base": "gulf",
+  "area": [[[17.5, 43.3], [19, 52], [16.6, 53.1], [14, 48.5], [12.6, 45], [12.7, 43.3], [16.3, 42.7]]],
+  "tell": ["tall brown brick tower houses", "white gypsum window frames", "coloured glass arches", "floor cushion sitting rooms", "terraced mountain fields"],
+  "paves": [
+    {"kind": "dust", "colors": ["#b39c7c"], "w": 5},
+    {"kind": "setts", "colors": ["#7d766b"], "w": 4, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#9a6446", "skin": "brick", "w": 6},
+    {"color": "#8c7a66", "skin": "stone", "w": 4},
+    {"color": "#c2a077", "skin": "mud", "w": 3},
+    {"color": "#f0ebe0", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#a98d6c", "#c2b59e"], "slope": 0, "w": 9}
+  ],
+  "homes": [
+    {"kind": "towerHouse", "w": 6, "lot": [5, 9, 6, 10], "floors": [4, 7], "gap": 0, "look": "stone base, brick above, white bands"},
+    {"kind": "courtyardHouse", "w": 2, "lot": [8, 12, 8, 12], "floors": [1, 2], "gap": 0, "look": "low mud house"}
+  ],
+  "windows": ["qamariya", "mashrabiya", "small"],
+  "trees": [
+    {"kind": "datePalm", "w": 2},
+    {"kind": "acacia", "w": 3},
+    {"kind": "tree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "pricklyPear", "w": 2},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 3},
+    {"kind": "spiceStall", "w": 3}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 3},
+    {"kind": "satelliteDish", "w": 2},
+    {"kind": "waterJar", "w": 2}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 2},
+    {"kind": "cornStalks", "w": 2}
+  ],
+  "home": [
+    {"kind": "floorCushions", "room": "living", "w": 8},
+    {"kind": "rug", "room": "living", "w": 4},
+    {"kind": "trayTable", "room": "living", "w": 3}
+  ],
+  "sources": ["https://en.wikipedia.com/wiki/Architecture_of_Yemen", "https://archive.aramcoworld.com/issue/200601/sana.a.rising.htm", "https://cales.arizona.edu/OALS/ALN/aln28/jeffery.html"]
+}

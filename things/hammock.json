@@ -1,0 +1,11 @@
+{
+  "id": "hammock",
+  "name": "Hammock",
+  "vi": "Võng",
+  "group": "home",
+  "size": [2.5, 0.9, 1],
+  "colors": ["#3f8a7a", "#b0483a"],
+  "look": "striped net or cloth slung in a curve between two posts or a metal stand",
+  "above": "long pointed oval of stripes",
+  "rank": 2
+}

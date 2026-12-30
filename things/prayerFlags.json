@@ -1,0 +1,11 @@
+{
+  "id": "prayerFlags",
+  "name": "Prayer flag lines",
+  "vi": "Dây cờ cầu nguyện",
+  "group": "street",
+  "size": [6, 0.3, 3],
+  "colors": ["#2f62a8", "#e9e6de", "#c23b32", "#3f8a4a", "#e0b43a"],
+  "look": "sagging rope strung between poles or roofs carrying small square cloths in blue, white, red, green and yellow",
+  "above": "dotted line of five repeating colours",
+  "rank": 1
+}

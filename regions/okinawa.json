@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "okinawa",
+  "name": "Okinawa and the Ryukyu islands",
+  "vi": "Okinawa",
+  "base": "japan",
+  "area": [[[25.0, 122.9], [25.0, 125.5], [24.0, 125.5], [24.0, 122.9]], [[27.1, 126.6], [27.1, 128.4], [26.0, 128.4], [26.0, 126.6]], [[28.6, 128.3], [28.6, 130.1], [27.0, 130.1], [27.0, 128.3]]],
+  "tell": ["red tile roofs with white mortar", "shisa lions", "coral stone walls", "white flat concrete houses", "palms and hibiscus"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#b7b3a8"], "w": 5},
+    {"kind": "gravel", "colors": ["#d8d0bc"], "w": 4, "where": "yard"},
+    {"kind": "stoneSlabs", "colors": ["#b0a890"], "w": 2, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#e4e0d4", "skin": "plaster", "w": 6},
+    {"color": "#b0a890", "skin": "stone", "w": 3},
+    {"color": "#8a6a4a", "skin": "boards", "w": 2},
+    {"color": "#d8c8a8", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#d0ccc0", "#b8b4a8"], "slope": 0, "w": 6},
+    {"kind": "hip", "cover": "okinawaTiles", "colors": ["#b5563a", "#a04e38"], "slope": 0.4, "w": 4}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 4, "lot": [10, 15, 10, 16], "floors": [1, 1], "gap": 3, "look": "low one-storey house with a deep veranda inside a coral stone wall, screen wall behind the gate"},
+    {"kind": "block", "w": 5, "lot": [8, 14, 10, 14], "floors": [2, 4], "gap": 2, "look": "white concrete house with a flat roof and water tank"}
+  ],
+  "windows": ["wide", "plain"],
+  "trees": [
+    {"kind": "palm", "w": 4},
+    {"kind": "tree", "w": 4},
+    {"kind": "banyan", "w": 3}
+  ],
+  "shrubs": [
+    {"kind": "flower", "w": 3},
+    {"kind": "banana", "w": 2},
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "hedge", "w": 1}
+  ],
+  "yard": [
+    {"kind": "shisa", "w": 7},
+    {"kind": "dryStoneWall", "w": 5},
+    {"kind": "waterTank", "w": 3}
+  ],
+  "street": [
+    {"kind": "vending", "w": 4},
+    {"kind": "utilityPole", "w": 4}
+  ],
+  "home": [
+    {"kind": "lowTable", "room": "living", "w": 5},
+    {"kind": "altar", "room": "living", "w": 3}
+  ],
+  "sources": ["https://www.japan-experience.com/plan-your-trip/to-know/understanding-japan/traditional-okinawa-houses", "https://visitokinawajapan.com/travel-inspiration/okinawa-traditional-house-kominka/", "https://en.wikipedia.org/wiki/Okinawan_architecture"]
+}

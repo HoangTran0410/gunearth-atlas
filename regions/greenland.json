@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "greenland",
+  "name": "Greenland",
+  "vi": "Greenland",
+  "base": "polar",
+  "area": [[[60, -46], [59.7, -43], [70, -21], [81, -12], [83.6, -33], [82, -60], [76, -73], [66, -55], [64, -53]]],
+  "tell": ["bright red, blue, yellow and green wooden houses on bare rock", "sled dogs and sleds", "drying fish", "no trees"],
+  "paves": [
+    {"kind": "gravel", "colors": ["#8b8a86", "#777671"], "w": 6},
+    {"kind": "dust", "colors": ["#8d8578"], "w": 2},
+    {"kind": "concrete", "colors": ["#a3a29d"], "w": 1}
+  ],
+  "walls": [
+    {"color": "#b83a2f", "skin": "boards", "w": 3},
+    {"color": "#2f6c9f", "skin": "boards", "w": 3},
+    {"color": "#e0b32f", "skin": "boards", "w": 3},
+    {"color": "#3f7f5a", "skin": "boards", "w": 3},
+    {"color": "#e9e7e0", "skin": "boards", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#3d3f42", "#6a3029"], "slope": 0.6, "w": 5},
+    {"kind": "gable", "cover": "slate", "colors": ["#404246"], "slope": 0.6, "w": 5}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 8, "lot": [7, 10, 8, 12], "floors": [1, 2], "gap": 5, "look": "small steep-roofed wooden house on a rock base with outside wooden steps"},
+    {"kind": "block", "w": 1, "lot": [12, 20, 30, 50], "floors": [3, 5], "gap": 8, "look": "long painted apartment block"}
+  ],
+  "windows": ["plain", "small"],
+  "trees": [],
+  "shrubs": [
+    {"kind": "snowDrift", "w": 4}
+  ],
+  "street": [
+    {"kind": "streetLight", "w": 2},
+    {"kind": "trashCan", "w": 1}
+  ],
+  "yard": [
+    {"kind": "dogSled", "w": 3},
+    {"kind": "fishDryingRack", "w": 3}
+  ],
+  "sources": ["https://visitgreenland.com/activities/architecture/", "https://explorersweb.com/greenlands-color-coded-houses/", "https://www.nationalgeographic.com/travel/article/what-its-like-to-live-in-greenland"]
+}

@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "france-rural",
+  "name": "French towns and countryside",
+  "vi": "Làng quê và thị trấn nước Pháp",
+  "base": "paris",
+  "area": [[[48.65, -1.8], [48.65, 7.6], [47.5, 7.5], [44.0, 6.8], [42.7, 3.0], [43.3, -1.7], [46.0, -1.5]], [[50.9, 2.65], [49.5, 7.9], [48.65, 7.9], [48.65, 2.65]]],
+  "tell": ["pale limestone and render houses", "brown tile or dark slate roofs", "painted shutters", "poplar rows"],
+  "paves": [
+    {"kind": "slab", "colors": ["#b6b0a3"], "w": 6},
+    {"kind": "setts", "colors": ["#8f897d"], "w": 3, "where": "square"},
+    {"kind": "gravel", "colors": ["#cdbf9f"], "w": 3, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#dfd3b4", "skin": "stone", "w": 7},
+    {"color": "#e6dcc4", "skin": "plaster", "w": 6},
+    {"color": "#c4b294", "skin": "stone", "w": 3},
+    {"color": "#d9bfa0", "skin": "plaster", "w": 2},
+    {"color": "#b06a50", "skin": "brick", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#8a5a45", "#a0664a"], "slope": 0.9, "w": 6},
+    {"kind": "gable", "cover": "slate", "colors": ["#4e545c"], "slope": 1.0, "w": 3},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#7e5443"], "slope": 0.8, "w": 2}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 5, "lot": [5, 9, 8, 12], "floors": [2, 3], "gap": 0, "look": "village house joined to its neighbours, shutters, small dormers"},
+    {"kind": "villa", "w": 5, "lot": [10, 20, 8, 12], "floors": [1, 2], "gap": 5, "look": "long low farmhouse or detached house with a gravel yard"},
+    {"kind": "block", "w": 1, "lot": [15, 25, 10, 14], "floors": [4, 6], "gap": 3, "look": "plain apartment block at the town edge"}
+  ],
+  "windows": ["shutters", "plain"],
+  "trees": [
+    {"kind": "planeTree", "w": 4},
+    {"kind": "tree", "w": 5},
+    {"kind": "poplar", "w": 4},
+    {"kind": "pine", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 5},
+    {"kind": "vineRow", "w": 3},
+    {"kind": "sunflower", "w": 2},
+    {"kind": "cornStalks", "w": 2}
+  ],
+  "sources": ["https://www.completefrance.com/french-property/buying-and-selling/french-property-regions-and-their-traditional-house-types-8346568/", "https://www.french-property.com/reference/french-architecture-houses", "https://www.bloischambord.com/en/le-mag/ambience-notebook/reading-the-loire-landscape/"]
+}

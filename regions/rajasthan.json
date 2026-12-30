@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "rajasthan",
+  "name": "Rajasthan desert cities",
+  "vi": "Rajasthan, các thành phố sa mạc Ấn Độ",
+  "base": "india",
+  "area": [[[30, 73.3], [28.2, 77.2], [24, 76.8], [23.3, 74.3], [24.5, 71.2], [27, 69.8], [29, 71.5]]],
+  "tell": ["golden and pink sandstone", "carved balcony windows", "blue washed old houses", "courtyard mansions", "flat terrace roofs"],
+  "paves": [
+    {"kind": "dust", "colors": ["#c7a878"], "w": 5},
+    {"kind": "slab", "colors": ["#b99a72"], "w": 3, "where": "lane"},
+    {"kind": "smallTiles", "colors": ["#a89276"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#d1a46a", "skin": "stone", "w": 4},
+    {"color": "#c97f68", "skin": "plaster", "w": 3},
+    {"color": "#7fa3c4", "skin": "plaster", "w": 2},
+    {"color": "#e8ddc4", "skin": "plaster", "w": 2},
+    {"color": "#a9603f", "skin": "stone", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#c4ab86"], "slope": 0, "w": 6},
+    {"kind": "flat", "cover": "concrete", "colors": ["#b9b0a0"], "slope": 0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "haveli", "w": 3, "lot": [9, 16, 10, 20], "floors": [2, 3], "gap": 0, "look": "carved front, square inner court"},
+    {"kind": "courtyardHouse", "w": 4, "lot": [7, 12, 8, 14], "floors": [1, 2], "gap": 0, "look": "blank walls, low parapet"},
+    {"kind": "rowHouse", "w": 4, "lot": [4, 8, 8, 14], "floors": [2, 3], "gap": 0, "look": "shop below, terrace on top"}
+  ],
+  "windows": ["jharokha", "arch", "small", "shutters"],
+  "trees": [
+    {"kind": "acacia", "w": 5},
+    {"kind": "banyan", "w": 1},
+    {"kind": "tree", "w": 2},
+    {"kind": "datePalm", "w": 1}
+  ],
+  "street": [
+    {"kind": "autoRickshaw", "w": 4},
+    {"kind": "motorbike", "w": 4},
+    {"kind": "spiceStall", "w": 2},
+    {"kind": "tangledPole", "w": 2},
+    {"kind": "streetFood", "w": 2}
+  ],
+  "yard": [
+    {"kind": "charpoy", "w": 3},
+    {"kind": "waterJar", "w": 3},
+    {"kind": "well", "w": 1}
+  ],
+  "home": [
+    {"kind": "floorCushions", "room": "living", "w": 3},
+    {"kind": "rug", "room": "living", "w": 2},
+    {"kind": "altar", "room": "any", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 2}
+  ],
+  "sources": ["https://artsandculture.google.com/story/tQXR32-tnkRzKA", "https://amp.cnn.com/cnn/travel/article/rajasthan-india-color-cities", "https://www.cathaypacific.com/cx/en_GB/inspiration/travel/places-visit-rajasthan-colour-cities.html"]
+}

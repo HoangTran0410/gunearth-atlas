@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "sao-paulo",
+  "name": "Sao Paulo city",
+  "vi": "Thành phố São Paulo",
+  "base": "brazil",
+  "area": [[[-23.35, -46.85], [-23.35, -46.35], [-23.8, -46.35], [-23.8, -46.85]]],
+  "tell": ["state-map black and white pavement tiles", "a dense wall of high-rise towers", "grey concrete and brick"],
+  "paves": [
+    {"kind": "saoPauloTile", "colors": ["#d9d6cc", "#3a3a38"], "w": 5},
+    {"kind": "concrete", "colors": ["#aaa69e"], "w": 4}
+  ],
+  "walls": [
+    {"color": "#d8d3c8", "skin": "plaster", "w": 3},
+    {"color": "#b9b6af", "skin": "plaster", "w": 3},
+    {"color": "#d9b98a", "skin": "plaster", "w": 3},
+    {"color": "#a85a3f", "skin": "brick", "w": 3},
+    {"color": "#c7c2b8", "skin": "tiles", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#a9a59c", "#8e8a83"], "slope": 0, "w": 6},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a85d3c"], "slope": 0.4, "w": 3},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#999b96"], "slope": 0.2, "w": 1}
+  ],
+  "homes": [
+    {"kind": "block", "w": 6, "lot": [15, 25, 20, 35], "floors": [8, 25], "gap": 3, "look": "tall slim residential towers behind gates"},
+    {"kind": "rowHouse", "w": 4, "lot": [4, 6, 12, 25], "floors": [2, 3], "gap": 0, "look": "narrow two-floor house with garage gate"}
+  ],
+  "sources": ["https://jornal.usp.br/?p=961723", "https://saopaulosecreto.com/historia-calcada-sao-paulo/", "https://pdf.blucher.com.br/designproceedings/cidi2025/1091392.pdf"]
+}

@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "miami",
+  "name": "Miami and south Florida",
+  "vi": "Miami",
+  "base": "usSuburb",
+  "area": [[[26.9, -80.5], [26.9, -80.03], [25.1, -80.03], [25.1, -80.5]]],
+  "tell": ["pastel art deco blocks", "royal and coconut palms", "painted lifeguard huts"],
+  "paves": [
+    {"kind": "slab", "colors": ["#cfc6b8", "#d8b3a8"], "w": 6},
+    {"kind": "concrete", "colors": ["#b9b5ac"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#f2c6c0", "skin": "plaster", "w": 3},
+    {"color": "#a9dcd3", "skin": "plaster", "w": 3},
+    {"color": "#f4e3a1", "skin": "plaster", "w": 3},
+    {"color": "#f3efe6", "skin": "plaster", "w": 3},
+    {"color": "#c7c3e6", "skin": "plaster", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#d4cec2", "#bcb6aa"], "slope": 0, "w": 6},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#c4754c", "#b05f43"], "slope": 0.4, "w": 3}
+  ],
+  "homes": [
+    {"kind": "artDecoBlock", "w": 5, "lot": [15, 20, 20, 30], "floors": [2, 4], "gap": 1, "look": "eyebrow ledges, curved corner, neon-less pale front"},
+    {"kind": "villa", "w": 4, "lot": [15, 20, 25, 35], "floors": [1, 1], "gap": 4, "look": "stucco house with tile roof and lawn"},
+    {"kind": "block", "w": 2, "lot": [20, 35, 25, 40], "floors": [12, 35], "gap": 8, "look": "white balcony tower by the water"}
+  ],
+  "windows": ["wide", "plain"],
+  "trees": [
+    {"kind": "royalPalm", "w": 5},
+    {"kind": "palm", "w": 5},
+    {"kind": "tree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "hedge", "w": 2}
+  ],
+  "street": [
+    {"kind": "lifeguardTower", "w": 2},
+    {"kind": "cafeTable", "w": 3},
+    {"kind": "streetLight", "w": 2},
+    {"kind": "bikeRack", "w": 1}
+  ],
+  "sources": ["https://www.miamibeachfl.gov/art-deco", "https://www.pbs.org/wgbh/americanexperience/features/miami-beach-deco/", "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"]
+}

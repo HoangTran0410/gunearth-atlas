@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "tunisia-algerian-coast",
+  "name": "Tunisia and the Algerian coast",
+  "vi": "Tunisia và bờ biển Algeria trắng xanh",
+  "base": "arab",
+  "area": [[[37, -2], [37.2, 4], [37.5, 9.8], [37, 11.2], [33.2, 11.6], [32.8, 8.5], [34.5, 3], [34.5, -1.7]]],
+  "tell": ["white walls", "blue doors and lattice windows", "bougainvillea", "olive groves", "flat white roofs and small domes"],
+  "paves": [
+    {"kind": "setts", "colors": ["#a39a8a"], "w": 4, "where": "lane"},
+    {"kind": "slab", "colors": ["#cbc3b0"], "w": 3},
+    {"kind": "dust", "colors": ["#bfa785"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#f1eee4", "skin": "plaster", "w": 8},
+    {"color": "#e9ddc2", "skin": "plaster", "w": 2},
+    {"color": "#2f6da8", "skin": "plaster", "w": 1},
+    {"color": "#cdb690", "skin": "stone", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#e4e0d4", "#c9c2b2"], "slope": 0, "w": 8},
+    {"kind": "dome", "cover": "concrete", "colors": ["#eeeae0"], "slope": 0.6, "w": 1},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a95a40"], "slope": 0.4, "w": 1}
+  ],
+  "homes": [
+    {"kind": "courtyardHouse", "w": 4, "lot": [7, 12, 8, 14], "floors": [1, 2], "gap": 0, "look": "white house round a court"},
+    {"kind": "rowHouse", "w": 4, "lot": [4, 8, 8, 12], "floors": [2, 3], "gap": 0, "look": "blue door, blue balcony"},
+    {"kind": "block", "w": 2, "lot": [10, 20, 10, 16], "floors": [4, 6], "gap": 3, "look": "white city block with blue shutters"}
+  ],
+  "windows": ["mashrabiya", "shutters", "arch", "balcony"],
+  "trees": [
+    {"kind": "oliveTree", "w": 6},
+    {"kind": "datePalm", "w": 2},
+    {"kind": "palm", "w": 2},
+    {"kind": "cypress", "w": 2},
+    {"kind": "pine", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 6},
+    {"kind": "pricklyPear", "w": 3},
+    {"kind": "planter", "w": 2}
+  ],
+  "street": [
+    {"kind": "cafeTable", "w": 4},
+    {"kind": "spiceStall", "w": 2},
+    {"kind": "streetLight", "w": 1}
+  ],
+  "yard": [
+    {"kind": "satelliteDish", "w": 3},
+    {"kind": "waterJar", "w": 2}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 2},
+    {"kind": "vineRow", "w": 1}
+  ],
+  "home": [
+    {"kind": "floorCushions", "room": "living", "w": 3},
+    {"kind": "trayTable", "room": "living", "w": 3},
+    {"kind": "rug", "room": "living", "w": 2},
+    {"kind": "sofa", "room": "living", "w": 2}
+  ],
+  "sources": ["https://www.dawn.com/news/1511369", "https://en.wikivoyage.org/wiki/Sidi_Bou_Said", "https://en.wikipedia.com/wiki/Architecture_of_Algeria"]
+}

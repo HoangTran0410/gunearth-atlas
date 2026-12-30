@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "id": "iran",
+  "name": "Iranian plateau towns",
+  "vi": "Cao nguyên Iran",
+  "base": "arab",
+  "area": [[[39.5, 44.3], [38.5, 48.8], [36.5, 52], [37.8, 58], [35.5, 61], [30, 61], [27, 60], [27.2, 53], [30, 49], [34, 45.8], [37, 44.5]]],
+  "tell": ["mud brick old quarters", "windcatcher towers", "domed roofs", "courtyards with a pool", "poplars and plane trees"],
+  "paves": [
+    {"kind": "dust", "colors": ["#bfa37e"], "w": 4},
+    {"kind": "brick", "colors": ["#b08c66"], "w": 3, "where": "lane"},
+    {"kind": "slab", "colors": ["#aaa49a"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#c2a077", "skin": "mud", "w": 5},
+    {"color": "#c99b6a", "skin": "brick", "w": 4},
+    {"color": "#e3dacb", "skin": "stone", "w": 2},
+    {"color": "#a9785a", "skin": "brick", "w": 2},
+    {"color": "#3f8fa6", "skin": "tiles", "w": 0.5}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#b79a73", "#c4a67e"], "slope": 0, "w": 6},
+    {"kind": "dome", "cover": "earthRoof", "colors": ["#b89268"], "slope": 0.6, "w": 2},
+    {"kind": "flat", "cover": "concrete", "colors": ["#b5aea2"], "slope": 0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "courtyardHouse", "w": 5, "lot": [9, 15, 10, 18], "floors": [1, 2], "gap": 0, "look": "inner garden and pool"},
+    {"kind": "windcatcherHouse", "w": 2, "lot": [10, 16, 12, 18], "floors": [1, 2], "gap": 0, "look": "tall slotted tower"},
+    {"kind": "block", "w": 3, "lot": [8, 14, 12, 20], "floors": [3, 5], "gap": 0, "look": "tan brick apartment front"}
+  ],
+  "windows": ["arch", "small", "wide"],
+  "trees": [
+    {"kind": "planeTree", "w": 4},
+    {"kind": "poplar", "w": 3},
+    {"kind": "cypress", "w": 3},
+    {"kind": "tree", "w": 2},
+    {"kind": "datePalm", "w": 0.5}
+  ],
+  "shrubs": [
+    {"kind": "flowerBed", "w": 2},
+    {"kind": "bush", "w": 1}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 4},
+    {"kind": "spiceStall", "w": 2},
+    {"kind": "bench", "w": 1},
+    {"kind": "streetLight", "w": 2}
+  ],
+  "yard": [
+    {"kind": "teaPlatform", "w": 3},
+    {"kind": "fountain", "w": 2},
+    {"kind": "waterJar", "w": 1}
+  ],
+  "home": [
+    {"kind": "rug", "room": "living", "w": 8},
+    {"kind": "floorCushions", "room": "living", "w": 3},
+    {"kind": "trayTable", "room": "living", "w": 1}
+  ],
+  "sources": ["https://www.tehrantimes.com/news/530775/", "https://blog.ferrovial.com/en/2024/05/windcatchers/", "https://www.al-monitor.com/originals/2023/07/irans-ancient-wind-catchers-beat-heat-naturally"]
+}

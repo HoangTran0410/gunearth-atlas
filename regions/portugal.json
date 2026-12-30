@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "portugal",
+  "name": "Portugal: Lisbon, Porto and the old towns",
+  "vi": "Bồ Đào Nha: Lisbon, Porto và các phố cổ",
+  "base": "mediterranean",
+  "area": [[[41.9, -8.9], [41.9, -6.4], [39.5, -7.0], [37.2, -7.4], [36.9, -9.0], [38.7, -9.6], [40.6, -8.9]]],
+  "tell": ["black and white mosaic pavements", "tile-covered house fronts", "orange clay roofs"],
+  "paves": [
+    {"kind": "calcada", "colors": ["#e3ddcf", "#35332f"], "w": 7},
+    {"kind": "calcada", "colors": ["#e3ddcf", "#35332f"], "w": 6, "where": "square"},
+    {"kind": "setts", "colors": ["#8d877b"], "w": 4, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#f0ece0", "skin": "plaster", "w": 6},
+    {"color": "#7fa3bd", "skin": "tiles", "w": 4},
+    {"color": "#e3c27a", "skin": "plaster", "w": 3},
+    {"color": "#d69a8e", "skin": "plaster", "w": 3},
+    {"color": "#9db59a", "skin": "tiles", "w": 2},
+    {"color": "#d8d2c0", "skin": "tiles", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b8603c", "#c4764a"], "slope": 0.5, "w": 9},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a85a3c"], "slope": 0.5, "w": 3}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 7, "lot": [4, 7, 8, 14], "floors": [2, 4], "gap": 0, "look": "narrow front, tiles or colour wash, small iron balconies"},
+    {"kind": "villa", "w": 3, "lot": [10, 16, 10, 18], "floors": [1, 2], "gap": 3, "look": "white house with stone door frames and a walled garden"}
+  ],
+  "windows": ["balcony", "plain"],
+  "trees": [
+    {"kind": "stonePine", "w": 3},
+    {"kind": "oliveTree", "w": 3},
+    {"kind": "orangeTree", "w": 2},
+    {"kind": "palm", "w": 1},
+    {"kind": "cypress", "w": 1}
+  ],
+  "sources": ["https://www.visitlisboa.com/en/places/calcada-portuguesa", "https://wikipedia.com/wiki/Cal%C3%A7ada", "https://www.portugalresident.com/did-you-know-calcada-portuguesa/"]
+}

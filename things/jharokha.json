@@ -1,0 +1,12 @@
+{
+  "id": "jharokha",
+  "name": "Projecting stone or wood balcony window",
+  "vi": "Ban công kín chạm trổ",
+  "group": "window",
+  "size": [1.6, 0.6, 2],
+  "colors": ["#d1a46a", "#8a5a3a"],
+  "look": "small closed balcony on carved brackets with arched openings, a stone lattice and its own little curved roof",
+  "above": "a small bump with a curved cap sticking out from the wall",
+  "solid": true,
+  "rank": 2
+}

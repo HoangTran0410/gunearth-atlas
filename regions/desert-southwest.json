@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "desert-southwest",
+  "name": "The desert Southwest (Santa Fe, Arizona, New Mexico)",
+  "vi": "Sa mạc Tây Nam nước Mỹ",
+  "base": "usWest",
+  "area": [[[37, -114.8], [37, -105], [34, -103], [31.8, -103], [31.8, -106.5], [31.3, -111], [32.6, -114.8]]],
+  "tell": ["rounded earth-coloured adobe houses", "flat roofs with beam ends", "red chilli strings", "cactus and gravel yards"],
+  "paves": [
+    {"kind": "dust", "colors": ["#c29a70", "#b07f5c"], "w": 6},
+    {"kind": "gravel", "colors": ["#b7a48c"], "w": 4},
+    {"kind": "concrete", "colors": ["#bcb4a4"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#b9825c", "skin": "mud", "w": 3},
+    {"color": "#c89a6e", "skin": "mud", "w": 3},
+    {"color": "#a86e4c", "skin": "mud", "w": 3},
+    {"color": "#e0cdac", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#ab8061", "#c9b9a0"], "slope": 0, "w": 8},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9a9b94", "#94503a"], "slope": 0.45, "w": 1},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b5684a"], "slope": 0.35, "w": 2}
+  ],
+  "homes": [
+    {"kind": "puebloHouse", "w": 8, "lot": [12, 20, 15, 30], "floors": [1, 2], "gap": 5, "look": "adobe-look house with a shaded porch on wooden posts"},
+    {"kind": "villa", "w": 3, "lot": [15, 20, 20, 30], "floors": [1, 1], "gap": 4, "look": "low ranch house with a gravel yard"}
+  ],
+  "windows": ["small", "plain"],
+  "trees": [
+    {"kind": "tree", "w": 1},
+    {"kind": "pine", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "saguaro", "w": 3},
+    {"kind": "agave", "w": 3},
+    {"kind": "bush", "w": 3},
+    {"kind": "joshuaTree", "w": 0.5}
+  ],
+  "yard": [
+    {"kind": "chiliRistra", "w": 3},
+    {"kind": "hornoOven", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Pueblo_Revival_architecture", "https://www.nps.gov/subjects/architecture/pueblo.htm", "https://www.nps.gov/petr/learn/historyculture/chile.htm", "https://www.nps.gov/petr/planyourvisit/hornos.htm"]
+}

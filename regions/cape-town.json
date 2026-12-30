@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "cape-town",
+  "name": "Cape Town and the Cape winelands",
+  "vi": "Cape Town và vùng rượu vang Cape",
+  "base": "southern-africa",
+  "area": [[[-33.4, 18.2], [-33.5, 19.3], [-34.2, 19.3], [-34.4, 18.8], [-34.4, 18.3], [-33.9, 18.2]]],
+  "tell": ["bright painted flat roofed houses", "cobbled hill streets", "white curly gabled farmhouses", "vineyard rows"],
+  "paves": [
+    {"kind": "setts", "colors": ["#8a8278"], "w": 4, "where": "lane"},
+    {"kind": "brick", "colors": ["#a06452"], "w": 2},
+    {"kind": "concrete", "colors": ["#9b978f"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#f2efe6", "skin": "plaster", "w": 4},
+    {"color": "#e4799a", "skin": "plaster", "w": 2},
+    {"color": "#4fa3b8", "skin": "plaster", "w": 2},
+    {"color": "#9ccb5a", "skin": "plaster", "w": 2},
+    {"color": "#ecc23f", "skin": "plaster", "w": 2},
+    {"color": "#e8803f", "skin": "plaster", "w": 1},
+    {"color": "#8a7fc0", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#b9b3a6"], "slope": 0, "w": 4},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9aa0a2", "#8f4a3c"], "slope": 0.35, "w": 4},
+    {"kind": "gable", "cover": "thatch", "colors": ["#6f6048"], "slope": 0.8, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 5, "lot": [4, 7, 8, 14], "floors": [1, 2], "gap": 0, "look": "bright front, raised stone porch"},
+    {"kind": "capeGableHouse", "w": 2, "lot": [12, 20, 8, 12], "floors": [1, 1], "gap": 6, "look": "white farmhouse with a curly gable"},
+    {"kind": "villa", "w": 3, "lot": [8, 14, 8, 14], "floors": [1, 2], "gap": 4, "look": "house behind a garden wall"}
+  ],
+  "windows": ["shutters", "plain", "wide"],
+  "trees": [
+    {"kind": "pine", "w": 3},
+    {"kind": "palm", "w": 2},
+    {"kind": "tree", "w": 3},
+    {"kind": "eucalyptus", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bush", "w": 3},
+    {"kind": "agave", "w": 2},
+    {"kind": "flower", "w": 2}
+  ],
+  "street": [
+    {"kind": "minibusTaxi", "w": 2},
+    {"kind": "streetLight", "w": 2},
+    {"kind": "cafeTable", "w": 2},
+    {"kind": "wheelieBin", "w": 2}
+  ],
+  "crops": [
+    {"kind": "vineRow", "w": 7},
+    {"kind": "wheat", "w": 1}
+  ],
+  "sources": ["https://www.wikipedia.org/wiki/Bo-Kaap", "https://www.capetown.travel/bo-kaap/", "https://sahistory.org.za/node/65909"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "izba",
+  "name": "Russian log house",
+  "vi": "Nhà gỗ tròn kiểu Nga",
+  "group": "homes",
+  "size": [7, 9, 5],
+  "colors": ["#8a6a4a", "#4f7f8f"],
+  "look": "one-storey house of horizontal logs or painted boards, three front windows with carved frames, gable roof, plank fence",
+  "above": "small metal gable roof over log walls with projecting log ends",
+  "solid": true,
+  "rank": 1
+}

@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "id": "sahel",
+  "name": "Sahel mud towns",
+  "vi": "Phố đất vùng Sahel",
+  "base": "africa",
+  "area": [[[17.5, -16.5], [18, -5], [20, 8], [19, 30], [16, 37], [10, 33], [9.5, 14], [10, 3], [10, -9], [13.5, -16]]],
+  "tell": ["mud walls with wooden stubs", "flat earth roofs", "round thatched huts", "mud granaries", "bare sandy ground with baobabs"],
+  "paves": [
+    {"kind": "dust", "colors": ["#c29a68", "#b88a58"], "w": 9}
+  ],
+  "walls": [
+    {"color": "#b98a58", "skin": "mud", "w": 7},
+    {"color": "#a0744a", "skin": "mud", "w": 4},
+    {"color": "#c9a878", "skin": "mud", "w": 2},
+    {"color": "#e3d8bf", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#b59068", "#a9835c"], "slope": 0, "w": 6},
+    {"kind": "cone", "cover": "thatch", "colors": ["#a8905c", "#8d7748"], "slope": 0.8, "w": 3},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a7a39a", "#94705a"], "slope": 0.3, "w": 2}
+  ],
+  "homes": [
+    {"kind": "mudHouse", "w": 5, "lot": [6, 12, 6, 12], "floors": [1, 2], "gap": 1, "look": "walled compound of mud rooms"},
+    {"kind": "roundHut", "w": 3, "lot": [4, 6, 4, 6], "floors": [1, 1], "gap": 2, "look": "huts facing one yard"},
+    {"kind": "courtyardHouse", "w": 2, "lot": [10, 16, 10, 16], "floors": [1, 1], "gap": 1, "look": "long wall with a metal gate"}
+  ],
+  "windows": ["small"],
+  "trees": [
+    {"kind": "acacia", "w": 6},
+    {"kind": "baobab", "w": 3},
+    {"kind": "datePalm", "w": 1},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "bush", "w": 3}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 4},
+    {"kind": "spiceStall", "w": 2},
+    {"kind": "buffaloCart", "w": 1}
+  ],
+  "yard": [
+    {"kind": "granary", "w": 4},
+    {"kind": "waterJar", "w": 3},
+    {"kind": "woodPile", "w": 2},
+    {"kind": "well", "w": 2},
+    {"kind": "strawStack", "w": 1}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 4}
+  ],
+  "home": [
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "crate", "room": "kitchen", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "trayTable", "room": "living", "w": 1}
+  ],
+  "sources": ["https://www.wikipedia.org/wiki/Sudano-Sahelian", "https://smarthistory.org/?p=1976", "https://www.si.edu/object/archives/components/sova-eepa-1973-001-ref7793"]
+}

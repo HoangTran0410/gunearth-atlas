@@ -1,0 +1,12 @@
+{
+  "id": "capeGableHouse",
+  "name": "Cape Dutch gabled house",
+  "vi": "Nhà đầu hồi cong kiểu Cape Dutch",
+  "group": "homes",
+  "size": [14, 8, 6],
+  "colors": ["#f2efe6", "#7d6a45"],
+  "look": "long low whitewashed house with a tall curly gable above the front door, green shutters, thatch or metal roof",
+  "above": "a long roof with a curly white gable standing up in the middle of the front",
+  "solid": true,
+  "rank": 2
+}

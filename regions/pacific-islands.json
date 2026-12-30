@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "pacific-islands",
+  "name": "Pacific islands",
+  "vi": "Các đảo Thái Bình Dương",
+  "base": "oceania",
+  "area": [[[-8, 165], [-8, 180], [-23, 180], [-23, 165]], [[-8, -180], [-8, -138], [-23, -138], [-23, -180]], [[22.4, -160.5], [22.4, -154.7], [18.8, -154.7], [18.8, -160.5]], [[-5, 140], [-5, 162], [-11, 162], [-11, 140]]],
+  "tell": ["open houses with big rounded roofs", "coconut palms", "breadfruit trees", "canoes by the shore"],
+  "paves": [
+    {"kind": "dust", "colors": ["#d9c9a3", "#c4ad84"], "w": 7},
+    {"kind": "concrete", "colors": ["#b9b4a8"], "w": 2},
+    {"kind": "gravel", "colors": ["#c9c0ac"], "w": 1}
+  ],
+  "walls": [
+    {"color": "#e9e2cd", "skin": "boards", "w": 3},
+    {"color": "#7fb7b2", "skin": "boards", "w": 3},
+    {"color": "#d98d6a", "skin": "boards", "w": 3},
+    {"color": "#8b7152", "skin": "boards", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "dome", "cover": "thatch", "colors": ["#8a7650", "#6f6247"], "slope": 0.7, "w": 3},
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#a8acaa", "#a0493a", "#4f7a62"], "slope": 0.45, "w": 6}
+  ],
+  "homes": [
+    {"kind": "samoanFale", "w": 4, "lot": [8, 12, 8, 12], "floors": [1, 1], "gap": 5, "look": "open family or meeting house on a stone platform"},
+    {"kind": "villa", "w": 5, "lot": [8, 12, 10, 18], "floors": [1, 1], "gap": 5, "look": "simple painted house with a tin roof and porch"},
+    {"kind": "stiltHouse", "w": 1, "lot": [6, 9, 8, 12], "floors": [1, 1], "gap": 4, "look": "raised wooden house"}
+  ],
+  "windows": ["shutters", "wide"],
+  "trees": [
+    {"kind": "palm", "w": 8},
+    {"kind": "breadfruitTree", "w": 4},
+    {"kind": "frangipani", "w": 2},
+    {"kind": "banyan", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 3},
+    {"kind": "flower", "w": 3},
+    {"kind": "fern", "w": 2}
+  ],
+  "street": [
+    {"kind": "bench", "w": 1},
+    {"kind": "utilityPole", "w": 1}
+  ],
+  "yard": [
+    {"kind": "pirogue", "w": 3},
+    {"kind": "waterTank", "w": 2}
+  ],
+  "home": [
+    {"kind": "rug", "room": "living", "w": 5},
+    {"kind": "crate", "room": "any", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Samoa", "https://unesdoc.unesco.org/ark:/48223/pf0000139897", "https://en.wikipedia.org/wiki/Beach_fale"]
+}

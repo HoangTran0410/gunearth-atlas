@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "ukraine",
+  "name": "Ukraine: villages and steppe",
+  "vi": "Ukraine: làng quê và thảo nguyên",
+  "base": "soviet",
+  "area": [[[52.3, 24.0], [52.4, 33.5], [50.0, 40.1], [47.1, 38.3], [45.3, 36.6], [44.4, 33.7], [45.3, 29.6], [48.0, 23.0], [51.5, 23.7]]],
+  "tell": ["whitewashed village cottages", "wattle fences", "sunflower fields", "cherry and fruit gardens"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#a7a49b"], "w": 4},
+    {"kind": "dust", "colors": ["#8d7a5c"], "w": 5, "where": "lane"},
+    {"kind": "smallTiles", "colors": ["#a39a90"], "w": 3, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#f1efe6", "skin": "plaster", "w": 7},
+    {"color": "#9cbdd0", "skin": "plaster", "w": 2},
+    {"color": "#d9c48a", "skin": "plaster", "w": 2},
+    {"color": "#c3bfb4", "skin": "panel", "w": 3},
+    {"color": "#a85c45", "skin": "brick", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#8a9396", "#7c4b40", "#4f7a62"], "slope": 0.7, "w": 6},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#9c5540"], "slope": 0.7, "w": 2},
+    {"kind": "hip", "cover": "thatch", "colors": ["#9a8456"], "slope": 1.0, "w": 1},
+    {"kind": "flat", "cover": "concrete", "colors": ["#77767a"], "slope": 0.0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 6, "lot": [7, 12, 6, 9], "floors": [1, 1], "gap": 8, "look": "low white cottage in a fenced garden"},
+    {"kind": "block", "w": 4, "lot": [30, 60, 11, 14], "floors": [5, 9], "gap": 12, "look": "long panel apartment block"}
+  ],
+  "windows": ["shutters", "plain"],
+  "trees": [
+    {"kind": "tree", "w": 7},
+    {"kind": "poplar", "w": 4},
+    {"kind": "birchTree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "flowerBed", "w": 4},
+    {"kind": "bush", "w": 3}
+  ],
+  "yard": [
+    {"kind": "wattleFence", "w": 4},
+    {"kind": "well", "w": 2},
+    {"kind": "haybale", "w": 2}
+  ],
+  "crops": [
+    {"kind": "sunflower", "w": 7},
+    {"kind": "wheat", "w": 7},
+    {"kind": "cornStalks", "w": 2}
+  ],
+  "home": [
+    {"kind": "masonryStove", "room": "kitchen", "w": 2},
+    {"kind": "rug", "room": "living", "w": 4}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Ukrainian_khata", "https://www.encyclopediaofukraine.com/pages%5CF%5CO%5CFolkarchitecture.htm"]
+}

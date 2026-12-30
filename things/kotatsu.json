@@ -1,0 +1,11 @@
+{
+  "id": "kotatsu",
+  "name": "Kotatsu",
+  "vi": "Bàn sưởi kotatsu",
+  "group": "home",
+  "size": [1.2, 1.2, 0.45],
+  "colors": ["#7a5539", "#b0604a"],
+  "look": "low square table with a thick quilt hanging to the floor under the wooden top, flat cushions round it",
+  "above": "wooden square inside a larger soft coloured square",
+  "rank": 1
+}

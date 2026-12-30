@@ -1,0 +1,11 @@
+{
+  "id": "plasticStools",
+  "name": "Pavement stools and low table",
+  "vi": "Bàn ghế nhựa vỉa hè",
+  "group": "street",
+  "size": [1.4, 1.2, 0.6],
+  "colors": ["#2f62a8", "#c23b32"],
+  "look": "small low plastic table with several tiny square stools round it on the pavement",
+  "above": "tiny bright squares round a small square",
+  "rank": 1
+}

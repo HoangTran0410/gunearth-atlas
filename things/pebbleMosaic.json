@@ -1,0 +1,11 @@
+{
+  "id": "pebbleMosaic",
+  "name": "Pebble mosaic paving",
+  "vi": "Sân lát sỏi ghép hoa văn",
+  "group": "pave",
+  "size": [0.05, 0.05],
+  "colors": ["#d8d0bd", "#57534c"],
+  "look": "small river pebbles set on edge, pale and dark ones making stars and flowers",
+  "above": "speckled ground with a pale and dark flower pattern",
+  "rank": 2
+}

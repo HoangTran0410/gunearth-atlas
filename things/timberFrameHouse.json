@@ -1,0 +1,12 @@
+{
+  "id": "timberFrameHouse",
+  "name": "Half-timbered house",
+  "vi": "Nhà khung gỗ lộ",
+  "group": "homes",
+  "size": [8, 9, 9],
+  "colors": ["#eae2d0", "#4a3426"],
+  "look": "pale plaster walls crossed by dark wooden posts and diagonal braces, steep roof, upper floors slightly jutting out",
+  "above": "steep tiled roof over walls striped with dark beams",
+  "solid": true,
+  "rank": 1
+}

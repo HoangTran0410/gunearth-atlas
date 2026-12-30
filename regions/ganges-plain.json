@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "id": "ganges-plain",
+  "name": "The Ganges plain of north India",
+  "vi": "Đồng bằng sông Hằng",
+  "base": "india",
+  "area": [[[31, 75.5], [29, 79.5], [27.2, 84.5], [26.5, 88], [24.5, 87.8], [23.8, 83], [24.8, 78], [28, 76.5]]],
+  "tell": ["exposed red brick", "flat roofs used as terraces", "cycle rickshaws", "rope cots outdoors", "tangled wires"],
+  "paves": [
+    {"kind": "dust", "colors": ["#b39a78"], "w": 6},
+    {"kind": "brick", "colors": ["#9a6450"], "w": 2, "where": "lane"},
+    {"kind": "concrete", "colors": ["#a29d93"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#a85a42", "skin": "brick", "w": 6},
+    {"color": "#d9cdb4", "skin": "plaster", "w": 3},
+    {"color": "#e0b98a", "skin": "plaster", "w": 2},
+    {"color": "#8fb4c4", "skin": "plaster", "w": 1},
+    {"color": "#d99a9a", "skin": "plaster", "w": 1},
+    {"color": "#b08a64", "skin": "mud", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#b3aa99"], "slope": 0, "w": 6},
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#b79a73"], "slope": 0, "w": 2},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#8d5a44"], "slope": 0.45, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 6, "lot": [4, 7, 8, 15], "floors": [1, 3], "gap": 0, "look": "brick box with a roof parapet"},
+    {"kind": "courtyardHouse", "w": 3, "lot": [7, 12, 8, 14], "floors": [1, 2], "gap": 0, "look": "rooms round a yard"},
+    {"kind": "block", "w": 1, "lot": [10, 18, 10, 18], "floors": [3, 4], "gap": 1, "look": "brick frame flats"}
+  ],
+  "windows": ["small", "plain", "balcony"],
+  "trees": [
+    {"kind": "tree", "w": 5},
+    {"kind": "banyan", "w": 2},
+    {"kind": "palm", "w": 0.5},
+    {"kind": "flameTree", "w": 1},
+    {"kind": "eucalyptus", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 2},
+    {"kind": "bush", "w": 2},
+    {"kind": "flower", "w": 1}
+  ],
+  "street": [
+    {"kind": "cycleRickshaw", "w": 4},
+    {"kind": "autoRickshaw", "w": 3},
+    {"kind": "motorbike", "w": 4},
+    {"kind": "tangledPole", "w": 4},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "buffaloCart", "w": 1}
+  ],
+  "yard": [
+    {"kind": "charpoy", "w": 5},
+    {"kind": "strawStack", "w": 2},
+    {"kind": "waterTank", "w": 3},
+    {"kind": "tandoor", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 4},
+    {"kind": "ricePaddy", "w": 3},
+    {"kind": "cornStalks", "w": 1}
+  ],
+  "home": [
+    {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "altar", "room": "any", "w": 2},
+    {"kind": "crate", "room": "kitchen", "w": 1},
+    {"kind": "tv", "room": "living", "w": 1}
+  ],
+  "sources": ["https://wheki-dev.globalquakemodel.org/reports/report_20", "https://en.wikipedia.org/wiki/Charpai"]
+}

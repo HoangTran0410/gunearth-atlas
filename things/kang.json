@@ -1,0 +1,11 @@
+{
+  "id": "kang",
+  "name": "Heated brick bed (kang)",
+  "vi": "Giường sưởi bằng gạch",
+  "group": "home",
+  "size": [3, 2, 0.65],
+  "colors": ["#9a6a52", "#c9b08a"],
+  "look": "wide raised brick platform along a wall with a straw mat and folded quilts, small stove mouth at one end",
+  "above": "broad tan platform filling one side of the room",
+  "rank": 2
+}

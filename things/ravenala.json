@@ -1,0 +1,12 @@
+{
+  "id": "ravenala",
+  "name": "Traveller's tree",
+  "vi": "Cây chuối rẻ quạt",
+  "group": "tree",
+  "size": [6, 1.5, 9],
+  "colors": ["#4f8a45", "#8a7a5a"],
+  "look": "bare trunk topped by a flat fan of huge paddle leaves all in one plane",
+  "above": "a thin straight green bar, seen at a slant as a half wheel fan",
+  "solid": true,
+  "rank": 1
+}

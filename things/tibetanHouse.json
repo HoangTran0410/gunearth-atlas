@@ -1,0 +1,11 @@
+{
+  "id": "tibetanHouse",
+  "name": "Tibetan house",
+  "vi": "Nhà Tạng",
+  "group": "homes",
+  "size": [10, 9, 7],
+  "colors": ["#e8e4da", "#2e2a28", "#8a3a2c"],
+  "look": "two-storey thick stone or mud walls leaning slightly inward, whitewashed, flat roof with a dark red-brown band under the parapet, black-framed windows, bundles of flags at the corners",
+  "above": "flat square roof with a dark rim and coloured bundles on the corners",
+  "rank": 1
+}

@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "mongolia",
+  "name": "Mongolia",
+  "vi": "Mông Cổ",
+  "base": "soviet",
+  "area": [[[49.2, 87.8], [52.0, 99.0], [50.2, 107.0], [49.5, 116.0], [46.7, 119.8], [44.5, 111.5], [41.8, 105.0], [42.7, 96.0], [45.2, 90.7]]],
+  "tell": ["round white gers", "tall plank fences", "open treeless steppe", "stone ovoo with blue scarves"],
+  "paves": [
+    {"kind": "dust", "colors": ["#b09a72", "#a08c66"], "w": 8, "where": "lane"},
+    {"kind": "gravel", "colors": ["#a49c8a"], "w": 4, "where": "yard"},
+    {"kind": "concrete", "colors": ["#97958f"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#e8e5da", "skin": "panel", "w": 5},
+    {"color": "#8a7256", "skin": "boards", "w": 3},
+    {"color": "#d8c8a0", "skin": "plaster", "w": 2},
+    {"color": "#b8b4aa", "skin": "panel", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a8473a", "#3f6896", "#3f7a5a"], "slope": 0.55, "w": 6},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a09c93"], "slope": 0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "ger", "w": 6, "lot": [12, 25, 15, 30], "floors": [1, 1], "gap": 0, "look": "one or two gers inside a fenced plot"},
+    {"kind": "villa", "w": 3, "lot": [12, 25, 15, 30], "floors": [1, 1], "gap": 0, "look": "small plank or brick cabin with a bright metal roof inside a fenced plot"},
+    {"kind": "block", "w": 2, "lot": [30, 60, 12, 15], "floors": [5, 12], "gap": 20, "look": "plain panel apartment block"}
+  ],
+  "windows": ["small"],
+  "trees": [
+    {"kind": "poplar", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bush", "w": 1}
+  ],
+  "street": [
+    {"kind": "ovoo", "w": 3},
+    {"kind": "utilityPole", "w": 3}
+  ],
+  "yard": [
+    {"kind": "plankFence", "w": 9},
+    {"kind": "woodPile", "w": 3},
+    {"kind": "satelliteDish", "w": 3}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 1}
+  ],
+  "home": [
+    {"kind": "lowTable", "room": "living", "w": 4},
+    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "bed", "room": "any", "w": 5}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Yurt", "https://wikiwand.com/en/Ger_district", "https://en.wikipedia.org/wiki/Ovoo"]
+}

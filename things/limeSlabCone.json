@@ -1,0 +1,11 @@
+{
+  "id": "limeSlabCone",
+  "name": "Stacked limestone roof",
+  "vi": "Mái đá vôi xếp chồng",
+  "group": "roof",
+  "size": [0.3, 0.2],
+  "colors": ["#8f8a7f", "#6d695f"],
+  "look": "thin flat limestone slabs laid in rings without mortar, topped by a small white pinnacle",
+  "above": "grey ringed cone with a white tip",
+  "rank": 1
+}

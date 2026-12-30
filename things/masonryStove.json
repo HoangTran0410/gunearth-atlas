@@ -1,0 +1,12 @@
+{
+  "id": "masonryStove",
+  "name": "Masonry stove with sleeping ledge",
+  "vi": "Lò gạch lớn có chỗ nằm",
+  "group": "home",
+  "size": [2.2, 1.6, 1.8],
+  "colors": ["#ece8dc", "#3b332c"],
+  "look": "huge whitewashed brick stove with an arched oven mouth and a flat ledge on top with bedding",
+  "above": "large white block with a dark arch and a folded blanket",
+  "solid": true,
+  "rank": 2
+}

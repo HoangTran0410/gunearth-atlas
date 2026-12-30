@@ -1,0 +1,12 @@
+{
+  "id": "cycleRickshaw",
+  "name": "Cycle rickshaw",
+  "vi": "Xe xích lô đạp kiểu Nam Á",
+  "group": "street",
+  "size": [2.3, 1.1, 1.7],
+  "colors": ["#2f6da8", "#c8453a"],
+  "look": "bicycle front, a bench over two rear wheels, folding bowed hood covered in bright applique, painted back panel",
+  "above": "a bike with a bright half round hood behind it",
+  "solid": true,
+  "rank": 1
+}

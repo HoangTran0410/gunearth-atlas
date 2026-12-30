@@ -1,0 +1,11 @@
+{
+  "id": "tibetanWindow",
+  "name": "Black-framed Tibetan window",
+  "vi": "Cửa sổ viền đen kiểu Tạng",
+  "group": "window",
+  "size": [1.2, 1.4],
+  "colors": ["#1f1c1b", "#8a3a2c", "#e8e4da"],
+  "look": "small window inside a broad black surround that widens toward the bottom, short striped awning above",
+  "above": "short dark awning strip on a white wall",
+  "rank": 1
+}

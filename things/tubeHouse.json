@@ -1,0 +1,11 @@
+{
+  "id": "tubeHouse",
+  "name": "Vietnamese tube house",
+  "vi": "Nhà ống",
+  "group": "homes",
+  "size": [4, 16, 12],
+  "colors": ["#e3c877", "#d9d2c3", "#9fc0b4"],
+  "look": "very narrow and deep house of two to five floors, balcony on each upper floor, rolling shutter at street level, blank side walls, steel water tank or metal roof on top",
+  "above": "long thin rectangle with its own roof height and colour, small terrace and water tank",
+  "rank": 1
+}

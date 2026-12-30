@@ -1,0 +1,12 @@
+{
+  "id": "noseFountain",
+  "name": "Iron drinking fountain",
+  "vi": "Vòi nước uống hình trụ",
+  "group": "street",
+  "size": [0.4, 0.4, 1.2],
+  "colors": ["#4b4a46", "#9fb8c4"],
+  "look": "short cast iron column with a rounded cap and a curved metal spout running all the time",
+  "above": "small dark circle with a wet patch",
+  "solid": true,
+  "rank": 3
+}

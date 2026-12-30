@@ -1,0 +1,12 @@
+{
+  "id": "newariHouse",
+  "name": "Newar brick house",
+  "vi": "Nhà gạch Newar",
+  "group": "homes",
+  "size": [6, 9, 11],
+  "colors": ["#9c4f3b", "#4a2f22"],
+  "look": "three or four storeys of dark red brick, dark carved wooden windows, tiled pitched roof with wide eaves on slanting wooden struts",
+  "above": "a steep dark red tile roof with wide overhanging eaves over brick",
+  "solid": true,
+  "rank": 1
+}

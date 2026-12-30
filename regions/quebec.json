@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "quebec",
+  "name": "Quebec and Montreal",
+  "vi": "Québec và Montreal",
+  "base": "usEast",
+  "area": [[[45, -74.7], [46.2, -77], [49, -79.5], [50.5, -66], [49, -64], [47, -67.5], [45, -71.5]]],
+  "tell": ["steep red or silver metal roofs", "stone houses with dormers", "outdoor iron stairs to upper flats", "red maples"],
+  "paves": [
+    {"kind": "slab", "colors": ["#a7a49d"], "w": 6},
+    {"kind": "setts", "colors": ["#7d776f"], "w": 2, "where": "lane"},
+    {"kind": "brick", "colors": ["#935a48"], "w": 1, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#a9a397", "skin": "stone", "w": 4},
+    {"color": "#94523f", "skin": "brick", "w": 5},
+    {"color": "#eee9df", "skin": "boards", "w": 3},
+    {"color": "#7e94a3", "skin": "boards", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a63a32", "#b9bdbd", "#3f6f56"], "slope": 0.8, "w": 6},
+    {"kind": "flat", "cover": "concrete", "colors": ["#77736d"], "slope": 0, "w": 3},
+    {"kind": "mansard", "cover": "slate", "colors": ["#54575c"], "slope": 0.8, "w": 1}
+  ],
+  "homes": [
+    {"kind": "quebecHouse", "w": 5, "lot": [12, 18, 15, 30], "floors": [1, 2], "gap": 4, "look": "old stone or white farmhouse with a flared steep roof"},
+    {"kind": "montrealPlex", "w": 5, "lot": [8, 10, 20, 30], "floors": [2, 3], "gap": 0, "look": "brick flats with outdoor stairs"},
+    {"kind": "villa", "w": 2, "lot": [12, 18, 20, 35], "floors": [1, 2], "gap": 5, "look": "wooden house with a porch"}
+  ],
+  "windows": ["plain", "shutters", "small"],
+  "trees": [
+    {"kind": "sugarMaple", "w": 6},
+    {"kind": "snowSpruce", "w": 3},
+    {"kind": "birchTree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "bush", "w": 2},
+    {"kind": "flowerBed", "w": 2},
+    {"kind": "snowDrift", "w": 2}
+  ],
+  "yard": [
+    {"kind": "woodPile", "w": 3}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Quebec", "https://www.ville.quebec.qc.ca/en/citoyens/patrimoine/quartiers/vieux_quebec/interet/maison_type_du_vieux_quebec.aspx", "https://atlasobscura.com/articles/montreal-plexes-outdoor-staircases"]
+}

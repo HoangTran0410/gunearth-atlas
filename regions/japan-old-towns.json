@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "id": "japan-old-towns",
+  "name": "Old towns of Kyoto, Nara, Kanazawa and Takayama",
+  "vi": "Phố cổ Kyoto, Nara, Kanazawa và Takayama",
+  "base": "japan",
+  "area": [[[35.05, 135.74], [35.05, 135.8], [34.96, 135.8], [34.96, 135.74]], [[36.15, 137.25], [36.15, 137.27], [36.135, 137.27], [36.135, 137.25]], [[36.58, 136.65], [36.58, 136.67], [36.56, 136.67], [36.56, 136.65]], [[34.69, 135.825], [34.69, 135.845], [34.67, 135.845], [34.67, 135.825]]],
+  "tell": ["dark wooden townhouses", "fine wooden lattices", "silver-grey tile roofs", "stone lanterns", "cherry trees"],
+  "paves": [
+    {"kind": "stoneSlabs", "colors": ["#8f8c84", "#a19d94"], "w": 5, "where": "lane"},
+    {"kind": "setts", "colors": ["#8a867e"], "w": 3, "where": "lane"},
+    {"kind": "gravel", "colors": ["#b5ad9a"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#4a3a2e", "skin": "boards", "w": 7},
+    {"color": "#6b4e38", "skin": "boards", "w": 3},
+    {"color": "#e6dfcd", "skin": "plaster", "w": 3},
+    {"color": "#b89a6a", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "kawaraTiles", "colors": ["#5c6166", "#6f767c"], "slope": 0.45, "w": 9}
+  ],
+  "homes": [
+    {"kind": "machiya", "w": 8, "lot": [5, 8, 14, 30], "floors": [2, 2], "gap": 0, "look": "lattice front, low second floor, curved bamboo guard at the foot of the wall"}
+  ],
+  "windows": ["woodLattice"],
+  "trees": [
+    {"kind": "sakura", "w": 4},
+    {"kind": "pine", "w": 3},
+    {"kind": "ginkgo", "w": 2},
+    {"kind": "tree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bamboo", "w": 2},
+    {"kind": "planter", "w": 2},
+    {"kind": "hedge", "w": 2}
+  ],
+  "street": [
+    {"kind": "stoneLantern", "w": 3},
+    {"kind": "lanterns", "w": 3},
+    {"kind": "vending", "w": 2},
+    {"kind": "utilityPole", "w": 2},
+    {"kind": "bikeRack", "w": 1}
+  ],
+  "home": [
+    {"kind": "lowTable", "room": "living", "w": 6},
+    {"kind": "kotatsu", "room": "living", "w": 4},
+    {"kind": "altar", "room": "living", "w": 3}
+  ],
+  "sources": ["https://www.nippon.com/en/guide-to-japan/gu900011/", "https://www.mlit.go.jp/tagengo-db/en/R3-00667.html", "https://en.wikipedia.org/wiki/Machiya"]
+}

@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "andalusia",
+  "name": "Andalusia and its white towns",
+  "vi": "Andalusia và những làng trắng",
+  "base": "mediterranean",
+  "area": [[[38.5, -7.4], [38.4, -3.0], [37.9, -1.7], [36.7, -2.0], [36.0, -5.6], [37.1, -7.4]]],
+  "tell": ["whitewashed houses", "black iron window grilles", "orange trees in the streets", "pebble mosaics"],
+  "paves": [
+    {"kind": "setts", "colors": ["#a8a093"], "w": 5, "where": "lane"},
+    {"kind": "pebbleMosaic", "colors": ["#d8d0bd", "#57534c"], "w": 4, "where": "square"},
+    {"kind": "pebbleMosaic", "colors": ["#d8d0bd", "#57534c"], "w": 3, "where": "yard"},
+    {"kind": "slab", "colors": ["#cbc2af"], "w": 5}
+  ],
+  "walls": [
+    {"color": "#f6f3ea", "skin": "plaster", "w": 10},
+    {"color": "#efe9da", "skin": "plaster", "w": 3},
+    {"color": "#d9a441", "skin": "plaster", "w": 2},
+    {"color": "#a8503a", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#b5714a", "#9d6a4a"], "slope": 0.4, "w": 7},
+    {"kind": "flat", "cover": "concrete", "colors": ["#d8d2c3"], "slope": 0.0, "w": 3}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 8, "lot": [5, 9, 8, 15], "floors": [1, 3], "gap": 0, "look": "white front, grilled windows, a planted patio inside"},
+    {"kind": "villa", "w": 1, "lot": [14, 25, 10, 20], "floors": [1, 2], "gap": 6, "look": "white farmhouse around a courtyard"}
+  ],
+  "windows": ["ironGrille", "small", "balcony"],
+  "trees": [
+    {"kind": "orangeTree", "w": 6},
+    {"kind": "oliveTree", "w": 5},
+    {"kind": "palm", "w": 2},
+    {"kind": "cypress", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 4},
+    {"kind": "planter", "w": 4},
+    {"kind": "pricklyPear", "w": 1},
+    {"kind": "agave", "w": 1}
+  ],
+  "sources": ["https://www.wikipedia.com/wiki/Pueblo_blanco", "https://en.andalucia.org/blog/post/the-city-with-the-most-vitamin-c-in-the-world/", "https://www.artencordoba.com/en/viana-palace-cordoba/courtyards-viana-palace/courtyard-bars/"]
+}

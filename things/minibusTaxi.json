@@ -1,0 +1,12 @@
+{
+  "id": "minibusTaxi",
+  "name": "Shared minibus taxi",
+  "vi": "Xe buýt nhỏ chở khách ghép",
+  "group": "street",
+  "size": [4.7, 1.8, 2.1],
+  "colors": ["#e8b423", "#e9e7e0", "#22201e"],
+  "look": "boxy old van, side windows all round, two stripes along the side, luggage rack with bundles",
+  "above": "a long rounded rectangle with a loaded roof rack",
+  "solid": true,
+  "rank": 1
+}

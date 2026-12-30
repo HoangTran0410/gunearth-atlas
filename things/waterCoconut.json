@@ -1,0 +1,11 @@
+{
+  "id": "waterCoconut",
+  "name": "Water coconut palm",
+  "vi": "Dừa nước",
+  "group": "shrub",
+  "size": [4, 4, 4],
+  "colors": ["#4f7d33", "#6f9a3c"],
+  "look": "long feather fronds rising straight out of shallow water or mud with no trunk, growing in dense clumps along the bank",
+  "above": "star-shaped bursts of long leaves lining the water edge",
+  "rank": 1
+}

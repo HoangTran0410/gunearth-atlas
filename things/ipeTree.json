@@ -1,0 +1,12 @@
+{
+  "id": "ipeTree",
+  "name": "Flowering ipe (guayacan)",
+  "vi": "Cây phong linh vàng",
+  "group": "tree",
+  "size": [8, 8, 10],
+  "colors": ["#f0c419", "#6a5540"],
+  "look": "rounded crown that turns solid yellow with flowers on bare branches, petals on the ground",
+  "above": "a bright yellow cloud with yellow dots below",
+  "solid": true,
+  "rank": 2
+}

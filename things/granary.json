@@ -1,0 +1,12 @@
+{
+  "id": "granary",
+  "name": "Mud granary",
+  "vi": "Kho thóc đắp đất",
+  "group": "yard",
+  "size": [2.2, 2.2, 3],
+  "colors": ["#b98a58", "#a8905c"],
+  "look": "fat mud jar shape raised on stones, pointed cap of thatch on top",
+  "above": "a small straw cone on a round tan base",
+  "solid": true,
+  "rank": 2
+}

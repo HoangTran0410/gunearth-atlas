@@ -1,0 +1,12 @@
+{
+  "id": "poplar",
+  "name": "Lombardy poplar",
+  "vi": "Cây dương cột",
+  "group": "tree",
+  "size": [3, 3, 20],
+  "colors": ["#6f8a45", "#7b6a55"],
+  "look": "very tall narrow column of leaves, planted in straight rows",
+  "above": "small dots in a line casting long thin shadows",
+  "solid": true,
+  "rank": 2
+}

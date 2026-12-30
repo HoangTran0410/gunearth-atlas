@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "id": "hoi-an-hue",
+  "name": "Hoi An and Hue old towns and garden houses",
+  "vi": "Phố cổ Hội An và nhà vườn Huế",
+  "base": "vietnam",
+  "area": [[[15.9, 108.3], [15.9, 108.36], [15.855, 108.36], [15.855, 108.3]], [[16.53, 107.5], [16.53, 107.64], [16.4, 107.64], [16.4, 107.5]], [[16.68, 107.27], [16.68, 107.33], [16.62, 107.33], [16.62, 107.27]]],
+  "tell": ["golden yellow lime walls", "mossy yin-yang tile roofs", "silk lanterns over the street", "low garden houses with areca palms"],
+  "paves": [
+    {"kind": "stoneSlabs", "colors": ["#8d877b", "#9a9284"], "w": 3, "where": "lane"},
+    {"kind": "brick", "colors": ["#9a6450"], "w": 3, "where": "yard"},
+    {"kind": "slab", "colors": ["#a59f95"], "w": 3}
+  ],
+  "walls": [
+    {"color": "#e0ac3f", "skin": "plaster", "w": 9},
+    {"color": "#c89a4a", "skin": "plaster", "w": 3},
+    {"color": "#6b4a32", "skin": "boards", "w": 3},
+    {"color": "#d9d2c3", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "yinYangTiles", "colors": ["#6e4a3c", "#5d544c"], "slope": 0.6, "w": 8},
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#8a4e3a"], "slope": 0.6, "w": 2}
+  ],
+  "homes": [
+    {"kind": "tubeHouse", "w": 5, "lot": [4, 6, 15, 40], "floors": [1, 2], "gap": 0, "look": "low old merchant house, wooden shop front, inner courtyard, tiled roof"},
+    {"kind": "rowHouse", "w": 3, "lot": [9, 14, 7, 10], "floors": [1, 1], "gap": 6, "look": "wooden garden house of three bays set deep in a garden behind a clipped hedge"}
+  ],
+  "windows": ["shutters"],
+  "trees": [
+    {"kind": "arecaPalm", "w": 4},
+    {"kind": "frangipani", "w": 2},
+    {"kind": "tree", "w": 3},
+    {"kind": "flameTree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 4},
+    {"kind": "hedge", "w": 3},
+    {"kind": "planter", "w": 3},
+    {"kind": "banana", "w": 2}
+  ],
+  "street": [
+    {"kind": "lanterns", "w": 8},
+    {"kind": "motorbike", "w": 5},
+    {"kind": "hatStall", "w": 2},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "incenseAltar", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 4},
+    {"kind": "lotusPond", "w": 2}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 8},
+    {"kind": "plankBed", "room": "living", "w": 3},
+    {"kind": "lowTable", "room": "living", "w": 2}
+  ],
+  "sources": ["https://vietnam.travel/things-to-do/hoi-ans-top-5-most-instagrammable-spots", "https://heritagevietnamairlines.com/en/the-colors-of-hoi-an/", "https://en.vietnamplus.vn/nha-vuon-fabulous-architecture-of-hue-post192783.vnp"]
+}

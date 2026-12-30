@@ -1,0 +1,11 @@
+{
+  "id": "vainillaTile",
+  "name": "Grooved sidewalk tile (vainilla)",
+  "vi": "Gạch vỉa hè rãnh sọc",
+  "group": "pave",
+  "size": [0.2, 0.2],
+  "colors": ["#c9b48a", "#a79a82"],
+  "look": "square cement tiles each cut with parallel rounded ridges, buff or grey",
+  "above": "buff squares with fine parallel stripes",
+  "rank": 2
+}

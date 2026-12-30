@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "id": "nordic-red",
+  "name": "Sweden and the Nordic red-house countryside",
+  "vi": "Vùng quê nhà gỗ đỏ Bắc Âu",
+  "base": "nordic",
+  "area": [[[55.3, 12.8], [59.0, 10.5], [61.0, 7.5], [64.5, 12.0], [68.5, 18.0], [69.0, 27.0], [62.5, 31.5], [60.4, 27.8], [59.8, 22.0], [56.0, 16.5]]],
+  "tell": ["red wooden houses with white corners", "birches and spruces", "wood piles"],
+  "walls": [
+    {"color": "#8c3b2e", "skin": "boards", "w": 10},
+    {"color": "#a0472f", "skin": "boards", "w": 3},
+    {"color": "#d9b45f", "skin": "boards", "w": 2},
+    {"color": "#e9e7df", "skin": "boards", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#9a4a38"], "slope": 0.8, "w": 4},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#3f4246", "#6b6f72"], "slope": 0.7, "w": 4},
+    {"kind": "gable", "cover": "slate", "colors": ["#45484e"], "slope": 0.7, "w": 2}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 9, "lot": [8, 14, 6, 9], "floors": [1, 2], "gap": 10, "look": "wooden house with white corner boards and window frames, red sheds nearby"}
+  ],
+  "windows": ["plain", "small"],
+  "trees": [
+    {"kind": "birchTree", "w": 6},
+    {"kind": "snowSpruce", "w": 1},
+    {"kind": "pine", "w": 7}
+  ],
+  "yard": [
+    {"kind": "woodPile", "w": 5},
+    {"kind": "picnicTable", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Falu_red", "https://www.smithsonianmag.com/travel/why-are-all-swedish-cottages-painted-red-180975914/", "https://www.routesnorth.com/language-and-culture/swedish-cottage-colors-that-never-date/"]
+}

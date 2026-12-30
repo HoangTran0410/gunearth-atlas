@@ -1,0 +1,12 @@
+{
+  "id": "samoanFale",
+  "name": "Open-sided fale",
+  "vi": "Nhà fale không tường",
+  "group": "homes",
+  "size": [8, 6, 4],
+  "colors": ["#8a7452", "#5b4a35"],
+  "look": "oval raised floor of stones, a ring of wooden posts, no walls, a big rounded roof of thatch or metal",
+  "above": "a smooth oval dome roof",
+  "solid": true,
+  "rank": 1
+}

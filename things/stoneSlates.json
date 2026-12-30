@@ -1,0 +1,11 @@
+{
+  "id": "stoneSlates",
+  "name": "Heavy stone slab roof",
+  "vi": "Mái lợp phiến đá",
+  "group": "roof",
+  "size": [0.5, 0.4],
+  "colors": ["#8a8a86", "#6b6a66"],
+  "look": "irregular thick grey stone slabs overlapping in rough rows",
+  "above": "rough grey patchwork roof",
+  "rank": 2
+}

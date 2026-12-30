@@ -1,0 +1,11 @@
+{
+  "id": "lowTable",
+  "name": "Low dining table",
+  "vi": "Bàn ăn thấp",
+  "group": "home",
+  "size": [1.0, 0.8, 0.35],
+  "colors": ["#6e3b24", "#8c5a38"],
+  "look": "small low lacquered wooden table with short legs, bowls on top, used sitting on the floor",
+  "above": "small dark rectangle with round bowls",
+  "rank": 2
+}

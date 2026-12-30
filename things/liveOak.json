@@ -1,0 +1,12 @@
+{
+  "id": "liveOak",
+  "name": "Southern live oak",
+  "vi": "Cây sồi cổ thụ rủ rêu",
+  "group": "tree",
+  "size": [20, 20, 12],
+  "colors": ["#47603a", "#a7ad98"],
+  "look": "short thick trunk, very wide low twisting limbs, dark evergreen crown with grey hanging moss",
+  "above": "a huge dark green spread much wider than it is tall",
+  "solid": true,
+  "rank": 2
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dryStoneWall",
+  "name": "Dry stone wall",
+  "vi": "Tường đá xếp khan",
+  "group": "yard",
+  "size": [3, 0.6, 1.1],
+  "colors": ["#9a958a", "#77736a"],
+  "look": "waist-high wall of rough stones stacked without mortar, running along fields and lanes",
+  "above": "thin lumpy grey line",
+  "solid": true,
+  "rank": 1
+}

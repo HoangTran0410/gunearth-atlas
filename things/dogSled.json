@@ -1,0 +1,11 @@
+{
+  "id": "dogSled",
+  "name": "Dog sled",
+  "vi": "Xe trượt chó kéo",
+  "group": "yard",
+  "size": [1, 3, 1],
+  "colors": ["#a9845a", "#4a3b2c"],
+  "look": "long low wooden sled with two runners, cross slats and upright handles at the back",
+  "above": "a small ladder shape with curved runner tips",
+  "rank": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "trulloHouse",
+  "name": "Trullo",
+  "vi": "Nhà trullo mái chóp đá",
+  "group": "homes",
+  "size": [6, 6, 5],
+  "colors": ["#f1eee6", "#8f8a7f"],
+  "look": "low whitewashed round or square rooms, each under its own tall pointed cone of grey stone",
+  "above": "cluster of grey cones with white tips on white bases",
+  "solid": true,
+  "rank": 1
+}

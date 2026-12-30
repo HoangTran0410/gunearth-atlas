@@ -1,0 +1,11 @@
+{
+  "id": "plankFence",
+  "name": "Tall plank fence",
+  "vi": "Hàng rào ván cao",
+  "group": "yard",
+  "size": [3, 0.2, 2],
+  "colors": ["#8a7256", "#a08a6c"],
+  "look": "two metre fence of rough upright boards round a plot, weathered brown, with one wide gate",
+  "above": "thin brown rectangle outlining each plot",
+  "rank": 1
+}

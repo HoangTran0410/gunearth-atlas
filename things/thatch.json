@@ -1,0 +1,11 @@
+{
+  "id": "thatch",
+  "name": "Thatch roof",
+  "vi": "Mái rạ",
+  "group": "roof",
+  "size": [0.3, 1.0],
+  "colors": ["#9a8456", "#6f6248"],
+  "look": "thick bundled straw or reed in soft rounded layers with a heavy ridge",
+  "above": "shaggy straw-brown roof with rounded edges",
+  "rank": 2
+}

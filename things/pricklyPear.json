@@ -1,0 +1,12 @@
+{
+  "id": "pricklyPear",
+  "name": "Prickly pear",
+  "vi": "Xương rồng tai thỏ",
+  "group": "shrub",
+  "size": [2, 1.5, 2],
+  "colors": ["#6f8f52", "#c4553a"],
+  "look": "clump of flat oval pads stacked on each other, red or yellow fruit on the rims",
+  "above": "overlapping green ovals",
+  "solid": true,
+  "rank": 2
+}

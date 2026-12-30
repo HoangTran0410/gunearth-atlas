@@ -1,0 +1,11 @@
+{
+  "id": "coffeeBush",
+  "name": "Coffee bushes",
+  "vi": "Cây cà phê",
+  "group": "crop",
+  "size": [2, 2, 2],
+  "colors": ["#2f5a2a", "#b23a2a"],
+  "look": "glossy dark green round shrubs about two metres tall with red berries along the branches, planted in a square grid on red soil",
+  "above": "even grid of dark green dots on red-brown ground",
+  "rank": 1
+}

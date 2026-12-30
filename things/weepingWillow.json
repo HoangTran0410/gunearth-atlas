@@ -1,0 +1,11 @@
+{
+  "id": "weepingWillow",
+  "name": "Weeping willow",
+  "vi": "Liễu rủ",
+  "group": "tree",
+  "size": [6, 6, 8],
+  "colors": ["#8fb05a", "#a8c270"],
+  "look": "rounded crown of long thin branches hanging almost to the ground or water, pale yellow-green",
+  "above": "soft pale green round fringe",
+  "rank": 2
+}

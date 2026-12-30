@@ -1,0 +1,12 @@
+{
+  "id": "tandoor",
+  "name": "Clay tandoor oven",
+  "vi": "Lò đất tandoor",
+  "group": "yard",
+  "size": [1.2, 1.2, 1],
+  "colors": ["#b07c52", "#3a2c24"],
+  "look": "domed clay oven with a round mouth on top, blackened round the opening, stack of flat bread beside it",
+  "above": "a tan dome with a black round hole",
+  "solid": true,
+  "rank": 2
+}

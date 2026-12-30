@@ -1,0 +1,12 @@
+{
+  "id": "coffeeSet",
+  "name": "Coffee ceremony set",
+  "vi": "Bộ pha cà phê truyền thống",
+  "group": "home",
+  "size": [0.9, 0.6, 0.5],
+  "colors": ["#3a2c24", "#e9e7e0"],
+  "look": "black round clay pot with a narrow neck, low tray of small white cups, little charcoal burner",
+  "above": "a black round pot beside a grid of white dots",
+  "solid": false,
+  "rank": 2
+}

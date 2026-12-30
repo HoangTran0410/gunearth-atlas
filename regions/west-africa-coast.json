@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "id": "west-africa-coast",
+  "name": "West and Central African coast and forest",
+  "vi": "Ven biển và rừng Tây, Trung Phi",
+  "base": "africa",
+  "area": [[[15, -17.7], [14, -15], [10, -9], [10, 3], [10, 9], [6, 16], [4, 28], [-6, 29], [-12, 24], [-17.3, 11.7], [-6, 12], [4, 6], [4.3, -7.5], [9, -14], [13, -17.8]]],
+  "tell": ["rusty corrugated roofs", "red laterite ground", "yellow shared minibuses", "painted canoes", "oil palms and bananas"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a9603c", "#b26e45"], "w": 7},
+    {"kind": "concrete", "colors": ["#97928a"], "w": 2},
+    {"kind": "dust", "colors": ["#d6c299"], "w": 2, "where": "seafront"}
+  ],
+  "walls": [
+    {"color": "#d8c9a4", "skin": "plaster", "w": 5},
+    {"color": "#c9925e", "skin": "plaster", "w": 3},
+    {"color": "#9fb8c2", "skin": "plaster", "w": 1},
+    {"color": "#d9b25e", "skin": "plaster", "w": 2},
+    {"color": "#9a9790", "skin": "brick", "w": 2},
+    {"color": "#a86a48", "skin": "mud", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9a5f43", "#8a6a58", "#a8a9a6"], "slope": 0.35, "w": 6},
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#a0654a", "#b0b2b0"], "slope": 0.35, "w": 4},
+    {"kind": "flat", "cover": "concrete", "colors": ["#aaa397"], "slope": 0, "w": 1},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8d7748"], "slope": 0.6, "w": 1}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 6, "lot": [7, 12, 7, 12], "floors": [1, 1], "gap": 3, "look": "one floor house with a shaded porch"},
+    {"kind": "courtyardHouse", "w": 2, "lot": [10, 16, 10, 16], "floors": [1, 1], "gap": 2, "look": "rooms all facing a shared yard"},
+    {"kind": "block", "w": 2, "lot": [10, 18, 10, 16], "floors": [2, 5], "gap": 2, "look": "shops below, long balconies"}
+  ],
+  "windows": ["shutters", "balcony", "small"],
+  "trees": [
+    {"kind": "palm", "w": 6},
+    {"kind": "tree", "w": 6},
+    {"kind": "flameTree", "w": 1},
+    {"kind": "baobab", "w": 0.5}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 5},
+    {"kind": "bush", "w": 2},
+    {"kind": "fern", "w": 1}
+  ],
+  "street": [
+    {"kind": "minibusTaxi", "w": 4},
+    {"kind": "motorbike", "w": 5},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "spiceStall", "w": 2},
+    {"kind": "utilityPole", "w": 3}
+  ],
+  "yard": [
+    {"kind": "pirogue", "w": 2},
+    {"kind": "waterTank", "w": 3},
+    {"kind": "woodPile", "w": 2},
+    {"kind": "satelliteDish", "w": 1}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 3},
+    {"kind": "ricePaddy", "w": 1}
+  ],
+  "home": [
+    {"kind": "armchair", "room": "living", "w": 3},
+    {"kind": "coffeeTable", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "crate", "room": "kitchen", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Danfo", "https://atlasofpopulartransport.mit.edu/lagos", "https://www.sah.org/publications/sah-blog/sah-blog/2014/11/07/greater-accra-and-cape-coast"]
+}

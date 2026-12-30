@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "tibet",
+  "name": "Tibetan plateau",
+  "vi": "Cao nguyên Tây Tạng",
+  "base": "china",
+  "area": [[[35.8, 79.0], [36.0, 90.0], [36.5, 100.0], [33.0, 103.0], [29.0, 100.5], [28.0, 97.0], [27.8, 90.0], [28.2, 86.0], [30.2, 81.0], [33.0, 79.0]]],
+  "tell": ["flat roofed white houses", "black window frames", "strings of prayer flags", "white chortens", "bare brown mountains"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a8916c", "#9a8462"], "w": 8, "where": "lane"},
+    {"kind": "gravel", "colors": ["#9c9484"], "w": 4, "where": "yard"},
+    {"kind": "stoneSlabs", "colors": ["#8f877a"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#e8e4da", "skin": "plaster", "w": 7},
+    {"color": "#b09a78", "skin": "mud", "w": 3},
+    {"color": "#8f877a", "skin": "stone", "w": 3},
+    {"color": "#8a3a2c", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#a8957a", "#9a866a"], "slope": 0, "w": 9}
+  ],
+  "homes": [
+    {"kind": "tibetanHouse", "w": 9, "lot": [8, 12, 8, 14], "floors": [1, 3], "gap": 4, "look": "whitewashed house with a walled yard for animals"}
+  ],
+  "windows": ["tibetanWindow"],
+  "trees": [
+    {"kind": "poplar", "w": 3},
+    {"kind": "tree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "prayerFlags", "w": 8},
+    {"kind": "chorten", "w": 4}
+  ],
+  "yard": [
+    {"kind": "dryStoneWall", "w": 4},
+    {"kind": "woodPile", "w": 3},
+    {"kind": "strawStack", "w": 2}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 5}
+  ],
+  "home": [
+    {"kind": "lowTable", "room": "living", "w": 5},
+    {"kind": "floorCushions", "room": "living", "w": 4},
+    {"kind": "altar", "room": "living", "w": 5}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Tibet", "https://www.tibettravel.org/tibetan-architecture/feature-of-tibetan-architecture.html", "http://factsanddetails.com/china/cat6/sub35/item213.html"]
+}

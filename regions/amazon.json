@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "id": "amazon",
+  "name": "The Amazon",
+  "vi": "Vùng Amazon",
+  "base": "brazil",
+  "area": [[[5, -67], [1, -50], [-3, -47], [-9, -55], [-11, -68], [-12, -73], [-5, -77], [1, -75]]],
+  "tell": ["wooden houses on stilts by the water", "tin roofs", "thick green forest with palms", "hammocks"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a4704a", "#8d6a45"], "w": 6},
+    {"kind": "concrete", "colors": ["#a9a49a"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#5b96a0", "skin": "boards", "w": 3},
+    {"color": "#a9855c", "skin": "boards", "w": 3},
+    {"color": "#77a26a", "skin": "boards", "w": 3},
+    {"color": "#c46b4f", "skin": "boards", "w": 3},
+    {"color": "#d9c27a", "skin": "boards", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9b9d98", "#8a5a42"], "slope": 0.35, "w": 8},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8a7a4c"], "slope": 0.6, "w": 1}
+  ],
+  "homes": [
+    {"kind": "stiltHouse", "w": 8, "lot": [6, 9, 8, 14], "floors": [1, 1], "gap": 3, "look": "plank house on posts facing the river, plank walk to the door"},
+    {"kind": "villa", "w": 2, "lot": [8, 12, 12, 25], "floors": [1, 2], "gap": 2, "look": "brick house with a tin roof in town"}
+  ],
+  "windows": ["shutters", "small"],
+  "trees": [
+    {"kind": "tree", "w": 8},
+    {"kind": "arecaPalm", "w": 4},
+    {"kind": "palm", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 4},
+    {"kind": "fern", "w": 3},
+    {"kind": "bush", "w": 3}
+  ],
+  "yard": [
+    {"kind": "pirogue", "w": 3},
+    {"kind": "woodPile", "w": 1},
+    {"kind": "waterTank", "w": 1}
+  ],
+  "home": [
+    {"kind": "hammock", "room": "bed", "w": 6},
+    {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
+    {"kind": "crate", "room": "any", "w": 2}
+  ],
+  "sources": ["https://amazoniafluvial.mit.edu/palafitas", "https://www.holcimfoundation.org/media/articles/2024/building-with-nature", "https://www.holcimfoundation.org/media/articles/life-on-the-amazon-waters"]
+}

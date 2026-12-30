@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "san-francisco",
+  "name": "San Francisco",
+  "vi": "San Francisco",
+  "base": "usWest",
+  "area": [[[37.82, -122.52], [37.82, -122.35], [37.7, -122.35], [37.7, -122.52]]],
+  "tell": ["tall wooden houses with bay windows", "soft many-colour paint", "garages under the stairs", "overhead wires"],
+  "paves": [
+    {"kind": "slab", "colors": ["#aeaaa2", "#9b978f"], "w": 10}
+  ],
+  "walls": [
+    {"color": "#8fa7bf", "skin": "boards", "w": 3},
+    {"color": "#efe6d2", "skin": "boards", "w": 3},
+    {"color": "#d9b25f", "skin": "boards", "w": 3},
+    {"color": "#b4766c", "skin": "boards", "w": 3},
+    {"color": "#93ab8f", "skin": "boards", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "slate", "colors": ["#55585c", "#6e5a50"], "slope": 0.7, "w": 5},
+    {"kind": "flat", "cover": "concrete", "colors": ["#8d8880", "#b5b0a6"], "slope": 0, "w": 5}
+  ],
+  "homes": [
+    {"kind": "bayWindowHouse", "w": 8, "lot": [6, 8, 25, 35], "floors": [2, 3], "gap": 0, "look": "wall to wall, each a different colour"},
+    {"kind": "block", "w": 2, "lot": [15, 25, 25, 35], "floors": [4, 6], "gap": 0, "look": "corner apartment block with bay windows"}
+  ],
+  "windows": ["wide", "plain"],
+  "trees": [
+    {"kind": "tree", "w": 4},
+    {"kind": "cypress", "w": 2},
+    {"kind": "palm", "w": 1},
+    {"kind": "planeTree", "w": 1}
+  ],
+  "street": [
+    {"kind": "hydrant", "w": 3},
+    {"kind": "tangledPole", "w": 2},
+    {"kind": "utilityPole", "w": 3},
+    {"kind": "trashCan", "w": 2},
+    {"kind": "blueMailbox", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Painted_ladies", "https://buffaloah.com/a/virtual/us/sanfran/ladies/ladies.html", "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_ALAMO_SQUARE.pdf"]
+}

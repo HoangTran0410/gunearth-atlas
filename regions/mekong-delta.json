@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "mekong-delta",
+  "name": "Mekong Delta",
+  "vi": "Miền Tây sông nước",
+  "base": "vietnam",
+  "area": [[[10.95, 105.05], [10.75, 105.8], [10.6, 106.8], [10.3, 106.8], [9.3, 106.2], [8.55, 104.85], [9.9, 104.8], [10.4, 104.45]]],
+  "tell": ["houses on stilts over canals", "water coconut palms along the banks", "long wooden boats", "metal roofs", "hammocks"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a08a6a", "#8f7a5c"], "w": 4, "where": "lane"},
+    {"kind": "concrete", "colors": ["#a9a6a0"], "w": 5, "where": "lane"},
+    {"kind": "brick", "colors": ["#a4604a"], "w": 2, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#8a6a4a", "skin": "boards", "w": 4},
+    {"color": "#9aa0a3", "skin": "metal", "w": 3},
+    {"color": "#6fa0a8", "skin": "plaster", "w": 3},
+    {"color": "#e6c98a", "skin": "plaster", "w": 2},
+    {"color": "#b8d0a8", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a0a6a8", "#8a5a44", "#4f7896", "#b0473a"], "slope": 0.45, "w": 8},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8c7a54"], "slope": 0.7, "w": 2}
+  ],
+  "homes": [
+    {"kind": "stiltHouse", "w": 5, "lot": [5, 8, 7, 14], "floors": [1, 1], "gap": 2, "look": "back on posts over the canal, front door to the lane"},
+    {"kind": "rowHouse", "w": 4, "lot": [5, 8, 10, 18], "floors": [1, 2], "gap": 3, "look": "one-storey house with a tiled porch and a wide front yard"}
+  ],
+  "windows": ["shutters", "plain"],
+  "trees": [
+    {"kind": "palm", "w": 7},
+    {"kind": "arecaPalm", "w": 2},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "waterCoconut", "w": 8},
+    {"kind": "banana", "w": 4},
+    {"kind": "bamboo", "w": 1},
+    {"kind": "bougainvillea", "w": 1}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 5},
+    {"kind": "utilityPole", "w": 3},
+    {"kind": "streetFood", "w": 2}
+  ],
+  "yard": [
+    {"kind": "pirogue", "w": 6},
+    {"kind": "waterJar", "w": 6},
+    {"kind": "strawStack", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 9},
+    {"kind": "lotusPond", "w": 2}
+  ],
+  "home": [
+    {"kind": "hammock", "room": "living", "w": 8},
+    {"kind": "altar", "room": "living", "w": 6},
+    {"kind": "plankBed", "room": "living", "w": 4}
+  ],
+  "sources": ["https://vietnam.travel/things-to-do/towns-mekong-delta", "https://e.vnexpress.net/news/travel/travel-guide/mekong-delta-4838695.html", "https://www.nationalgeographic.com/travel/article/waterways-islands-southern-vietnam"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "puebloHouse",
+  "name": "Pueblo adobe house",
+  "vi": "Nhà đất nện kiểu pueblo",
+  "group": "homes",
+  "size": [12, 10, 4],
+  "colors": ["#b9825c", "#6b4a33"],
+  "look": "earth-coloured rounded walls, flat roof behind a low parapet, round wooden beam ends poking out under it, stepped upper room",
+  "above": "a soft-cornered brown box, flat inside a raised rim, a row of beam ends on one side",
+  "solid": true,
+  "rank": 1
+}

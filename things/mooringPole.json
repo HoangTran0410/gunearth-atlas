@@ -1,0 +1,12 @@
+{
+  "id": "mooringPole",
+  "name": "Mooring pole",
+  "vi": "Cọc buộc thuyền sơn sọc",
+  "group": "street",
+  "size": [0.3, 0.3, 3],
+  "colors": ["#2f4f8f", "#f0ece0"],
+  "look": "wooden post standing by the water, painted in spiral stripes with a rounded cap",
+  "above": "small striped dot with a long shadow",
+  "solid": true,
+  "rank": 1
+}

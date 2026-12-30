@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "bengal",
+  "name": "Bengal and Bangladesh",
+  "vi": "Bengal và Bangladesh",
+  "base": "india",
+  "area": [[[26.6, 88], [26.3, 89.9], [25.2, 92.4], [23.5, 91.4], [21, 92.4], [21.5, 90], [21.5, 88], [23.5, 87], [25.5, 87.8]]],
+  "tell": ["corrugated iron roofs", "ponds, bananas and palms", "painted cycle rickshaws", "green paddy fields", "bamboo walls"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a58c6c"], "w": 5},
+    {"kind": "brick", "colors": ["#9a5a48"], "w": 3, "where": "lane"},
+    {"kind": "concrete", "colors": ["#99958c"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#a9aeb0", "skin": "metal", "w": 4},
+    {"color": "#b09a66", "skin": "boards", "w": 3},
+    {"color": "#a4604a", "skin": "brick", "w": 2},
+    {"color": "#dcd3bd", "skin": "plaster", "w": 2},
+    {"color": "#d9b25e", "skin": "plaster", "w": 1},
+    {"color": "#7fae9a", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a7acae", "#8f7a68", "#5f7f96"], "slope": 0.45, "w": 7},
+    {"kind": "flat", "cover": "concrete", "colors": ["#aaa397"], "slope": 0, "w": 3},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8d7748"], "slope": 0.6, "w": 1}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 6, "lot": [6, 10, 6, 10], "floors": [1, 1], "gap": 3, "look": "tin house round an open yard"},
+    {"kind": "rowHouse", "w": 2, "lot": [4, 7, 8, 14], "floors": [1, 3], "gap": 0, "look": "narrow town house"},
+    {"kind": "block", "w": 2, "lot": [10, 18, 10, 18], "floors": [4, 6], "gap": 2, "look": "city flats with balcony grilles"}
+  ],
+  "windows": ["shutters", "small", "balcony"],
+  "trees": [
+    {"kind": "palm", "w": 4},
+    {"kind": "arecaPalm", "w": 4},
+    {"kind": "tree", "w": 4},
+    {"kind": "banyan", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 6},
+    {"kind": "bamboo", "w": 4},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "cycleRickshaw", "w": 6},
+    {"kind": "motorbike", "w": 2},
+    {"kind": "autoRickshaw", "w": 2},
+    {"kind": "tangledPole", "w": 3},
+    {"kind": "streetFood", "w": 2}
+  ],
+  "yard": [
+    {"kind": "strawStack", "w": 3},
+    {"kind": "waterJar", "w": 2},
+    {"kind": "woodPile", "w": 1},
+    {"kind": "pirogue", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 8}
+  ],
+  "sources": ["https://en.banglapedia.org/index.php/Rural_House", "https://en.banglapedia.org/index.php/Architecture,_Rural", "https://www.csmonitor.com/Arts-Culture/2024/0606/bangladesh-dhaka-rickshaws-art"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bayWindowHouse",
+  "name": "Victorian bay window house",
+  "vi": "Nhà Victoria cửa sổ lồi",
+  "group": "homes",
+  "size": [7, 16, 12],
+  "colors": ["#8fa7bf", "#efe6d2"],
+  "look": "tall narrow wooden house in two or three colours, stacked bay windows, ornate gable, garage below and front stair up to the door",
+  "above": "steep gable with a faceted bump of bay windows toward the street",
+  "solid": true,
+  "rank": 1
+}

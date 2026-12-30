@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "id": "taiwan",
+  "name": "Taiwan",
+  "vi": "Đài Loan",
+  "base": "china",
+  "area": [[[25.4, 121.5], [25.0, 122.1], [23.0, 121.5], [21.85, 120.85], [22.6, 120.2], [24.2, 120.4]]],
+  "tell": ["metal sheds on rooftops", "iron window cages", "rows of scooters", "tiled facades with covered walkways"],
+  "paves": [
+    {"kind": "smallTiles", "colors": ["#a86a58", "#98948c"], "w": 5},
+    {"kind": "concrete", "colors": ["#9a9892"], "w": 4, "where": "lane"},
+    {"kind": "slab", "colors": ["#aaa79f"], "w": 2}
+  ],
+  "walls": [
+    {"color": "#d8d2c2", "skin": "tiles", "w": 5},
+    {"color": "#b9856a", "skin": "tiles", "w": 3},
+    {"color": "#a8bcb8", "skin": "tiles", "w": 2},
+    {"color": "#9a9a94", "skin": "plaster", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#4f8a6a", "#a8473a", "#a0a6a8", "#4f7896"], "slope": 0.25, "w": 7},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a09c93"], "slope": 0, "w": 4}
+  ],
+  "homes": [
+    {"kind": "shophouse", "w": 7, "lot": [4, 6, 12, 20], "floors": [3, 5], "gap": 0, "look": "narrow walk-up over a covered walkway with a sheet metal room added on the roof"},
+    {"kind": "block", "w": 2, "lot": [20, 30, 15, 20], "floors": [10, 20], "gap": 6, "look": "tiled apartment tower"}
+  ],
+  "windows": ["ironGrille"],
+  "trees": [
+    {"kind": "banyan", "w": 3},
+    {"kind": "palm", "w": 3},
+    {"kind": "arecaPalm", "w": 2},
+    {"kind": "tree", "w": 3}
+  ],
+  "shrubs": [
+    {"kind": "planter", "w": 4},
+    {"kind": "banana", "w": 1}
+  ],
+  "street": [
+    {"kind": "motorbike", "w": 10},
+    {"kind": "streetFood", "w": 4},
+    {"kind": "hangingSigns", "w": 4},
+    {"kind": "utilityPole", "w": 2}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 7}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 4},
+    {"kind": "teaBush", "w": 2}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 5},
+    {"kind": "roundTable", "room": "kitchen", "w": 3},
+    {"kind": "sofa", "room": "living", "w": 3}
+  ],
+  "sources": ["https://www.taiwannews.com.tw/news/4873533", "https://oic.nccu.edu.tw/Post/15722", "https://madoken.jp/en/series/16198/"]
+}

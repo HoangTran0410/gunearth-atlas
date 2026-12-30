@@ -1,0 +1,11 @@
+{
+  "id": "ger",
+  "name": "Ger",
+  "vi": "Lều ger (lều Mông Cổ)",
+  "group": "homes",
+  "size": [5.8, 5.8, 2.7],
+  "colors": ["#e8e5da", "#c56a32", "#8a8a82"],
+  "look": "round low white felt tent with a shallow cone top, ropes round the wall, painted orange wooden door, stove chimney through the crown",
+  "above": "white circle with a ring in the middle and a thin chimney",
+  "rank": 1
+}

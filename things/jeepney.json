@@ -1,0 +1,11 @@
+{
+  "id": "jeepney",
+  "name": "Jeepney",
+  "vi": "Xe jeepney",
+  "group": "street",
+  "size": [1.9, 6, 2.3],
+  "colors": ["#c9ccce", "#c23b32", "#2f62a8"],
+  "look": "long jeep-fronted minibus with a shiny steel or brightly painted body, open side windows, rear door and a roof rack",
+  "above": "long rounded roof with a short bonnet in front and coloured stripes",
+  "rank": 1
+}

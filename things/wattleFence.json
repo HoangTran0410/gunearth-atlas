@@ -1,0 +1,12 @@
+{
+  "id": "wattleFence",
+  "name": "Wattle fence",
+  "vi": "Hàng rào đan cành",
+  "group": "yard",
+  "size": [3, 0.3, 1.2],
+  "colors": ["#8a6b45", "#6b5136"],
+  "look": "thin branches woven between upright stakes, sometimes with clay pots on the posts",
+  "above": "brown braided line",
+  "solid": true,
+  "rank": 2
+}

@@ -1,0 +1,12 @@
+{
+  "id": "quebecHouse",
+  "name": "Quebec stone house",
+  "vi": "Nhà đá Québec mái dốc",
+  "group": "homes",
+  "size": [10, 8, 8],
+  "colors": ["#a9a397", "#a63a32"],
+  "look": "low stone or white stucco walls, very steep metal roof flaring out at the eaves, a row of dormers, chimneys at both ends",
+  "above": "a large red or silver ribbed roof with small dormer gables",
+  "solid": true,
+  "rank": 1
+}

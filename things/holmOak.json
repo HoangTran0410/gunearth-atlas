@@ -1,0 +1,12 @@
+{
+  "id": "holmOak",
+  "name": "Holm oak",
+  "vi": "Sồi xanh thường",
+  "group": "tree",
+  "size": [8, 8, 7],
+  "colors": ["#56633f", "#6b5a47"],
+  "look": "short thick trunk and a low dense rounded grey-green crown, widely spaced in dry pasture",
+  "above": "dark round dots spread over dry grass",
+  "solid": true,
+  "rank": 2
+}

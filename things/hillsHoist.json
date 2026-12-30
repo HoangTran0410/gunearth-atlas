@@ -1,0 +1,11 @@
+{
+  "id": "hillsHoist",
+  "name": "Rotary clothes line",
+  "vi": "Cây phơi đồ xoay",
+  "group": "yard",
+  "size": [3.5, 3.5, 2.2],
+  "colors": ["#a9adad", "#e8e6df"],
+  "look": "a single steel post with four arms and square rings of line, washing pegged on it",
+  "above": "a square web of thin lines with cloth rectangles",
+  "rank": 2
+}

@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "venice",
+  "name": "Venice and the lagoon",
+  "vi": "Venice và vùng đầm phá",
+  "base": "mediterranean",
+  "area": [[[45.5, 12.29], [45.52, 12.43], [45.4, 12.4], [45.19, 12.31], [45.2, 12.25], [45.41, 12.29]]],
+  "tell": ["striped mooring poles", "stone wellheads in squares", "faded red plaster and brick", "grey stone paving"],
+  "paves": [
+    {"kind": "slab", "colors": ["#77756f", "#8b8982"], "w": 9},
+    {"kind": "slab", "colors": ["#6f6d68"], "w": 6, "where": "square"},
+    {"kind": "slab", "colors": ["#cfccc0"], "w": 3, "where": "seafront"}
+  ],
+  "kerb": {"color": "#d9d6cb"},
+  "walls": [
+    {"color": "#b4604a", "skin": "plaster", "w": 5},
+    {"color": "#d69a7a", "skin": "plaster", "w": 3},
+    {"color": "#d9ab5e", "skin": "plaster", "w": 3},
+    {"color": "#9b5b48", "skin": "brick", "w": 3},
+    {"color": "#e8e0cf", "skin": "stone", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#b0654a", "#9a5a46", "#bf8060"], "slope": 0.4, "w": 9},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a89c8c"], "slope": 0.0, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 7, "lot": [5, 10, 8, 16], "floors": [3, 5], "gap": 0, "look": "tall house with arched windows and white stone frames, water or alley in front"},
+    {"kind": "block", "w": 2, "lot": [12, 22, 10, 18], "floors": [3, 4], "gap": 0, "look": "wide old mansion with a row of arched windows"}
+  ],
+  "windows": ["arch", "shutters", "balcony"],
+  "trees": [
+    {"kind": "tree", "w": 1},
+    {"kind": "oliveTree", "w": 0.4}
+  ],
+  "street": [
+    {"kind": "mooringPole", "w": 8},
+    {"kind": "wellHead", "w": 4},
+    {"kind": "cafeTable", "w": 3},
+    {"kind": "streetLight", "w": 2}
+  ],
+  "sources": ["https://www.meetingvenice.it/en/art-and-history/laguna/bricole-and-paline", "https://museodelcamminare.org/progetti/pietre_venezia/introduzione_en.html", "https://en.wikipedia.org/wiki/Istrian_stone"]
+}

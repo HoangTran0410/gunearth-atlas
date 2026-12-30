@@ -1,0 +1,12 @@
+{
+  "id": "classicCar",
+  "name": "1950s car",
+  "vi": "Xe hơi cổ thập niên 1950",
+  "group": "street",
+  "size": [2, 5.2, 1.5],
+  "colors": ["#4fb3b8", "#d9574a"],
+  "look": "long rounded sedan in turquoise, red or pink with a pale roof, chrome bumpers and small tail fins",
+  "above": "a long bright rounded car with a pale roof",
+  "solid": true,
+  "rank": 1
+}

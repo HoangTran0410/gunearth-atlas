@@ -1,0 +1,12 @@
+{
+  "id": "qamariya",
+  "name": "Arched window with white gypsum frame",
+  "vi": "Cửa sổ vòm viền thạch cao trắng",
+  "group": "window",
+  "size": [1.2, 0.2, 1.8],
+  "colors": ["#f0ebe0", "#3f7f5a"],
+  "look": "wooden window with a half round coloured glass light above, both framed by a thick white band",
+  "above": "a white half circle over a dark rectangle",
+  "solid": false,
+  "rank": 1
+}

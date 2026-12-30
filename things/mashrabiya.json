@@ -1,0 +1,12 @@
+{
+  "id": "mashrabiya",
+  "name": "Lattice box window",
+  "vi": "Cửa sổ lồng gỗ mắt cáo",
+  "group": "window",
+  "size": [1.8, 0.6, 2],
+  "colors": ["#7a5238", "#2f6da8"],
+  "look": "wooden or iron box bay covered in fine lattice, standing out from the upper floor",
+  "above": "a small latticed box jutting over the street",
+  "solid": true,
+  "rank": 2
+}

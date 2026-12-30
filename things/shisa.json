@@ -1,0 +1,11 @@
+{
+  "id": "shisa",
+  "name": "Shisa lion",
+  "vi": "Sư tử shisa",
+  "group": "yard",
+  "size": [0.5, 0.5, 0.7],
+  "colors": ["#b5663f", "#8c8578"],
+  "look": "small squat terracotta lion-dog with a big open mouth and curly mane, set in pairs on gate posts or one on the roof",
+  "above": "small orange-brown blob on a gate post or roof ridge",
+  "rank": 2
+}

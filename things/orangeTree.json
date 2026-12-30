@@ -1,0 +1,12 @@
+{
+  "id": "orangeTree",
+  "name": "Street orange tree",
+  "vi": "Cây cam đường phố",
+  "group": "tree",
+  "size": [3, 3, 4],
+  "colors": ["#2f5a30", "#e8892b"],
+  "look": "small round-clipped glossy green tree dotted with orange fruit",
+  "above": "dark green ball with orange dots",
+  "solid": true,
+  "rank": 1
+}

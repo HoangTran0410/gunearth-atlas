@@ -1,0 +1,11 @@
+{
+  "id": "carvedWindow",
+  "name": "Carved window frame",
+  "vi": "Khung cửa sổ gỗ chạm",
+  "group": "window",
+  "size": [1.2, 1.6],
+  "colors": ["#f2efe6", "#4f7f8f"],
+  "look": "window with a wide lace-like carved wooden surround, tall crest on top and painted shutters",
+  "above": "white crown shape around the window",
+  "rank": 1
+}

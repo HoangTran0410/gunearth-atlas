@@ -1,0 +1,12 @@
+{
+  "id": "grapePergola",
+  "name": "Grape pergola",
+  "vi": "Giàn nho",
+  "group": "yard",
+  "size": [3.5, 3, 2.5],
+  "colors": ["#5f7f3a", "#6b4f7a"],
+  "look": "light frame of posts and wires roofed with vine leaves and hanging grape bunches",
+  "above": "leafy green rectangle with gaps",
+  "solid": false,
+  "rank": 2
+}

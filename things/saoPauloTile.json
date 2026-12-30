@@ -1,0 +1,11 @@
+{
+  "id": "saoPauloTile",
+  "name": "Sao Paulo state map tile",
+  "vi": "Gạch vỉa hè hình bản đồ bang São Paulo",
+  "group": "pave",
+  "size": [0.2, 0.2],
+  "colors": ["#d9d6cc", "#3a3a38"],
+  "look": "square cement tiles, black, white and half-and-half, laid so the outline of the state map repeats in a stepped grid",
+  "above": "a sharp black and white zigzag grid of blocky map shapes",
+  "rank": 1
+}

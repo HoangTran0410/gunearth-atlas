@@ -1,0 +1,11 @@
+{
+  "id": "fireEscape",
+  "name": "Fire escape",
+  "vi": "Thang thoát hiểm sắt",
+  "group": "window",
+  "size": [3, 1.2, 9],
+  "colors": ["#2b2b2b", "#6e2f27"],
+  "look": "black iron platforms under the windows of each floor, joined by slanting ladders in a zigzag",
+  "above": "a dark slatted shelf sticking out of the facade",
+  "rank": 1
+}

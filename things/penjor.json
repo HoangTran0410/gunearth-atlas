@@ -1,0 +1,11 @@
+{
+  "id": "penjor",
+  "name": "Penjor bamboo pole",
+  "vi": "Cây nêu penjor",
+  "group": "street",
+  "size": [1.5, 0.5, 7],
+  "colors": ["#c9b266", "#e8dfa0", "#5f8a3a"],
+  "look": "very tall bamboo pole bending over the road at the top, hung with a long tail of woven pale palm leaves",
+  "above": "curved pale arcs leaning over the street from both sides",
+  "rank": 1
+}

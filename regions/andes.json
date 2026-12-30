@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "andes",
+  "name": "The high Andes (Cusco, Peru, Bolivia and Ecuador highlands)",
+  "vi": "Cao nguyên Andes (Cusco)",
+  "base": "latin",
+  "area": [[[1, -78.5], [-1, -77.8], [-6, -77.5], [-12, -74], [-16, -68], [-18, -65], [-22, -65], [-22, -68], [-17, -70], [-13, -73], [-6, -79.5], [1, -79.3]]],
+  "tell": ["huge fitted stone bases under white walls", "red clay tile roofs", "blue doors and wooden balconies", "bare brown mountains"],
+  "paves": [
+    {"kind": "setts", "colors": ["#8f8578", "#77706a"], "w": 6, "where": "lane"},
+    {"kind": "dust", "colors": ["#a88a66"], "w": 4},
+    {"kind": "slab", "colors": ["#9a938a"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#eee9dc", "skin": "plaster", "w": 6},
+    {"color": "#8c8376", "skin": "stone", "w": 4},
+    {"color": "#a97a54", "skin": "mud", "w": 4},
+    {"color": "#b4674a", "skin": "brick", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a65a3c", "#8d5240"], "slope": 0.45, "w": 7},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#9a9c97", "#8c4a3a"], "slope": 0.35, "w": 3},
+    {"kind": "gable", "cover": "thatch", "colors": ["#a08a54"], "slope": 0.7, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 6, "lot": [6, 10, 10, 20], "floors": [1, 2], "gap": 0, "look": "white house on a stone base with a carved blue balcony"},
+    {"kind": "courtyardHouse", "w": 2, "lot": [12, 18, 12, 22], "floors": [1, 2], "gap": 0, "look": "colonial house round a stone patio"},
+    {"kind": "villa", "w": 3, "lot": [8, 12, 8, 15], "floors": [1, 2], "gap": 4, "look": "farmhouse of adobe bricks"}
+  ],
+  "windows": ["balcony", "small", "shutters"],
+  "trees": [
+    {"kind": "eucalyptus", "w": 5},
+    {"kind": "tree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "agave", "w": 2},
+    {"kind": "bush", "w": 2}
+  ],
+  "crops": [
+    {"kind": "cornStalks", "w": 3},
+    {"kind": "wheat", "w": 2}
+  ],
+  "sources": ["https://www.salkantaytrekking.com/blog/?p=12567", "https://www.smartcitiesdive.com/ex/sustainablecitiescollective/three-architectural-periods-peru/1063941/", "https://www.worldhistory.org/Inca_Architecture"]
+}

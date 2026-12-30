@@ -1,6 +1,6 @@
 ---
 name: new-landmark
-description: Draw a famous building as a JSON model for Tessrift, look at it from the game camera and correct it. Use when someone wants to add or improve a landmark in this repo.
+description: Draw a famous building as a JSON model for the game, look at it from the game camera and correct it. Use when someone wants to add or improve a landmark in this repo.
 argument-hint: "[landmark id or name]"
 ---
 

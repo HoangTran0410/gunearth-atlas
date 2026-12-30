@@ -1,0 +1,12 @@
+{
+  "id": "breadfruitTree",
+  "name": "Breadfruit tree",
+  "vi": "Cây sa kê",
+  "group": "tree",
+  "size": [10, 10, 12],
+  "colors": ["#3f6b35", "#a9bf4d"],
+  "look": "spreading crown of very large deeply cut glossy leaves with round yellow-green fruit",
+  "above": "dark green jagged big leaves with pale round dots",
+  "solid": true,
+  "rank": 2
+}

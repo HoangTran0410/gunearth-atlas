@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "caucasus",
+  "name": "The Caucasus: Georgia, Armenia, Azerbaijan",
+  "vi": "Vùng Kavkaz: Gruzia, Armenia, Azerbaijan",
+  "base": "turkey",
+  "area": [[[43.6, 40.0], [42.7, 45.0], [41.9, 48.6], [40.3, 50.4], [38.4, 48.9], [39.0, 46.0], [41.0, 43.5], [41.5, 41.5]]],
+  "tell": ["carved wooden balconies", "vine-draped courtyards", "pastel and brick old houses"],
+  "paves": [
+    {"kind": "setts", "colors": ["#8e877b"], "w": 5, "where": "lane"},
+    {"kind": "slab", "colors": ["#a9a296"], "w": 5},
+    {"kind": "brick", "colors": ["#a5705a"], "w": 2, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#b9785a", "skin": "brick", "w": 5},
+    {"color": "#d9b98a", "skin": "plaster", "w": 3},
+    {"color": "#9fb3a8", "skin": "plaster", "w": 2},
+    {"color": "#c98a80", "skin": "plaster", "w": 2},
+    {"color": "#a9785f", "skin": "stone", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#8d9294", "#8b4a3c"], "slope": 0.5, "w": 6},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a85a40"], "slope": 0.5, "w": 3},
+    {"kind": "flat", "cover": "concrete", "colors": ["#8d8a84"], "slope": 0.0, "w": 2}
+  ],
+  "homes": [
+    {"kind": "balconyHouse", "w": 6, "lot": [8, 14, 8, 14], "floors": [2, 3], "gap": 0, "look": "long wooden balcony, shared courtyard with outside stairs"},
+    {"kind": "villa", "w": 3, "lot": [8, 12, 8, 11], "floors": [2, 2], "gap": 5, "look": "village house with an open upper veranda"},
+    {"kind": "block", "w": 2, "lot": [20, 40, 11, 14], "floors": [5, 9], "gap": 8, "look": "apartment block with closed-in balconies"}
+  ],
+  "windows": ["balcony", "arch"],
+  "trees": [
+    {"kind": "tree", "w": 6},
+    {"kind": "planeTree", "w": 3},
+    {"kind": "cypress", "w": 2},
+    {"kind": "poplar", "w": 2}
+  ],
+  "yard": [
+    {"kind": "grapePergola", "w": 6},
+    {"kind": "woodPile", "w": 2}
+  ],
+  "crops": [
+    {"kind": "vineRow", "w": 6},
+    {"kind": "wheat", "w": 2},
+    {"kind": "cornStalks", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.com/wiki/Old_Tbilisi", "https://www.inyourpocket.com/georgia/tbilisi/venues/old-town", "https://mg.co.za/thought-leader/the-diplomat/2025-10-30-tbilisi-s-top-sights-and-hidden-treasures/"]
+}

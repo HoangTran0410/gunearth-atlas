@@ -1,0 +1,12 @@
+{
+  "id": "balconyHouse",
+  "name": "Wooden balcony house",
+  "vi": "Nhà ban công gỗ chạm",
+  "group": "homes",
+  "size": [9, 10, 8],
+  "colors": ["#b9785a", "#5b7d78"],
+  "look": "two or three floors with a deep carved wooden balcony along the upper floor, carried on brackets over the street",
+  "above": "roof with a wide wooden gallery sticking out on one side",
+  "solid": true,
+  "rank": 1
+}

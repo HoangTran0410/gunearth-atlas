@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "id": "east-africa-highlands",
+  "name": "Ethiopian and East African highlands",
+  "vi": "Cao nguyên Ethiopia và Đông Phi",
+  "base": "africa",
+  "area": [[[15.5, 36.5], [14.5, 41.5], [9, 43.5], [5, 41], [1, 39.5], [-3, 38], [-9, 36], [-9.5, 33], [-4, 29.3], [1.5, 30], [4, 34], [10, 34.5]]],
+  "tell": ["red soil", "metal sheet roofs", "round thatched houses", "eucalyptus groves", "white and blue minibuses", "coffee sets indoors"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a75a3a", "#9c5438"], "w": 7},
+    {"kind": "setts", "colors": ["#8a8076"], "w": 2},
+    {"kind": "concrete", "colors": ["#97928a"], "w": 1}
+  ],
+  "walls": [
+    {"color": "#b07c52", "skin": "mud", "w": 4},
+    {"color": "#d8cdb0", "skin": "plaster", "w": 3},
+    {"color": "#7fa8c0", "skin": "plaster", "w": 1},
+    {"color": "#a86046", "skin": "brick", "w": 2},
+    {"color": "#a9aeb0", "skin": "metal", "w": 1},
+    {"color": "#7fa68a", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#b4b8b8", "#9a5f43", "#a5463a"], "slope": 0.4, "w": 6},
+    {"kind": "hip", "cover": "metalSheet", "colors": ["#a9adad", "#4f7a66"], "slope": 0.4, "w": 3},
+    {"kind": "cone", "cover": "thatch", "colors": ["#a8905c", "#7d6a45"], "slope": 0.7, "w": 2}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 5, "lot": [5, 10, 5, 10], "floors": [1, 1], "gap": 3, "look": "small mud or brick house with a tin roof"},
+    {"kind": "roundHut", "w": 3, "lot": [5, 8, 5, 8], "floors": [1, 1], "gap": 4, "look": "round house with a cone roof"},
+    {"kind": "block", "w": 1, "lot": [10, 16, 10, 16], "floors": [3, 7], "gap": 2, "look": "city concrete block"}
+  ],
+  "windows": ["shutters", "small", "plain"],
+  "trees": [
+    {"kind": "eucalyptus", "w": 6},
+    {"kind": "acacia", "w": 3},
+    {"kind": "jacaranda", "w": 2},
+    {"kind": "tree", "w": 3}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 3},
+    {"kind": "pricklyPear", "w": 1},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "minibusTaxi", "w": 4},
+    {"kind": "motorbike", "w": 3},
+    {"kind": "autoRickshaw", "w": 1},
+    {"kind": "utilityPole", "w": 2},
+    {"kind": "spiceStall", "w": 1}
+  ],
+  "yard": [
+    {"kind": "woodPile", "w": 3},
+    {"kind": "waterTank", "w": 2},
+    {"kind": "haybale", "w": 1},
+    {"kind": "strawStack", "w": 2},
+    {"kind": "granary", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 3},
+    {"kind": "cornStalks", "w": 4},
+    {"kind": "teaBush", "w": 2}
+  ],
+  "home": [
+    {"kind": "coffeeSet", "room": "living", "w": 4},
+    {"kind": "bench", "room": "living", "w": 2},
+    {"kind": "bed", "room": "bed", "w": 2},
+    {"kind": "crate", "room": "kitchen", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea", "https://en.wikipedia.org/wiki/African_round_hut", "https://www.csmonitor.com/World/2026/0701/nairobi-kenya-minibuses-matatus", "https://qz.com/africa/805631/photos-nairobis-jacarandas-are-a-reminder-of-the-citys-beauty-and-the-need-to-protect-it"]
+}

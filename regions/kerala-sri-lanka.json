@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "id": "kerala-sri-lanka",
+  "name": "Kerala and lowland Sri Lanka",
+  "vi": "Kerala và đồng bằng Sri Lanka",
+  "base": "india",
+  "area": [[[12.8, 74.7], [12, 76.2], [10, 77.2], [8.1, 77.5], [8.5, 76.8], [11, 75.6]], [[9.9, 79.8], [9.8, 80.5], [7.5, 81.9], [6, 81], [5.9, 79.7], [8.5, 79.6]]],
+  "tell": ["steep red clay tile roofs", "deep verandahs", "coconut palms everywhere", "red laterite walls", "autorickshaws"],
+  "paves": [
+    {"kind": "dust", "colors": ["#a8694a"], "w": 4},
+    {"kind": "concrete", "colors": ["#9b978f"], "w": 3},
+    {"kind": "brick", "colors": ["#9a5a44"], "w": 1, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#ece6d6", "skin": "plaster", "w": 4},
+    {"color": "#a45c40", "skin": "stone", "w": 3},
+    {"color": "#d8b674", "skin": "plaster", "w": 2},
+    {"color": "#9ec0b0", "skin": "plaster", "w": 1},
+    {"color": "#7a5238", "skin": "boards", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "hip", "cover": "clayTiles", "colors": ["#a0503a", "#8a4636", "#7a4a3c"], "slope": 0.7, "w": 7},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a85a40"], "slope": 0.6, "w": 3},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8d7748"], "slope": 0.7, "w": 0.5}
+  ],
+  "homes": [
+    {"kind": "villa", "w": 6, "lot": [8, 14, 8, 14], "floors": [1, 2], "gap": 4, "look": "single house in a garden, verandah on pillars"},
+    {"kind": "rowHouse", "w": 2, "lot": [4, 7, 8, 14], "floors": [1, 2], "gap": 0, "look": "tiled shop row with a front porch"},
+    {"kind": "courtyardHouse", "w": 1, "lot": [10, 16, 10, 16], "floors": [1, 1], "gap": 3, "look": "tiled roof around a small open court"}
+  ],
+  "windows": ["shutters", "plain", "balcony"],
+  "trees": [
+    {"kind": "arecaPalm", "w": 6},
+    {"kind": "palm", "w": 6},
+    {"kind": "frangipani", "w": 2},
+    {"kind": "banyan", "w": 1},
+    {"kind": "tree", "w": 3}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 5},
+    {"kind": "fern", "w": 1},
+    {"kind": "bougainvillea", "w": 2},
+    {"kind": "bush", "w": 2}
+  ],
+  "street": [
+    {"kind": "autoRickshaw", "w": 5},
+    {"kind": "motorbike", "w": 4},
+    {"kind": "streetFood", "w": 1},
+    {"kind": "utilityPole", "w": 3}
+  ],
+  "yard": [
+    {"kind": "well", "w": 2},
+    {"kind": "waterJar", "w": 2},
+    {"kind": "woodPile", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 4},
+    {"kind": "teaBush", "w": 2}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 2},
+    {"kind": "bench", "room": "living", "w": 2},
+    {"kind": "wardrobe", "room": "bed", "w": 2},
+    {"kind": "counter", "room": "kitchen", "w": 2}
+  ],
+  "sources": ["https://www.wikipedia.org/wiki/Kerala_Architecture", "https://housing.com/news/traditional-houses-in-kerala/", "https://suriyakantha.org/en/naranwala-walawwa-courtyard-architecture-sri-lanka"]
+}

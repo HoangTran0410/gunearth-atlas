@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "australia-terraces",
+  "name": "Inner Sydney and Melbourne terraces",
+  "vi": "Phố nhà liền kề Sydney, Melbourne",
+  "base": "oceania",
+  "area": [[[-33.85, 151.14], [-33.85, 151.28], [-33.94, 151.28], [-33.94, 151.14]], [[-37.76, 144.9], [-37.76, 145.02], [-37.87, 145.02], [-37.87, 144.9]]],
+  "tell": ["narrow terraces with iron lace verandahs", "slate and iron roofs behind parapets", "bluestone lanes", "plane trees"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#aca89f"], "w": 6},
+    {"kind": "setts", "colors": ["#575b5e", "#676a6b"], "w": 4, "where": "lane"},
+    {"kind": "brick", "colors": ["#9a5a45"], "w": 1}
+  ],
+  "walls": [
+    {"color": "#d9cbb4", "skin": "plaster", "w": 4},
+    {"color": "#9b5842", "skin": "brick", "w": 4},
+    {"color": "#8a9a95", "skin": "plaster", "w": 2},
+    {"color": "#c98f6f", "skin": "plaster", "w": 2},
+    {"color": "#eee9de", "skin": "plaster", "w": 3}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "slate", "colors": ["#54585e"], "slope": 0.55, "w": 4},
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a6aaaa", "#8b473a"], "slope": 0.5, "w": 5},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a4553d"], "slope": 0.55, "w": 1}
+  ],
+  "homes": [
+    {"kind": "ironLaceHouse", "w": 7, "lot": [4, 6, 20, 30], "floors": [2, 3], "gap": 0, "look": "joined terrace with low front fence and lace verandah"},
+    {"kind": "rowHouse", "w": 3, "lot": [4, 6, 18, 28], "floors": [1, 2], "gap": 0, "look": "single-floor cottage with small verandah"}
+  ],
+  "windows": ["plain", "balcony"],
+  "trees": [
+    {"kind": "planeTree", "w": 6},
+    {"kind": "jacaranda", "w": 2},
+    {"kind": "eucalyptus", "w": 2}
+  ],
+  "street": [
+    {"kind": "wheelieBin", "w": 3},
+    {"kind": "bollard", "w": 1},
+    {"kind": "cafeTable", "w": 3},
+    {"kind": "pillarBox", "w": 1},
+    {"kind": "bikeRack", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Terrace_houses_in_Australia", "https://apps.environment.nsw.gov.au/dpcheritageapp/ViewHeritageItemDetails.aspx?ID=2421493", "https://chatterton.com.au/victorian-filligree-terraces-of-darlinghurst-and-paddington-nsw/"]
+}

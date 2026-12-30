@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "id": "egypt",
+  "name": "Egypt: the Nile valley and delta",
+  "vi": "Ai Cập, thung lũng sông Nile",
+  "base": "arab",
+  "area": [[[31.6, 29], [31.5, 32.6], [29.5, 32.6], [24, 34], [22, 33.2], [22, 31], [27, 30.3], [30, 29.5]]],
+  "tell": ["unplastered red brick blocks", "roofs crowded with satellite dishes", "date palms and green fields", "wooden lattice bay windows", "domed painted village houses"],
+  "paves": [
+    {"kind": "dust", "colors": ["#c4ac85"], "w": 6},
+    {"kind": "concrete", "colors": ["#9e988d"], "w": 2},
+    {"kind": "setts", "colors": ["#8b847a"], "w": 1, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#a65e46", "skin": "brick", "w": 5},
+    {"color": "#d6c29c", "skin": "plaster", "w": 4},
+    {"color": "#b8a88c", "skin": "panel", "w": 2},
+    {"color": "#c2a077", "skin": "mud", "w": 2},
+    {"color": "#5f93c0", "skin": "plaster", "w": 0.5},
+    {"color": "#dca04a", "skin": "plaster", "w": 0.5}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#b3a58c", "#9f937f"], "slope": 0, "w": 8},
+    {"kind": "flat", "cover": "earthRoof", "colors": ["#bba27c"], "slope": 0, "w": 2},
+    {"kind": "dome", "cover": "earthRoof", "colors": ["#d8cbb0", "#cfa066"], "slope": 0.5, "w": 0.5}
+  ],
+  "homes": [
+    {"kind": "block", "w": 6, "lot": [8, 14, 10, 16], "floors": [4, 8], "gap": 0, "look": "brick infill between bare concrete columns"},
+    {"kind": "rowHouse", "w": 3, "lot": [4, 8, 8, 12], "floors": [2, 4], "gap": 0, "look": "village brick house"},
+    {"kind": "courtyardHouse", "w": 1, "lot": [8, 12, 8, 12], "floors": [1, 1], "gap": 1, "look": "low painted house with domes"}
+  ],
+  "windows": ["mashrabiya", "shutters", "balcony", "small"],
+  "trees": [
+    {"kind": "datePalm", "w": 8},
+    {"kind": "flameTree", "w": 1},
+    {"kind": "tree", "w": 2},
+    {"kind": "eucalyptus", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 2},
+    {"kind": "bougainvillea", "w": 1},
+    {"kind": "pricklyPear", "w": 1}
+  ],
+  "street": [
+    {"kind": "autoRickshaw", "w": 3},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "cafeTable", "w": 3},
+    {"kind": "spiceStall", "w": 1},
+    {"kind": "buffaloCart", "w": 1}
+  ],
+  "yard": [
+    {"kind": "satelliteDish", "w": 8},
+    {"kind": "waterJar", "w": 2},
+    {"kind": "waterTank", "w": 2},
+    {"kind": "woodPile", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 4},
+    {"kind": "cornStalks", "w": 3},
+    {"kind": "ricePaddy", "w": 2}
+  ],
+  "home": [
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "rug", "room": "living", "w": 3},
+    {"kind": "trayTable", "room": "living", "w": 2},
+    {"kind": "tv", "room": "living", "w": 2}
+  ],
+  "sources": ["https://archis.org/volume/a-ring-road-with-a-view-cairos-red-brick-neighborhoods/", "https://www.scientificamerican.com/article/nile-river-delta-under-threat-from-illegal-building/", "https://escholarship.org/uc/item/23v065j5"]
+}

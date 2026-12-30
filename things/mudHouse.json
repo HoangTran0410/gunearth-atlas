@@ -1,0 +1,12 @@
+{
+  "id": "mudHouse",
+  "name": "Sudanese mud house",
+  "vi": "Nhà đất kiểu Sahel",
+  "group": "homes",
+  "size": [8, 8, 4.5],
+  "colors": ["#b98a58", "#a0744a"],
+  "look": "rounded mud walls with thick buttresses ending in pointed pinnacles, wooden beam ends sticking out of the wall",
+  "above": "a flat mud roof with pointed bumps along the rim and short sticks poking out",
+  "solid": true,
+  "rank": 1
+}

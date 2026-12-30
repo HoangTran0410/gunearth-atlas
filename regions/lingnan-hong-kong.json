@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "lingnan-hong-kong",
+  "name": "Hong Kong, Macau, Guangzhou and Lingnan arcade towns",
+  "vi": "Hồng Kông, Quảng Châu và phố hàng hiên Lĩnh Nam",
+  "base": "china",
+  "area": [[[24.0, 111.5], [24.2, 115.0], [23.6, 116.9], [22.7, 115.8], [22.1, 114.4], [22.0, 113.2], [21.3, 111.0], [22.8, 110.8]]],
+  "tell": ["arcade buildings over the pavement", "signs jutting over the street", "very tall slim towers", "big banyans"],
+  "paves": [
+    {"kind": "smallTiles", "colors": ["#a8705e", "#97938c"], "w": 5},
+    {"kind": "slab", "colors": ["#a6a39c"], "w": 4},
+    {"kind": "concrete", "colors": ["#97958f"], "w": 3, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#d8c9a8", "skin": "plaster", "w": 3},
+    {"color": "#c8ccca", "skin": "tiles", "w": 4},
+    {"color": "#e3a9a0", "skin": "tiles", "w": 2},
+    {"color": "#9fb8b0", "skin": "plaster", "w": 2},
+    {"color": "#8a8a86", "skin": "brick", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#9a968e", "#8a9a88"], "slope": 0, "w": 8},
+    {"kind": "gable", "cover": "yinYangTiles", "colors": ["#5a5e5c", "#8a4e3a"], "slope": 0.5, "w": 2}
+  ],
+  "homes": [
+    {"kind": "shophouse", "w": 5, "lot": [4, 6, 12, 25], "floors": [3, 5], "gap": 0, "look": "arcade tenement with balconies, window boxes and a flat roof"},
+    {"kind": "block", "w": 5, "lot": [15, 25, 15, 25], "floors": [20, 45], "gap": 6, "look": "very tall slim residential tower with many small windows"}
+  ],
+  "windows": ["ironGrille", "balcony"],
+  "trees": [
+    {"kind": "banyan", "w": 6},
+    {"kind": "tree", "w": 3},
+    {"kind": "palm", "w": 2},
+    {"kind": "flameTree", "w": 1}
+  ],
+  "street": [
+    {"kind": "hangingSigns", "w": 7},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "lanterns", "w": 2},
+    {"kind": "bollard", "w": 2},
+    {"kind": "trashCan", "w": 2}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 3}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "roundTable", "room": "living", "w": 4},
+    {"kind": "sofa", "room": "living", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Qilou", "https://en.wikipedia.org/wiki/Tong_lau", "https://www.scmp.com/news/hong-kong/society/article/3217222/bright-future-hong-kongs-signboard-culture-businesses-replace-old-neon-designs-smaller-legal-ones"]
+}

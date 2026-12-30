@@ -1,0 +1,11 @@
+{
+  "id": "stoneSlabs",
+  "name": "Stone slab paving",
+  "vi": "Đường lát đá phiến",
+  "group": "pave",
+  "size": [0.9, 0.4],
+  "colors": ["#8d877b", "#a09a8e"],
+  "look": "long rectangular stone slabs laid across the lane in slightly uneven courses, dark joints, worn smooth in the middle",
+  "above": "grey-brown bands of large slabs with thin dark joints",
+  "rank": 2
+}

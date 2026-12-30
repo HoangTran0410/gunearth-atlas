@@ -1,0 +1,12 @@
+{
+  "id": "stonePine",
+  "name": "Stone pine",
+  "vi": "Thông tán dù",
+  "group": "tree",
+  "size": [9, 9, 12],
+  "colors": ["#4f6b3a", "#7a5a41"],
+  "look": "tall bare reddish trunk with a wide flat umbrella-shaped crown",
+  "above": "broad round dark green disc",
+  "solid": true,
+  "rank": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hydrangea",
+  "name": "Hydrangea bush",
+  "vi": "Bụi cẩm tú cầu",
+  "group": "shrub",
+  "size": [1.5, 1.5, 1.3],
+  "colors": ["#5f7fc4", "#4d7a40"],
+  "look": "rounded leafy bush covered in big ball-shaped blue or pink flower heads",
+  "above": "green mound with blue balls",
+  "solid": false,
+  "rank": 2
+}

@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "peru-coast",
+  "name": "The desert coast of Peru and northern Chile (Lima)",
+  "vi": "Ven biển sa mạc Peru (Lima)",
+  "base": "latin",
+  "area": [[[-3.4, -80.5], [-6, -79.7], [-12, -76.4], [-18, -70.2], [-27, -69.8], [-27, -71.2], [-18, -71.5], [-14, -76.6], [-6, -81.5], [-3.4, -81]]],
+  "tell": ["closed wooden box balconies", "flat roofs, dry sandy ground", "grey-beige desert dust on everything"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#b3ab9b"], "w": 6},
+    {"kind": "dust", "colors": ["#c2ab85", "#b39c7a"], "w": 4},
+    {"kind": "slab", "colors": ["#a9a195"], "w": 2, "where": "square"}
+  ],
+  "walls": [
+    {"color": "#e2c66e", "skin": "plaster", "w": 3},
+    {"color": "#d9d0bb", "skin": "plaster", "w": 3},
+    {"color": "#c98a6a", "skin": "plaster", "w": 3},
+    {"color": "#8fa9b0", "skin": "plaster", "w": 3},
+    {"color": "#b5775a", "skin": "brick", "w": 3},
+    {"color": "#bfa077", "skin": "mud", "w": 2}
+  ],
+  "roofs": [
+    {"kind": "flat", "cover": "concrete", "colors": ["#b7ab97", "#a89a86"], "slope": 0, "w": 10}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 6, "lot": [5, 9, 10, 20], "floors": [2, 4], "gap": 0, "look": "flat-roofed concrete and brick house, unfinished upper bars common"},
+    {"kind": "block", "w": 3, "lot": [15, 25, 15, 30], "floors": [5, 12], "gap": 1, "look": "apartment block above the sea cliffs"},
+    {"kind": "courtyardHouse", "w": 1, "lot": [12, 20, 15, 30], "floors": [1, 2], "gap": 0, "look": "old town mansion with a wooden balcony and patio"}
+  ],
+  "windows": ["boxBalcony", "wide", "plain"],
+  "trees": [
+    {"kind": "palm", "w": 3},
+    {"kind": "tree", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "bougainvillea", "w": 3},
+    {"kind": "bush", "w": 1}
+  ],
+  "street": [
+    {"kind": "streetFood", "w": 2},
+    {"kind": "streetLight", "w": 2},
+    {"kind": "autoRickshaw", "w": 1},
+    {"kind": "utilityPole", "w": 2}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Balconies_of_Lima", "https://aramcoworld.com/articles/2022/the-box-balconies-of-lima"]
+}

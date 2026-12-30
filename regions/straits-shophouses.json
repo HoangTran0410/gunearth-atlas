@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "straits-shophouses",
+  "name": "Shophouse streets of Penang, Melaka, Ipoh and Singapore",
+  "vi": "Phố nhà cổ Penang, Malacca và Singapore",
+  "base": "thai",
+  "area": [[[5.43, 100.32], [5.43, 100.345], [5.405, 100.345], [5.405, 100.32]], [[2.205, 102.235], [2.205, 102.26], [2.185, 102.26], [2.185, 102.235]], [[4.61, 101.07], [4.61, 101.09], [4.59, 101.09], [4.59, 101.07]], [[1.32, 103.82], [1.32, 103.91], [1.26, 103.91], [1.26, 103.82]], [[3.155, 101.69], [3.155, 101.7], [3.135, 101.7], [3.135, 101.69]]],
+  "tell": ["pastel shophouses in joined rows", "covered five-foot walkways", "louvred shutters", "clay tile roofs"],
+  "paves": [
+    {"kind": "smallTiles", "colors": ["#a8604a", "#b4a590"], "w": 4},
+    {"kind": "slab", "colors": ["#a9a59d"], "w": 4},
+    {"kind": "concrete", "colors": ["#9a9892"], "w": 3, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#e9e2d0", "skin": "plaster", "w": 4},
+    {"color": "#e9d9a8", "skin": "plaster", "w": 3},
+    {"color": "#9ec4c0", "skin": "plaster", "w": 3},
+    {"color": "#e3a9a0", "skin": "plaster", "w": 2},
+    {"color": "#a9c29a", "skin": "plaster", "w": 2},
+    {"color": "#8fa9c8", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a85038", "#8f4a38", "#6f5a4c"], "slope": 0.6, "w": 9},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a5a198"], "slope": 0, "w": 1}
+  ],
+  "homes": [
+    {"kind": "shophouse", "w": 9, "lot": [4, 7, 18, 40], "floors": [2, 3], "gap": 0, "look": "joined row, arcade walkway below, tall louvred shutters and plaster ornament above"},
+    {"kind": "block", "w": 1, "lot": [25, 40, 12, 18], "floors": [8, 20], "gap": 12, "look": "tall public housing slab with painted bands"}
+  ],
+  "windows": ["shutters", "arch"],
+  "trees": [
+    {"kind": "tree", "w": 4},
+    {"kind": "frangipani", "w": 2},
+    {"kind": "palm", "w": 2}
+  ],
+  "shrubs": [
+    {"kind": "planter", "w": 5},
+    {"kind": "bougainvillea", "w": 2}
+  ],
+  "street": [
+    {"kind": "lanterns", "w": 4},
+    {"kind": "motorbike", "w": 4},
+    {"kind": "streetFood", "w": 3},
+    {"kind": "bollard", "w": 2},
+    {"kind": "trashCan", "w": 1}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 5},
+    {"kind": "roundTable", "room": "kitchen", "w": 4}
+  ],
+  "sources": ["https://www.ura.gov.sg/conservation/conservation-resources/understanding-the-shophouse/", "https://www.roots.gov.sg/en/stories-landing/stories/singapore-shophouses/story", "https://buildingconservation.blogspot.com/2009/01/building-elements-and-materials-of.html"]
+}

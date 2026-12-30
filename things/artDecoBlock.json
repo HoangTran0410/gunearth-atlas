@@ -1,0 +1,12 @@
+{
+  "id": "artDecoBlock",
+  "name": "Art deco block",
+  "vi": "Nhà Art Deco màu kẹo",
+  "group": "homes",
+  "size": [15, 18, 11],
+  "colors": ["#f2c6c0", "#a9dcd3"],
+  "look": "low pastel block of two to four floors, curved corners, thin concrete ledges over the windows, a stepped centre tower on the front",
+  "above": "flat pale roof with a stepped fin standing up at the front",
+  "solid": true,
+  "rank": 1
+}

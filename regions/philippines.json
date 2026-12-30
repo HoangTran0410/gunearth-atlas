@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "id": "philippines",
+  "name": "Philippines",
+  "vi": "Philippines",
+  "base": "latin",
+  "area": [[[18.8, 120.3], [18.6, 122.4], [14.0, 124.6], [11.5, 126.0], [6.0, 126.8], [5.4, 125.2], [6.6, 121.8], [4.6, 119.3], [8.0, 116.8], [12.5, 119.6], [16.5, 119.7]]],
+  "tell": ["jeepneys", "painted concrete houses with metal roofs", "window grilles", "coconut palms", "nipa stilt huts"],
+  "paves": [
+    {"kind": "concrete", "colors": ["#aba79e", "#98958d"], "w": 9},
+    {"kind": "dust", "colors": ["#9a7a56"], "w": 3, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#b9b5ac", "skin": "plaster", "w": 3},
+    {"color": "#e6d9b0", "skin": "plaster", "w": 3},
+    {"color": "#8fc0b8", "skin": "plaster", "w": 2},
+    {"color": "#e0a080", "skin": "plaster", "w": 2},
+    {"color": "#a8c890", "skin": "plaster", "w": 1},
+    {"color": "#b59a6a", "skin": "boards", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "metalSheet", "colors": ["#a0473a", "#3f7a5a", "#3f6896", "#a0a6a8"], "slope": 0.35, "w": 9},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a09c93"], "slope": 0, "w": 2},
+    {"kind": "gable", "cover": "thatch", "colors": ["#8c7a54"], "slope": 0.8, "w": 1}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 6, "lot": [5, 8, 8, 15], "floors": [1, 2], "gap": 1, "look": "hollow block house with a metal roof and barred windows"},
+    {"kind": "stiltHouse", "w": 2, "lot": [4, 6, 5, 8], "floors": [1, 1], "gap": 3, "look": "small bamboo hut on stilts with a steep palm roof"},
+    {"kind": "block", "w": 1, "lot": [15, 30, 12, 20], "floors": [5, 30], "gap": 6, "look": "tall condominium block"}
+  ],
+  "windows": ["ironGrille", "plain"],
+  "trees": [
+    {"kind": "palm", "w": 7},
+    {"kind": "tree", "w": 3},
+    {"kind": "flameTree", "w": 1}
+  ],
+  "shrubs": [
+    {"kind": "banana", "w": 5},
+    {"kind": "bamboo", "w": 2},
+    {"kind": "bougainvillea", "w": 2}
+  ],
+  "street": [
+    {"kind": "jeepney", "w": 7},
+    {"kind": "motorbike", "w": 6},
+    {"kind": "autoRickshaw", "w": 3},
+    {"kind": "tangledPole", "w": 6},
+    {"kind": "streetFood", "w": 3}
+  ],
+  "yard": [
+    {"kind": "waterTank", "w": 2},
+    {"kind": "pirogue", "w": 1}
+  ],
+  "crops": [
+    {"kind": "ricePaddy", "w": 6},
+    {"kind": "cornStalks", "w": 3}
+  ],
+  "home": [
+    {"kind": "altar", "room": "living", "w": 3},
+    {"kind": "sofa", "room": "living", "w": 4},
+    {"kind": "tv", "room": "living", "w": 4},
+    {"kind": "hammock", "room": "living", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Jeepney", "https://en.wikipedia.org/wiki/Nipa_hut", "https://business.inquirer.net/350677/designing-all-weather-homes-in-a-tropical-country"]
+}

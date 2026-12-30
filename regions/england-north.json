@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "england-north",
+  "name": "Northern England",
+  "vi": "Miền bắc nước Anh",
+  "base": "britain",
+  "area": [[[55.2, -3.4], [55.8, -2.0], [54.5, -0.6], [53.5, 0.1], [53.0, -0.6], [53.0, -3.2], [54.6, -3.6]]],
+  "tell": ["long red brick terraces", "brown gritstone villages", "dark slate roofs", "dry stone walls"],
+  "paves": [
+    {"kind": "slab", "colors": ["#9b968c"], "w": 7},
+    {"kind": "setts", "colors": ["#6f6b65"], "w": 4, "where": "lane"}
+  ],
+  "walls": [
+    {"color": "#9c4f3c", "skin": "brick", "w": 8},
+    {"color": "#b0654a", "skin": "brick", "w": 3},
+    {"color": "#a89272", "skin": "stone", "w": 5},
+    {"color": "#8a7a62", "skin": "stone", "w": 3},
+    {"color": "#e4e0d6", "skin": "plaster", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "slate", "colors": ["#474b52", "#5a5c60"], "slope": 0.6, "w": 9},
+    {"kind": "gable", "cover": "stoneSlates", "colors": ["#7b6f5e"], "slope": 0.5, "w": 2}
+  ],
+  "homes": [
+    {"kind": "rowHouse", "w": 9, "lot": [4, 6, 8, 12], "floors": [2, 3], "gap": 0, "look": "identical joined houses with chimney stacks and a back alley"},
+    {"kind": "villa", "w": 2, "lot": [8, 12, 8, 10], "floors": [2, 2], "gap": 3, "look": "semi-detached house with a small front garden"}
+  ],
+  "yard": [
+    {"kind": "dryStoneWall", "w": 5},
+    {"kind": "wheelieBin", "w": 4}
+  ],
+  "sources": ["https://www.self-build.co.uk/vernacular-house-design-northern-england/", "https://heritagecalling.com/2019/11/15/a-brief-introduction-to-terraced-housing", "https://etheses.whiterose.ac.uk/32589/20/Harrison_109040101_Thesis.pdf"]
+}

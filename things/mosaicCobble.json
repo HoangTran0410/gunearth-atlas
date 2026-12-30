@@ -1,0 +1,11 @@
+{
+  "id": "mosaicCobble",
+  "name": "Granite slabs with mosaic borders",
+  "vi": "Vỉa hè phiến đá viền đá nhỏ",
+  "group": "pave",
+  "size": [1.5, 0.9],
+  "colors": ["#97948e", "#7c7a75"],
+  "look": "a middle row of large grey granite slabs with a band of tiny square stones on both sides",
+  "above": "wide grey stripe between two finely grained bands",
+  "rank": 1
+}

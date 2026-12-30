@@ -1,0 +1,12 @@
+{
+  "id": "roundHut",
+  "name": "Round house with cone roof",
+  "vi": "Nhà tròn mái nón",
+  "group": "homes",
+  "size": [5, 5, 4],
+  "colors": ["#b07c52", "#a8905c"],
+  "look": "round mud or plastered wall, one low door, steep cone of thatch, sometimes a painted band",
+  "above": "a straw-brown circle with a point in the middle",
+  "solid": true,
+  "rank": 1
+}

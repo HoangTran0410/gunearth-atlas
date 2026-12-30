@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "north-china",
+  "name": "Beijing hutongs and the North China Plain",
+  "vi": "Ngõ hẻm Bắc Kinh và đồng bằng Hoa Bắc",
+  "base": "china",
+  "area": [[[41.0, 114.0], [40.5, 119.5], [38.8, 118.2], [37.5, 122.5], [34.5, 119.5], [33.5, 115.0], [34.5, 110.5], [38.0, 112.0]]],
+  "tell": ["grey brick lanes", "grey tile courtyard houses", "red double doors", "red lanterns", "tall poplars and wheat"],
+  "paves": [
+    {"kind": "brick", "colors": ["#8a8a86", "#7c7e7c"], "w": 4},
+    {"kind": "concrete", "colors": ["#9b9993"], "w": 4, "where": "lane"},
+    {"kind": "dust", "colors": ["#b29a74"], "w": 3, "where": "yard"}
+  ],
+  "walls": [
+    {"color": "#8a8a86", "skin": "brick", "w": 7},
+    {"color": "#a55a42", "skin": "brick", "w": 3},
+    {"color": "#d6cfbc", "skin": "tiles", "w": 2},
+    {"color": "#8c2f24", "skin": "boards", "w": 1}
+  ],
+  "roofs": [
+    {"kind": "gable", "cover": "yinYangTiles", "colors": ["#5f625f", "#6f716f"], "slope": 0.5, "w": 7},
+    {"kind": "gable", "cover": "clayTiles", "colors": ["#a4503a"], "slope": 0.45, "w": 3},
+    {"kind": "flat", "cover": "concrete", "colors": ["#a5a198"], "slope": 0, "w": 2}
+  ],
+  "homes": [
+    {"kind": "siheyuanHouse", "w": 6, "lot": [12, 20, 14, 25], "floors": [1, 1], "gap": 0, "look": "closed grey courtyard house on a narrow lane"},
+    {"kind": "block", "w": 3, "lot": [30, 60, 12, 15], "floors": [6, 20], "gap": 15, "look": "long apartment slab"}
+  ],
+  "windows": ["woodLattice", "plain"],
+  "trees": [
+    {"kind": "tree", "w": 5},
+    {"kind": "poplar", "w": 4},
+    {"kind": "weepingWillow", "w": 2},
+    {"kind": "ginkgo", "w": 1}
+  ],
+  "street": [
+    {"kind": "lanterns", "w": 4},
+    {"kind": "motorbike", "w": 4},
+    {"kind": "bikeRack", "w": 3},
+    {"kind": "utilityPole", "w": 3}
+  ],
+  "yard": [
+    {"kind": "waterJar", "w": 2},
+    {"kind": "woodPile", "w": 1}
+  ],
+  "crops": [
+    {"kind": "wheat", "w": 6},
+    {"kind": "cornStalks", "w": 6}
+  ],
+  "home": [
+    {"kind": "kang", "room": "bed", "w": 6},
+    {"kind": "roundTable", "room": "living", "w": 3},
+    {"kind": "altar", "room": "living", "w": 1}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Beijing_siheyuan", "https://en.wikipedia.org/wiki/Siheyuan", "https://en.wikipedia.org/wiki/Kang_(heated_platform)"]
+}

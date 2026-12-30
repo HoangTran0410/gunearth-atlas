@@ -1,0 +1,11 @@
+{
+  "id": "chiliRistra",
+  "name": "Hanging chilli string",
+  "vi": "Chùm ớt đỏ phơi khô",
+  "group": "yard",
+  "size": [0.4, 0.4, 1.2],
+  "colors": ["#a8241c", "#c9a56a"],
+  "look": "a long thick bunch of dried red chillies hung by the door or from a porch beam",
+  "above": "a small deep red cluster against the wall",
+  "rank": 2
+}

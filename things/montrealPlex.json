@@ -1,0 +1,12 @@
+{
+  "id": "montrealPlex",
+  "name": "Plex with outdoor stairs",
+  "vi": "Nhà tầng cầu thang xoắn ngoài trời",
+  "group": "homes",
+  "size": [8, 14, 10],
+  "colors": ["#94523f", "#2c2f2f"],
+  "look": "two or three floor brick flats with a curving black iron stair climbing outside to a balcony",
+  "above": "flat roof with a curved stair and balconies in the front garden",
+  "solid": true,
+  "rank": 1
+}

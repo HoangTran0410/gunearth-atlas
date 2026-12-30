@@ -1,0 +1,11 @@
+{
+  "id": "hangingSigns",
+  "name": "Overhanging shop signs",
+  "vi": "Biển hiệu chìa ra đường",
+  "group": "street",
+  "size": [2.5, 0.3, 4.5],
+  "colors": ["#c23b32", "#2f8a78", "#e0b43a"],
+  "look": "large upright and flat signboards on steel brackets sticking out high over the lane, plain colour blocks with no readable words",
+  "above": "short bright bars jutting from the house fronts over the road",
+  "rank": 1
+}

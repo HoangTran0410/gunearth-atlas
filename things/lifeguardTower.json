@@ -1,0 +1,12 @@
+{
+  "id": "lifeguardTower",
+  "name": "Painted lifeguard tower",
+  "vi": "Chòi cứu hộ sơn màu",
+  "group": "street",
+  "size": [3, 3, 4.5],
+  "colors": ["#f08aa0", "#4fc1c9"],
+  "look": "small brightly painted wooden hut on stilts on the beach with a ramp and an odd-shaped roof",
+  "above": "a little candy-coloured roof with a ramp",
+  "solid": true,
+  "rank": 2
+}

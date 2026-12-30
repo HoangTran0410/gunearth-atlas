@@ -1,0 +1,12 @@
+{
+  "id": "tenementBlock",
+  "name": "Stone tenement",
+  "vi": "Chung cư đá sa thạch",
+  "group": "homes",
+  "size": [16, 12, 15],
+  "colors": ["#c8ab7c", "#8e5a48"],
+  "look": "four-storey stone terrace with rounded bay windows, one shared door and many chimney pots",
+  "above": "long slate roof with rows of chimney stacks and curved bays",
+  "solid": true,
+  "rank": 2
+}

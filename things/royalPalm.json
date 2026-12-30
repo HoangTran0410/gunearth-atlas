@@ -1,0 +1,12 @@
+{
+  "id": "royalPalm",
+  "name": "Royal palm",
+  "vi": "Cây cọ hoàng gia",
+  "group": "tree",
+  "size": [6, 6, 20],
+  "colors": ["#b9b6ab", "#4f7f45"],
+  "look": "very straight smooth pale grey trunk, a bright green shaft at the top and a crown of long arching fronds",
+  "above": "a green star high above a thin pale pillar",
+  "solid": true,
+  "rank": 2
+}

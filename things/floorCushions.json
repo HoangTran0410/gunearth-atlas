@@ -1,0 +1,12 @@
+{
+  "id": "floorCushions",
+  "name": "Floor seating with cushions",
+  "vi": "Bộ nệm ngồi bệt và gối tựa",
+  "group": "home",
+  "size": [3, 0.8, 0.7],
+  "colors": ["#8f2f33", "#2f4a6e"],
+  "look": "long low mattresses along the walls with upright patterned back cushions and arm rests",
+  "above": "a red and blue band of squares along the wall",
+  "solid": false,
+  "rank": 1
+}

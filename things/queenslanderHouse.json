@@ -1,0 +1,12 @@
+{
+  "id": "queenslanderHouse",
+  "name": "Queenslander house",
+  "vi": "Nhà sàn mái tôn kiểu Queensland",
+  "group": "homes",
+  "size": [13, 13, 6],
+  "colors": ["#ece5d3", "#8b9aa0"],
+  "look": "timber house high on stumps, deep verandah running around it, front stair, wide corrugated iron roof with a small vent",
+  "above": "a broad pyramid of ribbed metal with a lower skirt roof all round",
+  "solid": true,
+  "rank": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "windcatcherHouse",
+  "name": "House with a windcatcher tower",
+  "vi": "Nhà có tháp đón gió",
+  "group": "homes",
+  "size": [10, 12, 11],
+  "colors": ["#c2a077", "#a9865f"],
+  "look": "mud brick courtyard house with a tall square tower on the roof cut with narrow vertical slots",
+  "above": "a tall slotted square tower throwing a long shadow over flat and domed roofs",
+  "solid": true,
+  "rank": 1
+}

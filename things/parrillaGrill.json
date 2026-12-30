@@ -1,0 +1,12 @@
+{
+  "id": "parrillaGrill",
+  "name": "Brick asado grill",
+  "vi": "Lò nướng thịt xây gạch",
+  "group": "yard",
+  "size": [2, 0.9, 2.2],
+  "colors": ["#9a4f38", "#2d2a28"],
+  "look": "built brick hearth with a slanted iron grate, a crank to raise it and a chimney",
+  "above": "a brick box with a dark grid and a small chimney",
+  "solid": true,
+  "rank": 2
+}

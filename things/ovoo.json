@@ -1,0 +1,11 @@
+{
+  "id": "ovoo",
+  "name": "Ovoo stone cairn",
+  "vi": "Đống đá ovoo",
+  "group": "street",
+  "size": [3, 3, 2],
+  "colors": ["#8f877a", "#2f6fc0"],
+  "look": "conical heap of stones with sticks standing in the top tied with bright blue scarves",
+  "above": "round stone heap with a splash of blue in the centre",
+  "rank": 2
+}
