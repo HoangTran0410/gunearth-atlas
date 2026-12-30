@@ -15,4 +15,4 @@ Places are in `world/<cell>/places.json`, where the cell is the 1 x 1 degree squ
 
 Rules: only JSON in `models/` and `world/`; never copy a model or drawing that belongs to someone else; do not change `lib/` or `tools/` in the same pull request as a model.
 
-Common mistakes: flat grey roofs (the roof is most of what the player sees), a missing `$roof` colour in family models, everything the same colour, parts that hang in the air, details smaller than 0.5 m.
+Common mistakes: trees, lawns or ponds around the building (a model holds only the landmark itself, see FORMAT.md), flat grey roofs (the roof is most of what the player sees), a missing `$roof` colour in family models, everything the same colour, parts that hang in the air, details smaller than 0.5 m.

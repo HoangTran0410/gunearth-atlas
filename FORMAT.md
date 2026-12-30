@@ -53,7 +53,9 @@ Every part may have `at: [x, y, z]`, `turn` (degrees, clockwise on the screen), 
 - `"repeat": { "ring": 8 }`: copies around the origin (`from`, `arc` in degrees). The part's own `at` is its place in the first copy.
 - `"repeat": { "grid": [6, 4], "step": [5, 5], "hollow": true }`: rows, centred on the origin (`hollow` = only the outer ones: colonnades).
 
-Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gold`, `wood`, `grass`, `water`.
+Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gold`, `wood`, `grass`, `water`. `grass` is only for the pitch of a stadium (`"note": "pitch"`); `water` only for a basin that is built into the landmark.
+
+**Only the landmark itself.** No trees, bushes, hedges, flowers, lawns, ponds, rivers, boats, cars, people or neighbours: the map around it draws those in its own style. A hill or rock that carries the building may stay, in the colour of rock or earth.
 
 ## Limits
 
