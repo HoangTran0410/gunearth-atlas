@@ -40,6 +40,8 @@
     {"kind": "flower", "w": 2}
   ],
   "street": [
+    {"kind": "prayerFlags", "w": 7},
+    {"kind": "chorten", "w": 2},
     {"kind": "motorbike", "w": 6},
     {"kind": "cycleRickshaw", "w": 1},
     {"kind": "tangledPole", "w": 4},
