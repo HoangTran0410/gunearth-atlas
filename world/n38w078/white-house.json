@@ -4,7 +4,7 @@
   "name": "The White House",
   "size": [52, 26],
   "height": 21,
-  "colors": {"white": "#f8f8f4", "trim": "#e4e2da", "deck": "#b4b6b4", "lead": "#c8c8c4", "dark": "#4a505c", "green": "#5f8448", "paving": "#cfc9bc", "red": "#c0392b", "blue": "#2c4a8c", "wood": "#6a5038"},
+  "colors": {"white": "#f8f8f4", "trim": "#e4e2da", "deck": "#b4b6b4", "lead": "#c8c8c4", "dark": "#4a505c", "paving": "#cfc9bc", "red": "#c0392b", "blue": "#2c4a8c", "wood": "#6a5038"},
   "parts": [
     {"t": "box", "at": [0, 0, 0], "size": [52, 20, 3], "color": "$trim", "mat": "stone"},
     {"t": "box", "at": [0, 0, 3], "size": [51, 19, 12.5], "top": "$deck", "color": "$white", "mat": "stone"},
@@ -270,10 +270,6 @@
     {"t": "box", "at": [-15, 3, 16.5], "size": [1.6, 1.6, 2.4], "top": "$dark", "color": "$trim", "mat": "stone"},
     {"t": "box", "at": [-12, 3, 16.5], "size": [1.6, 1.6, 2.4], "top": "$dark", "color": "$trim", "mat": "stone"},
     {"t": "box", "at": [12, 3, 16.5], "size": [1.6, 1.6, 2.4], "top": "$dark", "color": "$trim", "mat": "stone"},
-    {"t": "box", "at": [15, 3, 16.5], "size": [1.6, 1.6, 2.4], "top": "$dark", "color": "$trim", "mat": "stone"},
-    {"t": "dome", "at": [-23, 13.4, 0], "r": 1.5, "h": 1.8, "sides": 8, "color": "$green", "mat": "grass"},
-    {"t": "dome", "at": [-18, 13.4, 0], "r": 1.5, "h": 1.8, "sides": 8, "color": "$green", "mat": "grass"},
-    {"t": "dome", "at": [18, 13.4, 0], "r": 1.5, "h": 1.8, "sides": 8, "color": "$green", "mat": "grass"},
-    {"t": "dome", "at": [23, 13.4, 0], "r": 1.5, "h": 1.8, "sides": 8, "color": "$green", "mat": "grass"}
+    {"t": "box", "at": [15, 3, 16.5], "size": [1.6, 1.6, 2.4], "top": "$dark", "color": "$trim", "mat": "stone"}
   ]
 }

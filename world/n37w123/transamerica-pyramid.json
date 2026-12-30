@@ -4,7 +4,7 @@
   "name": "Transamerica Pyramid",
   "size": [53, 53],
   "height": 260,
-  "colors": {"white": "#e8e4d8", "shade": "#d0ccc0", "cap": "#c8ccd0", "dark": "#4a5058", "glass": "#5c7488", "paving": "#c2bcae", "grass": "#5e8a4c", "wood": "#7a5034"},
+  "colors": {"white": "#e8e4d8", "shade": "#d0ccc0", "cap": "#c8ccd0", "dark": "#4a5058", "glass": "#5c7488", "paving": "#c2bcae"},
   "parts": [
     {"t": "box", "at": [0, 0, 0], "size": [53, 53, 0.4], "color": "$paving", "mat": "stone"},
     {"t": "box", "at": [0, 0, 0.4], "size": [40, 40, 19.6], "color": "$glass", "mat": "glass"},
@@ -59,18 +59,6 @@
     {"t": "box", "at": [3.6, 0, 234], "size": [0.4, 6.9, 0.7], "color": "$dark"},
     {"t": "box", "at": [0, 0, 212], "size": [13.8, 13.8, 1], "color": "$shade"},
     {"t": "beam", "a": [0, 0, 256], "b": [0, 0, 260], "w": 0.5, "color": "$dark"},
-    {"t": "cyl", "at": [-20.9, -23, 0], "r": 0.5, "h": 3, "sides": 6, "color": "$wood", "mat": "wood"},
-    {"t": "cyl", "at": [-20.9, -23, 2], "r": 1.8, "h": 6, "r2": 0.1, "sides": 8, "color": "$grass", "mat": "grass"},
-    {"t": "cyl", "at": [-14.2, -25, 0], "r": 0.5, "h": 3, "sides": 6, "color": "$wood", "mat": "wood"},
-    {"t": "cyl", "at": [-14.2, -25, 2], "r": 1.8, "h": 6, "r2": 0.1, "sides": 8, "color": "$grass", "mat": "grass"},
-    {"t": "cyl", "at": [-7.6, -24, 0], "r": 0.5, "h": 3, "sides": 6, "color": "$wood", "mat": "wood"},
-    {"t": "cyl", "at": [-7.6, -24, 2], "r": 1.8, "h": 6, "r2": 0.1, "sides": 8, "color": "$grass", "mat": "grass"},
-    {"t": "cyl", "at": [0.9, -25, 0], "r": 0.5, "h": 3, "sides": 6, "color": "$wood", "mat": "wood"},
-    {"t": "cyl", "at": [0.9, -25, 2], "r": 1.8, "h": 6, "r2": 0.1, "sides": 8, "color": "$grass", "mat": "grass"},
-    {"t": "cyl", "at": [9.5, -24, 0], "r": 0.5, "h": 3, "sides": 6, "color": "$wood", "mat": "wood"},
-    {"t": "cyl", "at": [9.5, -24, 2], "r": 1.8, "h": 6, "r2": 0.1, "sides": 8, "color": "$grass", "mat": "grass"},
-    {"t": "cyl", "at": [17.1, -25, 0], "r": 0.5, "h": 3, "sides": 6, "color": "$wood", "mat": "wood"},
-    {"t": "cyl", "at": [17.1, -25, 2], "r": 1.8, "h": 6, "r2": 0.1, "sides": 8, "color": "$grass", "mat": "grass"},
     {"t": "box", "at": [0, 25.6, 4.5], "size": [12, 1.6, 0.8], "color": "$cap", "mat": "metal"},
     {"t": "box", "at": [0, 20.3, 0.4], "size": [9, 0.4, 5], "color": "$dark", "mat": "glass"}
   ]

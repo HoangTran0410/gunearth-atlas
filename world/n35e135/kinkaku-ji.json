@@ -4,9 +4,8 @@
   "name": "Kinkaku-ji",
   "size": [12, 9],
   "height": 12,
-  "colors": {"water": "#3d6b66", "stone": "#9d978a", "wood": "#8a6a48", "white": "#ece6d6", "dark": "#3c3228", "gold": "#e8b730", "golddark": "#c4941f", "shingle": "#66503c", "rock": "#8a877c"},
+  "colors": { "stone": "#9d978a", "wood": "#8a6a48", "white": "#ece6d6", "dark": "#3c3228", "gold": "#e8b730", "golddark": "#c4941f", "shingle": "#66503c"},
   "parts": [
-    {"t": "box", "at": [0, 0, 0], "size": [12, 9, 0.1], "color": "$water", "mat": "water"},
     {"t": "box", "at": [0, -0.3, 0], "size": [9.4, 7, 0.5], "color": "$stone", "mat": "stone"},
     {"t": "box", "at": [0.6, -0.4, 0.5], "size": [7.4, 5.4, 0.25], "color": "$wood", "mat": "wood"},
     {"t": "box", "at": [0.6, -0.4, 0.75], "size": [6.4, 4.4, 2.6], "color": "$white"},
@@ -91,11 +90,6 @@
     {"t": "box", "at": [-5.4, 1, 0], "size": [0.14, 0.14, 2.4], "color": "$wood"},
     {"t": "box", "at": [-3.8, -0.6, 0], "size": [0.14, 0.14, 2.4], "color": "$wood"},
     {"t": "box", "at": [-3.8, 1, 0], "size": [0.14, 0.14, 2.4], "color": "$wood"},
-    {"t": "roof", "at": [-4.6, 0.2, 2.4], "size": [2.6, 2.6], "h": 0.9, "kind": "sweep", "ridge": 0.3, "up": 0.2, "color": "$shingle", "mat": "tiles"},
-    {"t": "dome", "at": [-4.6, 3.2, 0], "r": 0.5, "h": 0.45, "sides": 7, "color": "$rock"},
-    {"t": "dome", "at": [4.6, 3.4, 0], "r": 0.65, "h": 0.59, "sides": 7, "color": "$rock"},
-    {"t": "dome", "at": [5.2, 2.4, 0], "r": 0.35, "h": 0.32, "sides": 7, "color": "$rock"},
-    {"t": "cyl", "at": [4.6, 3.4, 0.5], "r": 0.12, "h": 1, "sides": 5, "color": "#6a4a30"},
-    {"t": "dome", "at": [4.6, 3.4, 1.4], "r": 0.7, "h": 0.6, "sides": 7, "color": "#3f6a35"}
+    {"t": "roof", "at": [-4.6, 0.2, 2.4], "size": [2.6, 2.6], "h": 0.9, "kind": "sweep", "ridge": 0.3, "up": 0.2, "color": "$shingle", "mat": "tiles"}
   ]
 }

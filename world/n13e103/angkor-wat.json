@@ -5,7 +5,7 @@
   "size": [120, 115],
   "height": 65,
   "note": "Three galleries stepping up, five lotus-bud towers in a quincunx, steep stairs, causeway at the front.",
-  "colors": {"stone": "#8c8474", "dark": "#5f594e", "tile": "#777063", "pale": "#a89e88", "moss": "#6f7a4a", "water": "#4f6f78"},
+  "colors": {"stone": "#8c8474", "dark": "#5f594e", "tile": "#777063", "pale": "#a89e88", "moss": "#6f7a4a"},
   "parts": [
     {"t": "box", "at": [0, -6, 0], "size": [118, 103, 2.5], "top": "#7d7a62", "color": "$stone", "mat": "stone"},
     {"t": "box", "at": [0, -6, 2.5], "size": [115, 100, 0.8], "top": "#857f68", "color": "$dark", "mat": "stone"},
@@ -297,7 +297,6 @@
     {"t": "box", "at": [-6, 52, 2], "size": [0.6, 0.6, 1.2], "color": "$dark"},
     {"t": "box", "at": [-6, 55, 2], "size": [0.6, 0.6, 1.2], "color": "$dark"},
     {"t": "slab", "at": [-6, 57, 2], "pts": [[-1.4, 0], [-1.8, 2.2], [-0.8, 3], [0, 2.4], [0.8, 3], [1.8, 2.2], [1.4, 0]], "d": 0.7, "color": "$dark", "mat": "stone"},
-    {"t": "box", "at": [-30, 49, 0], "size": [30, 9, 0.4], "color": "$water", "mat": "water"},
     {"t": "box", "at": [-11, 48, 0], "size": [4, 4, 2.6], "color": "$stone", "mat": "stone"},
     {"t": "roof", "at": [-11, 48, 2.6], "size": [4.6, 4.6], "h": 2.4, "kind": "pyramid", "color": "$tile", "mat": "stone"},
     {"t": "beam", "a": [6, 45, 3.2], "b": [6, 57, 3.2], "w": 0.8, "color": "$dark", "mat": "stone"},
@@ -306,7 +305,6 @@
     {"t": "box", "at": [6, 52, 2], "size": [0.6, 0.6, 1.2], "color": "$dark"},
     {"t": "box", "at": [6, 55, 2], "size": [0.6, 0.6, 1.2], "color": "$dark"},
     {"t": "slab", "at": [6, 57, 2], "pts": [[-1.4, 0], [-1.8, 2.2], [-0.8, 3], [0, 2.4], [0.8, 3], [1.8, 2.2], [1.4, 0]], "d": 0.7, "color": "$dark", "mat": "stone"},
-    {"t": "box", "at": [30, 49, 0], "size": [30, 9, 0.4], "color": "$water", "mat": "water"},
     {"t": "box", "at": [11, 48, 0], "size": [4, 4, 2.6], "color": "$stone", "mat": "stone"},
     {"t": "roof", "at": [11, 48, 2.6], "size": [4.6, 4.6], "h": 2.4, "kind": "pyramid", "color": "$tile", "mat": "stone"}
   ]

@@ -5,10 +5,9 @@
   "size": [110, 50],
   "height": 452,
   "note": "Two eight-point star towers with steel bands and needle spires, joined by the skybridge.",
-  "colors": {"steel": "#b7c3cb", "band": "#d5dde3", "roofs": "#93a6b3", "glass": "#7f9bb0", "dark": "#5b6a75", "stone": "#b9b3a6", "green": "#5f8a4a"},
+  "colors": {"steel": "#b7c3cb", "band": "#d5dde3", "roofs": "#93a6b3", "glass": "#7f9bb0", "dark": "#5b6a75", "stone": "#b9b3a6"},
   "parts": [
     {"t": "box", "at": [0, 2, 0], "size": [106, 44, 7], "top": "#a9a49a", "color": "$stone", "mat": "stone"},
-    {"t": "box", "at": [0, 2, 7], "size": [104, 42, 1], "color": "$green", "mat": "grass"},
     {"t": "group", "at": [-29.5, -1, 0], "parts": [
       {"t": "poly", "at": [0, 0, 0], "pts": [[21.5, 0], [16.7, 6.9], [15.2, 15.2], [6.9, 16.7], [0, 21.5], [-6.9, 16.7], [-15.2, 15.2], [-16.7, 6.9], [-21.5, 0], [-16.7, -6.9], [-15.2, -15.2], [-6.9, -16.7], [0, -21.5], [6.9, -16.7], [15.2, -15.2], [16.7, -6.9]], "h": 270, "storey": 4, "top": "$roofs", "color": "$glass", "mat": "glass"},
       {"t": "poly", "at": [0, 0, 270], "pts": [[18, 0], [14, 5.8], [12.7, 12.7], [5.8, 14], [0, 18], [-5.8, 14], [-12.7, 12.7], [-14, 5.8], [-18, 0], [-14, -5.8], [-12.7, -12.7], [-5.8, -14], [0, -18], [5.8, -14], [12.7, -12.7], [14, -5.8]], "h": 40, "storey": 4, "top": "$roofs", "color": "$glass", "mat": "glass"},

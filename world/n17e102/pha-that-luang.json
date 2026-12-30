@@ -4,10 +4,9 @@
  "name": "Pha That Luang",
  "size": [100.9,95.5],
  "height": 44,
- "colors": {"gold":"#e8b52c","light":"#f5cc4a","deep":"#c4901c","red":"#a8432c","white":"#eee7d4","grass":"#6c9448","paving":"#cbbfa2"},
+ "colors": {"gold":"#e8b52c","light":"#f5cc4a","deep":"#c4901c","red":"#a8432c","white":"#eee7d4","paving":"#cbbfa2"},
  "parts": [
   {"t":"box","at":[0,0,0],"size":[92,87,0.4],"color":"$paving","mat":"stone"},
-  {"t":"box","at":[0,0,0.4],"size":[84,79,0.3],"color":"$grass","mat":"grass"},
   {"t":"box","at":[0,-43,0.4],"size":[92,5,4.6],"color":"$white"},
   {"t":"roof","at":[0,-43.5,5],"size":[100.6,8],"h":3.2,"kind":"gable","color":"$red","mat":"tiles","gable":"$gold"},
   {"t":"box","at":[-45.5,0,0.4],"size":[5,81,4.6],"color":"$white"},

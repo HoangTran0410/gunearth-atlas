@@ -1,5 +1,5 @@
 {"format":1,"id":"motherland-calls","name":"The Motherland Calls","size":[50,40],"height":85,"open":true,"solids":[{"at":[0,0],"r":9}],"parts":[
-{"t":"lathe","at":[0,0,0],"profile":[[20,0],[16,3],[11,6]],"sides":14,"color":"#6d8a45","mat":"grass"},
+{"t":"lathe","at":[0,0,0],"profile":[[20,0],[16,3],[11,6]],"sides":14,"color":"#8f8874","mat":"stone"},
 {"t":"cyl","at":[0,0,6],"r":8,"h":2,"sides":8,"color":"#8f8a80","mat":"stone"},
 {"t":"tube","path":[[0,-1,8],[0,-1.6,16],[0,-0.6,26],[0,0.3,34],[0,0.8,40]],"r":[7.4,6,4.4,3.6,3.3],"sides":12,"smooth":3,"color":"#c4c0b4","mat":"stone"},
 {"t":"tube","path":[[-1,-3,9],[-2,-7,14],[-2.5,-8,22],[-1.5,-3,30]],"r":[2.6,3,2.2,1.2],"sides":12,"smooth":3,"color":"#c4c0b4","mat":"stone"},

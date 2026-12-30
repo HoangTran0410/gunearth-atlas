@@ -6,7 +6,6 @@
   "height": 32,
   "colors": { "wall": "#b9b0a0", "roof": "#7d4038" },
   "parts": [
-    {"t":"box","at":[0,0,0],"size":[63,48,0.3],"color":"#8d8a70","mat":"grass"},
     {"t":"box","at":[3,6,0.3],"size":[30,20,0.1],"color":"#b3a98f","mat":"stone"},
     {"t":"box","at":[0,17,0.35],"size":[6,14,0.1],"color":"#b3a98f","mat":"stone"},
     {"t":"box","at":[0,-23,0],"size":[60,3,9],"color":"$wall","mat":"brick"},

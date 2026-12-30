@@ -38,7 +38,6 @@
   {"t":"box","at":[22.6,7.6,20],"size":[0.5,5,6],"color":"$relief","mirror":"xy"},
   {"t":"box","at":[0,11.1,29],"size":[2,0.8,1.6],"color":"$trim","mirror":"y","note":"keystone"},
   {"t":"cyl","at":[0,0,0],"r":2.2,"h":0.4,"color":"#8a8478","sides":10,"note":"tomb slab"},
-  {"t":"dome","at":[0,0,0.4],"r":0.8,"h":1,"color":"#ff9a30","sides":8},
-  {"t":"cyl","at":[0,0,0],"r":0.5,"h":1.2,"color":"#4a4a44","sides":6,"repeat":{"grid":[9,2],"step":[5.6,26]},"note":"posts with chains"}
+  {"t":"dome","at":[0,0,0.4],"r":0.8,"h":1,"color":"#ff9a30","sides":8}
  ]
 }

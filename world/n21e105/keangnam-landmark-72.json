@@ -1,6 +1,6 @@
-{"format": 1, "id": "keangnam-landmark-72", "name": "Keangnam Landmark 72", "size": [60, 45], "height": 329, "author": "Tessrift landmarks", "colors": {"glass": "#6f8ea8", "glassb": "#5a7690", "glassc": "#8aa8bf", "rib": "#d5dee4", "deck": "#6d7a86", "plant": "#9aa3aa", "stone": "#b9b4aa", "dark": "#2f3943", "green": "#557a4a"},
+{"format": 1, "id": "keangnam-landmark-72", "name": "Keangnam Landmark 72", "size": [60, 45], "height": 329, "author": "Tessrift landmarks", "colors": {"glass": "#6f8ea8", "glassb": "#5a7690", "glassc": "#8aa8bf", "rib": "#d5dee4", "deck": "#6d7a86", "machine": "#9aa3aa", "stone": "#b9b4aa", "dark": "#2f3943", "green": "#557a4a"},
 "parts":[
-{"t":"poly","at":[0,0,0],"pts":[[-30,-18],[-24,-22.5],[24,-22.5],[30,-18],[30,18],[24,22.5],[-24,22.5],[-30,18]],"h":13,"top":"$plant","storey":4.3,"color":"$stone","mat":"windows"},
+{"t":"poly","at":[0,0,0],"pts":[[-30,-18],[-24,-22.5],[24,-22.5],[30,-18],[30,18],[24,22.5],[-24,22.5],[-30,18]],"h":13,"top":"$machine","storey":4.3,"color":"$stone","mat":"windows"},
 {"t":"poly","at":[0,0,13],"pts":[[-20.5,-20.5],[-7,-20.5],[0,-17.3],[7,-20.5],[20.5,-20.5],[27.5,-12.5],[27.5,12.5],[20.5,20.5],[7,20.5],[0,17.3],[-7,20.5],[-20.5,20.5],[-27.5,12.5],[-27.5,-12.5]],"h":97,"top":"$deck","storey":4.2,"color":"$glass","mat":"glass"},
 {"t":"poly","at":[0,0,110],"pts":[[-20.9,-20.9],[-7,-20.9],[0,-17.7],[7,-20.9],[20.9,-20.9],[27.9,-12.9],[27.9,12.9],[20.9,20.9],[7,20.9],[0,17.7],[-7,20.9],[-20.9,20.9],[-27.9,12.9],[-27.9,-12.9]],"h":1.6,"top":"$deck","storey":4.2,"color":"$rib","mat":"glass"},
 {"t":"poly","at":[0,0,111.6],"pts":[[-20.5,-20.5],[-7,-20.5],[0,-17.3],[7,-20.5],[20.5,-20.5],[27.5,-12.5],[27.5,12.5],[20.5,20.5],[7,20.5],[0,17.3],[-7,20.5],[-20.5,20.5],[-27.5,12.5],[-27.5,-12.5]],"h":98,"top":"$deck","storey":4.2,"color":"$glass","mat":"glass","taper":0.97},
@@ -68,7 +68,7 @@
 {"t":"beam","a":[-7,16.71,319],"b":[0,13.91,313],"w":0.9,"color":"$rib","mat":"metal"},
 {"t":"beam","a":[0,13.91,313],"b":[7,16.71,319],"w":0.9,"color":"$rib","mat":"metal"},
 {"t":"beam","a":[7,16.71,319],"b":[13.62,16.71,316],"w":0.9,"color":"$rib","mat":"metal"},
-{"t":"box","at":[0,0,307.8],"size":[28,20,6],"top":"$deck","color":"$plant","mat":"metal"},
+{"t":"box","at":[0,0,307.8],"size":[28,20,6],"top":"$deck","color":"$machine","mat":"metal"},
 {"t":"box","at":[-8,0,313.8],"size":[5,11,2.4],"color":"$dark","mat":"metal"},
 {"t":"box","at":[0,0,313.8],"size":[5,11,2.4],"color":"$dark","mat":"metal"},
 {"t":"box","at":[8,0,313.8],"size":[5,11,2.4],"color":"$dark","mat":"metal"},

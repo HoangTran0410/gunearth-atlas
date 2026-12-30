@@ -4,7 +4,7 @@
   "name": "Empire State Building",
   "size": [130, 60],
   "height": 443,
-  "colors": {"lime": "#d0c6ae", "limed": "#b7ad97", "spandrel": "#8d877c", "metal": "#c4ccd2", "metald": "#8c969e", "deck": "#9aa0a4", "glass": "#7d95a8", "paving": "#b9b3a6", "dark": "#4c463c", "green": "#6c8a70"},
+  "colors": {"lime": "#d0c6ae", "limed": "#b7ad97", "spandrel": "#8d877c", "metal": "#c4ccd2", "metald": "#8c969e", "deck": "#9aa0a4", "glass": "#7d95a8", "paving": "#b9b3a6", "dark": "#4c463c"},
   "parts": [
     {"t": "box", "at": [0, 0, 0], "size": [128, 58, 25], "storey": 5.5, "top": "$deck", "color": "$lime", "mat": "windows"},
     {"t": "box", "at": [0, -28.6, 25], "size": [128.8, 1.6, 1.6], "color": "$lime"},
@@ -267,15 +267,10 @@
     {"t": "box", "at": [42, 29.5, 0], "size": [8, 0.5, 5], "color": "$glass", "mat": "glass"},
     {"t": "box", "at": [56, 29.5, 0], "size": [8, 0.5, 5], "color": "$glass", "mat": "glass"},
     {"t": "box", "at": [-57, 0, 25], "size": [8, 10, 3.5], "top": "$deck", "color": "$limed", "mat": "stone"},
-    {"t": "cyl", "at": [-56, 9, 25], "r": 2.2, "h": 4.5, "sides": 8, "color": "$green", "mat": "wood"},
     {"t": "box", "at": [57, 8, 25], "size": [8, 10, 3.5], "top": "$deck", "color": "$limed", "mat": "stone"},
-    {"t": "cyl", "at": [58, 17, 25], "r": 2.2, "h": 4.5, "sides": 8, "color": "$green", "mat": "wood"},
     {"t": "box", "at": [-46, -10, 66], "size": [8, 10, 3.5], "top": "$deck", "color": "$limed", "mat": "stone"},
-    {"t": "cyl", "at": [-45, -1, 66], "r": 2.2, "h": 4.5, "sides": 8, "color": "$green", "mat": "wood"},
     {"t": "box", "at": [46, 8, 66], "size": [8, 10, 3.5], "top": "$deck", "color": "$limed", "mat": "stone"},
-    {"t": "cyl", "at": [47, 17, 66], "r": 2.2, "h": 4.5, "sides": 8, "color": "$green", "mat": "wood"},
     {"t": "box", "at": [-35, 4, 92], "size": [8, 10, 3.5], "top": "$deck", "color": "$limed", "mat": "stone"},
-    {"t": "cyl", "at": [-34, 13, 92], "r": 2.2, "h": 4.5, "sides": 8, "color": "$green", "mat": "wood"},
     {"t": "box", "at": [-60, -18, 25], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
     {"t": "box", "at": [-60, 14, 25], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
     {"t": "box", "at": [58, -16, 25], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
@@ -285,14 +280,6 @@
     {"t": "box", "at": [-46, 16, 66], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
     {"t": "box", "at": [44, -16, 66], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
     {"t": "box", "at": [36, 16, 92], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
-    {"t": "box", "at": [-37, -8, 92], "size": [4, 3, 2], "color": "$metald", "mat": "metal"},
-    {"t": "box", "at": [-30, 27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [-30, -27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [-10, 27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [-10, -27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [10, 27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [10, -27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [30, 27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"},
-    {"t": "box", "at": [30, -27.5, 25], "size": [9, 2.4, 0.5], "color": "$green", "mat": "grass"}
+    {"t": "box", "at": [-37, -8, 92], "size": [4, 3, 2], "color": "$metald", "mat": "metal"}
   ]
 }

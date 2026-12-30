@@ -1,7 +1,6 @@
-{"format": 1, "id": "lotte-center-ha-noi", "name": "Lotte Center Hà Nội", "size": [88.8, 37.9], "height": 272, "author": "Tessrift landmarks", "colors": {"glass": "#86a9c2", "glassd": "#557590", "rib": "#eef2f4", "deck": "#b9bfc2", "wood": "#a57d52", "stone": "#c3bcae", "dark": "#35424e", "green": "#5d8550", "pad": "#6b737a", "mark": "#f1d44a", "roofp": "#9aa0a4"},
+{"format": 1, "id": "lotte-center-ha-noi", "name": "Lotte Center Hà Nội", "size": [88.8, 37.9], "height": 272, "author": "Tessrift landmarks", "colors": {"glass": "#86a9c2", "glassd": "#557590", "rib": "#eef2f4", "deck": "#b9bfc2", "wood": "#a57d52", "stone": "#c3bcae", "dark": "#35424e", "pad": "#6b737a", "mark": "#f1d44a", "roofp": "#9aa0a4"},
 "parts":[
 {"t":"poly","at":[0,0,0],"pts":[[-44.4,-18.95],[30,-18.95],[44.4,-8],[44.4,8],[30,18.95],[-44.4,18.95]],"h":28,"top":"$roofp","storey":5.6,"color":"$stone","mat":"windows"},
-{"t":"box","at":[-33,0,28],"size":[18,28,1],"color":"$green","mat":"grass"},
 {"t":"box","at":[33,0,28],"size":[15,20,3.6],"color":"$glassd","mat":"glass"},
 {"t":"poly","at":[0,0,28],"pts":[[-20,-18],[20,-18],[24.9,-15.9],[27,-11],[27,11],[24.9,15.9],[20,18],[-20,18],[-24.9,15.9],[-27,11],[-27,-11],[-24.9,-15.9]],"h":32,"taper":[0.94,0.94],"top":"$deck","storey":4,"color":"$glass","mat":"glass"},
 {"t":"poly","at":[0,0,60],"pts":[[-18.25,-17],[18.25,-17],[23.15,-14.9],[25.25,-10],[25.25,10],[23.15,14.9],[18.25,17],[-18.25,17],[-23.15,14.9],[-25.25,10],[-25.25,-10],[-23.15,-14.9]],"h":40,"taper":[0.93,0.94],"top":"$deck","storey":4,"color":"$glass","mat":"glass"},

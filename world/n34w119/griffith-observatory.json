@@ -73,7 +73,6 @@
 {"t":"box","at":[-6.1,28.5,3],"size":[0.5,1.4,6],"color":"#3c4458","mat":"glass"},
 {"t":"box","at":[8.1,28.5,3],"size":[0.5,1.4,6],"color":"#3c4458","mat":"glass"},
 {"t":"box","at":[1,35.6,3],"size":[1.4,0.5,6],"color":"#3c4458","mat":"glass"},
-{"t":"box","at":[-22,0,0],"size":[9,34,0.2],"color":"#6c9048","mat":"grass"},
 {"t":"box","at":[-22,0,0.2],"size":[2.6,2.6,7],"taper":0.5,"color":"#e8e4d8","mat":"stone"},
 {"t":"dome","at":[-22,0,7.2],"r":0.9,"h":0.9,"sides":8,"color":"#b09040","mat":"metal"}
 ]}
