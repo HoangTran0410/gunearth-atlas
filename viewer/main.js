@@ -1,10 +1,14 @@
 import { compile, liftOf, solidsOf, LIFT_K } from '../lib/compile.js';
 import { validate } from '../lib/validate.js';
 import { gallery } from './gallery.js';
+import { countryOf } from './countries.js';
+import { icon, paintIcons } from './icons.js';
 
 const $ = (id) => document.getElementById(id);
+paintIcons();
 const canvas = $('c');
-const gl = canvas.getContext('webgl2', { antialias: true, alpha: new URLSearchParams(location.search).has('thumbs') });
+// see-through: the pictures need it, and in Orbit the page's backdrop shows round the ground
+const gl = canvas.getContext('webgl2', { antialias: true, alpha: true });
 if (!gl) $('errors').textContent = 'This browser has no WebGL 2.'; // the pictures still work
 
 const VERT = `#version 300 es
@@ -30,7 +34,7 @@ void main() {
 const FRAG = `#version 300 es
 precision highp float;
 in vec2 vUV; in vec3 vCol; flat in vec3 vN; flat in vec3 vExt; flat in float vMat; in float vZ; in vec2 vG;
-uniform float uAlpha, uGround; uniform vec2 uSize; out vec4 o;
+uniform float uAlpha, uGround, uOrbit, uFade; uniform vec2 uSize; out vec4 o;
 uniform vec3 uHole; uniform vec2 uMid; // uHole: clear radius, solid radius (px; 0 = fade everywhere), pass (0 all, 1 solid only, 2 see-through only)
 float near(float v, float w) { float f = fract(v), e = fwidth(v); return (1.0 - smoothstep(w, w + e, min(f, 1.0 - f))) * clamp(1.4 - e * 2.0, 0.0, 1.0); }
 void main() {
@@ -38,6 +42,8 @@ void main() {
     bool in1 = abs(vG.x) < uSize.x * 0.5 && abs(vG.y) < uSize.y * 0.5;
     vec2 g = floor(vG / 10.0), e = fwidth(vG / 10.0);
     o = vec4((in1 ? vec3(0.7, 0.675, 0.63) : vec3(0.49, 0.555, 0.42)) * (mod(g.x + g.y, 2.0) > 0.5 && max(e.x, e.y) < 0.4 ? 0.97 : 1.0), 1.0);
+    // Orbit: the ground is a round table that fades into the backdrop (colour times alpha, as the canvas wants it)
+    if (uOrbit > 0.5) o *= 1.0 - smoothstep(uFade * 0.55, uFade, length(vG));
     return;
   }
   // only what is above the hero's head can be seen through
@@ -70,7 +76,7 @@ function program() {
   return p;
 }
 const prog = gl && program();
-const U = gl && Object.fromEntries(['uCam', 'uScale', 'uOrbit', 'uYaw', 'uPitch', 'uAlpha', 'uGround', 'uSize', 'uTarget', 'uLens', 'uHole', 'uMid', 'uAt'].map((n) => [n, gl.getUniformLocation(prog, n)]));
+const U = gl && Object.fromEntries(['uCam', 'uScale', 'uOrbit', 'uYaw', 'uPitch', 'uAlpha', 'uGround', 'uSize', 'uTarget', 'uLens', 'uHole', 'uMid', 'uAt', 'uFade'].map((n) => [n, gl.getUniformLocation(prog, n)]));
 
 /** Triangles -> one vertex array. */
 function upload(g, height) {
@@ -161,8 +167,8 @@ function frameModel(w, h) {
     for (let k = 0; k < 3; k++) at[k] += down[k] * ((top + low) / 2) * dist;
   }
   if (!thumbs) {
-    // the hint covers the bottom of the picture: frame the model in what is left above it
-    const pad = $('hint').offsetHeight + 16;
+    // the dock (camera buttons and hint) covers the bottom of the picture: frame the model in what is left above it
+    const pad = $('dock').offsetHeight + 16;
     const far = (dist * h) / Math.max(h / 2, h - pad);
     for (let k = 0; k < 3; k++) at[k] += (down[k] * pad * far) / (FOCAL * h);
     dist = far;
@@ -184,13 +190,26 @@ function show(m, name) {
   model = m;
   solids = solidsOf(m);
   $('onmap').hidden = !placeOf();
-  $('info').textContent = `${m.name}${name ? ` (${name})` : ''}\n${m.size[0]} x ${m.size[1]} m, ${m.height} m high\n${g.tris} triangles`;
+  describe(m, name, g.tris);
   if (fresh) {
     Object.assign(me, { x: 0, y: m.size[1] / 2 + 8 });
     // models walked under or through ("open") have no rooms
     $('rooms').checked = !m.open;
     setMode(mode);
   }
+}
+/** The name, place and numbers of the shown model in the side panel. */
+function describe(m, file, tris) {
+  const place = placeOf();
+  $('title').textContent = m.name;
+  $('sub').textContent = [file, place?.vi, place && countryOf(place.id)?.[0]].filter(Boolean).join(' · ');
+  $('info').replaceChildren(...[['ruler', 'Footprint', `${m.size[0]} x ${m.size[1]} m`], ['height', 'Height', `${m.height} m`], ['mesh', 'Triangles', tris.toLocaleString('en')]].map(([i, label, value]) => {
+    const row = document.createElement('div');
+    const dt = document.createElement('dt');
+    dt.append(icon(i), label);
+    row.append(dt, Object.assign(document.createElement('dd'), { textContent: value }));
+    return row;
+  }));
 }
 const inside = (p, x, y) => {
   let r = false;
@@ -262,7 +281,7 @@ function draw(dt) {
   const under = mode === 'walk' && model && Math.abs(me.x) < a + 1 && Math.abs(me.y) < b + 1;
   alpha += ((rooms && under ? 0.28 : 1) - alpha) * Math.min(1, dt * 8);
   gl.viewport(0, 0, canvas.width, canvas.height);
-  gl.clearColor(...(thumbs ? [0, 0, 0, 0] : orbit ? [0.8, 0.85, 0.87, 1] : [0.49, 0.555, 0.42, 1]));
+  gl.clearColor(...(thumbs || orbit ? [0, 0, 0, 0] : [0.49, 0.555, 0.42, 1]));
   gl.enable(gl.DEPTH_TEST);
   gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
   gl.useProgram(prog);
@@ -281,6 +300,7 @@ function draw(dt) {
   const cam = mode === 'walk' ? me : eye;
   gl.uniform2f(U.uCam, cam.x, cam.y);
   gl.uniform2f(U.uSize, a * 2, b * 2);
+  gl.uniform1f(U.uFade, Math.max(a, b, (model?.height ?? 0) / 4) * 2.2 + 26);
   gl.uniform2f(U.uMid, canvas.width / 2, canvas.height / 2);
   // about 9 m clear and solid again at 16 m, but never more than a part of a small screen
   const clear = mode === 'walk' && !rooms ? Math.min(9 * zoom, Math.min(w, h) * 0.25) * dpr : 0;
@@ -335,6 +355,7 @@ function setMode(m) {
   if (m === 'pan' && model) zoom = Math.max(2, Math.min(24, Math.min(canvas.clientWidth, canvas.clientHeight) / (Math.max(...model.size) * 1.5)));
   for (const b of document.querySelectorAll('[data-mode]')) b.setAttribute('aria-pressed', String(b.dataset.mode === m));
   $('walking').hidden = m !== 'walk';
+  document.body.dataset.cam = m;
   $('hint').textContent = HINT[m];
 }
 for (const b of document.querySelectorAll('[data-mode]')) b.onclick = () => { setMode(b.dataset.mode); canvas.focus(); };
@@ -361,6 +382,8 @@ document.addEventListener('visibilitychange', () => {
   fingers.clear();
 });
 const zoomBy = (k) => (zoom = Math.max(mode === 'orbit' ? 8 : 2, Math.min(200, zoom * k)));
+$('zin').onclick = () => zoomBy(1.3);
+$('zout').onclick = () => zoomBy(1 / 1.3);
 canvas.addEventListener('wheel', (e) => { e.preventDefault(); zoomBy(Math.exp(-e.deltaY * 0.0015)); }, { passive: false });
 /** Drags the picture by (dx, dy) screen pixels: what was under the pointer stays under it. */
 function drag(dx, dy) {
@@ -426,6 +449,9 @@ async function poll(force) {
     text = t;
     show(JSON.parse(t));
   } catch (e) { $('errors').textContent = e.message; }
+  if (id !== current) return;
+  $('busy').hidden = true;
+  if (!model) $('title').textContent = 'Model not shown';
 }
 const local = /^(localhost|127\.|\[::1)/.test(location.hostname);
 if (local) setInterval(() => document.hidden || document.body.classList.contains('gallery') || poll(false), 1000);
@@ -433,6 +459,7 @@ for (const id of ['wall', 'roof']) $(id).oninput = () => model && show(model);
 /** The grid and the model are two pages of one document. */
 function page(grid) {
   document.body.classList.toggle('gallery', grid);
+  $('busy').hidden = true;
   keys.clear();
   goal = null;
   fingers.clear();
@@ -441,7 +468,10 @@ function page(grid) {
 function forget() {
   free(mesh);
   [mesh, model, fit, text] = [null, null, null, ''];
-  $('info').textContent = $('errors').textContent = '';
+  $('info').replaceChildren();
+  $('errors').textContent = $('sub').textContent = '';
+  $('title').textContent = 'Model';
+  $('onmap').hidden = true;
 }
 async function open(file) {
   if (!file) return;
@@ -493,12 +523,14 @@ async function route() {
     forget();
     current = id;
     setMode('orbit');
+    $('busy').hidden = false;
     poll(true);
   }
   document.title = `${list.models.find((m) => m.id === id)?.name ?? id} · Tessrift landmarks`;
   canvas.focus();
 }
-$('all').onclick = () => { location.hash = ''; };
+// a file opened from the first page leaves the address as it was: no hashchange would bring the page back
+$('all').onclick = () => (location.hash ? (location.hash = '') : route());
 
 if (thumbs) {
   await loadModels();

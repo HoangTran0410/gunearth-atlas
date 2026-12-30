@@ -1,138 +1,125 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07131d">
+<meta name="description" content="Hand-made 3D models of the world's landmarks, on a map of the Earth. Free to use (CC0).">
 <title>Tessrift landmarks</title>
-<link rel="icon" href="data:,">
-<style>
-  :root { --ink: #1f2420; --line: #c9cec2; --page: #f2f3ec; --go: #28633f; color-scheme: light; font: 15px/1.45 system-ui, sans-serif; color: var(--ink); }
-  * { box-sizing: border-box; }
-  body { margin: 0; height: 100dvh; display: grid; grid-template: 1fr / 300px 1fr; background: var(--page); }
-  aside { overflow: auto; padding: 16px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
-  h1 { font-size: 18px; margin: 0; }
-  p { margin: 0; }
-  main { position: relative; min-width: 0; min-height: 0; }
-  canvas { width: 100%; height: 100%; display: block; touch-action: none; outline-offset: -3px; }
-  input, select, button { font: inherit; color: inherit; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
-  button { cursor: pointer; }
-  button[aria-pressed='true'] { background: var(--go); border-color: var(--go); color: #fff; }
-  :focus-visible { outline: 3px solid #d98a1f; outline-offset: 1px; }
-  .row { display: flex; gap: 6px; }
-  .row > * { flex: 1; min-width: 0; }
-  label.check { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
-  label.check input { width: 20px; height: 20px; min-height: 0; margin: 0; }
-  label.file { display: grid; place-items: center; min-height: 44px; border: 1px dashed #8d957f; border-radius: 6px; cursor: pointer; }
-  label.file:focus-within { outline: 3px solid #d98a1f; }
-  label.file input { position: absolute; opacity: 0; width: 1px; min-height: 0; height: 1px; }
-  #info { white-space: pre-line; }
-  #errors { color: #a02c1c; white-space: pre-wrap; overflow-wrap: anywhere; }
-  #hint { position: absolute; left: 12px; bottom: 12px; max-width: calc(100% - 24px); padding: 6px 10px; background: #fffffff0; border-radius: 6px; pointer-events: none; }
-  [hidden] { display: none !important; }
-  body:not(.tabbing) canvas:focus-visible { outline: none; }
-  body:not(.gallery) #gallery, body.gallery aside, body.gallery main { display: none; }
-  body.gallery { display: block; overflow: auto; }
-  #gallery { padding: 16px; max-width: 1400px; margin: 0 auto; }
-  #gallery header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
-  #gallery h1 { font-size: 24px; margin-right: auto; }
-  #search { width: min(360px, 100%); }
-  #count { color: #5b6252; margin-bottom: 8px; }
-  #grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-  #grid a { display: block; height: 100%; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 10px; color: inherit; text-decoration: none; }
-  #grid a:hover { border-color: var(--go); box-shadow: 0 4px 14px #0002; }
-  #grid .pic { display: block; aspect-ratio: 4 / 3; background: #e8ebe0; }
-  #grid img { width: 100%; height: 100%; display: block; object-fit: cover; }
-  #grid .name { display: block; padding: 8px 10px 10px; }
-  .switch { display: flex; gap: 0; }
-  .switch button { border-radius: 0; margin-left: -1px; }
-  .switch button:first-child { border-radius: 6px 0 0 6px; margin-left: 0; }
-  .switch button:last-child { border-radius: 0 6px 6px 0; }
-  #note { color: #7a3d0a; margin-bottom: 8px; }
-  #grid .heading { grid-column: 1 / -1; font-weight: 600; font-size: 18px; padding-top: 8px; }
-  body.gallery.mapping #gallery { height: 100dvh; max-width: none; display: flex; flex-direction: column; }
-  #mapview { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
-  .tools { display: flex; flex-wrap: wrap; gap: 8px; }
-  .stage { flex: 1; min-height: 0; position: relative; }
-  #map { position: absolute; inset: 0; border: 1px solid var(--line); border-radius: 10px; }
-  #map canvas { outline-offset: -3px; }
-  #results, #panel { position: absolute; z-index: 2; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 4px 18px #0003; overflow: auto; }
-  #results { left: 8px; top: 8px; width: min(360px, calc(100% - 70px)); max-height: calc(100% - 16px); display: flex; flex-direction: column; z-index: 3; }
-  #results button { border: 0; border-radius: 0; text-align: left; flex: none; }
-  #results p { padding: 10px 12px; }
-  #panel { left: 8px; top: 8px; width: 320px; max-height: calc(100% - 16px); padding: 12px; display: flex; flex-direction: column; gap: 8px; }
-  #panel > * { flex: none; }
-  #panel .top { display: flex; gap: 8px; align-items: start; }
-  #panel h2 { font-size: 17px; margin: 0; flex: 1; overflow-wrap: anywhere; }
-  #panel img { width: 100%; height: auto; border-radius: 6px; background: #e8ebe0; }
-  #panel label:not(.check) { display: grid; gap: 2px; }
-  #panel input:not([type=checkbox]), #panel textarea { width: 100%; }
-  #panel textarea { font: 12px/1.4 ui-monospace, monospace; }
-  #panel button.main { background: var(--go); border-color: var(--go); color: #fff; }
-  #panel .numbers { white-space: pre-line; }
-  #panel .warn, #panel .tag { color: #8a4a0a; }
-  #panel .folder { overflow-wrap: anywhere; }
-  .links { display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid var(--line); padding-top: 8px; }
-  .links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
-  .links small { color: #5b6252; }
-  body.thumbs { display: block; }
-  body.thumbs aside, body.thumbs #hint { display: none; }
-  body.thumbs main { width: 320px; height: 240px; }
-  @media (max-width: 520px) { #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } #search { width: 100%; } #gallery { padding: 8px; } #gallery h1 { font-size: 19px; width: 100%; } body.mapping #browse { display: none; } #panel { left: 4px; right: 4px; top: auto; bottom: 4px; width: auto; max-height: 55%; } #grid .name { font-size: 14px; } }
-  @media (max-width: 760px) { body:not(.gallery, .thumbs) { grid-template: minmax(0, 1fr) auto / 1fr; } main { order: -1; } aside { max-height: 45dvh; border-right: 0; border-top: 1px solid var(--line); } }
-</style>
-<body class="gallery">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 4 10v13l12 7 12-7V10z' fill='%23f4b942'/%3E%3Cpath d='M16 17 4 10l12-7 12 7z' fill='%23ffe0a3'/%3E%3Cpath d='M16 17v13L4 23V10z' fill='%23c98d22'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bricolage-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<body class="gallery mapping">
 <section id="gallery" aria-label="All landmarks">
-  <header>
-    <h1>Tessrift landmarks</h1>
-    <div class="switch" role="group" aria-label="View">
-      <button data-view="map" aria-pressed="true">Map</button>
-      <button data-view="pictures" aria-pressed="false">Pictures</button>
+  <header class="bar">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 10v13l12 7 12-7V10z" fill="#f4b942"/><path d="M16 17 4 10l12-7 12 7z" fill="#ffe0a3"/><path d="M16 17v13L4 23V10z" fill="#c98d22"/></svg>
+      <span>Tessrift <small>landmarks</small></span>
+    </a>
+    <div class="finder">
+      <i data-icon="search"></i>
+      <input id="search" type="search" placeholder="Find a landmark" aria-label="Search by name" autocomplete="off" aria-controls="results">
+      <div id="results" class="card" hidden></div>
     </div>
-    <input id="search" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off">
-    <button id="browse">Open a model file</button>
+    <div class="seg views" role="group" aria-label="View">
+      <button data-view="map" aria-pressed="true"><i data-icon="globe"></i><span>Map</span></button>
+      <button data-view="pictures" aria-pressed="false"><i data-icon="grid"></i><span>Gallery</span></button>
+    </div>
+    <button id="browse" class="tool" aria-label="Open a model file" title="Open a model file"><i data-icon="open"></i></button>
+    <a class="tool" href="https://github.com/HoangTran0410/tessrift-landmarks" aria-label="Source on GitHub" title="Source on GitHub"><i data-icon="code"></i></a>
   </header>
   <p id="note" role="alert" hidden></p>
+
   <div id="mapview">
-    <div class="tools">
-      <div class="switch" role="group" aria-label="Places">
-        <button data-show="all" aria-pressed="true">All</button>
-        <button data-show="done" aria-pressed="false">Done</button>
-        <button data-show="wanted" aria-pressed="false">Wanted</button>
+    <div id="map"></div>
+    <div id="loading" role="status"><span class="spinner" aria-hidden="true"></span>Loading the globe</div>
+    <div id="hero">
+      <h1>The world’s landmarks, built by hand in 3D</h1>
+      <p class="pitch">Tiny models you can walk round, standing on their real spot on Earth. Free for anyone to use.</p>
+      <dl class="counts">
+        <div><dt>in 3D</dt><dd id="n-done">&nbsp;</dd></div>
+        <div><dt>on the map</dt><dd id="n-all">&nbsp;</dd></div>
+        <div class="open"><dt>waiting</dt><dd id="n-wanted">&nbsp;</dd></div>
+      </dl>
+      <div class="cta">
+        <button id="surprise" class="btn primary"><i data-icon="dice"></i>Take me to one</button>
+        <a class="btn" href="https://github.com/HoangTran0410/tessrift-landmarks#draw-a-landmark"><i data-icon="spark"></i>Draw one</a>
       </div>
-      <button id="aerial" aria-pressed="false">Aerial photo (USA)</button>
     </div>
-    <div class="stage">
-      <div id="map"></div>
-      <div id="results" hidden></div>
-      <div id="panel" hidden></div>
+    <div id="controls">
+      <button id="world" class="tool" aria-label="Show the whole world" title="Show the whole world"><i data-icon="globe"></i></button>
+      <button id="aerial" class="tool" aria-pressed="false" aria-label="Aerial photo (USA)" title="Aerial photo (USA)"><i data-icon="photo"></i></button>
     </div>
+    <div class="seg filter" role="group" aria-label="Places">
+      <button data-show="all" aria-pressed="true"><i data-icon="all"></i>All</button>
+      <button data-show="done" aria-pressed="false"><i data-icon="done"></i>Done</button>
+      <button data-show="wanted" aria-pressed="false"><i data-icon="wanted"></i>Wanted</button>
+    </div>
+    <div id="panel" class="card" role="region" aria-label="Place" tabindex="-1" hidden></div>
   </div>
+
   <div id="pictures" hidden>
-    <p id="count" role="status"></p>
+    <div class="shelf">
+      <h2>Model gallery</h2>
+      <p id="count" role="status"></p>
+      <label class="sort">Sort <select id="sort"><option value="name">A to Z</option><option value="tall">Tallest first</option></select></label>
+    </div>
+    <div class="chips" role="group" aria-label="Region">
+        <button data-region="" aria-pressed="true">All</button>
+        <button data-region="Asia" aria-pressed="false">Asia</button>
+        <button data-region="Europe" aria-pressed="false">Europe</button>
+        <button data-region="Africa" aria-pressed="false">Africa</button>
+        <button data-region="America" aria-pressed="false">Americas</button>
+        <button data-region="Oceania" aria-pressed="false">Oceania</button>
+        <button data-region="family" aria-pressed="false">Families</button>
+    </div>
     <ul id="grid"></ul>
+    <div id="empty" class="state" hidden>
+      <i data-icon="search"></i>
+      <p id="empty-text"></p>
+      <button id="clear" class="btn primary">Show all models</button>
+    </div>
   </div>
 </section>
-<aside>
-  <button id="all">&larr; All landmarks</button>
-  <button id="onmap" hidden>Compare on the map</button>
-  <label class="file"><input id="file" type="file" accept=".json,application/json"><span>Open or drop a model file</span></label>
-  <div class="row" role="group" aria-label="Camera">
-    <button data-mode="walk" aria-pressed="false">Walk</button>
-    <button data-mode="orbit" aria-pressed="true">Orbit</button>
-    <button data-mode="pan" aria-pressed="false">Pan</button>
+
+<aside aria-label="Model">
+  <button id="all" class="btn back"><i data-icon="back"></i>All landmarks</button>
+  <div class="title">
+    <h1 id="title">Model</h1>
+    <p id="sub"></p>
   </div>
-  <div class="row" id="walking" hidden>
-    <label class="check"><input id="walls" type="checkbox">Walls block</label>
-    <label class="check"><input id="rooms" type="checkbox">Has rooms</label>
-  </div>
-  <div class="row">
-    <input id="wall" type="color" value="#d8cfbd" aria-label="Wall colour" title="$wall">
-    <input id="roof" type="color" value="#a5533c" aria-label="Roof colour" title="$roof">
-  </div>
-  <p id="info"></p>
-  <p id="errors" role="alert"></p>
-  <p><a href="https://github.com/HoangTran0410/tessrift-landmarks">How to add a landmark</a></p>
+  <dl id="info" class="stats"></dl>
+  <button id="onmap" class="btn primary" hidden><i data-icon="map"></i>Compare on the map</button>
+  <fieldset id="walking" hidden>
+    <legend>Walking</legend>
+    <label class="switch"><span>Walls block</span><input id="walls" type="checkbox" role="switch"></label>
+    <label class="switch"><span>Has rooms</span><input id="rooms" type="checkbox" role="switch"></label>
+  </fieldset>
+  <fieldset class="paints">
+    <legend>Colours</legend>
+    <label><input id="wall" type="color" value="#d8cfbd" aria-label="Wall colour" title="$wall"><i data-icon="wall"></i>Wall</label>
+    <label><input id="roof" type="color" value="#a5533c" aria-label="Roof colour" title="$roof"><i data-icon="roof"></i>Roof</label>
+  </fieldset>
+  <label class="file"><input id="file" type="file" accept=".json,application/json"><i data-icon="open"></i><span>Open or drop a model file</span></label>
+  <a class="howto" href="https://github.com/HoangTran0410/tessrift-landmarks"><i data-icon="spark"></i>How to add a landmark</a>
 </aside>
-<main><canvas id="c" tabindex="0" aria-label="Model view"></canvas><p id="hint"></p></main>
+<main>
+  <canvas id="c" tabindex="0" aria-label="Model view"></canvas>
+  <div id="busy" role="status" hidden><span class="spinner" aria-hidden="true"></span>Building the model</div>
+  <p id="errors" role="alert"></p>
+  <div class="zoom">
+    <button id="zin" class="tool" aria-label="Zoom in"><i data-icon="plus"></i></button>
+    <button id="zout" class="tool" aria-label="Zoom out"><i data-icon="minus"></i></button>
+  </div>
+  <div id="dock">
+    <div class="seg modes" role="group" aria-label="Camera">
+      <button data-mode="walk" aria-pressed="false"><i data-icon="walk"></i>Walk</button>
+      <button data-mode="orbit" aria-pressed="true"><i data-icon="orbit"></i>Orbit</button>
+      <button data-mode="pan" aria-pressed="false"><i data-icon="pan"></i>Pan</button>
+    </div>
+    <p id="hint"></p>
+  </div>
+</main>
 <script type="module" src="./main.js"></script>
 </body>
 </html>

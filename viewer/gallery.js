@@ -1,34 +1,64 @@
 /** The first page: the world map (map.js, loaded only when shown) or every model as a picture, with one search box for both. */
+import { countryOf } from './countries.js';
+import { icon } from './icons.js';
+
 const $ = (id) => document.getElementById(id);
 export const plain = (t) => t.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toLowerCase();
+const el = (tag, props, ...kids) => {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids.filter(Boolean));
+  return e;
+};
 
 export function gallery(loadPlaces, loadModels) {
   let places = [];
-  const about = (p) => plain(`${p.name} ${p.vi} ${p.id}`);
-  const ready = loadPlaces().then((l) => (places = l));
+  const about = (p) => plain(`${p.name} ${p.vi} ${p.id} ${countryOf(p.id)?.[0] ?? ''}`);
+  const ready = loadPlaces().then((l) => {
+    places = l;
+    const done = l.filter((p) => p.done).length;
+    $('n-done').textContent = l.length ? done : '?';
+    $('n-all').textContent = l.length || '?';
+    $('n-wanted').textContent = l.length ? l.length - done : '?';
+    return l;
+  });
 
   let tiles = [];
   let heading = null;
+  let region = '';
+  let failed = false;
+
   /** The picture page, made the first time it is shown. */
   async function pictures() {
     if (tiles.length) return;
+    failed = false;
+    $('grid').replaceChildren(...Array.from({ length: 12 }, () => el('li', { className: 'skeleton', ariaHidden: 'true' })));
+    $('count').textContent = 'Loading the models';
     const [models] = await Promise.all([loadModels(), ready]);
     if (tiles.length) return;
+    if (!models.length) {
+      failed = true;
+      $('grid').replaceChildren();
+      return search();
+    }
     tiles = models.map((m) => {
-      const li = document.createElement('li');
-      const a = Object.assign(document.createElement('a'), { href: `#${m.id}` });
-      const pic = Object.assign(document.createElement('span'), { className: 'pic' });
-      const img = Object.assign(document.createElement('img'), { loading: 'lazy', alt: '', width: 320, height: 240, src: `thumbs/${m.id}.webp` });
-      img.onerror = () => img.remove(); // no picture yet: the tile stays blank
-      pic.append(img);
-      a.append(pic, Object.assign(document.createElement('span'), { className: 'name', textContent: m.name }));
-      li.append(a);
-      const used = places.filter((p) => p.model === m.id).map(about);
-      return { li, family: m.id.startsWith('family-'), name: m.name, text: [plain(`${m.name} ${m.id}`), ...used].join(' ') };
+      const family = m.id.startsWith('family-');
+      const used = places.filter((p) => p.model === m.id);
+      const where = !family && countryOf(used[0]?.id ?? m.id);
+      const img = el('img', { loading: 'lazy', alt: '', width: 320, height: 240 });
+      img.onload = () => img.classList.add('in');
+      img.onerror = () => img.replaceWith(icon('cube')); // no picture yet
+      img.src = `thumbs/${m.id}.webp`;
+      const meta = family ? `Used by ${used.length} ${used.length === 1 ? 'place' : 'places'}` : [where?.[0], `${m.height} m`].filter(Boolean).join(' · ');
+      const a = el('a', { href: `#${m.id}` }, el('span', { className: 'pic' }, img), el('span', { className: 'name', textContent: m.name }), el('span', { className: 'meta', textContent: meta }));
+      return { li: el('li', {}, a), family, name: m.name, height: m.height, region: where?.[1] ?? '', text: [plain(`${m.name} ${m.id}`), ...used.map(about)].join(' ') };
     });
-    tiles.sort((a, b) => a.family - b.family || a.name.localeCompare(b.name));
-    heading = Object.assign(document.createElement('li'), { className: 'heading', textContent: 'Building families' });
-    $('grid').append(...tiles.filter((t) => !t.family).map((t) => t.li), heading, ...tiles.filter((t) => t.family).map((t) => t.li));
+    heading = el('li', { className: 'heading', textContent: 'Building families' });
+    order();
+  }
+  function order() {
+    const by = $('sort').value === 'tall' ? (a, b) => b.height - a.height : (a, b) => a.name.localeCompare(b.name);
+    tiles.sort((a, b) => a.family - b.family || by(a, b));
+    $('grid').replaceChildren(...tiles.filter((t) => !t.family).map((t) => t.li), heading, ...tiles.filter((t) => t.family).map((t) => t.li));
     search();
   }
 
@@ -36,32 +66,52 @@ export function gallery(loadPlaces, loadModels) {
   let map = null; // the loaded map, or the promise of it
   const words = () => plain($('search').value).split(/\s+/).filter(Boolean);
   const has = (text) => words().every((w) => text.includes(w));
+  const inRegion = (t) => !region || (region === 'family' ? t.family : t.region.includes(region));
+
+  function result(p) {
+    const pic = el('span', { className: p.done ? 'pic' : 'pic open' });
+    if (p.done) {
+      const img = el('img', { alt: '', width: 64, height: 48, loading: 'lazy', src: `thumbs/${p.model}.webp` });
+      img.onerror = () => img.replaceWith(icon('cube'));
+      pic.append(img);
+    } else pic.append(icon('wanted'));
+    const b = el('button', { type: 'button' }, pic,
+      el('span', { className: 'what' },
+        el('strong', { textContent: p.name }),
+        p.vi && el('span', { textContent: p.vi }),
+        el('small', { textContent: [countryOf(p.id)?.[0], `${p.h} m`, p.done ? '' : 'wanted'].filter(Boolean).join(' · ') })));
+    b.onclick = async () => {
+      $('results').hidden = true;
+      (await load())?.go(p);
+    };
+    return b;
+  }
 
   function search() {
     let n = 0;
     for (const t of tiles) {
-      t.li.hidden = !has(t.text);
+      t.li.hidden = !(has(t.text) && inRegion(t));
       if (!t.li.hidden) n++;
     }
-    if (heading) heading.hidden = !tiles.some((t) => t.family && !t.li.hidden);
-    $('count').textContent = !tiles.length ? '' : n ? `${n} of ${tiles.length} models` : 'Nothing has this name. Try fewer letters.';
-    const found = view === 'map' && words().length ? places.filter((p) => has(about(p))).slice(0, 8) : [];
-    $('results').hidden = !(view === 'map' && words().length);
-    $('results').replaceChildren(...found.map((p) => {
-      const b = Object.assign(document.createElement('button'), { type: 'button', textContent: `${p.name}${p.done ? '' : ' (wanted)'}` });
-      b.onclick = async () => {
-        $('results').hidden = true;
-        (await load())?.go(p);
-      };
-      return b;
-    }));
-    if (!found.length) $('results').append(Object.assign(document.createElement('p'), { textContent: 'No place has this name.' }));
+    if (heading) heading.hidden = region === 'family' || !tiles.some((t) => t.family && !t.li.hidden);
+    if (tiles.length) $('count').textContent = `${n} of ${tiles.length} models`;
+    else if (failed) $('count').textContent = '';
+    $('empty').hidden = !(failed || (tiles.length && !n));
+    $('empty-text').textContent = failed ? 'The list of models did not load. Check your connection and try again.' : 'Nothing matches. Try fewer letters or another region.';
+    $('clear').textContent = failed ? 'Try again' : 'Show all models';
+
+    const asking = view === 'map' && words().length > 0;
+    $('results').hidden = !asking;
+    if (!asking) return $('results').replaceChildren();
+    const found = places.filter((p) => has(about(p))).sort((a, b) => b.done - a.done).slice(0, 8);
+    $('results').replaceChildren(...found.map(result));
+    if (!found.length) $('results').append(el('p', { textContent: places.length ? 'No place has this name.' : 'The places are still loading.' }));
   }
 
   function fail(why) {
     map = null;
     show('pictures');
-    $('note').textContent = `The map cannot be shown: ${why} Here are the pictures.`;
+    $('note').textContent = `The map cannot be shown: ${why} Here is the gallery.`;
     $('note').hidden = false;
   }
   /** The map, built the first time it is asked for. */
@@ -69,9 +119,12 @@ export function gallery(loadPlaces, loadModels) {
     map ??= (async () => {
       if (!document.createElement('canvas').getContext('webgl2')) throw new Error('this browser has no WebGL 2.');
       if (!navigator.onLine) throw new Error('you are offline.');
+      $('loading').hidden = false;
       const { createMap } = await import('./map.js');
       await ready;
-      return createMap({ places, loadModels });
+      const made = await createMap({ places, loadModels });
+      $('loading').hidden = true;
+      return made;
     })().catch((e) => fail(e.message));
     return map;
   }
@@ -90,7 +143,44 @@ export function gallery(loadPlaces, loadModels) {
       show(b.dataset.view);
       if (view === 'map') load().then((m) => m?.resize());
     };
+
+  for (const b of document.querySelectorAll('[data-region]'))
+    b.onclick = () => {
+      region = b.dataset.region;
+      for (const q of document.querySelectorAll('[data-region]')) q.setAttribute('aria-pressed', String(q === b));
+      search();
+    };
+  $('sort').onchange = () => tiles.length && order();
+  $('clear').onclick = () => {
+    if (failed) return pictures();
+    $('search').value = '';
+    document.querySelector('[data-region=""]').click();
+  };
+
   $('search').oninput = search;
+  $('search').onfocus = search;
+  // the list of results: arrows move in it, Escape closes it, a press outside too
+  const finder = $('search').parentElement;
+  finder.addEventListener('keydown', (e) => {
+    const list = [$('search'), ...$('results').querySelectorAll('button')];
+    const at = list.indexOf(document.activeElement);
+    if (e.key === 'Escape') {
+      if (!$('results').hidden) e.stopPropagation(); // the first Escape closes the list only
+      $('results').hidden = true;
+      $('search').focus();
+    } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !$('results').hidden) {
+      e.preventDefault();
+      list[(at + (e.key === 'ArrowDown' ? 1 : list.length - 1)) % list.length].focus();
+    } else if (e.key === 'Enter' && at === 0) list[1]?.click();
+  });
+  addEventListener('pointerdown', (e) => finder.contains(e.target) || ($('results').hidden = true));
+
+  $('surprise').onclick = async () => {
+    await ready;
+    const done = places.filter((p) => p.done);
+    const p = done[Math.floor(Math.random() * done.length)];
+    if (p) (await load())?.compare(p, true);
+  };
   search();
 
   return {
