@@ -48,7 +48,7 @@ function drawTrimmed(g, img, w, h, base) {
 function markerCanvas(name, img) {
   const [w, h] = name === 'wanted' ? [64, 64] : [128, 116];
   const c = Object.assign(document.createElement('canvas'), { width: w, height: h });
-  const g = c.getContext('2d');
+  const g = c.getContext('2d', { willReadFrequently: true }); // read back below: a canvas on the GPU would stall a frame
   const plot = (cy, rx, ry) => {
     g.beginPath();
     g.ellipse(w / 2, cy, rx, ry, 0, 0, 2 * Math.PI);

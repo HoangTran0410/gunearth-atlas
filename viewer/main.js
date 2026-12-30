@@ -546,7 +546,9 @@ if (thumbs) {
     // 3/4 view of the front
     [yaw, pitch, zoom] = [m.front === '+x' ? 0.97 : 0.6, 0.42, 24];
     fit = null;
-    [canvas.width, canvas.height] = [canvas.clientWidth * 2, canvas.clientHeight * 2];
+    // a fixed size: with the size left to the page, every picture made the canvas twice as big, and after eight it was out of frame
+    Object.assign(canvas.style, { width: '800px', height: '600px' });
+    [canvas.width, canvas.height] = [1600, 1200];
     draw(0);
     const small = Object.assign(document.createElement('canvas'), { width: w, height: h });
     const pen = small.getContext('2d');
