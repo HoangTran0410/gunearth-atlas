@@ -1,6 +1,6 @@
 # Globe atlas
 
-Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gunglobe.pages.dev), a top-down game that you can play on the real map of the Earth. A model is one small JSON file. The game puts it at the real place.
+Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gunearth.pages.dev), a top-down game that you can play on the real map of the Earth. A model is one small JSON file. The game puts it at the real place.
 
 **[Open the viewer](https://hoangtran0410.github.io/globe-atlas/viewer/)** and walk round a model with the game's camera.
 
