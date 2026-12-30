@@ -2,26 +2,35 @@
 const $ = (id) => document.getElementById(id);
 export const plain = (t) => t.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toLowerCase();
 
-export function gallery(index) {
-  const places = (index.places ?? []).filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon));
-  const looks = new Map((index.wanted ?? []).map((w) => [w.id, w.look]));
-  const about = (p) => plain(`${p.name} ${p.vi ?? ''} ${p.id}`);
+export function gallery(loadPlaces, loadModels) {
+  let places = [];
+  const about = (p) => plain(`${p.name} ${p.vi} ${p.id}`);
+  const ready = loadPlaces().then((l) => (places = l));
 
-  const tiles = index.models.map((m) => {
-    const li = document.createElement('li');
-    const a = Object.assign(document.createElement('a'), { href: `#${m.id}` });
-    const pic = Object.assign(document.createElement('span'), { className: 'pic' });
-    const img = Object.assign(document.createElement('img'), { loading: 'lazy', alt: '', width: 320, height: 240, src: `thumbs/${m.id}.webp` });
-    img.onerror = () => img.remove(); // no picture yet: the tile stays blank
-    pic.append(img);
-    a.append(pic, Object.assign(document.createElement('span'), { className: 'name', textContent: m.name }));
-    li.append(a);
-    const used = places.filter((p) => p.model === m.id).map(about);
-    return { li, family: m.id.startsWith('family-'), name: m.name, text: [plain(`${m.name} ${m.id}`), ...used].join(' ') };
-  });
-  tiles.sort((a, b) => a.family - b.family || a.name.localeCompare(b.name));
-  const heading = Object.assign(document.createElement('li'), { className: 'heading', textContent: 'Building families' });
-  $('grid').append(...tiles.filter((t) => !t.family).map((t) => t.li), heading, ...tiles.filter((t) => t.family).map((t) => t.li));
+  let tiles = [];
+  let heading = null;
+  /** The picture page, made the first time it is shown. */
+  async function pictures() {
+    if (tiles.length) return;
+    const [models] = await Promise.all([loadModels(), ready]);
+    if (tiles.length) return;
+    tiles = models.map((m) => {
+      const li = document.createElement('li');
+      const a = Object.assign(document.createElement('a'), { href: `#${m.id}` });
+      const pic = Object.assign(document.createElement('span'), { className: 'pic' });
+      const img = Object.assign(document.createElement('img'), { loading: 'lazy', alt: '', width: 320, height: 240, src: `thumbs/${m.id}.webp` });
+      img.onerror = () => img.remove(); // no picture yet: the tile stays blank
+      pic.append(img);
+      a.append(pic, Object.assign(document.createElement('span'), { className: 'name', textContent: m.name }));
+      li.append(a);
+      const used = places.filter((p) => p.model === m.id).map(about);
+      return { li, family: m.id.startsWith('family-'), name: m.name, text: [plain(`${m.name} ${m.id}`), ...used].join(' ') };
+    });
+    tiles.sort((a, b) => a.family - b.family || a.name.localeCompare(b.name));
+    heading = Object.assign(document.createElement('li'), { className: 'heading', textContent: 'Building families' });
+    $('grid').append(...tiles.filter((t) => !t.family).map((t) => t.li), heading, ...tiles.filter((t) => t.family).map((t) => t.li));
+    search();
+  }
 
   let view = 'map';
   let map = null; // the loaded map, or the promise of it
@@ -34,8 +43,8 @@ export function gallery(index) {
       t.li.hidden = !has(t.text);
       if (!t.li.hidden) n++;
     }
-    heading.hidden = !tiles.some((t) => t.family && !t.li.hidden);
-    $('count').textContent = n ? `${n} of ${tiles.length} models` : 'Nothing has this name. Try fewer letters.';
+    if (heading) heading.hidden = !tiles.some((t) => t.family && !t.li.hidden);
+    $('count').textContent = !tiles.length ? '' : n ? `${n} of ${tiles.length} models` : 'Nothing has this name. Try fewer letters.';
     const found = view === 'map' && words().length ? places.filter((p) => has(about(p))).slice(0, 8) : [];
     $('results').hidden = !(view === 'map' && words().length);
     $('results').replaceChildren(...found.map((p) => {
@@ -61,7 +70,8 @@ export function gallery(index) {
       if (!document.createElement('canvas').getContext('webgl2')) throw new Error('this browser has no WebGL 2.');
       if (!navigator.onLine) throw new Error('you are offline.');
       const { createMap } = await import('./map.js');
-      return createMap({ places, looks, models: index.models });
+      await ready;
+      return createMap({ places, loadModels });
     })().catch((e) => fail(e.message));
     return map;
   }
@@ -71,6 +81,7 @@ export function gallery(index) {
     for (const b of document.querySelectorAll('[data-view]')) b.setAttribute('aria-pressed', String(b.dataset.view === view));
     $('mapview').hidden = view !== 'map';
     $('pictures').hidden = view !== 'pictures';
+    if (view === 'pictures') pictures();
     search();
   }
   for (const b of document.querySelectorAll('[data-view]'))
@@ -83,7 +94,10 @@ export function gallery(index) {
   search();
 
   return {
-    places,
+    ready,
+    get places() {
+      return places;
+    },
     /** The first page came up: draw what it shows. */
     enter() {
       show(view);

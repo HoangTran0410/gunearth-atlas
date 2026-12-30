@@ -75,3 +75,13 @@ Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gol
 | `open` | as above |
 | `wall`, `roof` | colours for a family model |
 | `look` | what makes it recognisable |
+
+## The lists
+
+Written by `npm run index`, for pages and games that show many places without loading them all:
+
+1. `index/places.json` first: `{"columns": [...], "cells": {"n16e108": [[id, name, vi, lat, lon, height, model], ...]}}`. `vi` is '' when it is the same as the name; `model` is 0 when the place still waits for one of its own. Enough for markers on a map and for a search box.
+2. `world/<cell>/places.json` when a place is opened: size, turn, colours, the family model that stands in, what it looks like.
+3. The model file when it is drawn. `models/index.json` has its path.
+
+The cell of a coordinate is its south-west corner in whole degrees (`lib/cell.js`), so what is in view needs no list at all: ask for the cells that `index/places.json` has there.

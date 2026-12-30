@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 /** node tools/check.mjs [id...]: every rule a model and a place must follow. Exit code 1 = something is wrong. */
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { validate } from '../lib/validate.js';
 import { compile, MAX_BYTES } from '../lib/compile.js';
@@ -75,6 +76,11 @@ for (const [id, path] of tree.models) {
   else if (!cells.length) say(path, ['no place uses this model: add a row to the places.json of its cell']);
   else if (cells.length > 1) { if (!shared) say(path, [`used in several cells (${cells.join(', ')}): move it to models/`]); }
   else if (path !== `${cells[0]}/${id}.json`) say(path, [`only ${cells[0]} uses it: move it to ${cells[0]}/`]);
+}
+if (!only.length) {
+  const listed = existsSync(join(ROOT, 'index', 'places.json')) ? Object.entries(load(join(ROOT, 'index', 'places.json')).cells).flatMap(([c, rows]) => rows.map((r) => `world/${c}/places.json ${r[0]} ${r[3]} ${r[4]}`)) : [];
+  const real = [...tree.cells].filter(([, has]) => has).flatMap(([c]) => load(join(ROOT, c, 'places.json')).map((r) => `${c}/places.json ${r.id} ${r.lat} ${r.lon}`));
+  if (listed.sort().join() !== real.sort().join()) say('index/places.json', ['is not up to date: npm run index']);
 }
 if (!only.length) console.log(`${ids.size} models, ${seen.size} places, ${wanted} places still wait for a model of their own`);
 process.exit(bad ? 1 : 0);

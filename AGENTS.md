@@ -10,7 +10,7 @@ Places are in `world/<cell>/places.json`, where the cell is the 1 x 1 degree squ
 4. `node tools/check.mjs <id>` until it says ok.
 5. `node tools/shot.mjs <id>` and **look at the picture** (`.shots/<id>.png`). Top left and top right are the game's camera; they matter more than the slanted ones. Ask: would someone who does not know the file name recognise it?
 6. Fix what is wrong and repeat 4 and 5, at least twice.
-7. `npm run index`, then commit the model, the `places.json` if it changed, `models/index.json` and `WANTED.md`.
+7. `npm run index`, then commit the model, the `places.json` if it changed, `index/places.json`, `models/index.json` and `WANTED.md`.
 
 Rules: only JSON in `models/` and `world/`; never copy a model or drawing that belongs to someone else; do not change `lib/` or `tools/` in the same pull request as a model.
 

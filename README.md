@@ -9,7 +9,9 @@ Hand-made 3D models of the world's famous buildings, for [Tessrift](https://gung
 ```
 world/<cell>/places.json     the places in one 1 x 1 degree square, e.g. world/n16e108/
 world/<cell>/<model>.json    models that only this square uses
-models/                      shared models (family-*) and models/index.json
+models/                      shared models (family-*)
+index/places.json            every place as one short row, by cell: load this first, the rest when it is needed
+models/index.json            every model: name, size, path
 ```
 
 The folder comes from the coordinate alone, so no border or province change ever moves a file.
@@ -44,7 +46,7 @@ Open the repo in Claude Code and type `/new-landmark big-ben`. Other tools: tell
 | `npm run check` | checks every model and place |
 | `npm run shot -- <id>` | picture of a model in `.shots/` |
 | `npm run where -- <lat> <lon>` | the folder of a coordinate |
-| `npm run index` | rewrites `models/index.json` and `WANTED.md` |
+| `npm run index` | rewrites `index/places.json`, `models/index.json` and `WANTED.md` |
 
 ## What makes a good model
 

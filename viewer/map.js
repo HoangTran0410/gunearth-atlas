@@ -151,7 +151,7 @@ function touch(a, b) {
 }
 const middle = (ring) => { const [a, b, c, d] = boxOf(ring); return [(a + c) / 2, (b + d) / 2]; };
 
-export async function createMap({ places, looks, models }) {
+export async function createMap({ places, loadModels }) {
   document.head.append(el('link', { rel: 'stylesheet', href: 'vendor/maplibre/maplibre-gl.css' }));
   setWorkerUrl(new URL('./vendor/maplibre/maplibre-gl-worker.js', import.meta.url).href);
   const res = await fetch(STYLE).catch(() => null);
@@ -179,9 +179,8 @@ export async function createMap({ places, looks, models }) {
     img.onload = () => map.updateImage(name, markerCanvas(img));
     img.src = `thumbs/${name.slice(3)}.webp`;
   };
-  map.on('styleimagemissing', (e) => (e.id === 'wanted' || e.id.startsWith('th:')) && addMarker(e.id));
+  map.setMissingStyleImageResolver(async (id) => { if (id.startsWith('th:')) addMarker(id); }); // a picture is loaded when its marker comes into view
   addMarker('wanted');
-  for (const p of places) if (p.done) addMarker(`th:${p.model}`);
 
   map.addSource('picked', { type: 'geojson', data: empty });
   map.addLayer({ id: 'picked-fill', type: 'fill', source: 'picked', paint: { 'fill-color': '#ffb000', 'fill-opacity': 0.35 } });
@@ -251,7 +250,20 @@ export async function createMap({ places, looks, models }) {
   };
   const sizeText = (p) => `${p.size[0]} x ${p.size[1]} m, ${p.h} m high`;
 
-  function showPlace(p) {
+  /** The whole row of a place (size, turn, look ...), from the file of its cell. */
+  const files = new Map();
+  const whole = async (p) => {
+    if (!files.has(p.cell)) files.set(p.cell, fetch(`../world/${p.cell}/places.json`, { cache: 'no-store' }).then((r) => r.json()).catch(() => (files.delete(p.cell), [])));
+    const row = (await files.get(p.cell)).find((r) => r.id === p.id);
+    return row && { ...row, done: p.done };
+  };
+
+  let asking = 0;
+  async function showPlace(at) {
+    const mine = ++asking;
+    const p = await whole(at);
+    if (mine !== asking) return;
+    if (!p) return note('This place cannot be loaded.');
     close();
     if (p.done) {
       open(p.name, p.vi && el('p', { textContent: p.vi }), picture(p.model), el('p', { textContent: sizeText(p) }),
@@ -260,7 +272,7 @@ export async function createMap({ places, looks, models }) {
         links(p.lat, p.lon));
     } else {
       open(p.name, p.vi && el('p', { textContent: p.vi }), el('p', { className: 'tag', textContent: 'Waits for a model' }), el('p', { textContent: sizeText(p) }),
-        el('p', { textContent: looks.get(p.id) ?? '' }),
+        el('p', { textContent: p.look ?? '' }),
         button('Make this one', () => maker({ id: p.model, name: p.name, lat: p.lat, lon: p.lon, length: p.size[0], width: p.size[1], turn: p.turn, h: p.h }, ['The row of this place is in the repo already.']), { className: 'main' }),
         p.family && button('See the stand-in on the map', () => compare(p)),
         links(p.lat, p.lon));
@@ -384,10 +396,14 @@ export async function createMap({ places, looks, models }) {
   }
 
   const zoomFor = (p) => Math.max(14, Math.min(19, Math.log2((40075016 * Math.cos((p.lat * Math.PI) / 180) * Math.min(map.getContainer().clientWidth, map.getContainer().clientHeight)) / (512 * Math.max(...p.size, p.h) * 2.6))));
-  async function compare(p) {
+  async function compare(at) {
+    const mine = ++asking;
+    const p = await whole(at);
+    if (mine !== asking) return;
+    if (!p) return note('This place cannot be loaded.');
     close();
     const id = p.done ? p.model : p.family;
-    const path = models.find((m) => m.id === id)?.path ?? `models/${id}.json`;
+    const path = (await loadModels()).find((m) => m.id === id)?.path ?? `models/${id}.json`;
     const model = await fetch(`../${path}`, { cache: 'no-store' }).then((r) => r.json()).catch(() => null);
     if (!model || validate(model).length) return note('This model cannot be loaded.');
     const layer = () => {

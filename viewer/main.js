@@ -457,11 +457,27 @@ $('browse').onclick = () => $('file').click();
 addEventListener('dragover', (e) => e.preventDefault());
 addEventListener('drop', (e) => { e.preventDefault(); open(e.dataTransfer.files[0]); });
 
-const list = await fetch('../models/index.json', { cache: 'no-store' }).then((r) => r.json()).catch(() => ({ models: [] }));
-for (const m of list.models) if (m.path) paths.set(m.id, m.path);
+/** index/places.json: one short row a place, by cell. Everything else of a place is read when it is opened (map.js). */
+const loadPlaces = () =>
+  fetch('../index/places.json', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then(({ cells }) => Object.entries(cells).flatMap(([cell, rows]) => rows.map(([id, name, vi, lat, lon, h, model]) => ({ id, name, vi, lat, lon, h, model: model || id, done: !!model, cell }))))
+    .catch(() => []);
+const list = { models: [] };
+let asked = null;
+/** The list of the models: asked for when a model or the pictures are shown, not by the map. */
+const loadModels = () =>
+  (asked ??= fetch('../models/index.json', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then((l) => {
+      list.models = l.models;
+      for (const m of l.models) paths.set(m.id, m.path);
+      return l.models;
+    })
+    .catch(() => ((asked = null), [])));
 
 /** "#<id>" = that model, nothing = the grid. */
-function route() {
+async function route() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (!/^[a-z0-9-]+$/.test(id)) {
     const back = current;
@@ -471,6 +487,8 @@ function route() {
     document.querySelector(`#grid a[href="#${back}"]`)?.focus();
     return;
   }
+  await loadModels();
+  if (decodeURIComponent(location.hash.slice(1)) !== id) return; // gone on while it loaded
   page(false);
   if (id !== current) {
     forget();
@@ -484,6 +502,7 @@ function route() {
 $('all').onclick = () => { location.hash = ''; };
 
 if (thumbs) {
+  await loadModels();
   page(false);
   document.body.classList.add('thumbs');
   /** A webp of one model, at most `max` bytes, as a data URL. */
@@ -510,7 +529,8 @@ if (thumbs) {
     return url;
   };
 } else {
-  home = gallery(list);
+  home = gallery(loadPlaces, loadModels);
+  await home.ready;
   $('onmap').onclick = async () => {
     const place = placeOf();
     location.hash = '';
