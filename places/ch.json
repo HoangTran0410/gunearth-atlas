@@ -1,4 +1,0 @@
-[
-{"id":"grossmunster","name":"Grossmünster","vi":"Nhà thờ Grossmünster","lat":47.370099,"lon":8.544015,"model":"grossmunster","family":"family-cathedral","size":[56.1,28.5],"turn":215.5,"h":63,"wall":"#b8ac94","roof":"#8a5a44","look":"Twin square towers with rounded octagonal tops beside the river","use":"worship"},
-{"id":"chillon-castle","name":"Chillon Castle","vi":"Lâu đài Chillon","lat":46.41424,"lon":6.9276,"model":"chillon-castle","family":"family-castle","size":[110,45],"turn":69,"h":25,"wall":"#d5ccb8","roof":"#8a5a44","look":"Oval island castle of pale walls, round towers and brown pointed roofs on a lake shore","use":"museum"}
-]

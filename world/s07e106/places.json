@@ -1,0 +1,4 @@
+[
+{"id":"monas","name":"National Monument (Monas)","vi":"Đài tưởng niệm Quốc gia Monas","lat":-6.175409,"lon":106.827165,"model":"monas","family":"family-obelisk","size":[62.3,63.5],"turn":2,"h":132,"wall":"#eeeae0","roof":"#d9a62e","look":"Tall white marble obelisk on a square cup platform with a golden flame.","use":"museum"},
+{"id":"istiqlal-mosque","name":"Istiqlal Mosque","vi":"Thánh đường Istiqlal","lat":-6.1702,"lon":106.8309,"model":"istiqlal-mosque","family":"family-mosque","size":[120,100],"turn":90,"h":45,"wall":"#e8e6de","roof":"#c8ccd0","look":"Very large white square prayer hall with one big dome and a single slim minaret.","use":"worship"}
+]

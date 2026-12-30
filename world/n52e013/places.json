@@ -1,0 +1,5 @@
+[
+{"id":"brandenburg-gate","name":"Brandenburg Gate","vi":"Cổng Brandenburg","lat":52.516275,"lon":13.377702,"model":"brandenburg-gate","size":[63,12],"turn":84,"h":26,"wall":"#d6c8a4","roof":"#bfb190","open":true,"look":"Row of Doric columns making five passages, heavy entablature, green copper four-horse chariot on top","use":"museum"},
+{"id":"reichstag","name":"Reichstag Building","vi":"Tòa nhà Quốc hội Đức","lat":52.518596,"lon":13.376101,"model":"reichstag","family":"family-classic-hall","size":[137.7,103.9],"turn":90,"h":47,"wall":"#c4baa4","roof":"#8a948f","look":"Heavy stone block with four corner towers, columned west front, glass dome in the middle","use":"civic"},
+{"id":"berlin-tv-tower","name":"Berlin TV Tower","vi":"Tháp truyền hình Berlin","lat":52.52082,"lon":13.409421,"model":"berlin-tv-tower","size":[32,32],"turn":36,"h":368,"wall":"#c8ccd0","roof":"#9aa4ae","look":"Concrete needle carrying a silver faceted ball, red and white striped antenna","use":"museum"}
+]

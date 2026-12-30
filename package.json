@@ -5,9 +5,10 @@
   "license": "CC0-1.0",
   "engines": { "node": ">=18" },
   "scripts": {
-    "check": "node tools/check.mjs",
+    "check": "node --test lib/cell.test.js && node tools/check.mjs",
     "shot": "node tools/shot.mjs",
     "index": "node tools/index.mjs",
+    "where": "node tools/where.mjs",
     "view": "node tools/serve.mjs"
   }
 }

@@ -1,0 +1,4 @@
+[
+{"id":"gyeongbokgung","name":"Geunjeongjeon, Gyeongbokgung","vi":"Cung Gyeongbok","lat":37.578545,"lon":126.97699,"model":"gyeongbokgung","family":"family-temple-hall","size":[38.4,29],"turn":2,"h":23,"wall":"#8a3a2a","roof":"#4a5054","look":"Two-tier grey-roofed throne hall with green and red eaves on a stone terrace.","use":"worship"},
+{"id":"n-seoul-tower","name":"N Seoul Tower","vi":"Tháp Namsan","lat":37.551196,"lon":126.988226,"model":"n-seoul-tower","family":"family-tv-tower","size":[16.6,16.4],"turn":20,"h":237,"wall":"#d8d8d4","roof":"#8a9098","look":"Concrete shaft with a ringed observation pod and antenna on a wooded mountain.","use":"museum"}
+]

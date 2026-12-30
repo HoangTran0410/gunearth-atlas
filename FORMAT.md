@@ -1,6 +1,6 @@
 # Model format
 
-One JSON file per model: `models/<id>.json`. No code, no textures. `lib/validate.js` is the exact rule book, `npm run check` runs it.
+One JSON file per model: `world/<cell>/<id>.json` when one cell uses it, `models/<id>.json` when several do (all `family-*` models). Ids are unique in the whole repo. No code, no textures. `lib/validate.js` is the exact rule book, `npm run check` runs it.
 
 Units are **metres**. `x` runs along the building, `y` across it (**+y points down the screen**, towards the viewer), `z` is up. The middle of the footprint is `[0, 0]`, the ground is `z = 0`. The main front faces `+y` unless `"front": "+x"`.
 
@@ -41,6 +41,7 @@ Units are **metres**. `x` runs along the building, `y` across it (**+y points do
 | `lathe` | `profile: [[radius, z], ...]` from bottom to top, `sides` |
 | `roof` | `size: [x, y]`, `h`, `kind`: `gable` (ridge along x), `hip`, `pyramid`, `sweep` (curved, corners up: East Asia); `ridge` (0 to 1), `up`, `gable` (colour) |
 | `beam` | `a`, `b` (two points), `w`, `w2`: a square bar, for lattices, cables, masts |
+| `tube` | `path: [[x, y, z], ...]`, `r` (one radius, or a list with one per point; `0` = a tip), `sides` (10), `smooth` (pieces between two points, 4; `1` = straight): a round pipe through the points, for necks, tails, cables, slides |
 | `slab` | `pts: [[x, z], ...]`, `d`: an upright outline, `d` thick |
 | `arch` | `size: [x, y, z]`, `open: [width, height]`, `count`, `flat`: a wall with round (or flat) openings |
 | `mesh` | `verts: [[x, y, z], ...]`, `faces: [[i, j, k, ...], ...]`: free shapes. Points of a face run clockwise when seen from outside on the screen; if a face is missing in the picture, turn its order round. |
@@ -60,12 +61,13 @@ Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gol
 
 ## Places
 
-`places/<country code>.json` lists where models stand:
+`world/<cell>/places.json` lists where models stand. A cell is a 1 x 1 degree square, named after its south-west corner like SRTM tiles: `n16e108` holds latitudes 16 to 17 and longitudes 108 to 109, `s34w059` holds -34 to -33 and -59 to -58 (both numbers are rounded down). `lib/cell.js` is the exact rule, `npm run where -- <lat> <lon>` prints the folder. Two places with the same model within 1 km are taken for the same place.
 
 | field | meaning |
 |---|---|
+| `id`, `name`, `vi` | unique id, English name, Vietnamese name (optional) |
 | `lat`, `lon` | the middle of the footprint |
-| `model` | the model's id. If nobody has drawn it yet, `family` is used and the place shows up in `WANTED.md`. |
+| `model` | the model's id (usually the same as `id`). If nobody has drawn it yet, `family` is used and the place shows up in `WANTED.md`. |
 | `size`, `h` | real footprint (along the model's x, along its y) and height; the model is stretched to them |
 | `turn` | direction the model's x axis points in, degrees clockwise from east |
 | `use` | what is inside: `worship`, `museum`, `office`, `civic` or `hotel` |

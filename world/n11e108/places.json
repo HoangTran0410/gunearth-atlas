@@ -1,0 +1,4 @@
+[
+{"id":"nha-tho-con-ga-da-lat","name":"Nhà thờ Con Gà Đà Lạt","lat":11.936156,"lon":108.437694,"model":"nha-tho-con-ga-da-lat","family":"family-cathedral","size":[57.6,31.7],"turn":262,"h":47,"wall":"#d99a8a","roof":"#a5503c","look":"Salmon pink church with one tall front bell tower carrying a rooster and a red tiled nave.","use":"worship"},
+{"id":"ga-da-lat","name":"Ga Đà Lạt","lat":11.941574,"lon":108.454427,"model":"ga-da-lat","family":"family-classic-hall","size":[67.7,20.2],"turn":56.5,"h":11,"wall":"#e8c36a","roof":"#a5432f","look":"Yellow station with three steep pointed red gables side by side.","use":"civic"}
+]

@@ -1,0 +1,4 @@
+[
+{"id":"pura-ulun-danu-bratan","name":"Pura Ulun Danu Bratan","vi":"Đền Ulun Danu Bratan","lat":-8.27518,"lon":115.166628,"model":"pura-ulun-danu-bratan","family":"family-pagoda-tower","size":[10.6,9.5],"turn":357,"h":20,"wall":"#7a5a44","roof":"#2a2624","look":"Black thatched multi-tier meru towers on a tiny lake islet.","use":"worship"},
+{"id":"tanah-lot","name":"Pura Tanah Lot","vi":"Đền Tanah Lot","lat":-8.6212,"lon":115.0868,"model":"tanah-lot","family":"family-pagoda-tower","size":[12,12],"turn":0,"h":15,"wall":"#6a5a48","roof":"#2a2624","bare":true,"look":"Dark thatched shrine towers on a black rock cut off by the surf.","use":"worship"}
+]

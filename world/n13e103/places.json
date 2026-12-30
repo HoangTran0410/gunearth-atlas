@@ -1,0 +1,4 @@
+[
+{"id":"angkor-wat","name":"Angkor Wat","lat":13.412463,"lon":103.8669,"model":"angkor-wat","size":[120,115],"turn":0,"h":65,"wall":"#8a8276","roof":"#6e675c","look":"Five lotus-bud grey stone towers in a quincunx on stacked square galleries.","use":"worship"},
+{"id":"bayon","name":"Bayon","vi":"Đền Bayon","lat":13.441206,"lon":103.858905,"model":"bayon","family":"family-hindu-temple","size":[69,63.7],"turn":39,"h":43,"wall":"#8a8474","roof":"#6a6456","look":"Tight cluster of stone towers carved with giant calm faces.","use":"worship"}
+]

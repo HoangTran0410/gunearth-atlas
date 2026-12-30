@@ -1,0 +1,5 @@
+[
+{"id":"empire-state-building","name":"Empire State Building","vi":"Tòa nhà Empire State","lat":40.748444,"lon":-73.985656,"model":"empire-state-building","size":[130,60],"turn":29,"h":443,"wall":"#c8bfa8","roof":"#9aa0a4","look":"Stepped art deco limestone tower narrowing to a silver mast and antenna","use":"office"},
+{"id":"chrysler-building","name":"Chrysler Building","vi":"Tòa nhà Chrysler","lat":40.75162,"lon":-73.9755,"model":"chrysler-building","size":[62,60],"turn":29,"h":319,"wall":"#b8b4ac","roof":"#d0d8e0","look":"Tower crowned by stacked stainless steel sunburst arches and a needle","use":"office"},
+{"id":"flatiron-building","name":"Flatiron Building","vi":"Tòa nhà Flatiron","lat":40.741032,"lon":-73.989577,"model":"flatiron-building","size":[58,27],"turn":299,"h":87,"wall":"#d8c8a8","roof":"#a89c84","look":"Thin wedge-shaped block with a rounded sharp tip where two avenues cross","use":"office"}
+]

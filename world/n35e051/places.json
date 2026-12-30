@@ -1,0 +1,4 @@
+[
+{"id":"azadi-tower","name":"Azadi Tower","vi":"Tháp Azadi","lat":35.699739,"lon":51.338061,"model":"azadi-tower","size":[69,40],"turn":88,"h":45,"wall":"#e8e4da","roof":"#c8c4b8","open":true,"look":"White marble tower flaring out into a great inverted Y arch.","use":"museum"},
+{"id":"milad-tower","name":"Milad Tower","vi":"Tháp Milad","lat":35.744701,"lon":51.375272,"model":"milad-tower","family":"family-tv-tower","size":[83.9,84.4],"turn":103,"h":435,"wall":"#b8aca0","roof":"#8a8078","look":"Concrete shaft with a large many-storey pod near the top.","use":"museum"}
+]

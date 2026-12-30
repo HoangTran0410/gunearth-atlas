@@ -1,0 +1,7 @@
+[
+{"id":"ngo-mon","name":"Ngọ Môn","lat":16.46768,"lon":107.57918,"model":"ngo-mon","size":[56,26],"turn":324,"h":17,"wall":"#a9906c","roof":"#d9a62e","open":true,"look":"U-shaped stone gate base with arched passages carrying a pavilion of yellow and green tiled roofs.","use":"museum"},
+{"id":"dien-thai-hoa","name":"Điện Thái Hòa","lat":16.46874,"lon":107.57839,"model":"dien-thai-hoa","family":"family-temple-hall","size":[45,34],"turn":323,"h":12,"wall":"#8a2f1d","roof":"#d9a62e","look":"Long low red-columned throne hall with a double yellow tiled roof.","use":"worship"},
+{"id":"ky-dai-hue","name":"Kỳ Đài Huế","lat":16.466302,"lon":107.580284,"model":"ky-dai-hue","family":"family-fort","size":[80.4,50.6],"turn":324.5,"h":38,"wall":"#8f7d63","roof":"#6f6250","look":"Three broad stepped brick terraces with a very tall flagpole and a red flag.","use":"museum"},
+{"id":"chua-thien-mu","name":"Chùa Thiên Mụ (Tháp Phước Duyên)","lat":16.45314,"lon":107.54484,"model":"chua-thien-mu","family":"family-pagoda-tower","size":[7,7],"turn":347,"h":21,"wall":"#c98a72","roof":"#8a6a4a","look":"Seven-storey pink-brown octagonal tower above the Perfume River.","use":"worship"},
+{"id":"lang-khai-dinh","name":"Lăng Khải Định","lat":16.399281,"lon":107.590591,"model":"lang-khai-dinh","family":"family-mausoleum","size":[35.3,26.3],"turn":43.5,"h":20,"wall":"#55524e","roof":"#44423f","look":"Dark grey hillside tomb of steep terraces and stairs, with spiky pillars around the top palace.","use":"museum"}
+]

@@ -1,0 +1,4 @@
+[
+{"id":"golden-temple","name":"Golden Temple","vi":"Đền Vàng Amritsar","lat":31.619967,"lon":74.876543,"model":"golden-temple","size":[20,20],"turn":34.5,"h":19,"wall":"#e0ac28","roof":"#e8b830","look":"Gilded two-storey square shrine with a lotus dome in the middle of a square pool, reached by a causeway.","use":"worship"},
+{"id":"badshahi-mosque","name":"Badshahi Mosque","vi":"Thánh đường Badshahi","lat":31.5881,"lon":74.3094,"model":"badshahi-mosque","family":"family-mosque","size":[90,30],"turn":0,"h":50,"wall":"#a5503c","roof":"#eeeae0","look":"Red sandstone mosque with three white marble domes and tall corner minarets around a vast court.","use":"worship"}
+]

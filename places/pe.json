@@ -1,5 +1,0 @@
-[
-{"id":"machu-picchu-sun-temple","name":"Machu Picchu Temple of the Sun","vi":"Đền Mặt Trời Machu Picchu","lat":-13.164104,"lon":-72.544756,"model":"machu-picchu-sun-temple","family":"family-fort","size":[8.7,12.2],"turn":349.5,"h":8,"wall":"#b0ac9c","roof":"#98947c","look":"Curved grey Inca stone tower over a rock among roofless terraces","use":"museum"},
-{"id":"lima-cathedral","name":"Lima Cathedral","vi":"Nhà thờ chính tòa Lima","lat":-12.046734,"lon":-77.029631,"model":"lima-cathedral","family":"family-cathedral","size":[106,77.3],"turn":213.5,"h":40,"wall":"#e8c860","roof":"#a89c88","look":"Yellow front with stone portal and two towers with slate spires","use":"worship"},
-{"id":"cusco-cathedral","name":"Cusco Cathedral","vi":"Nhà thờ chính tòa Cusco","lat":-13.516261,"lon":-71.977854,"model":"cusco-cathedral","family":"family-cathedral","size":[49.8,90.8],"turn":234.5,"h":33,"wall":"#b88860","roof":"#a05c3c","look":"Broad reddish stone church with two squat bell towers and terracotta domes","use":"worship"}
-]

@@ -1,0 +1,4 @@
+[
+{"id":"statue-of-liberty","name":"Statue of Liberty","vi":"Tượng Nữ thần Tự do","lat":40.689251,"lon":-74.044533,"model":"statue-of-liberty","size":[47,47],"turn":327.5,"h":93,"wall":"#6fae98","roof":"#c4bca4","open":true,"look":"Green copper woman with torch raised and spiked crown on a stone pedestal inside an eleven-point star fort","use":"museum"},
+{"id":"one-world-trade-center","name":"One World Trade Center","vi":"Trung tâm Thương mại Một Thế giới","lat":40.712999,"lon":-74.01319,"model":"one-world-trade-center","family":"family-skyscraper","size":[65.8,65.2],"turn":27.5,"h":541,"wall":"#8cb4d0","roof":"#c0d8e8","look":"Glass square base twisting into eight tall triangles, square top turned 45 degrees, tall mast","use":"office"}
+]

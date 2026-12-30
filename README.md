@@ -4,12 +4,32 @@ Hand-made 3D models of the world's famous buildings, for [Tessrift](https://gung
 
 **[Open the viewer](https://hoangtran0410.github.io/tessrift-landmarks/viewer/)** and walk round a model with the game's camera.
 
-## Add a landmark
+## Where things are
 
-1. Pick a place from [WANTED.md](WANTED.md), or any other real landmark.
+```
+world/<cell>/places.json     the places in one 1 x 1 degree square, e.g. world/n16e108/
+world/<cell>/<model>.json    models that only this square uses
+models/                      shared models (family-*) and models/index.json
+```
+
+The folder comes from the coordinate alone, so no border or province change ever moves a file.
+
+## Add a place near you
+
+No drawing needed: a place can use a ready-made `family-*` model.
+
+1. Find `lat`, `lon`: on [openstreetmap.org](https://www.openstreetmap.org) right click the middle of the building, "Show address".
+2. `npm run where -- 16.0611 108.2272` prints your folder. If it is new, create its `places.json` holding `[]`.
+3. Copy a row from any `places.json` and change it. Give it a new `id`, set `model` to the same id and `family` to the closest model in `models/` (for example `family-church`).
+4. `size` is `[length, width]` and `h` the height, in metres (the "Measure distance" tool of any map helps). `turn` is the direction of the length, degrees clockwise from east. `look` says what makes it recognisable, `use` is `worship`, `museum`, `office`, `civic` or `hotel`.
+5. `npm run check`, then open a pull request.
+
+## Draw a landmark
+
+1. Pick a place from [WANTED.md](WANTED.md), or any other real landmark (add its row first).
 2. Fork and clone this repo. You need Node 18 or newer, nothing to install.
 3. `npm run view`, open <http://localhost:4173>.
-4. Write `models/<id>.json` ([FORMAT.md](FORMAT.md)). The viewer reloads it every second.
+4. Write `world/<cell>/<id>.json`, next to its row ([FORMAT.md](FORMAT.md)). The viewer reloads it every second.
 5. `npm run check`, then open a pull request.
 
 ### With an AI
@@ -23,6 +43,7 @@ Open the repo in Claude Code and type `/new-landmark big-ben`. Other tools: tell
 | `npm run view` | the playground on your computer |
 | `npm run check` | checks every model and place |
 | `npm run shot -- <id>` | picture of a model in `.shots/` |
+| `npm run where -- <lat> <lon>` | the folder of a coordinate |
 | `npm run index` | rewrites `models/index.json` and `WANTED.md` |
 
 ## What makes a good model

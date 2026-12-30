@@ -1,0 +1,5 @@
+[
+{"id":"cairo-tower","name":"Cairo Tower","vi":"Tháp Cairo","lat":30.0459,"lon":31.2243,"model":"cairo-tower","family":"family-tv-tower","size":[14,14],"turn":0,"h":187,"wall":"#c8b898","roof":"#a89878","look":"Concrete lattice tube like a lotus stem with a flared top.","use":"museum"},
+{"id":"muhammad-ali-mosque","name":"Mosque of Muhammad Ali","vi":"Thánh đường Muhammad Ali","lat":30.028897,"lon":31.259832,"model":"muhammad-ali-mosque","family":"family-mosque","size":[49.9,49.9],"turn":42,"h":84,"wall":"#e8e0cc","roof":"#a8b0b8","look":"Silver domes and two very thin tall minarets on the citadel hill.","use":"worship"},
+{"id":"egyptian-museum","name":"Egyptian Museum","vi":"Bảo tàng Ai Cập","lat":30.047847,"lon":31.233597,"model":"egyptian-museum","family":"family-classic-hall","size":[125.5,129.4],"turn":359.5,"h":24,"wall":"#d8765a","roof":"#b8b0a0","look":"Salmon pink neoclassical museum with an arched entrance and low central dome.","use":"museum"}
+]

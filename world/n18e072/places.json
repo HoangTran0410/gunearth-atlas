@@ -1,0 +1,4 @@
+[
+{"id":"gateway-of-india","name":"Gateway of India","vi":"Cổng Ấn Độ Mumbai","lat":18.921962,"lon":72.83456,"model":"gateway-of-india","family":"family-arch","size":[43.5,20.1],"turn":321.5,"h":26,"wall":"#c8a878","roof":"#a8885c","open":true,"look":"Basalt arch with a central dome and four turrets on the harbour edge.","use":"museum"},
+{"id":"cst-mumbai","name":"Chhatrapati Shivaji Terminus","vi":"Ga Chhatrapati Shivaji","lat":18.94,"lon":72.8354,"model":"cst-mumbai","family":"family-palace","size":[100,30],"turn":90,"h":55,"wall":"#b89870","roof":"#7a5a48","look":"Victorian Gothic station with turrets, arches and a big ribbed central dome.","use":"civic"}
+]

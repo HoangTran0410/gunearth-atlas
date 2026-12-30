@@ -1,0 +1,4 @@
+[
+{"id":"royal-palace-madrid","name":"Royal Palace of Madrid","vi":"Cung điện Hoàng gia Madrid","lat":40.41795,"lon":-3.71431,"model":"royal-palace-madrid","family":"family-palace","size":[170,160],"turn":274,"h":34,"wall":"#e6e0d0","roof":"#6e747c","look":"Square white-grey block around a central courtyard, regular tall windows, balustrade on top","use":"museum"},
+{"id":"puerta-de-alcala","name":"Puerta de Alcalá","lat":40.42,"lon":-3.68869,"model":"puerta-de-alcala","family":"family-arch","size":[44,10],"turn":350,"h":22,"wall":"#cfc8b4","roof":"#b7b09c","look":"Neoclassical granite gate with three round arches and two square side openings, sculpted top","use":"museum"}
+]

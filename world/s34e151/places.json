@@ -1,0 +1,4 @@
+[
+{"id":"sydney-opera-house","name":"Sydney Opera House","vi":"Nhà hát Con Sò","lat":-33.85678,"lon":151.2153,"model":"sydney-opera-house","size":[170,115],"turn":283,"h":65,"wall":"#c8b8a0","roof":"#f4f0e4","look":"Clusters of white shell-shaped sails on a tan stepped podium jutting into the harbour.","use":"museum"},
+{"id":"sydney-tower","name":"Sydney Tower","vi":"Tháp Sydney","lat":-33.8704,"lon":151.2089,"model":"sydney-tower","family":"family-tv-tower","size":[25,25],"turn":0,"h":309,"wall":"#c8a860","roof":"#d9b23a","look":"Thin cabled shaft with a golden turret.","use":"museum"}
+]

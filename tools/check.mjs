@@ -3,14 +3,17 @@
 import { join } from 'node:path';
 import { validate } from '../lib/validate.js';
 import { compile, MAX_BYTES } from '../lib/compile.js';
-import { ROOT, bytes, load, modelIds, modelPath, placeFiles } from './files.mjs';
+import { ROOT, bytes, load, modelIds, modelPath, scan } from './files.mjs';
+import { cellOf } from '../lib/cell.js';
 
 const only = process.argv.slice(2);
 let bad = 0;
 const say = (f, e) => { bad += e.length; for (const x of e) console.log(`FAIL ${f}  ${x}`); };
+const tree = scan();
+say('layout', tree.errors);
 const ids = new Set(modelIds());
 for (const id of only.length ? only : ids) {
-  const f = `models/${id}.json`;
+  const f = tree.models.get(id) ?? `models/${id}.json`;
   try {
     const m = load(modelPath(id));
     const e = validate(m, id);
@@ -23,12 +26,16 @@ const USES = ['worship', 'museum', 'office', 'civic', 'hotel'];
 const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', use: 'u', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', look: 's' };
 const NEED = ['id', 'name', 'lat', 'lon', 'model', 'size', 'turn', 'h', 'look', 'use'];
 const seen = new Map();
+const usedIn = new Map(); // model id -> the cells whose places name it
+const byModel = new Map(); // model id -> the rows before this one that name it
+const metres = (a, b) => Math.hypot(a.lat - b.lat, (((a.lon - b.lon + 540) % 360) - 180) * Math.cos((a.lat * Math.PI) / 180)) * 111200;
 let wanted = 0;
-for (const file of placeFiles()) {
+for (const [dir, hasPlaces] of tree.cells) {
+  const file = `${dir}/places.json`;
   const e = [];
   let rows = [];
-  try { rows = load(join(ROOT, 'places', file)); } catch (err) { e.push(err.message); }
-  if (!/^[a-z]{2}\.json$/.test(file)) e.push('the file name must be a two-letter country code');
+  if (!hasPlaces) e.push('the folder has no places.json');
+  else try { rows = load(join(ROOT, file)); } catch (err) { e.push(err.message); }
   if (!Array.isArray(rows)) { e.push('must be a list'); rows = []; }
   rows.forEach((r, i) => {
     const at = r?.id ?? `row ${i}`;
@@ -46,10 +53,28 @@ for (const file of placeFiles()) {
     if (seen.has(r.id)) no(`the id is also in ${seen.get(r.id)}`);
     seen.set(r.id, file);
     if (Math.abs(r.lat) > 85 || Math.abs(r.lon) > 180) no('lat / lon out of range');
+    else if (Number.isFinite(r.lat) && Number.isFinite(r.lon)) {
+      const home = `world/${cellOf(r.lat, r.lon)}`;
+      if (home !== dir) no(`lat / lon belongs in ${home}/places.json (wrong folder, or lat and lon swapped?)`);
+      const near = byModel.get(r.model)?.find((o) => metres(o, r) < 1000);
+      if (near) no(`the same place as ${near.id}? it has the same model and is within 1 km`);
+      byModel.set(r.model, [...(byModel.get(r.model) ?? []), r]);
+    }
     if (r.family && !r.family.startsWith('family-')) no('family must be a model named family-...');
+    if (r.family && !ids.has(r.family)) no(`there is no family model "${r.family}"`);
+    if (!usedIn.has(r.model)) usedIn.set(r.model, new Set());
+    usedIn.get(r.model).add(dir);
     if (!ids.has(r.model)) { wanted++; if (!r.family) no(`no model "${r.model}" yet: give a family to use until then`); }
   });
-  say(`places/${file}`, e);
+  say(file, e);
+}
+for (const [id, path] of tree.models) {
+  const cells = [...(usedIn.get(id) ?? [])];
+  const shared = path.startsWith('models/');
+  if (id.startsWith('family-')) { if (!shared) say(path, ['family models live in models/']); }
+  else if (!cells.length) say(path, ['no place uses this model: add a row to the places.json of its cell']);
+  else if (cells.length > 1) { if (!shared) say(path, [`used in several cells (${cells.join(', ')}): move it to models/`]); }
+  else if (path !== `${cells[0]}/${id}.json`) say(path, [`only ${cells[0]} uses it: move it to ${cells[0]}/`]);
 }
 if (!only.length) console.log(`${ids.size} models, ${seen.size} places, ${wanted} places still wait for a model of their own`);
 process.exit(bad ? 1 : 0);

@@ -1,0 +1,4 @@
+[
+{"id":"phnom-penh-royal-palace","name":"Throne Hall, Royal Palace","vi":"Hoàng cung Phnom Penh","lat":11.563634,"lon":104.930791,"model":"phnom-penh-royal-palace","family":"family-thai-temple","size":[95.1,44.3],"turn":327,"h":59,"wall":"#e8c86a","roof":"#e0902e","look":"Yellow cross-plan hall with stacked golden roofs and a central four-faced spire.","use":"worship"},
+{"id":"independence-monument-phnom-penh","name":"Independence Monument","vi":"Đài Độc Lập Phnom Penh","lat":11.5564,"lon":104.9282,"model":"independence-monument-phnom-penh","family":"family-column","size":[20,20],"turn":75,"h":37,"wall":"#a5503c","roof":"#8a3f30","bare":true,"open":true,"look":"Red-brown lotus shaped Khmer tower on open arches in a roundabout.","use":"museum"}
+]

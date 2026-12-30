@@ -1,0 +1,4 @@
+[
+{"id":"christ-the-redeemer","name":"Christ the Redeemer","vi":"Tượng Chúa Cứu Thế","lat":-22.95192,"lon":-43.21049,"model":"christ-the-redeemer","size":[28,10],"turn":90,"h":38,"wall":"#d8dcd4","roof":"#c4c8c0","bare":true,"open":true,"look":"Pale soapstone figure with arms stretched straight out on a dark pedestal atop a peak","use":"worship"},
+{"id":"maracana","name":"Maracanã Stadium","vi":"Sân vận động Maracanã","lat":-22.912155,"lon":-43.230184,"model":"maracana","family":"family-arena","size":[481.9,332.8],"turn":63,"h":32,"wall":"#d8d4cc","roof":"#f0f0ec","look":"Huge oval bowl with a white ring roof","use":"civic"}
+]

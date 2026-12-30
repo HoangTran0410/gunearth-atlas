@@ -1,0 +1,4 @@
+[
+{"id":"chua-cau-hoi-an","name":"Chùa Cầu","lat":15.87713,"lon":108.32602,"model":"chua-cau-hoi-an","size":[18,6],"turn":5,"h":7,"wall":"#a5432f","roof":"#6e5a48","open":true,"look":"Short arched covered bridge with a wavy tiled roof over a narrow canal in a yellow old town.","use":"museum"},
+{"id":"my-son","name":"Thánh địa Mỹ Sơn","lat":15.76331,"lon":108.1242,"model":"my-son","family":"family-hindu-temple","size":[18,14],"turn":0,"h":18,"wall":"#a5563a","roof":"#7d4230","bare":true,"look":"Cluster of weathered red-brick Cham towers with pointed tiered tops in a green valley.","use":"worship"}
+]

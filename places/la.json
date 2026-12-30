@@ -1,5 +1,0 @@
-[
-{"id":"pha-that-luang","name":"Pha That Luang","vi":"Tháp Luang","lat":17.976661,"lon":102.636498,"model":"pha-that-luang","family":"family-stupa","size":[100.9,95.5],"turn":76.5,"h":44,"wall":"#e0b030","roof":"#c9981f","look":"Gilded square stupa ringed by dozens of small gold spires around a tall lotus bud.","use":"worship"},
-{"id":"patuxai","name":"Patuxai","vi":"Khải hoàn môn Patuxai","lat":17.970635,"lon":102.618613,"model":"patuxai","family":"family-arch","size":[24.9,23.3],"turn":315,"h":55,"wall":"#c8bca0","roof":"#b09a70","open":true,"look":"Square four-way arch with ornate Lao towers on the roof at the end of a boulevard.","use":"museum"},
-{"id":"wat-xieng-thong","name":"Wat Xieng Thong","vi":"Chùa Xieng Thong","lat":19.897522,"lon":102.143107,"model":"wat-xieng-thong","family":"family-thai-temple","size":[24,17.2],"turn":339.5,"h":15,"wall":"#3a2a22","roof":"#8a3f28","look":"Temple with very low sweeping layered roofs nearly touching the ground, gold on black walls.","use":"worship"}
-]

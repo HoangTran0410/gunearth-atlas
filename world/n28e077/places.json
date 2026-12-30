@@ -1,0 +1,6 @@
+[
+{"id":"red-fort","name":"Red Fort Lahori Gate","vi":"Pháo đài Đỏ","lat":28.6559,"lon":77.23873,"model":"red-fort","family":"family-gate-tower","size":[50,23],"turn":0,"h":33,"wall":"#a5402a","roof":"#8a3422","look":"Red sandstone gate with two octagonal towers and a row of small white domes.","use":"museum"},
+{"id":"qutub-minar","name":"Qutub Minar","vi":"Tháp Qutub Minar","lat":28.524417,"lon":77.185451,"model":"qutub-minar","family":"family-column","size":[13.6,13.6],"turn":0,"h":73,"wall":"#b5603f","roof":"#9a4c30","look":"Tapering fluted red sandstone tower ringed by balconies.","use":"museum"},
+{"id":"india-gate","name":"India Gate","vi":"Cổng Ấn Độ","lat":28.61293,"lon":77.229489,"model":"india-gate","family":"family-arch","size":[23.1,15.2],"turn":92,"h":42,"wall":"#c89a70","roof":"#a87c58","open":true,"look":"Single tall sandstone triumphal arch with a stepped attic at the end of a grand avenue.","use":"museum"},
+{"id":"lotus-temple","name":"Lotus Temple","vi":"Đền Hoa Sen","lat":28.553354,"lon":77.258623,"model":"lotus-temple","family":"family-modern-hall","size":[68.2,68.7],"turn":277.5,"h":34,"wall":"#f4f2ec","roof":"#e8e6de","look":"White marble lotus of three rings of curved petals surrounded by blue pools.","use":"worship"}
+]

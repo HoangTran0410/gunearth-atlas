@@ -1,0 +1,4 @@
+[
+{"id":"giant-wild-goose-pagoda","name":"Giant Wild Goose Pagoda","vi":"Đại Nhạn Tháp","lat":34.219796,"lon":108.959425,"model":"giant-wild-goose-pagoda","family":"family-pagoda-tower","size":[26.7,26.7],"turn":0,"h":64,"wall":"#c09a6a","roof":"#8a6a48","look":"Square seven-tier tan brick tower narrowing like a stepped pyramid.","use":"worship"},
+{"id":"xian-bell-tower","name":"Xi'an Bell Tower","vi":"Gác Chuông Tây An","lat":34.261012,"lon":108.942342,"model":"xian-bell-tower","family":"family-gate-tower","size":[40.1,39.6],"turn":89.5,"h":36,"wall":"#8a3a24","roof":"#2f6a58","look":"Square brick platform in a roundabout carrying a triple-roofed green-tiled wooden tower.","use":"museum"}
+]

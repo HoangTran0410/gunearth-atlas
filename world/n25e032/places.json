@@ -1,0 +1,5 @@
+[
+{"id":"karnak","name":"Karnak Temple","vi":"Đền Karnak","lat":25.71848,"lon":32.65787,"model":"karnak","family":"family-column-temple","size":[105,55],"turn":0,"h":24,"wall":"#d0b888","roof":"#b8a070","bare":true,"look":"Forest of huge sandstone columns behind massive pylons.","use":"museum"},
+{"id":"luxor-temple","name":"Luxor Temple","vi":"Đền Luxor","lat":25.7005,"lon":32.6392,"model":"luxor-temple","family":"family-column-temple","size":[190,55],"turn":305,"h":24,"wall":"#d0b888","roof":"#b8a070","bare":true,"look":"Long sandstone colonnades with a pylon front, one obelisk and seated colossi.","use":"museum"},
+{"id":"hatshepsut-temple","name":"Temple of Hatshepsut","vi":"Đền Hatshepsut","lat":25.73761,"lon":32.6074,"model":"hatshepsut-temple","family":"family-column-temple","size":[100,40],"turn":25,"h":30,"wall":"#d8c098","roof":"#c0a878","bare":true,"look":"Three colonnaded terraces with a central ramp against a sheer cliff.","use":"museum"}
+]

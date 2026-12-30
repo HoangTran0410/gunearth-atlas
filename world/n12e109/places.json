@@ -1,0 +1,4 @@
+[
+{"id":"thap-ba-ponagar","name":"Tháp Bà Ponagar","lat":12.265398,"lon":109.195392,"model":"thap-ba-ponagar","family":"family-hindu-temple","size":[14.6,12.8],"turn":0,"h":23,"wall":"#b0603f","roof":"#8a4a32","look":"Red-brick Cham towers with stacked pointed crowns on a small hill by the river mouth.","use":"worship"},
+{"id":"thap-tram-huong","name":"Tháp Trầm Hương","lat":12.24055,"lon":109.19693,"model":"thap-tram-huong","family":"family-column","size":[15,15],"turn":14,"h":30,"wall":"#e8c9b0","roof":"#d98a7a","bare":true,"open":true,"look":"Pink lotus bud shaped tower of curved petals on the beachfront square.","use":"museum"}
+]

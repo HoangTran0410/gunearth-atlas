@@ -1,0 +1,4 @@
+[
+{"id":"dubrovnik-minceta","name":"Minčeta Tower","vi":"Tháp Minčeta","lat":42.642982,"lon":18.108435,"model":"dubrovnik-minceta","family":"family-castle","size":[33.6,33.9],"turn":13,"h":25,"wall":"#cfc4a8","roof":"#b8ac90","look":"Massive round stone tower with a crenellated crown at the high corner of the city walls","use":"museum"},
+{"id":"kotor-cathedral","name":"Kotor Cathedral","vi":"Nhà thờ Kotor","lat":42.424166,"lon":18.771559,"model":"kotor-cathedral","family":"family-cathedral","size":[33.7,18],"turn":194.5,"h":35,"wall":"#d8c8a4","roof":"#b0603c","look":"Two sturdy stone bell towers joined by an arched porch with a rose window","use":"worship"}
+]

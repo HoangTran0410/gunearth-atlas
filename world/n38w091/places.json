@@ -1,0 +1,3 @@
+[
+{"id":"gateway-arch","name":"Gateway Arch","vi":"Cổng vòm Gateway","lat":38.62464,"lon":-90.18483,"model":"gateway-arch","size":[192,17],"turn":285,"h":192,"wall":"#c8d0d8","roof":"#b0b8c0","bare":true,"open":true,"look":"Single giant stainless steel curve with a triangular cross-section","use":"museum"}
+]

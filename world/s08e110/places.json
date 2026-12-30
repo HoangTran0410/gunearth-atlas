@@ -1,0 +1,4 @@
+[
+{"id":"borobudur","name":"Borobudur","lat":-7.607953,"lon":110.203822,"model":"borobudur","size":[127,126],"turn":82,"h":35,"wall":"#6e6a62","roof":"#5a564e","look":"Square stepped stone mountain with round upper terraces full of small bell stupas.","use":"worship"},
+{"id":"prambanan","name":"Prambanan","vi":"Đền Prambanan","lat":-7.752001,"lon":110.49118,"model":"prambanan","family":"family-hindu-temple","size":[32.5,32.5],"turn":88.5,"h":47,"wall":"#6a6660","roof":"#52504a","look":"Group of tall pointed dark stone temple towers, the middle one highest.","use":"worship"}
+]

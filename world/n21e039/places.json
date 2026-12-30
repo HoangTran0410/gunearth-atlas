@@ -1,0 +1,4 @@
+[
+{"id":"masjid-al-haram","name":"The Kaaba","vi":"Đại thánh đường Mecca","lat":21.422516,"lon":39.826183,"model":"masjid-al-haram","size":[13,11],"turn":326,"h":13,"wall":"#1a1a1a","roof":"#222222","look":"Plain black-draped cube with a gold band in the middle of a white round courtyard.","use":"worship"},
+{"id":"abraj-al-bait","name":"Makkah Royal Clock Tower","vi":"Tháp đồng hồ Mecca","lat":21.419,"lon":39.8257,"model":"abraj-al-bait","family":"family-skyscraper","size":[80,80],"turn":0,"h":601,"wall":"#c8b898","roof":"#2a6a50","look":"Colossal tower with huge clock faces and a golden crescent spire.","use":"office"}
+]

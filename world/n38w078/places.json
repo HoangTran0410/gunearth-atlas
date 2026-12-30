@@ -1,0 +1,6 @@
+[
+{"id":"white-house","name":"The White House","vi":"Nhà Trắng","lat":38.897644,"lon":-77.036551,"model":"white-house","size":[52,26],"turn":180,"h":21,"wall":"#f8f8f4","roof":"#c8c8c4","look":"White two-storey mansion with a columned portico on one side and a rounded bay on the other","use":"civic"},
+{"id":"us-capitol","name":"United States Capitol","vi":"Điện Capitol","lat":38.889812,"lon":-77.008951,"model":"us-capitol","size":[229,107],"turn":90,"h":88,"wall":"#f4f2ec","roof":"#d8d8d4","look":"Long white building with two wings and a tall tiered cast-iron dome topped by a statue","use":"civic"},
+{"id":"washington-monument","name":"Washington Monument","vi":"Đài tưởng niệm Washington","lat":38.889475,"lon":-77.035242,"model":"washington-monument","family":"family-obelisk","size":[16.7,16.7],"turn":0,"h":169,"wall":"#e8e4d8","roof":"#d4d0c4","open":true,"look":"Plain tall white marble obelisk with a pointed tip, alone on a lawn","use":"museum"},
+{"id":"lincoln-memorial","name":"Lincoln Memorial","vi":"Đài tưởng niệm Lincoln","lat":38.889271,"lon":-77.050171,"model":"lincoln-memorial","size":[58,36],"turn":270,"h":30,"wall":"#f0ece0","roof":"#dcd8cc","look":"White Greek temple of Doric columns with a flat attic block, seen end-on to a reflecting pool","use":"museum"}
+]

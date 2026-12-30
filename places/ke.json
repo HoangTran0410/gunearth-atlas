@@ -1,4 +1,0 @@
-[
-{"id":"kicc-nairobi","name":"Kenyatta Convention Centre","vi":"Trung tâm KICC Nairobi","lat":-1.2886,"lon":36.8232,"model":"kicc-nairobi","family":"family-skyscraper","size":[40,40],"turn":0,"h":105,"wall":"#b8825a","roof":"#9a6a48","look":"Terracotta ribbed round tower with a flat saucer on top beside a cone-shaped hall.","use":"office"},
-{"id":"fort-jesus","name":"Fort Jesus","vi":"Pháo đài Jesus","lat":-4.06285,"lon":39.6798,"model":"fort-jesus","family":"family-fort","size":[120,90],"turn":0,"h":15,"wall":"#c89878","roof":"#a87858","bare":true,"look":"Coral stone star-like fort with angled bastions on the harbour.","use":"museum"}
-]

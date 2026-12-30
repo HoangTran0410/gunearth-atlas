@@ -1,0 +1,3 @@
+[
+{"id":"canton-tower","name":"Canton Tower","vi":"Tháp Quảng Châu","lat":23.10901,"lon":113.31915,"model":"canton-tower","size":[80,60],"turn":40,"h":600,"wall":"#d0d4d8","roof":"#a8b0b8","bare":true,"open":true,"look":"Twisted lattice tube pinched at the waist like a slim vase, with a mast.","use":"museum"}
+]

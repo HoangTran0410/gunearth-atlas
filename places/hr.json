@@ -1,4 +1,0 @@
-[
-{"id":"dubrovnik-minceta","name":"Minčeta Tower","vi":"Tháp Minčeta","lat":42.642982,"lon":18.108435,"model":"dubrovnik-minceta","family":"family-castle","size":[33.6,33.9],"turn":13,"h":25,"wall":"#cfc4a8","roof":"#b8ac90","look":"Massive round stone tower with a crenellated crown at the high corner of the city walls","use":"museum"},
-{"id":"st-marks-church-zagreb","name":"St. Mark's Church","vi":"Nhà thờ Thánh Máccô Zagreb","lat":45.816393,"lon":15.973681,"model":"st-marks-church-zagreb","family":"family-cathedral","size":[40.3,28.5],"turn":185,"h":40,"wall":"#e8e0d0","roof":"#b04c38","look":"Steep roof tiled with two large coats of arms in red white and blue, one bell tower","use":"worship"}
-]

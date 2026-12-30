@@ -1,0 +1,4 @@
+[
+{"id":"hawa-mahal","name":"Hawa Mahal","vi":"Cung điện Gió","lat":26.9239,"lon":75.8267,"model":"hawa-mahal","size":[36,10],"turn":285,"h":15,"wall":"#d8765a","roof":"#b85840","look":"Pink five-storey honeycomb screen of small bay windows, pyramid-shaped front.","use":"museum"},
+{"id":"amber-fort","name":"Amber Fort","vi":"Pháo đài Amber","lat":26.98607,"lon":75.85008,"model":"amber-fort","family":"family-palace","size":[150,100],"turn":299,"h":40,"wall":"#d9b888","roof":"#b89868","look":"Honey and white palace fort stepping along a ridge with domed pavilions.","use":"museum"}
+]

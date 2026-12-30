@@ -1,0 +1,5 @@
+[
+{"id":"st-marks-basilica","name":"St Mark's Basilica","vi":"Vương cung thánh đường Thánh Máccô","lat":45.434574,"lon":12.339882,"model":"st-marks-basilica","size":[76,62],"turn":343.5,"h":43,"wall":"#d9c6a8","roof":"#8e989c","look":"Five lead onion-capped domes in a cross, row of gilded arched portals with mosaics","use":"worship"},
+{"id":"doges-palace","name":"Doge's Palace","vi":"Dinh Tổng trấn Venezia","lat":45.434212,"lon":12.340244,"model":"doges-palace","family":"family-palace","size":[145.8,77.2],"turn":76.5,"h":29,"wall":"#e8cfc0","roof":"#b07a66","look":"Pink and white diamond patterned upper wall resting on two tiers of pointed arcades","use":"museum"},
+{"id":"rialto-bridge","name":"Rialto Bridge","vi":"Cầu Rialto","lat":45.438052,"lon":12.335931,"model":"rialto-bridge","family":"family-arch","size":[48,22.9],"turn":40,"h":15,"wall":"#ece7da","roof":"#a8a49a","open":true,"look":"White stone single arch carrying two rows of arcaded shops that climb to a central portal","use":"museum"}
+]

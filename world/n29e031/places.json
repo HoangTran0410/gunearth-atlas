@@ -1,0 +1,5 @@
+[
+{"id":"great-pyramid","name":"Great Pyramid of Giza","vi":"Kim tự tháp Kheops","lat":29.97923,"lon":31.1342,"model":"great-pyramid","family":"family-pyramid","size":[232,225],"turn":90,"h":139,"wall":"#d0b078","roof":"#c0a068","look":"Largest smooth-sided sandstone pyramid with a flat broken tip.","use":"museum"},
+{"id":"khafre-pyramid","name":"Pyramid of Khafre","vi":"Kim tự tháp Khephren","lat":29.975989,"lon":31.130734,"model":"khafre-pyramid","family":"family-pyramid","size":[211.6,210.5],"turn":90,"h":136,"wall":"#c8a870","roof":"#d8c8a0","look":"Pyramid keeping a cap of smooth casing stone at its peak.","use":"museum"},
+{"id":"great-sphinx","name":"Great Sphinx","vi":"Tượng Nhân sư","lat":29.975283,"lon":31.137595,"model":"great-sphinx","size":[73,19],"turn":0,"h":20,"wall":"#c8a870","roof":"#b89860","look":"Crouching lion body with a human head in a headcloth, long paws stretched forward.","use":"museum"}
+]

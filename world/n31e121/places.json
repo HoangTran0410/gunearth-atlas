@@ -1,0 +1,4 @@
+[
+{"id":"oriental-pearl-tower","name":"Oriental Pearl Tower","vi":"Tháp Minh Châu Phương Đông","lat":31.241892,"lon":121.495256,"model":"oriental-pearl-tower","size":[60,60],"turn":320.5,"h":468,"wall":"#c8b8c0","roof":"#b5407a","open":true,"look":"Three slanted legs and columns skewering pink glass spheres, topped by a needle antenna.","use":"museum"},
+{"id":"shanghai-tower","name":"Shanghai Tower","vi":"Tháp Thượng Hải","lat":31.235533,"lon":121.501216,"model":"shanghai-tower","family":"family-skyscraper","size":[93.3,91],"turn":61.5,"h":632,"wall":"#8fb0c4","roof":"#aac4d4","look":"Twisting rounded-triangle glass tower that tapers to a notched top.","use":"office"}
+]

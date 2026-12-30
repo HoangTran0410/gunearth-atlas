@@ -1,0 +1,6 @@
+[
+{"id":"wat-arun","name":"Wat Arun","vi":"Chùa Bình Minh","lat":13.743694,"lon":100.488901,"model":"wat-arun","size":[56,55],"turn":71.5,"h":82,"wall":"#e8e2d4","roof":"#c8b89a","look":"Tall steep central prang encrusted with porcelain, with four smaller prangs around it.","use":"worship"},
+{"id":"grand-palace-bangkok","name":"Chakri Maha Prasat","vi":"Hoàng cung Bangkok","lat":13.75004,"lon":100.491279,"model":"grand-palace-bangkok","family":"family-thai-temple","size":[86.8,27.7],"turn":356.5,"h":40,"wall":"#eeeae0","roof":"#d9801f","look":"White European-style palace front crowned by three gilded Thai spired roofs.","use":"worship"},
+{"id":"wat-phra-kaew","name":"Temple of the Emerald Buddha","vi":"Chùa Phật Ngọc","lat":13.75144,"lon":100.49257,"model":"wat-phra-kaew","family":"family-thai-temple","size":[54,34],"turn":0,"h":28,"wall":"#d9a62e","roof":"#d9601f","look":"Gold and mosaic hall with steep stacked orange and green roofs.","use":"worship"},
+{"id":"wat-pho","name":"Wat Pho Reclining Buddha Hall","vi":"Chùa Phật Nằm","lat":13.746503,"lon":100.491691,"model":"wat-pho","family":"family-thai-temple","size":[63.9,28.2],"turn":338,"h":20,"wall":"#eeeae0","roof":"#d9601f","look":"Long narrow white hall with stacked orange and green tiled roofs.","use":"worship"}
+]
