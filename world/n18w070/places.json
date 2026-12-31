@@ -1,3 +1,4 @@
 [
-{"id":"alcazar-de-colon","name":"Alcázar de Colón","vi":"Cung điện Columbus","lat":18.477422,"lon":-69.882712,"model":"alcazar-de-colon","family":"family-palace","size":[47,17.6],"turn":75,"h":14,"wall":"#c8b490","roof":"#a89474","look":"Coral stone palace with two tiers of five arches each","use":"museum"}
+{"id":"alcazar-de-colon","name":"Alcázar de Colón","vi":"Cung điện Columbus","lat":18.477422,"lon":-69.882712,"model":"alcazar-de-colon","family":"family-palace","size":[47,17.6],"turn":75,"h":14,"wall":"#c8b490","roof":"#a89474","look":"Coral stone palace with two tiers of five arches each","use":"museum"},
+{"id":"faro-a-colon","name":"Columbus Lighthouse","vi":"Hải đăng Columbus","lat":18.478644,"lon":-69.86749,"model":"faro-a-colon","size":[209,52],"turn":351,"h":17,"wall":"#b4aa98","roof":"#98907c","look":"Enormous grey concrete cross lying flat, its sloping walls rising towards one end.","use":"museum"}
 ]

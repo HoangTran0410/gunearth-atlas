@@ -1,3 +1,3 @@
 [
-{"id":"african-renaissance-monument","name":"African Renaissance Monument","vi":"Tượng đài Phục hưng châu Phi","lat":14.72214,"lon":-17.49497,"model":"african-renaissance-monument","family":"family-statue","size":[30,20],"turn":0,"h":52,"wall":"#8a5a3a","roof":"#6a4430","bare":true,"open":true,"look":"Giant bronze family group reaching up from a hill by the sea.","use":"museum"}
+{"id":"african-renaissance-monument","name":"African Renaissance Monument","vi":"Tượng đài Phục hưng châu Phi","lat":14.72214,"lon":-17.494985,"model":"african-renaissance-monument","size":[44,18],"turn":16,"h":52,"wall":"#8a5a3a","roof":"#6a4430","open":true,"look":"Giant bronze family group reaching up from a hill by the sea.","use":"museum"}
 ]

@@ -1,3 +1,4 @@
 [
-{"id":"tikal-temple-i","name":"Tikal Temple I","vi":"Đền số 1 Tikal","lat":17.222053,"lon":-89.623058,"model":"tikal-temple-i","family":"family-step-pyramid","size":[39.8,40.5],"turn":277,"h":47,"wall":"#c0b8a4","roof":"#9c9480","look":"Very steep narrow stepped pyramid with a tall roof comb above the temple","use":"museum"}
+{"id":"tikal-temple-i","name":"Tikal Temple I","vi":"Đền số 1 Tikal","lat":17.222053,"lon":-89.623058,"model":"tikal-temple-i","family":"family-step-pyramid","size":[39.8,40.5],"turn":277,"h":47,"wall":"#c0b8a4","roof":"#9c9480","look":"Very steep narrow stepped pyramid with a tall roof comb above the temple","use":"museum"},
+{"id":"tikal-temple-1","name":"Temple I, Tikal","vi":"Đền I ở Tikal","lat":17.222053,"lon":-89.623058,"model":"tikal-temple-1","size":[40,40],"turn":97,"h":47,"wall":"#c6bda6","roof":"#8c9470","look":"Tall, steep Maya pyramid with a stair up one face and a temple with a high crest on top.","use":"museum"}
 ]

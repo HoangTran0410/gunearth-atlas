@@ -1,3 +1,3 @@
 [
-{"id":"copan-ruins","name":"Copán Temple 11","vi":"Đền Copán","lat":14.83764,"lon":-89.14219,"model":"copan-ruins","family":"family-step-pyramid","size":[30,20],"turn":8,"h":15,"wall":"#a8a894","roof":"#8c8c78","look":"Weathered grey-green stepped platform with carved stairs","use":"museum"}
+{"id":"copan-ruins","name":"Copán Hieroglyphic Stairway","vi":"Cầu thang chữ tượng hình Copán","lat":14.83831,"lon":-89.14152,"model":"copan-ruins","size":[48,36],"turn":90,"h":17,"wall":"#aaa890","roof":"#d8b878","open":true,"look":"Carved stone stairway under a long cloth roof, beside a sunken ball court.","use":"museum"}
 ]

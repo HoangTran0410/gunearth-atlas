@@ -1,0 +1,3 @@
+[
+{"id":"neutrality-monument","name":"Neutrality Monument","vi":"Tượng đài Trung lập","lat":37.882195,"lon":58.333255,"model":"neutrality-monument","size":[49.5,57],"turn":35,"h":95,"wall":"#f0f0ec","roof":"#d9a62e","bare":true,"open":true,"look":"White three-legged tower with a gilded figure on a tall shaft.","use":"museum"}
+]

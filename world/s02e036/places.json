@@ -1,3 +1,3 @@
 [
-{"id":"kicc-nairobi","name":"Kenyatta Convention Centre","vi":"Trung tâm KICC Nairobi","lat":-1.2886,"lon":36.8232,"model":"kicc-nairobi","family":"family-skyscraper","size":[40,40],"turn":0,"h":105,"wall":"#b8825a","roof":"#9a6a48","look":"Terracotta ribbed round tower with a flat saucer on top beside a cone-shaped hall.","use":"office"}
+{"id":"kicc-nairobi","name":"Kenyatta Convention Centre","vi":"Trung tâm KICC Nairobi","lat":-1.288676,"lon":36.823088,"model":"kicc-nairobi","size":[145,171],"turn":0,"h":105,"wall":"#b8825a","roof":"#9a6a48","look":"Terracotta ribbed round tower with a flat saucer on top beside a cone-shaped hall.","use":"office"}
 ]

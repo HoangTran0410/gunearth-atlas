@@ -1,0 +1,4 @@
+[
+{"id":"limete-tower","name":"Limete Tower","vi":"Tháp Limete","lat":-4.374351,"lon":15.345437,"model":"limete-tower","size":[139,140],"turn":0,"h":210,"wall":"#d8d0c0","roof":"#a89c88","look":"Very tall thin concrete tower rising from a wide round base at a road interchange.","use":"museum"},
+{"id":"sainte-anne-brazzaville","name":"Basilica of Saint Anne","vi":"Vương cung thánh đường Thánh Anna Brazzaville","lat":-4.26841,"lon":15.28453,"model":"sainte-anne-brazzaville","size":[46,84],"turn":62,"h":26,"wall":"#b47858","roof":"#3c8c6c","look":"Long church under one tall pointed roof of green tiles.","use":"worship"}
+]

@@ -1,3 +1,3 @@
 [
-{"id":"union-buildings","name":"Union Buildings","vi":"Tòa nhà Liên hiệp Pretoria","lat":-25.74061,"lon":28.21254,"model":"union-buildings","family":"family-palace","size":[282,86],"turn":13,"h":60,"wall":"#c8a880","roof":"#a5503c","look":"Curved sandstone crescent with two domed clock towers and red roofs on a hill.","use":"civic"}
+{"id":"union-buildings","name":"Union Buildings","vi":"Tòa nhà Liên hiệp Pretoria","lat":-25.740547,"lon":28.211902,"model":"union-buildings","size":[282,86],"turn":13,"h":60,"wall":"#c8a880","roof":"#a5503c","look":"Curved sandstone crescent with two domed clock towers and red roofs on a hill.","use":"civic"}
 ]

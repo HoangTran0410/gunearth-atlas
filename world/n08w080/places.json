@@ -1,3 +1,4 @@
 [
-{"id":"metropolitan-cathedral-panama","name":"Panama Metropolitan Cathedral","vi":"Nhà thờ chính tòa Panama","lat":8.952456,"lon":-79.534152,"model":"metropolitan-cathedral-panama","family":"family-cathedral","size":[66.4,31.6],"turn":185.5,"h":36,"wall":"#c8a880","roof":"#a85c40","look":"Stone front between two white towers with pearly pointed caps","use":"worship"}
+{"id":"metropolitan-cathedral-panama","name":"Panama Metropolitan Cathedral","vi":"Nhà thờ chính tòa Panama","lat":8.952456,"lon":-79.534152,"model":"metropolitan-cathedral-panama","family":"family-cathedral","size":[66.4,31.6],"turn":185.5,"h":36,"wall":"#c8a880","roof":"#a85c40","look":"Stone front between two white towers with pearly pointed caps","use":"worship"},
+{"id":"biomuseo","name":"Biomuseo","vi":"Bảo tàng Đa dạng Sinh học Panama","lat":8.931926,"lon":-79.544708,"model":"biomuseo","size":[70,62],"turn":23,"h":24,"wall":"#c8c4bc","roof":"#d84c34","look":"Jumble of bright tilted metal roofs in red, yellow, blue and green.","use":"museum"}
 ]

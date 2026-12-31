@@ -55,9 +55,9 @@ Open the repo in Claude Code and type `/new-landmark big-ben`. Other tools: tell
 
 - You recognise it **from above** and from the south, because that is how the game shows it. Towers, domes and roof shapes matter most.
 - Real proportions. Exaggerate small features a little (a thin spire, a clock face).
-- Draw it yourself from photos and plans. Do not convert models or drawings that belong to someone else.
+- Draw it yourself from photos and plans. Do not convert models or drawings that belong to someone else. Do not copy outline coordinates from OpenStreetMap: build the shape from lengths, widths, angles and counts.
 - No advertising, no text that insults anyone, and places of worship are shown with respect.
 
 ## Licence
 
-Models, places and tools: [CC0](LICENSE). Use them anywhere. By opening a pull request you agree that your work is CC0 too. Coordinates and building sizes were checked against [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL).
+Models, places and tools: [CC0](LICENSE). Use them anywhere. By opening a pull request you agree that your work is CC0 too. Positions were checked against [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL) and [Wikidata](https://www.wikidata.org) (CC0). Sizes and heights come from published figures (each model's `source`) and measurements taken on OpenStreetMap. Outlines are our own simplified shapes, not OpenStreetMap geometry.
