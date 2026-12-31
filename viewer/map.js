@@ -4,9 +4,10 @@
  * textContent only.
  */
 import { AttributionControl, Map as MapLibre, NavigationControl, setWorkerUrl } from './vendor/maplibre/maplibre-gl.js';
+import { eastSea } from '../lib/eastsea.js';
 import { validate } from '../lib/validate.js';
 import { cleanName, corners, measure, slug } from './geo.js';
-import { nameOf, t } from './i18n.js';
+import { lang, nameOf, t } from './i18n.js';
 import { FAMOUS, markerCanvas } from './marker.js';
 import { modelLayer, mercator } from './model-layer.js';
 import { inRing, outers, middle, touch } from './outline.js';
@@ -26,7 +27,10 @@ export async function createMap({ places, loadModels }) {
   setWorkerUrl(new URL('./vendor/maplibre/maplibre-gl-worker.js', import.meta.url).href);
   const res = await fetch(STYLE).catch(() => null);
   if (!res?.ok) throw new Error(t('the map service does not answer.'));
+  // the names in the East Sea; the map is still worth showing if they do not come
+  const sea = await fetch('../sea/east-sea.json').then((r) => r.json()).catch(() => null);
   const style = nightStyle(await res.json());
+  if (sea) eastSea(style, sea, lang);
 
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sheet = () => matchMedia('(max-width: 600px)').matches; // the panel is a bottom sheet there

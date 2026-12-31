@@ -4,6 +4,7 @@ Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gune
 
 **[Open the viewer](https://hoangtran0410.github.io/gunearth-atlas/viewer/)**: it shows everything in the atlas, in English or Vietnamese.
 
+- **East Sea** (`sea/east-sea.json`): the 183 names of islands and reefs of Hoàng Sa and Trường Sa (Việt Nam), from Circular 33/2024/TT-BTNMT, used by the maps in place of the labels of the map tiles (`lib/eastsea.js`).
 - **Landmarks** (`#/landmarks/<id>`): the models on the world map; walk round one with the game's camera.
 - **Regions** (`#/regions/<id>`): the areas on a map, what their ground, roofs, homes, trees and things look like, and a street corner drawn from that data.
 - **Animals** (`#/animals/<id>`): where each species lives, and who lives at a point you tap.
