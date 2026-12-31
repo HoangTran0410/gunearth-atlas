@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "middle-mekong",
+  "name": "The middle Mekong and the Khorat plateau",
+  "vi": "Trung lưu Mekong và cao nguyên Khorat",
+  "area": [[[22.3,101.5],[22,102.8],[20.8,104],[19.5,104.1],[18,105.6],[16.3,106.8],[14.5,107.4],[14.2,105.8],[14.4,103],[15.3,102],[17.5,101],[19.5,100.5],[21.5,100.2]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 5, "colors": ["#a8402c", "#8c3424", "#2c6c5c"], "slope": 0.8}, {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}, {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]}}
+}

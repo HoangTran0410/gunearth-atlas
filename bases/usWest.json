@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "id": "usWest",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#b4603c", "#6e5c4e", "#5a5c60"]},
+        {"kind": "gable", "w": 3, "colors": ["#505257", "#6e5a4a", "#46505c", "#7e5844", "#5e6468"]},
+        {"kind": "flat", "w": 3, "colors": ["#d0c8b8", "#8c8a84"]}
+      ],
+      "things": [{"kind": "solar", "w": 4}, {"kind": "ac", "w": 3}, {"kind": "skylight", "w": 1}],
+      "per": 1.3,
+      "onSlope": 0.45
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "palm", "w": 4}, {"kind": "eucalyptus", "w": 2}, {"kind": "planeTree", "w": 1}, {"kind": "tree", "w": 1}],
+    "shrubs": [{"kind": "agave", "w": 3}, {"kind": "bougainvillea", "w": 2}, {"kind": "bush", "w": 1}],
+    "street": [
+      {"kind": "hydrant", "w": 3},
+      {"kind": "mailbox", "w": 2},
+      {"kind": "schoolBusStop", "w": 1},
+      {"kind": "busShelter", "w": 1},
+      {"kind": "trashCan", "w": 2},
+      {"kind": "streetSign", "w": 1}
+    ],
+    "yard": [{"kind": "mailbox", "w": 2}, {"kind": "wheelieBin", "w": 2}, {"kind": "satelliteDish", "w": 1}, {"kind": "agave", "w": 1}],
+    "crops": [{"kind": "wheat", "w": 3}, {"kind": "cornStalks", "w": 3}, {"kind": "vineRow", "w": 2}, {"kind": "haybale", "w": 1}],
+    "wild": [{"kind": "saguaro", "w": 2}, {"kind": "joshuaTree", "w": 2}, {"kind": "agave", "w": 1}],
+    "pole": {"kind": "utilityPole", "w": 1}
+  }
+}

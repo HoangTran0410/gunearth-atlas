@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "vietnam",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#bc3f2c", "#a63526", "#cb5535"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "gable", "w": 1, "colors": ["#2f6cae", "#3f80b8"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 4, "colors": ["#c0b6a4", "#a8a090", "#b8705a"]}
+      ],
+      "things": [
+        {"kind": "tank", "w": 6},
+        {"kind": "solarHeater", "w": 1},
+        {"kind": "ac", "w": 1},
+        {"kind": "laundry", "w": 1},
+        {"kind": "plants", "w": 1}
+      ],
+      "per": 1.8,
+      "onSlope": 0.65
+    },
+    "village": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#bc3f2c", "#a63526", "#cb5535"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "gable", "w": 4, "colors": ["#b5503a", "#9a4632"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ],
+      "things": [{"kind": "tank", "w": 1}],
+      "onSlope": 0.4
+    }
+  },
+  "plants": {
+    "trees": [
+      {"kind": "flameTree", "w": 3},
+      {"kind": "banyan", "w": 1},
+      {"kind": "arecaPalm", "w": 2},
+      {"kind": "frangipani", "w": 2},
+      {"kind": "tree", "w": 3}
+    ],
+    "shrubs": [{"kind": "bougainvillea", "w": 2}, {"kind": "bush", "w": 2}, {"kind": "banana", "w": 1}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "streetFood", "w": 4},
+      {"kind": "motorbike", "w": 5},
+      {"kind": "hatStall", "w": 1},
+      {"kind": "banhMiCart", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "lanterns", "w": 0.5},
+      {"kind": "planter", "w": 1}
+    ],
+    "yard": [
+      {"kind": "banana", "w": 3},
+      {"kind": "arecaPalm", "w": 3},
+      {"kind": "waterJar", "w": 2},
+      {"kind": "strawStack", "w": 1},
+      {"kind": "motorbike", "w": 2},
+      {"kind": "waterTank", "w": 1}
+    ],
+    "crops": [{"kind": "ricePaddy", "w": 8}, {"kind": "cornStalks", "w": 1}, {"kind": "banana", "w": 1}],
+    "wild": [{"kind": "banana", "w": 2}, {"kind": "bamboo", "w": 2}, {"kind": "arecaPalm", "w": 1}],
+    "pole": {"kind": "tangledPole", "w": 3}
+  }
+}

@@ -63,5 +63,6 @@
     {"kind": "claypotStove", "room": "kitchen", "w": 2},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "local": {"street": [{"kind": "fishballCart", "w": 5}], "market": ["fishballCart", "coconutCart"]},
   "sources": ["https://en.wikipedia.org/wiki/Jeepney", "https://en.wikipedia.org/wiki/Nipa_hut", "https://business.inquirer.net/350677/designing-all-weather-homes-in-a-tropical-country"]
 }

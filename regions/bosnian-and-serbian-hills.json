@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "bosnian-and-serbian-hills",
+  "name": "The hills between Sava and Morava",
+  "vi": "Đồi núi giữa sông Sava và Morava",
+  "area": [[[45.9,16],[46.1,20.5],[44.7,22.2],[43,21.8],[43.3,20.2],[42.6,18.6],[45,16]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 5, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]}, {"kind": "gable", "w": 3, "colors": ["#a85038"]}, {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]}}
+}

@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "greek",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 7, "colors": ["#f6f4ee", "#ecebe4", "#ffffff"]},
+        {"kind": "court", "w": 0.7, "colors": ["#f6f4ee", "#ecebe4", "#ffffff"]},
+        {"kind": "dome", "w": 1.6, "colors": ["#2465b8", "#2f78c8"]},
+        {"kind": "hip", "w": 1.5, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "slope": 0.3}
+      ],
+      "walls": [
+        {"color": "#f7f5ee", "skin": "plaster"},
+        {"color": "#f2efe6", "skin": "plaster"},
+        {"color": "#fbfaf4", "skin": "plaster"},
+        {"color": "#eeeade", "skin": "plaster"}
+      ],
+      "things": [
+        {"kind": "solarHeater", "w": 4},
+        {"kind": "tank", "w": 1},
+        {"kind": "stair", "w": 1},
+        {"kind": "ac", "w": 1},
+        {"kind": "plants", "w": 1}
+      ],
+      "per": 1.2,
+      "rim": "#ffffff"
+    },
+    "tower": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#f6f4ee", "#ecebe4", "#ffffff"]}],
+      "things": [{"kind": "solarHeater", "w": 3}, {"kind": "ac", "w": 2}, {"kind": "stair", "w": 1}]
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "oliveTree", "w": 4}, {"kind": "cypress", "w": 3}, {"kind": "palm", "w": 1}],
+    "shrubs": [{"kind": "bougainvillea", "w": 5}, {"kind": "agave", "w": 1}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "cafeTable", "w": 5},
+      {"kind": "bench", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "motorbike", "w": 2},
+      {"kind": "bollard", "w": 1}
+    ],
+    "yard": [{"kind": "oliveTree", "w": 3}, {"kind": "bougainvillea", "w": 2}, {"kind": "waterTank", "w": 2}],
+    "crops": [{"kind": "oliveTree", "w": 5}, {"kind": "vineRow", "w": 3}, {"kind": "wheat", "w": 1}],
+    "wild": [{"kind": "oliveTree", "w": 2}, {"kind": "cypress", "w": 1}, {"kind": "lavender", "w": 0.5}],
+    "pole": {"kind": "utilityPole", "w": 1}
+  },
+  "local": {
+    "street": [{"kind": "parasolTable", "w": 3}, {"kind": "gelatoCart", "w": 1}],
+    "park": [{"kind": "parasolTable", "w": 1}],
+    "market": ["gelatoCart"],
+    "drop": ["cafeTable"]
+  }
+}

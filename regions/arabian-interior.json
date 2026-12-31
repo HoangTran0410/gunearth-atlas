@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "arabian-interior",
+  "name": "Inner Arabia",
+  "vi": "Nội địa Ả Rập",
+  "area": [[[31.5,37.5],[31.5,40],[29.2,46.5],[27.5,49],[26.7,50.4],[24.5,51],[19,52],[17.5,44],[19.5,40.5],[21.5,38.9],[28,35]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 9, "colors": ["#e0d4b4", "#d4c4a0", "#c8c4b8"]}, {"kind": "dome", "w": 0.5, "colors": ["#4c9a6c"]}], "things": [{"kind": "ac", "w": 5}, {"kind": "tank", "w": 2}, {"kind": "dish", "w": 2}]}}
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "yemen-highlands",
+  "name": "The highlands of south-west Arabia",
+  "vi": "Cao nguyên tây nam Ả Rập",
+  "area": [[[17.5,43],[19,52],[16.5,53],[14,49],[12.6,45.2],[12.5,43.5],[15.5,42.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 1, "colors": ["#c4825c", "#b26f4c", "#d09670"]}], "walls": [{"color": "#c88860", "skin": "mud"}, {"color": "#b87650", "skin": "mud"}, {"color": "#d8a078", "skin": "mud"}, {"color": "#cc946c", "skin": "mud"}], "rim": "#f6f2e8"}}
+}

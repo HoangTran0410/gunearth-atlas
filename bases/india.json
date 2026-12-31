@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "id": "india",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 9, "colors": ["#cdbb9c", "#bfa888", "#dccdb0", "#b07058"]},
+        {"kind": "court", "w": 1, "colors": ["#cdbb9c", "#bfa888", "#dccdb0", "#b07058"]}
+      ],
+      "things": [
+        {"kind": "tankBlack", "w": 5},
+        {"kind": "stair", "w": 2},
+        {"kind": "laundry", "w": 2},
+        {"kind": "dish", "w": 1},
+        {"kind": "tank", "w": 1}
+      ],
+      "per": 2,
+      "rim": "#e8ddc8"
+    },
+    "village": {
+      "roofs": [
+        {"kind": "flat", "w": 5, "colors": ["#cdbb9c", "#bfa888", "#dccdb0", "#b07058"]},
+        {"kind": "gable", "w": 3, "colors": ["#b56a48", "#9c5a40", "#c4845c"]},
+        {"kind": "gable", "w": 2, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "things": [{"kind": "tankBlack", "w": 2}, {"kind": "laundry", "w": 1}],
+      "per": 1
+    }
+  },
+  "plants": {
+    "trees": [
+      {"kind": "banyan", "w": 2},
+      {"kind": "flameTree", "w": 3},
+      {"kind": "tree", "w": 3},
+      {"kind": "palm", "w": 1},
+      {"kind": "frangipani", "w": 1}
+    ],
+    "shrubs": [{"kind": "bougainvillea", "w": 3}, {"kind": "bush", "w": 1}, {"kind": "banana", "w": 1}],
+    "street": [
+      {"kind": "autoRickshaw", "w": 4},
+      {"kind": "spiceStall", "w": 3},
+      {"kind": "streetFood", "w": 2},
+      {"kind": "motorbike", "w": 2},
+      {"kind": "waterTank", "w": 1},
+      {"kind": "trashCan", "w": 0.5}
+    ],
+    "yard": [{"kind": "waterTank", "w": 3}, {"kind": "waterJar", "w": 2}, {"kind": "satelliteDish", "w": 1}, {"kind": "banana", "w": 1}],
+    "crops": [{"kind": "ricePaddy", "w": 4}, {"kind": "wheat", "w": 3}, {"kind": "cornStalks", "w": 2}],
+    "wild": [{"kind": "banyan", "w": 0.3}, {"kind": "banana", "w": 1}, {"kind": "acacia", "w": 1}],
+    "pole": {"kind": "tangledPole", "w": 4}
+  },
+  "local": {"street": [{"kind": "chaiStall", "w": 3}, {"kind": "sugarcanePress", "w": 2}], "market": ["chaiStall", "sugarcanePress"]}
+}

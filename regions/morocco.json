@@ -62,5 +62,19 @@
     {"kind": "woodenChest", "room": "bed", "w": 3},
     {"kind": "charcoalBrazier", "room": "kitchen", "w": 4}
   ],
+  "always": {
+    "town": {
+      "roofs": [
+        {"kind": "court", "w": 4, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "flat", "w": 6, "colors": ["#c4825c", "#b26f4c", "#d09670", "#d8b48c"]}
+      ]
+    },
+    "village": {
+      "roofs": [
+        {"kind": "court", "w": 3, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "flat", "w": 7, "colors": ["#c4825c", "#b26f4c", "#d09670"]}
+      ]
+    }
+  },
   "sources": ["https://en.wikipedia.com/wiki/Moroccan_Riad", "https://www.villanovo.com/magazine/morocco/marrakech/article-why-is-marrakech-called-the-red-city", "https://www.lejardinsecretmarrakech.com/en/blog/zellige-and-carved-plaster-the-art-of-detail-in-moroccan-architecture/37/"]
 }

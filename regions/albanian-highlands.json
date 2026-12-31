@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "albanian-highlands",
+  "name": "The southern Balkan uplands",
+  "vi": "Vùng cao nam Balkan",
+  "area": [[[43.3,20.2],[43,21.8],[42.2,23],[40.9,23],[40.8,21],[39.7,20],[41,19.4],[42.2,19.6],[42.45,18.9]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 6, "colors": ["#c46238"]}, {"kind": "flat", "w": 3, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}], "things": [{"kind": "tank", "w": 1}, {"kind": "dish", "w": 1}]}}
+}

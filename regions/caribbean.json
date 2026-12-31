@@ -53,5 +53,11 @@
     {"kind": "charcoalBrazier", "room": "kitchen", "w": 2},
     {"kind": "woodenChest", "room": "bed", "w": 1}
   ],
+  "local": {
+    "street": [{"kind": "coconutCart", "w": 3}],
+    "yard": [{"kind": "dominoTable", "w": 1}, {"kind": "planter", "w": 2}],
+    "park": [{"kind": "dominoTable", "w": 1}, {"kind": "bench", "w": 2}],
+    "market": ["coconutCart"]
+  },
   "sources": ["https://en.wikipedia.org/wiki/Chattel_house", "https://en.wikipedia.org/wiki/Old_San_Juan", "https://theculturetrip.com/north-america/caribbean/cuba/articles/vivid-expressions-color-blocking-in-cuba", "https://www.nationalgeographic.com/travel/article/old-havana-world-heritage-site"]
 }

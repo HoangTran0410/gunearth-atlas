@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "arab",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]},
+        {"kind": "court", "w": 1, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]},
+        {"kind": "dome", "w": 0.6, "colors": ["#eadcb8", "#5f9a8c"]}
+      ],
+      "walls": [
+        {"color": "#e2cda2", "skin": "plaster"},
+        {"color": "#d5bc8e", "skin": "plaster"},
+        {"color": "#ecdcbc", "skin": "plaster"},
+        {"color": "#c7a676", "skin": "plaster"}
+      ],
+      "things": [{"kind": "dish", "w": 4}, {"kind": "tank", "w": 2}, {"kind": "laundry", "w": 1}, {"kind": "ac", "w": 1}, {"kind": "stair", "w": 1}],
+      "per": 1.8
+    },
+    "village": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c", "#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "court", "w": 2, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]},
+        {"kind": "dome", "w": 0.5, "colors": ["#d8c094"]}
+      ],
+      "things": [{"kind": "dish", "w": 1}, {"kind": "laundry", "w": 1}, {"kind": "tank", "w": 1}],
+      "per": 0.9
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "datePalm", "w": 5}, {"kind": "oliveTree", "w": 2}, {"kind": "flameTree", "w": 1}, {"kind": "cypress", "w": 1}],
+    "shrubs": [{"kind": "bougainvillea", "w": 3}, {"kind": "planter", "w": 2}, {"kind": "agave", "w": 1}],
+    "street": [
+      {"kind": "spiceStall", "w": 3},
+      {"kind": "cafeTable", "w": 2},
+      {"kind": "motorbike", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "fountain", "w": 0.3},
+      {"kind": "bench", "w": 1}
+    ],
+    "yard": [{"kind": "datePalm", "w": 2}, {"kind": "satelliteDish", "w": 4}, {"kind": "waterTank", "w": 3}, {"kind": "waterJar", "w": 1}],
+    "crops": [{"kind": "datePalm", "w": 3}, {"kind": "wheat", "w": 3}, {"kind": "cornStalks", "w": 1}],
+    "wild": [{"kind": "datePalm", "w": 0.5}, {"kind": "agave", "w": 0.5}],
+    "pole": {"kind": "utilityPole", "w": 1}
+  },
+  "local": {"street": [{"kind": "juiceCart", "w": 3}, {"kind": "sabilFountain", "w": 1}], "market": ["juiceCart"], "drop": ["fountain"]}
+}

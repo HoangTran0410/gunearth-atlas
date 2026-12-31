@@ -63,5 +63,10 @@
     {"kind": "woodenChest", "room": "bed", "w": 4},
     {"kind": "samovar", "room": "kitchen", "w": 3}
   ],
+  "local": {
+    "street": [{"kind": "samovarStall", "w": 3}],
+    "park": [{"kind": "dominoTable", "w": 1}, {"kind": "bench", "w": 2}],
+    "market": ["samovarStall"]
+  },
   "sources": ["https://en.wikipedia.org/wiki/Tapchan", "https://www.advantour.com/us/uzbekistan/traditions/makhalla.htm", "https://qcat.wocat.net/en/wocat/technologies/view/permalink/7592"]
 }

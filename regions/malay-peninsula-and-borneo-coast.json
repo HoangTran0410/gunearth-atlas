@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "malay-peninsula-and-borneo-coast",
+  "name": "The southern Malay peninsula and north Borneo",
+  "vi": "Nam bán đảo Mã Lai và bắc Borneo",
+  "area": [[[6.6,100],[6.3,101.8],[5.8,102.6],[1.2,104.6],[1.1,103.4],[3,101],[5.5,100]],
+    [[7.4,116.8],[5.5,119.4],[4.2,117.8],[1,111],[1.2,109.5],[2.2,109.6],[5,114]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 3, "colors": ["#bc4c30", "#2f6c8c", "#3f7c5c"]}, {"kind": "gable", "w": 3, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]}, {"kind": "flat", "w": 3, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}], "things": [{"kind": "tankBlue", "w": 2}, {"kind": "ac", "w": 3}, {"kind": "dish", "w": 1}], "per": 1.5}}
+}

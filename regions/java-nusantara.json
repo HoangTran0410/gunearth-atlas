@@ -63,5 +63,6 @@
     {"kind": "mosquitoNetBed", "room": "bed", "w": 3},
     {"kind": "wokStove", "room": "kitchen", "w": 4}
   ],
+  "local": {"street": [{"kind": "noodleCart", "w": 6}], "market": ["noodleCart"]},
   "sources": ["https://en.wikipedia.org/wiki/Joglo", "https://indonesiadesign.com/story/the-history-of-java-vernacular-residential-architecture-simplified", "https://en.wikipedia.org/wiki/Javanese_architecture"]
 }

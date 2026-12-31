@@ -61,5 +61,6 @@
     {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
     {"kind": "table", "room": "kitchen", "w": 4}
   ],
+  "local": {"street": [{"kind": "cornCart", "w": 3}, {"kind": "paletaCart", "w": 2}], "market": ["cornCart", "paletaCart", "textileStall"]},
   "sources": ["https://www.juliusbaer.com/en/insights/future-cities/running-out-of-water-in-a-liquid-paradise/", "https://mexiconewsdaily.com/news/jacarandas-are-blooming-in-mexico-city", "https://mexconnect.com/?p=3564"]
 }

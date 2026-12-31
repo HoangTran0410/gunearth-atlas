@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "id": "britain",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 8, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate", "slope": 0.8},
+        {"kind": "gable", "w": 2, "colors": ["#8a4a3a", "#9c5640"]},
+        {"kind": "flat", "w": 1, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "walls": [
+        {"color": "#a4553c", "skin": "brick"},
+        {"color": "#8f4834", "skin": "brick"},
+        {"color": "#c2a678", "skin": "brick"},
+        {"color": "#7e4436", "skin": "brick"},
+        {"color": "#ebe6da", "skin": "plaster"}
+      ],
+      "things": [{"kind": "chimney", "w": 8}, {"kind": "skylight", "w": 1}, {"kind": "dish", "w": 1}],
+      "per": 0.9,
+      "onSlope": 0.95
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "planeTree", "w": 3}, {"kind": "tree", "w": 4}],
+    "shrubs": [{"kind": "hedge", "w": 4}, {"kind": "bush", "w": 2}],
+    "street": [
+      {"kind": "phoneBox", "w": 2},
+      {"kind": "pillarBox", "w": 2},
+      {"kind": "bollard", "w": 3},
+      {"kind": "busShelter", "w": 2},
+      {"kind": "wheelieBin", "w": 2},
+      {"kind": "bench", "w": 1},
+      {"kind": "streetSign", "w": 1}
+    ],
+    "yard": [{"kind": "hedge", "w": 5}, {"kind": "wheelieBin", "w": 3}, {"kind": "picnicTable", "w": 1}],
+    "crops": [{"kind": "wheat", "w": 5}, {"kind": "haybale", "w": 2}, {"kind": "cornStalks", "w": 1}],
+    "wild": [{"kind": "fern", "w": 1}]
+  },
+  "local": {"street": [{"kind": "flowerBarrow", "w": 2}], "market": ["flowerBarrow", "hotDogStand"], "lamp": {"kind": "lanternPost", "share": 0.55}}
+}

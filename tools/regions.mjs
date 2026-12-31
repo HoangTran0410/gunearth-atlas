@@ -1,5 +1,6 @@
 // Checks regions/*.json and things/*.json against REGIONS.md: node tools/regions.mjs [id ...]
 import { readdirSync, readFileSync } from 'node:fs';
+import { ringsOk } from './area.mjs';
 const common = JSON.parse(readFileSync('regions/common.json', 'utf8'));
 const load = (dir) =>
   new Map(
@@ -15,6 +16,8 @@ const load = (dir) =>
   );
 const regions = load('regions');
 const things = load('things');
+// an area with one of these says what its streets look like; without any it only gives a base, or what is seen from above
+const DETAIL = 'paves kerb walls roofs homes windows trees shrubs street yard crops home'.split(' ');
 const only = new Set(process.argv.slice(2));
 const COL = /^#[0-9a-f]{6}$/;
 const GROUPS = ['pave', 'roof', 'homes', 'window', 'tree', 'shrub', 'street', 'yard', 'crop', 'home'];
@@ -22,7 +25,7 @@ const SKINS = ['plaster', 'brick', 'boards', 'stone', 'panel', 'glass', 'mud', '
 const SHAPES = ['gable', 'hip', 'pyramid', 'sweep', 'mansard', 'flat', 'shed', 'cone', 'vault', 'dome'];
 const WHERE = ['walk', 'lane', 'square', 'seafront', 'yard'];
 const ROOMS = ['living', 'bed', 'kitchen', 'bath', 'any'];
-const KEYS = 'format id name vi base area tell paves kerb roads walls roofs homes windows trees shrubs street yard crops home sources note'.split(' ');
+const KEYS = 'format id name vi base area tell paves kerb roads walls roofs homes windows trees shrubs street yard crops home above always local sources note'.split(' ');
 const used = new Set();
 let bad = 0;
 const report = (kind, id, errs) => {
@@ -60,9 +63,14 @@ for (const [id, r] of regions) {
   if (r.format !== 1 || r.id !== id) e.push('format / id');
   if (!r.name || !r.vi) e.push('name / vi');
   if (r.base && !common.bases.includes(r.base) && !regions.has(r.base)) e.push(`base ${r.base}`);
-  if (!r.area?.length || !r.area.every((g) => g.length >= 3 && g.length <= 24 && g.every(([a, b]) => Math.abs(a) <= 90 && Math.abs(b) <= 180))) e.push('area');
-  if (!(r.tell?.length >= 3 && r.tell.length <= 6)) e.push('tell: 3 to 6');
-  if (!r.sources?.length) e.push('sources');
+  if (!ringsOk(r.area)) e.push('area: rings of 3 to 64 [lat, lon] points that enclose something');
+  if (DETAIL.some((k) => r[k])) {
+    if (!(r.tell?.length >= 3 && r.tell.length <= 6)) e.push('tell: 3 to 6');
+    if (!r.sources?.length) e.push('sources');
+  } else if (!r.base && !r.above && !r.roads && !r.local && !r.always) e.push('an area that says nothing');
+  const g = r.roads?.gutter;
+  if (g && !(COL.test(g.color) && g.width > 0 && (g.lines === 1 || g.lines === 2))) e.push('roads.gutter: color, width, lines 1 or 2');
+  for (const k of ['tint', 'mid']) if (r.roads?.[k] && !COL.test(r.roads[k])) e.push(`roads.${k}: colour`);
   const w = (x, at) => x.w >= 0.2 && x.w <= 10 || e.push(`${at}: w`);
   const cols = (c, at) => (Array.isArray(c) && c.length && c.every((x) => COL.test(x))) || e.push(`${at}: colors`);
   for (const p of r.paves ?? []) (kind(p.kind, 'pave', 'paves'), w(p, 'paves'), cols(p.colors, 'paves'), p.where && !WHERE.includes(p.where) && e.push(`where ${p.where}`));

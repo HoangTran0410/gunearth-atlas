@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "mediterranean",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"},
+        {"kind": "hip", "w": 4, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 1.5, "colors": ["#b4785c", "#c0b09a"]}
+      ],
+      "walls": [
+        {"color": "#e7bc78", "skin": "plaster"},
+        {"color": "#d8955e", "skin": "plaster"},
+        {"color": "#f0dcb4", "skin": "plaster"},
+        {"color": "#c97c5a", "skin": "plaster"},
+        {"color": "#eacb92", "skin": "plaster"}
+      ],
+      "things": [{"kind": "chimney", "w": 3}, {"kind": "ac", "w": 1}, {"kind": "dish", "w": 1}, {"kind": "plants", "w": 1}],
+      "per": 0.8,
+      "onSlope": 0.4
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "planeTree", "w": 3}, {"kind": "cypress", "w": 2}, {"kind": "oliveTree", "w": 2}, {"kind": "palm", "w": 1}],
+    "shrubs": [{"kind": "bougainvillea", "w": 3}, {"kind": "lavender", "w": 2}, {"kind": "agave", "w": 1}, {"kind": "planter", "w": 2}],
+    "street": [
+      {"kind": "cafeTable", "w": 5},
+      {"kind": "fountain", "w": 0.5},
+      {"kind": "bollard", "w": 2},
+      {"kind": "bench", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "motorbike", "w": 1}
+    ],
+    "yard": [{"kind": "oliveTree", "w": 2}, {"kind": "cypress", "w": 1}, {"kind": "lavender", "w": 1}, {"kind": "woodPile", "w": 1}],
+    "crops": [{"kind": "vineRow", "w": 5}, {"kind": "oliveTree", "w": 3}, {"kind": "wheat", "w": 2}, {"kind": "sunflower", "w": 2}],
+    "wild": [{"kind": "oliveTree", "w": 2}, {"kind": "cypress", "w": 1}, {"kind": "lavender", "w": 1}, {"kind": "agave", "w": 0.5}]
+  },
+  "local": {
+    "street": [{"kind": "gelatoCart", "w": 2}, {"kind": "parasolTable", "w": 3}],
+    "park": [{"kind": "parasolTable", "w": 1}],
+    "market": ["gelatoCart", "flowerBarrow"],
+    "drop": ["cafeTable"]
+  }
+}

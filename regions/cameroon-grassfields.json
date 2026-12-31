@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "cameroon-grassfields",
+  "name": "The Cameroon grassfields and coast",
+  "vi": "Cao nguyên và bờ biển Cameroon",
+  "area": [[[10,13],[10.5,15.5],[5,15.5],[2,15],[2.2,9.5],[4.2,8.5],[6.8,9]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 4, "colors": ["#8c4c34", "#a4aaac"], "cover": "metalSheet", "slope": 0.45}, {"kind": "gable", "w": 5, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}]}}
+}

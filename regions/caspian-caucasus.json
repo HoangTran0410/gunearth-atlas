@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "caspian-caucasus",
+  "name": "The Caspian side of the Caucasus",
+  "vi": "Phía Caspi của Kavkaz",
+  "area": [[[41.9,46.5],[41.9,48.6],[40.4,50.5],[38.5,49],[39,46.8],[41.1,46.3]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 6, "colors": ["#c4b49c", "#9c968a"]}, {"kind": "hip", "w": 3, "colors": ["#9c4a38"], "cover": "metalSheet"}], "walls": [{"color": "#e2cda2", "skin": "plaster"}, {"color": "#d5bc8e", "skin": "plaster"}, {"color": "#ecdcbc", "skin": "plaster"}, {"color": "#c7a676", "skin": "plaster"}], "things": [{"kind": "tank", "w": 1}, {"kind": "dish", "w": 2}, {"kind": "ac", "w": 1}]}}
+}

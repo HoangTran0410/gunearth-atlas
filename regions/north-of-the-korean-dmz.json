@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "north-of-the-korean-dmz",
+  "name": "North of the Korean demilitarised zone",
+  "vi": "Phía bắc khu phi quân sự Triều Tiên",
+  "area": [[[42.9,129.9],[42.4,130.7],[38.6,128.4],[38.3,127.5],[37.9,126.6],[37.75,126],[38,124.6],[40.1,124.3],[41.5,126.5],[42.2,128.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 5, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}, {"kind": "gable", "w": 5, "colors": ["#6c747c", "#9c5040"], "cover": "roundTiles"}], "things": [{"kind": "chimney", "w": 1}, {"kind": "solar", "w": 1}], "per": 0.5}},
+  "roads": {"mid": "#d4d4cd"}
+}

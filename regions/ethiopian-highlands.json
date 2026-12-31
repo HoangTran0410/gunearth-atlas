@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "ethiopian-highlands",
+  "name": "The Ethiopian highlands",
+  "vi": "Cao nguyên Ethiopia",
+  "area": [[[14.8,37],[14.2,40.5],[9.5,43],[6,43],[4.5,38],[6,35],[12,35.5]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 8, "colors": ["#aab0b4", "#c0c4c6", "#8c6c54"], "cover": "metalSheet", "slope": 0.45}, {"kind": "flat", "w": 1.5, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}], "walls": [{"color": "#b8c8a8", "skin": "plaster"}, {"color": "#d8c0a0", "skin": "plaster"}, {"color": "#9cbcc8", "skin": "plaster"}, {"color": "#d8a890", "skin": "plaster"}]}}
+}

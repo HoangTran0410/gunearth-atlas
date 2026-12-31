@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "polar",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 9, "colors": ["#3c444c", "#c8d0d8", "#8c3428"], "cover": "metalSheet", "slope": 0.8},
+        {"kind": "flat", "w": 1, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "things": [{"kind": "chimney", "w": 1}, {"kind": "vent", "w": 1}],
+      "onSlope": 0.6
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "snowSpruce", "w": 3}, {"kind": "birchTree", "w": 1}],
+    "shrubs": [{"kind": "snowDrift", "w": 1}],
+    "street": [{"kind": "streetSign", "w": 1}, {"kind": "bollard", "w": 1}, {"kind": "trashCan", "w": 1}, {"kind": "bench", "w": 1}],
+    "yard": [{"kind": "woodPile", "w": 4}, {"kind": "satelliteDish", "w": 1}, {"kind": "waterTank", "w": 1}],
+    "crops": [{"kind": "woodPile", "w": 1}],
+    "wild": [{"kind": "snowDrift", "w": 1}]
+  }
+}

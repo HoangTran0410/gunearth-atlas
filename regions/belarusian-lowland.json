@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "belarusian-lowland",
+  "name": "The Belarusian lowland",
+  "vi": "Đồng bằng Belarus",
+  "area": [[[56,28.2],[55.5,31],[53,32.5],[51.5,30.5],[51.7,24],[53.9,23.5],[54,26],[55.7,26.6]]],
+  "above": {"town": {"walls": [{"color": "#dcd8c8", "skin": "panel"}, {"color": "#b8c8b8", "skin": "panel"}, {"color": "#d8c8a8", "skin": "panel"}, {"color": "#c8b8b8", "skin": "panel"}]}}
+}

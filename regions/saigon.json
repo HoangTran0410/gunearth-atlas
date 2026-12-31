@@ -58,5 +58,13 @@
     {"kind": "claypotStove", "room": "kitchen", "w": 1},
     {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
+  "always": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#bc3f2c", "#a63526", "#cb5535", "#4f8c6c", "#b8bcbc"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 5, "colors": ["#c4bcac", "#aca494", "#bc7860"]}
+      ]
+    }
+  },
   "sources": ["https://news.tuoitre.vn/age-old-trees-add-unique-touch-to-saigon-streets-photos-10343940.htm", "https://news.tuoitre.vn/tamarinds-an-integrated-part-of-saigon-10347658.htm", "https://en.wikipedia.org/wiki/Tube_house"]
 }

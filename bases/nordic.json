@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "id": "nordic",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#9c3b29", "#2e3238", "#8a3426", "#3c4046"], "slope": 0.9},
+        {"kind": "gable", "w": 2, "colors": ["#26292e", "#8c3020"], "cover": "metalSheet", "slope": 0.7},
+        {"kind": "flat", "w": 1.5, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "walls": [
+        {"color": "#a83426", "skin": "boards"},
+        {"color": "#9c2f24", "skin": "boards"},
+        {"color": "#e0a834", "skin": "boards"},
+        {"color": "#eeeade", "skin": "boards"},
+        {"color": "#5a7a92", "skin": "boards"}
+      ],
+      "things": [{"kind": "chimney", "w": 3}, {"kind": "skylight", "w": 1}, {"kind": "vent", "w": 1}],
+      "per": 0.8,
+      "onSlope": 0.6,
+      "ridge": "#d8d4c8"
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "birchTree", "w": 4}, {"kind": "pine", "w": 3}, {"kind": "tree", "w": 1}],
+    "shrubs": [{"kind": "bush", "w": 2}, {"kind": "hedge", "w": 1}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "busShelter", "w": 2},
+      {"kind": "bikeRack", "w": 2},
+      {"kind": "bench", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "streetSign", "w": 1},
+      {"kind": "bollard", "w": 1}
+    ],
+    "yard": [{"kind": "woodPile", "w": 4}, {"kind": "wheelieBin", "w": 2}, {"kind": "picnicTable", "w": 1}],
+    "crops": [{"kind": "wheat", "w": 3}, {"kind": "haybale", "w": 2}],
+    "wild": [{"kind": "birchTree", "w": 2}, {"kind": "pine", "w": 1}]
+  },
+  "local": {"street": [{"kind": "hotDogStand", "w": 3}], "market": ["hotDogStand", "flowerBarrow"]}
+}

@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "american-northeast",
+  "name": "The north-east of North America",
+  "vi": "Đông Bắc Bắc Mỹ",
+  "base": "usEast",
+  "area": [[[45,-80.6],[45,-69.8],[38.5,-69.8],[38.5,-80.6]],
+    [[42.2,-88],[42.2,-87.4],[41.4,-87.4],[41.4,-88]]]
+}

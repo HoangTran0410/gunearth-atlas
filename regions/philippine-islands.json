@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "philippine-islands",
+  "name": "The Philippine islands",
+  "vi": "Quần đảo Philippines",
+  "base": "thai",
+  "area": [[[21.5,116.8],[21.5,127],[4.5,127],[4.5,116.8]]]
+}

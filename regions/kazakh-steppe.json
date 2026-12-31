@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "kazakh-steppe",
+  "name": "The Kazakh steppe",
+  "vi": "Thảo nguyên Kazakh",
+  "area": [[[51.5,50],[55,68],[52,78],[49,87],[45,82],[42.5,79],[42.5,71],[42,69],[45,61],[45.5,52]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 5, "colors": ["#52565c", "#60615d", "#494c50"]}, {"kind": "hip", "w": 4, "colors": ["#3f7cb8", "#4f8c6c", "#a84a34"], "cover": "metalSheet"}]}}
+}

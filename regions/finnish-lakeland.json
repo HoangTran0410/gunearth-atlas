@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "finnish-lakeland",
+  "name": "The Finnish lake land",
+  "vi": "Vùng hồ Phần Lan",
+  "area": [[[65.8,24.2],[69,21],[70,28],[68,29],[63,31.5],[60.4,28],[59.8,23],[60.3,19.3],[63,21]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#30343a", "#6c3830"], "cover": "metalSheet", "slope": 0.6}, {"kind": "gable", "w": 3, "colors": ["#3c4046", "#8c3b29"]}, {"kind": "flat", "w": 2.5, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}], "walls": [{"color": "#c8a870", "skin": "boards"}, {"color": "#a84030", "skin": "boards"}, {"color": "#e8e4d8", "skin": "boards"}, {"color": "#7c8c7c", "skin": "boards"}, {"color": "#d8b060", "skin": "boards"}]}}
+}

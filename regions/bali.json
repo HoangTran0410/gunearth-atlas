@@ -56,5 +56,6 @@
     {"kind": "carvedScreen", "room": "bed", "w": 2},
     {"kind": "wokStove", "room": "kitchen", "w": 3}
   ],
+  "local": {"street": [{"kind": "noodleCart", "w": 3}], "market": ["noodleCart"]},
   "sources": ["https://en.wikipedia.org/wiki/Balinese_architecture", "https://en.wikipedia.org/wiki/Candi_bentar", "https://en.wikipedia.org/wiki/Penjor"]
 }

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "formosa",
+  "name": "The island of Taiwan",
+  "vi": "Đảo Đài Loan",
+  "area": [[[25.5,121.5],[25,122.2],[21.8,121],[22.5,120],[24,120]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 5, "colors": ["#a8a8a0", "#7c9c8c"]}, {"kind": "gable", "w": 5, "colors": ["#3f8c5c", "#bc4430", "#3f74b0"], "cover": "metalSheet", "slope": 0.3}], "things": [{"kind": "tank", "w": 6}, {"kind": "solarHeater", "w": 1}, {"kind": "ac", "w": 1}, {"kind": "vent", "w": 1}], "per": 2.2}}
+}

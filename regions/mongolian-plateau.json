@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "mongolian-plateau",
+  "name": "The Mongolian plateau",
+  "vi": "Cao nguyên Mông Cổ",
+  "area": [[[49.2,87.8],[52,99],[50.2,107],[49.5,116],[46.7,119.8],[44.5,111.5],[41.8,105],[42.7,96],[45.2,90.7]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#b44030", "#3f6ca8", "#4f8c5c"], "cover": "metalSheet"}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}]}}
+}

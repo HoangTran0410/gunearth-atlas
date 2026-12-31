@@ -52,5 +52,10 @@
     {"kind": "lowDivan", "room": "living", "w": 2},
     {"kind": "table", "room": "living", "w": 4}
   ],
+  "local": {
+    "street": [{"kind": "juiceCart", "w": 1}, {"kind": "samovarStall", "w": 1}],
+    "yard": [{"kind": "sweepWell", "w": 1}, {"kind": "woodPile", "w": 3}],
+    "market": ["samovarStall", "juiceCart"]
+  },
   "sources": ["https://en.wikipedia.com/wiki/Old_Tbilisi", "https://www.inyourpocket.com/georgia/tbilisi/venues/old-town", "https://mg.co.za/thought-leader/the-diplomat/2025-10-30-tbilisi-s-top-sights-and-hidden-treasures/"]
 }

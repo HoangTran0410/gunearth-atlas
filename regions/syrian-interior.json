@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "syrian-interior",
+  "name": "The Syrian interior",
+  "vi": "Nội địa Syria",
+  "area": [[[36.9,36.3],[37.2,42.2],[34.5,41],[32.8,37.5],[33.6,36.1],[35.5,36.1]]],
+  "above": {"town": {"things": [{"kind": "dish", "w": 5}, {"kind": "tank", "w": 3}, {"kind": "tankBlack", "w": 1}, {"kind": "laundry", "w": 1}]}}
+}

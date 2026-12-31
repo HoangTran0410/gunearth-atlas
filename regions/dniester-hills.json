@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "dniester-hills",
+  "name": "The Dniester hills",
+  "vi": "Đồi sông Dniester",
+  "area": [[[48.5,26.7],[48.2,28.3],[46.4,30.2],[45.5,28.3],[47,28.1]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 4, "colors": ["#8c969c", "#8a4034"], "cover": "metalSheet"}, {"kind": "gable", "w": 3, "colors": ["#9c9c96"], "cover": "slate"}, {"kind": "flat", "w": 3, "colors": ["#52565c", "#60615d", "#494c50"]}], "walls": [{"color": "#e8ecf0", "skin": "plaster"}, {"color": "#c8dce8", "skin": "plaster"}, {"color": "#f0e8d0", "skin": "plaster"}]}}
+}

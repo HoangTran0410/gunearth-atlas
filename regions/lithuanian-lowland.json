@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "lithuanian-lowland",
+  "name": "The Niemen lowland",
+  "vi": "Đồng bằng sông Niemen",
+  "area": [[[56.4,21],[56.2,26.6],[54,26],[53.9,23.5],[55.3,21]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#a84430", "#6c3428"]}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}]}}
+}

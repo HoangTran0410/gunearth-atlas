@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "gulf",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 9, "colors": ["#dccfae", "#d0ccc0", "#eae2cc"]},
+        {"kind": "dome", "w": 1, "colors": ["#f0ead8", "#4f9c94", "#c8a456"]}
+      ],
+      "things": [{"kind": "ac", "w": 5}, {"kind": "tank", "w": 2}, {"kind": "dish", "w": 1}],
+      "per": 1.7,
+      "rim": "#f2ead4"
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "datePalm", "w": 8}, {"kind": "flameTree", "w": 1}, {"kind": "bougainvillea", "w": 1}],
+    "shrubs": [{"kind": "bougainvillea", "w": 3}, {"kind": "hedge", "w": 2}, {"kind": "planter", "w": 2}],
+    "street": [
+      {"kind": "busShelter", "w": 2},
+      {"kind": "bollard", "w": 3},
+      {"kind": "trashCan", "w": 2},
+      {"kind": "bench", "w": 1},
+      {"kind": "streetSign", "w": 1}
+    ],
+    "yard": [{"kind": "satelliteDish", "w": 3}, {"kind": "waterTank", "w": 3}, {"kind": "datePalm", "w": 3}],
+    "crops": [{"kind": "datePalm", "w": 5}, {"kind": "wheat", "w": 1}],
+    "wild": [{"kind": "datePalm", "w": 0.5}]
+  },
+  "local": {"street": [{"kind": "juiceCart", "w": 2}, {"kind": "sabilFountain", "w": 1}], "park": [{"kind": "sabilFountain", "w": 1}]}
+}

@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "id": "turkey",
+  "above": {
+    "town": {
+      "roofs": [{"kind": "hip", "w": 7, "colors": ["#bc5434", "#a8462c", "#cc6a42"]}, {"kind": "flat", "w": 3, "colors": ["#b8b0a0", "#a49c90"]}],
+      "things": [{"kind": "solarHeater", "w": 5}, {"kind": "dish", "w": 1}, {"kind": "tank", "w": 1}],
+      "per": 1.5,
+      "onSlope": 0.45
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "planeTree", "w": 4}, {"kind": "cypress", "w": 2}, {"kind": "oliveTree", "w": 2}, {"kind": "tree", "w": 1}],
+    "shrubs": [{"kind": "bush", "w": 1}, {"kind": "planter", "w": 2}, {"kind": "bougainvillea", "w": 1}],
+    "street": [
+      {"kind": "cafeTable", "w": 4},
+      {"kind": "spiceStall", "w": 2},
+      {"kind": "newsKiosk", "w": 1},
+      {"kind": "fountain", "w": 0.5},
+      {"kind": "bench", "w": 1},
+      {"kind": "trashCan", "w": 1}
+    ],
+    "yard": [{"kind": "satelliteDish", "w": 2}, {"kind": "waterTank", "w": 2}, {"kind": "oliveTree", "w": 2}],
+    "crops": [{"kind": "wheat", "w": 4}, {"kind": "oliveTree", "w": 2}, {"kind": "vineRow", "w": 2}, {"kind": "sunflower", "w": 2}],
+    "wild": [{"kind": "oliveTree", "w": 1}, {"kind": "cypress", "w": 0.5}],
+    "pole": {"kind": "utilityPole", "w": 1}
+  },
+  "local": {
+    "street": [{"kind": "juiceCart", "w": 2}, {"kind": "sabilFountain", "w": 1}, {"kind": "pretzelCart", "w": 2}, {"kind": "samovarStall", "w": 1}],
+    "market": ["pretzelCart", "juiceCart", "samovarStall"]
+  }
+}

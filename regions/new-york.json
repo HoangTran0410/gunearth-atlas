@@ -46,5 +46,13 @@
     {"kind": "wardrobe", "room": "bed", "w": 4},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "always": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]},
+        {"kind": "flat", "w": 2, "colors": ["#d2d2cc", "#a45c48"]}
+      ]
+    }
+  },
   "sources": ["https://www.nyc.gov/assets/lpc/downloads/pdf/lp_rhmanual.pdf", "https://www.vitalcitynyc.org/nyc-wooden-water-tanks-architecture-history/", "https://www.redfin.com/blog/brownstone-house/"]
 }

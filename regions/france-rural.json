@@ -4,7 +4,7 @@
   "name": "French towns and countryside",
   "vi": "Làng quê và thị trấn nước Pháp",
   "base": "paris",
-  "area": [[[48.65, -1.8], [48.65, 7.6], [47.5, 7.5], [44.0, 6.8], [42.7, 3.0], [43.3, -1.7], [46.0, -1.5]], [[50.9, 2.65], [49.5, 7.9], [48.65, 7.9], [48.65, 2.65]]],
+  "area": [[[48.65, -1.8], [48.65, 7.6], [47.5, 7.5], [44.0, 6.8], [42.7, 3.0], [43.3, -1.7], [46.0, -1.5]], [[50.45, 2.4], [49.95, 4.2], [49.5, 7.9], [48.65, 7.9], [48.65, 2.4]]],
   "tell": ["pale limestone and render houses", "brown tile or dark slate roofs", "painted shutters", "poplar rows"],
   "paves": [
     {"kind": "slab", "colors": ["#b6b0a3"], "w": 6},

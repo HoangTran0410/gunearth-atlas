@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "arabian-gulf-shore",
+  "name": "The shores of the Gulf",
+  "vi": "Ven vịnh Ba Tư",
+  "base": "gulf",
+  "area": [[[30.5,46.5],[30.5,49],[27,52],[26,56.5],[23,59],[22,56.5],[22,46.5]]]
+}

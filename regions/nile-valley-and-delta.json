@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "nile-valley-and-delta",
+  "name": "The Nile valley and delta",
+  "vi": "Thung lũng và châu thổ sông Nile",
+  "area": [[[31.8,25],[31.6,34.2],[29.5,34.9],[27.5,34.3],[22,36.8],[22,25]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 1, "colors": ["#c4a47c", "#b0947c", "#d0b48c"]}], "walls": [{"color": "#b4724c", "skin": "brick"}, {"color": "#a4644a", "skin": "brick"}, {"color": "#d8c098", "skin": "plaster"}, {"color": "#e4d0a8", "skin": "plaster"}], "things": [{"kind": "dish", "w": 6}, {"kind": "laundry", "w": 2}, {"kind": "stair", "w": 1}, {"kind": "tank", "w": 1}], "per": 2.6}}
+}

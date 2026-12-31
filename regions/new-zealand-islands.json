@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "new-zealand-islands",
+  "name": "The islands of New Zealand",
+  "vi": "Quần đảo New Zealand",
+  "area": [[[-34,172],[-37,179.5],[-47.5,169],[-47,165.5],[-40,172]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#9c3c30", "#3f6c54", "#4a525c", "#c8ccce"], "cover": "metalSheet", "slope": 0.6}, {"kind": "hip", "w": 4, "colors": ["#c8ccce", "#525c66", "#9a3f30", "#8a9a8c"], "cover": "metalSheet"}, {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}], "walls": [{"color": "#eeeae0", "skin": "boards"}, {"color": "#c8d8dc", "skin": "boards"}, {"color": "#d8c8a0", "skin": "boards"}, {"color": "#9cac9c", "skin": "boards"}]}}
+}

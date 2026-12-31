@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "persian-plateau",
+  "name": "The Persian plateau",
+  "vi": "Cao nguyên Ba Tư",
+  "area": [[[39.6,44.5],[39,48],[37.3,50],[37.8,56],[36.5,61],[31,61.5],[25.3,61.5],[27,56],[27.8,52],[30,49],[33,46.5],[35.5,46],[37,44.8]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 9, "colors": ["#bfa47c", "#a89478", "#cbb48c", "#9c9a92"]}, {"kind": "dome", "w": 1.2, "colors": ["#3a9ca0", "#c8ac80"]}], "walls": [{"color": "#d0a870", "skin": "brick"}, {"color": "#c09058", "skin": "brick"}, {"color": "#c8a478", "skin": "mud"}], "things": [{"kind": "ac", "w": 5}, {"kind": "vent", "w": 2}, {"kind": "tank", "w": 1}]}}
+}

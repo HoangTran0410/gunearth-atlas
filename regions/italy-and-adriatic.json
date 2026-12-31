@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "italy-and-adriatic",
+  "name": "Italy and the Adriatic",
+  "vi": "Ý và biển Adriatic",
+  "base": "mediterranean",
+  "area": [[[44,4.5],[45.8,6.5],[45.8,13.8],[45,15.5],[43,19.5],[40,19.8],[36,15.5],[36.5,11],[39,8],[41,7.5],[43.3,4.5]]]
+}

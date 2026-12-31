@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "aegean",
+  "name": "The Aegean and southern Greece",
+  "vi": "Biển Aegea và nam Hy Lạp",
+  "base": "greek",
+  "area": [[[39.3,19.5],[39.3,23],[39.8,25.5],[39,26.5],[37.5,27],[36,28.4],[34.5,27],[34.5,23],[36.3,21],[38,20]]]
+}

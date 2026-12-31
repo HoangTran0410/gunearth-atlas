@@ -4,7 +4,7 @@
   "name": "Ukraine: villages and steppe",
   "vi": "Ukraine: làng quê và thảo nguyên",
   "base": "soviet",
-  "area": [[[52.3, 24.0], [52.4, 33.5], [50.0, 40.1], [47.1, 38.3], [45.3, 36.6], [44.4, 33.7], [45.3, 29.6], [48.0, 23.0], [51.5, 23.7]]],
+  "area": [[[51.5, 23.7], [52.4, 33.5], [50, 40.1], [47.1, 38.3], [45.3, 36.6], [44.4, 33.7], [45.3, 29.8], [46.4, 30.2], [46.5, 28.2], [48.2, 26.8], [48, 23.5], [49, 22.8]]],
   "tell": ["whitewashed village cottages", "wattle fences", "sunflower fields", "cherry and fruit gardens"],
   "paves": [
     {"kind": "concrete", "colors": ["#a7a49b"], "w": 4},
@@ -56,5 +56,11 @@
     {"kind": "bench", "room": "kitchen", "w": 3},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "local": {
+    "street": [{"kind": "kvassTank", "w": 2}, {"kind": "waysideShrine", "w": 1}],
+    "yard": [{"kind": "sweepWell", "w": 1}, {"kind": "woodPile", "w": 2}],
+    "market": ["kvassTank"],
+    "drop": ["well"]
+  },
   "sources": ["https://en.wikipedia.org/wiki/Ukrainian_khata", "https://www.encyclopediaofukraine.com/pages%5CF%5CO%5CFolkarchitecture.htm"]
 }

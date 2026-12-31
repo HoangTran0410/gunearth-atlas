@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "mexican-plateau-and-coasts",
+  "name": "The Mexican plateau and coasts",
+  "vi": "Cao nguyên và bờ biển Mexico",
+  "area": [[[32.6,-117.2],[31.3,-111],[31.55,-106.5],[29.5,-101.2],[26,-97.2],[21,-97],[18.7,-92],[21.6,-87],[21.4,-90.3],[18.2,-87.6],[17.8,-91],[16,-90.4],[14.5,-92.2],[15.6,-97],[20,-106],[23,-110.5],[28,-115]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 8, "colors": ["#c4604a", "#b8b0a0", "#d09060", "#9c9890"]}, {"kind": "court", "w": 1, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]}, {"kind": "dome", "w": 0.4, "colors": ["#d88c3c", "#c84830"]}], "walls": [{"color": "#e8a25c", "skin": "plaster"}, {"color": "#54a8ae", "skin": "plaster"}, {"color": "#e8d26c", "skin": "plaster"}, {"color": "#d86c66", "skin": "plaster"}, {"color": "#8ab86c", "skin": "plaster"}, {"color": "#f2e8d2", "skin": "plaster"}, {"color": "#c87498", "skin": "plaster"}], "things": [{"kind": "tankBlack", "w": 6}, {"kind": "laundry", "w": 2}, {"kind": "ac", "w": 1}, {"kind": "stair", "w": 1}], "per": 2}}
+}

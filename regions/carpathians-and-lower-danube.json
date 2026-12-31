@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "carpathians-and-lower-danube",
+  "name": "The Carpathians and the lower Danube",
+  "vi": "Dãy Carpathia và hạ lưu sông Danube",
+  "base": "german",
+  "area": [[[48.2,21.8],[48.3,26.5],[47.3,28],[45.3,29.8],[43.7,28.6],[43.7,23],[44.7,22],[46,20.8]]]
+}

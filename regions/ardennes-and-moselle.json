@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "ardennes-and-moselle",
+  "name": "The Ardennes and the Moselle",
+  "vi": "Vùng Ardennes và sông Moselle",
+  "area": [[[50.2,5.6],[50.2,6.6],[49.4,6.8],[49.4,5.7]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 7, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate", "slope": 0.8}, {"kind": "mansard", "w": 2, "colors": ["#454c58", "#525966", "#3c424c"]}, {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}]}}
+}

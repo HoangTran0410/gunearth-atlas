@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "sunda-islands",
+  "name": "Sumatra,  Java and the islands east of them",
+  "vi": "Sumatra,  Java và các đảo phía đông",
+  "area": [[[6,95],[4,99.2],[2,101],[1.25,103.6],[1.2,104.4],[0,104.8],[-2,108],[1,109],[4,117.8],[2,126],[-2,141],[-9,141],[-11,120],[-8.5,105],[-2,99]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 5, "colors": ["#c4603a", "#a84830", "#8c4434"]}, {"kind": "gable", "w": 3, "colors": ["#bc5834"]}, {"kind": "gable", "w": 2, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}], "things": [{"kind": "tankBlue", "w": 2}, {"kind": "tank", "w": 1}, {"kind": "dish", "w": 1}, {"kind": "laundry", "w": 1}], "per": 1}}
+}

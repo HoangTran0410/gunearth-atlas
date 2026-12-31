@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "western-carpathians",
+  "name": "The western Carpathians",
+  "vi": "Tây Carpathia",
+  "area": [[[49.5,18.8],[49.4,22.5],[48.4,22.3],[47.7,18.6],[48,16.95],[48.3,17],[48.8,17.2]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#b8442c", "#6c3830"]}, {"kind": "hip", "w": 3, "colors": ["#8c3c30"]}, {"kind": "flat", "w": 2, "colors": ["#52565c", "#60615d", "#494c50"]}]}}
+}

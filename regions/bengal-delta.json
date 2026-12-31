@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "bengal-delta",
+  "name": "The Bengal delta",
+  "vi": "Châu thổ sông Bengal",
+  "area": [[[26.5,88.2],[25.3,92.4],[23,91.8],[20.8,92.4],[21.5,87.5],[24.5,87.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 6, "colors": ["#b8b0a0", "#9c9890", "#ac6450"]}, {"kind": "gable", "w": 4, "colors": ["#aab4bc", "#3f74a8", "#a04c38"], "cover": "metalSheet", "slope": 0.35}], "things": [{"kind": "tankBlack", "w": 4}, {"kind": "laundry", "w": 3}, {"kind": "stair", "w": 2}]}}
+}

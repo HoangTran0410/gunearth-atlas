@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "mozambique-channel-coast",
+  "name": "The coast of the Mozambique Channel",
+  "vi": "Bờ eo biển Mozambique",
+  "area": [[[-10.5,40.6],[-16,40.8],[-20,35.8],[-26.8,33],[-25.5,32],[-15,33],[-12,36]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 5, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]}, {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}]}}
+}

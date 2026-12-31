@@ -30,5 +30,13 @@
     {"kind": "clayWaterFilter", "room": "kitchen", "w": 4},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "always": {
+    "town": {"things": [{"kind": "tankBlue", "w": 5}, {"kind": "laundry", "w": 1}, {"kind": "ac", "w": 1}, {"kind": "dish", "w": 1}], "per": 2}
+  },
+  "local": {
+    "street": [{"kind": "eggPhoneBooth", "w": 3}, {"kind": "coconutCart", "w": 4}],
+    "park": [{"kind": "coconutCart", "w": 1}],
+    "market": ["coconutCart"]
+  },
   "sources": ["https://en.wikipedia.org/wiki/Portuguese_pavement", "https://riomemorias.com.br/?p=20867", "https://www.neh.gov/article/making-promenade-modern-0"]
 }

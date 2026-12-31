@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "hong-kong-road-paint",
+  "name": "Hong Kong road paint",
+  "vi": "Vạch đường Hong Kong",
+  "area": [[[22.51,113.82],[22.515,114.05],[22.56,114.2],[22.56,114.45],[22.1,114.45],[22.1,113.82]]],
+  "roads": {"mid": "#d4d4cd"}
+}

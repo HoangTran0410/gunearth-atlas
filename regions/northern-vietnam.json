@@ -66,5 +66,22 @@
     {"kind": "claypotStove", "room": "kitchen", "w": 3},
     {"kind": "lowTable", "room": "kitchen", "w": 3}
   ],
+  "always": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#bc3f2c", "#a63526", "#cb5535"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 4, "colors": ["#c0b6a4", "#a8a090", "#b8705a"]},
+        {"kind": "gable", "w": 1, "colors": ["#2f6cae", "#3f80b8"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "gable", "w": 1, "colors": ["#b5503a"], "cover": "roundTiles"}
+      ]
+    },
+    "village": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#b5503a", "#9a4632"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 4, "colors": ["#bc3f2c", "#a63526", "#cb5535"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  },
   "sources": ["https://en.wikipedia.org/wiki/Tube_house", "https://en.vietnamplus.vn/unique-ancient-houses-in-red-river-delta-post205823.vnp", "https://repositum.tuwien.at/handle/20.500.12708/182970"]
 }

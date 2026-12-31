@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "oceania",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 5, "colors": ["#c8ccce", "#525c66", "#9a3f30", "#8a9a8c", "#b4603e"], "cover": "metalSheet"},
+        {"kind": "hip", "w": 3, "colors": ["#b4603e", "#9a4c36"]},
+        {"kind": "gable", "w": 2, "colors": ["#c8ccce", "#525c66", "#9a3f30", "#8a9a8c"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ],
+      "things": [{"kind": "solar", "w": 6}, {"kind": "ac", "w": 2}, {"kind": "chimney", "w": 1}, {"kind": "skylight", "w": 1}],
+      "per": 1.2,
+      "onSlope": 0.6,
+      "ridge": "#e4e4e0"
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "eucalyptus", "w": 5}, {"kind": "palm", "w": 2}, {"kind": "tree", "w": 1}],
+    "shrubs": [{"kind": "bush", "w": 2}, {"kind": "hedge", "w": 1}, {"kind": "agave", "w": 1}],
+    "street": [
+      {"kind": "wheelieBin", "w": 3},
+      {"kind": "busShelter", "w": 1},
+      {"kind": "bench", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "mailbox", "w": 2},
+      {"kind": "bollard", "w": 1}
+    ],
+    "yard": [{"kind": "wheelieBin", "w": 3}, {"kind": "waterTank", "w": 2}, {"kind": "picnicTable", "w": 1}],
+    "crops": [{"kind": "wheat", "w": 5}, {"kind": "vineRow", "w": 2}, {"kind": "haybale", "w": 1}],
+    "wild": [{"kind": "eucalyptus", "w": 4}],
+    "pole": {"kind": "utilityPole", "w": 2}
+  },
+  "local": {
+    "street": [{"kind": "surfboardRack", "w": 2}],
+    "park": [{"kind": "publicBarbecue", "w": 2}, {"kind": "surfboardRack", "w": 2}, {"kind": "picnicTable", "w": 8}],
+    "market": ["flowerBarrow", "surfboardRack"]
+  }
+}

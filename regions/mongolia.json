@@ -53,5 +53,6 @@
     {"kind": "bed", "room": "any", "w": 5},
     {"kind": "charcoalBrazier", "room": "kitchen", "w": 2}
   ],
+  "local": {"street": [{"kind": "samovarStall", "w": 1}, {"kind": "kvassTank", "w": 1}]},
   "sources": ["https://en.wikipedia.org/wiki/Yurt", "https://wikiwand.com/en/Ger_district", "https://en.wikipedia.org/wiki/Ovoo"]
 }

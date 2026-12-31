@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "german",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#ac462f", "#96392a", "#bc5a3a"]},
+        {"kind": "hip", "w": 2, "colors": ["#8c4030", "#55504e"]},
+        {"kind": "flat", "w": 2, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ],
+      "things": [{"kind": "chimney", "w": 4}, {"kind": "skylight", "w": 3}, {"kind": "solar", "w": 2}],
+      "per": 0.7,
+      "onSlope": 0.55
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "tree", "w": 4}, {"kind": "planeTree", "w": 2}, {"kind": "birchTree", "w": 1}, {"kind": "pine", "w": 1}],
+    "shrubs": [{"kind": "hedge", "w": 3}, {"kind": "bush", "w": 2}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "bikeRack", "w": 3},
+      {"kind": "busShelter", "w": 2},
+      {"kind": "bench", "w": 1},
+      {"kind": "trashCan", "w": 2},
+      {"kind": "bollard", "w": 1},
+      {"kind": "streetSign", "w": 1}
+    ],
+    "yard": [{"kind": "hedge", "w": 3}, {"kind": "woodPile", "w": 3}, {"kind": "wheelieBin", "w": 2}, {"kind": "picnicTable", "w": 1}],
+    "crops": [{"kind": "wheat", "w": 4}, {"kind": "cornStalks", "w": 3}, {"kind": "sunflower", "w": 1}, {"kind": "haybale", "w": 1}],
+    "wild": []
+  },
+  "local": {
+    "street": [{"kind": "pretzelCart", "w": 2}, {"kind": "flowerBarrow", "w": 1}],
+    "market": ["pretzelCart", "flowerBarrow", "hotDogStand"],
+    "lamp": {"kind": "lanternPost", "share": 0.55}
+  }
+}

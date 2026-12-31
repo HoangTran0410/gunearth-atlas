@@ -50,5 +50,10 @@
     {"kind": "tiledStove", "room": "living", "w": 1},
     {"kind": "roundTable", "room": "kitchen", "w": 2}
   ],
+  "local": {
+    "street": [{"kind": "pretzelCart", "w": 2}, {"kind": "waysideShrine", "w": 1}],
+    "yard": [{"kind": "sweepWell", "w": 1}, {"kind": "woodPile", "w": 2}],
+    "market": ["pretzelCart", "juiceCart"]
+  },
   "sources": ["https://eprints.unite.edu.mk/1483/1/JAS%20SUT%202023%20Final%2031.10.2023-126-135.pdf", "https://whc.unesco.org/ES/list/569", "https://EN.wikipedia.com/wiki/Albanian_architecture"]
 }

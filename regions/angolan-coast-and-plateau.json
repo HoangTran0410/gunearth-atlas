@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "angolan-coast-and-plateau",
+  "name": "The Angolan coast and plateau",
+  "vi": "Bờ biển và cao nguyên Angola",
+  "area": [[[-5.8,12],[-7,19],[-11,24],[-17.5,23],[-17.3,11.6],[-11,13.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 5, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}, {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}], "walls": [{"color": "#f0d4a0", "skin": "plaster"}, {"color": "#e89c88", "skin": "plaster"}, {"color": "#b8d0c8", "skin": "plaster"}, {"color": "#f0ece0", "skin": "plaster"}]}}
+}

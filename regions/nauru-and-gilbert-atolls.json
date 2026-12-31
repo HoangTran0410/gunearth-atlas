@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "nauru-and-gilbert-atolls",
+  "name": "The atolls on the equator",
+  "vi": "Các rạn san hô trên xích đạo",
+  "area": [[[4,165],[4,179.9],[-4,179.9],[-4,165]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#a08a58"], "cover": "thatch"}, {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}], "walls": [{"color": "#c8b080", "skin": "boards"}, {"color": "#eeeae0", "skin": "boards"}, {"color": "#8ab4c0", "skin": "boards"}]}}
+}

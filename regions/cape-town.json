@@ -60,5 +60,10 @@
     {"kind": "bed", "room": "bed", "w": 4},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "local": {
+    "street": [{"kind": "drumGrill", "w": 2}, {"kind": "flowerBarrow", "w": 3}],
+    "park": [{"kind": "publicBarbecue", "w": 1}, {"kind": "picnicTable", "w": 5}],
+    "market": ["flowerBarrow", "drumGrill"]
+  },
   "sources": ["https://www.wikipedia.org/wiki/Bo-Kaap", "https://www.capetown.travel/bo-kaap/", "https://sahistory.org.za/node/65909"]
 }

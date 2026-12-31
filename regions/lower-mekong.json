@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "lower-mekong",
+  "name": "The lower Mekong and the Tonle Sap",
+  "vi": "Hạ lưu Mekong và Biển Hồ",
+  "area": [[[14.4,103],[14.2,105.8],[14.5,107.4],[12.3,107.4],[11,105.8],[10.5,104.5],[10.3,103.9],[11.5,102.8],[13.5,102.3]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 4, "colors": ["#c85c28", "#2f7c5c", "#a83c24"], "slope": 0.9}, {"kind": "gable", "w": 4, "colors": ["#3f74a8", "#aab4bc", "#9c4c34"], "cover": "metalSheet", "slope": 0.35}, {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]}}
+}

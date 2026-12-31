@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "dragon-valleys",
+  "name": "The valleys of the eastern Himalaya",
+  "vi": "Thung lũng đông Himalaya",
+  "area": [[[28.3,89],[28.3,91.8],[26.75,92],[26.75,89]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 8, "colors": ["#9c3428", "#3f7048"], "cover": "metalSheet", "slope": 0.4}], "walls": [{"color": "#f4f0e4", "skin": "plaster"}, {"color": "#ece4d0", "skin": "plaster"}]}}
+}

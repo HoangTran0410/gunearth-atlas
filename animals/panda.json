@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "panda",
+  "name": "Panda",
+  "vi": "Gấu trúc",
+  "lives": [
+    {"area": [[[34.3,103],[34,109],[30,108],[28,103],[30,101.5],[33,102]]], "habitats": ["wood"], "climates": "CKB", "w": 1.5}
+  ]
+}

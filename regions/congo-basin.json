@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "congo-basin",
+  "name": "The Congo basin",
+  "vi": "Lòng chảo Congo",
+  "area": [[[5,18],[4,28],[-2,29],[-12,28],[-10,21],[-6,15],[-4,14],[0,17]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 8, "colors": ["#9ca0a2", "#8c5c44", "#b8bcbc", "#6c6864"], "cover": "metalSheet", "slope": 0.35}, {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]}}
+}

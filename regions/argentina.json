@@ -59,5 +59,10 @@
     {"kind": "table", "room": "kitchen", "w": 3},
     {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
+  "local": {
+    "street": [{"kind": "flowerBarrow", "w": 2}],
+    "park": [{"kind": "publicBarbecue", "w": 1}, {"kind": "picnicTable", "w": 5}],
+    "lamp": {"kind": "lanternPost", "share": 0.55}
+  },
   "sources": ["https://buenosaires.gob.ar/noticias/radiografia-del-arbolado-en-buenos-aires", "https://buenosaires.gob.ar/gcaba_historico/nuestras-obras/algunos-componentes-del-espacio-publico", "https://mininterior.gov.ar/licitaciones/descargar.php?i=37141", "https://barbecuebible.com/2021/04/27/how-to-throw-a-traditional-argentinian-asado-brought-to-you-by-the-new-nuke-puma-grill/"]
 }

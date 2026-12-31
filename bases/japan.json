@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "japan",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 4, "colors": ["#3b4555", "#4a5361", "#2f3947", "#566170"], "cover": "roundTiles"},
+        {"kind": "hip", "w": 3, "colors": ["#3b4555", "#4a5361", "#2f3947", "#566170"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 1, "colors": ["#3a5c8c"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 2, "colors": ["#c4c6c4", "#aeb2b2"]}
+      ],
+      "things": [{"kind": "ac", "w": 3}, {"kind": "solar", "w": 2}, {"kind": "vent", "w": 1}],
+      "per": 1.6,
+      "onSlope": 0.35,
+      "ridge": "#aab2bc",
+      "rim": "#d8dad8"
+    },
+    "village": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#3b4555", "#4a5361", "#2f3947", "#566170"], "cover": "roundTiles"},
+        {"kind": "hip", "w": 3, "colors": ["#3b4555", "#4a5361", "#2f3947", "#566170"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 1, "colors": ["#3a5c8c"], "cover": "metalSheet"}
+      ]
+    },
+    "tower": {"roofs": [{"kind": "flat", "w": 1, "colors": ["#b8bab8", "#9ea4a6"]}]}
+  },
+  "plants": {
+    "trees": [{"kind": "sakura", "w": 4}, {"kind": "ginkgo", "w": 3}, {"kind": "tree", "w": 2}],
+    "shrubs": [{"kind": "hedge", "w": 3}, {"kind": "bush", "w": 2}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "vending", "w": 4},
+      {"kind": "bikeRack", "w": 2},
+      {"kind": "pillarBox", "w": 1},
+      {"kind": "bollard", "w": 1},
+      {"kind": "trashCan", "w": 0.5},
+      {"kind": "streetSign", "w": 1},
+      {"kind": "bench", "w": 1}
+    ],
+    "yard": [{"kind": "hedge", "w": 3}, {"kind": "bikeRack", "w": 1}, {"kind": "stoneLantern", "w": 1}, {"kind": "sakura", "w": 1}],
+    "crops": [{"kind": "ricePaddy", "w": 6}, {"kind": "teaBush", "w": 2}],
+    "wild": [{"kind": "bamboo", "w": 2}, {"kind": "sakura", "w": 1}],
+    "pole": {"kind": "utilityPole", "w": 5}
+  },
+  "local": {"street": [{"kind": "sortingBins", "w": 1}, {"kind": "vending", "w": 2}], "drop": ["trashCan"]}
+}

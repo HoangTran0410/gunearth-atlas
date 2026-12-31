@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "korea",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 7, "colors": ["#3f9a6c", "#52ab7c", "#2f8a62"]},
+        {"kind": "flat", "w": 1, "colors": ["#9aa0a0"]},
+        {"kind": "hip", "w": 2, "colors": ["#2f62b0", "#3c74bc"], "cover": "metalSheet"}
+      ],
+      "things": [{"kind": "tankBlue", "w": 3}, {"kind": "stair", "w": 2}, {"kind": "plants", "w": 1}, {"kind": "laundry", "w": 1}],
+      "per": 1.6,
+      "rim": "#d8d4c8"
+    },
+    "village": {
+      "roofs": [
+        {"kind": "hip", "w": 5, "colors": ["#2f62b0", "#3c74bc", "#b4452f"], "cover": "metalSheet"},
+        {"kind": "gable", "w": 2, "colors": ["#3a4048", "#2f353d"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 2, "colors": ["#3f9a6c", "#52ab7c", "#2f8a62"]}
+      ],
+      "ridge": "#8a929c"
+    }
+  },
+  "always": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 7, "colors": ["#3f9a6c", "#52ab7c", "#2f8a62"]},
+        {"kind": "flat", "w": 1, "colors": ["#9aa0a0"]},
+        {"kind": "hip", "w": 2, "colors": ["#2f62b0", "#3c74bc"], "cover": "metalSheet"}
+      ]
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "ginkgo", "w": 4}, {"kind": "planeTree", "w": 2}, {"kind": "sakura", "w": 2}, {"kind": "pine", "w": 1}],
+    "shrubs": [{"kind": "hedge", "w": 3}, {"kind": "bush", "w": 2}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "vending", "w": 2},
+      {"kind": "streetFood", "w": 2},
+      {"kind": "busShelter", "w": 1},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "bikeRack", "w": 1},
+      {"kind": "bench", "w": 1},
+      {"kind": "bollard", "w": 1}
+    ],
+    "yard": [{"kind": "waterJar", "w": 3}, {"kind": "hedge", "w": 2}],
+    "crops": [{"kind": "ricePaddy", "w": 6}, {"kind": "cornStalks", "w": 1}, {"kind": "teaBush", "w": 1}],
+    "wild": [{"kind": "bamboo", "w": 1}, {"kind": "pine", "w": 1}],
+    "pole": {"kind": "utilityPole", "w": 4}
+  },
+  "local": {
+    "street": [{"kind": "pojangmacha", "w": 3}, {"kind": "sortingBins", "w": 2}],
+    "park": [{"kind": "exerciseBars", "w": 1}],
+    "market": ["pojangmacha"],
+    "drop": ["trashCan"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "dalmatian-coast",
+  "name": "The Dalmatian coast",
+  "vi": "Bờ biển Dalmatia",
+  "area": [[[45.7,13.5],[45.6,15.5],[44,17],[42.6,18.6],[41.9,19.2],[42.4,17.5],[45,13.4]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#d06438", "#bc5230"]}, {"kind": "hip", "w": 3, "colors": ["#d06438", "#c45a34"]}]}}
+}

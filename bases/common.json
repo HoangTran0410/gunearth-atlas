@@ -1,0 +1,195 @@
+{
+  "format": 1,
+  "localShare": 0.5,
+  "plainAbove": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}],
+      "things": [{"kind": "ac", "w": 1}, {"kind": "vent", "w": 1}, {"kind": "stair", "w": 1}],
+      "per": 1,
+      "onSlope": 0.35
+    },
+    "village": {
+      "roofs": [{"kind": "gable", "w": 1, "colors": ["#b56a48", "#9c5a40", "#c4845c"]}],
+      "things": [{"kind": "chimney", "w": 1}],
+      "per": 0.4,
+      "onSlope": 0.25
+    },
+    "tower": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}],
+      "things": [{"kind": "ac", "w": 3}, {"kind": "vent", "w": 2}, {"kind": "stair", "w": 1}, {"kind": "tank", "w": 1}],
+      "per": 1.2,
+      "onSlope": 0
+    }
+  },
+  "climates": {
+    "R": {
+      "wood": [{"kind": "tree", "w": 5}, {"kind": "palm", "w": 2}, {"kind": "banana", "w": 1}, {"kind": "bamboo", "w": 1}],
+      "wild": [
+        {"kind": "tree", "w": 4},
+        {"kind": "bush", "w": 3},
+        {"kind": "fern", "w": 3},
+        {"kind": "tallGrass", "w": 2},
+        {"kind": "banana", "w": 1},
+        {"kind": "bamboo", "w": 1},
+        {"kind": "palm", "w": 1}
+      ]
+    },
+    "S": {
+      "wood": [{"kind": "acacia", "w": 2}, {"kind": "tree", "w": 3}, {"kind": "eucalyptus", "w": 1}],
+      "wild": [
+        {"kind": "tallGrass", "w": 6},
+        {"kind": "dryBush", "w": 2},
+        {"kind": "acacia", "w": 1},
+        {"kind": "bush", "w": 1},
+        {"kind": "rock", "w": 1}
+      ]
+    },
+    "D": {
+      "wood": [{"kind": "datePalm", "w": 2}, {"kind": "acacia", "w": 1}],
+      "wild": [
+        {"kind": "dryBush", "w": 4},
+        {"kind": "rock", "w": 3},
+        {"kind": "tumbleweed", "w": 1},
+        {"kind": "cactus", "w": 1},
+        {"kind": "agave", "w": 0.5}
+      ]
+    },
+    "W": {
+      "wood": [{"kind": "acacia", "w": 1}, {"kind": "deadTree", "w": 1}, {"kind": "datePalm", "w": 0.3}],
+      "wild": [{"kind": "dryBush", "w": 4}, {"kind": "rock", "w": 3}, {"kind": "tumbleweed", "w": 2}, {"kind": "tallGrass", "w": 1}]
+    },
+    "T": {
+      "wood": [{"kind": "tree", "w": 2}, {"kind": "pine", "w": 1}, {"kind": "acacia", "w": 0.5}],
+      "wild": [
+        {"kind": "tallGrass", "w": 6},
+        {"kind": "dryBush", "w": 2},
+        {"kind": "bush", "w": 1},
+        {"kind": "flower", "w": 1},
+        {"kind": "rock", "w": 1}
+      ]
+    },
+    "M": {
+      "wood": [{"kind": "pine", "w": 3}, {"kind": "oliveTree", "w": 2}, {"kind": "cypress", "w": 1}],
+      "wild": [
+        {"kind": "bush", "w": 3},
+        {"kind": "oliveTree", "w": 1},
+        {"kind": "lavender", "w": 2},
+        {"kind": "dryBush", "w": 2},
+        {"kind": "tallGrass", "w": 1},
+        {"kind": "agave", "w": 0.3},
+        {"kind": "rock", "w": 1}
+      ]
+    },
+    "C": {
+      "wood": [{"kind": "tree", "w": 6}, {"kind": "pine", "w": 2}, {"kind": "birchTree", "w": 1}],
+      "wild": [
+        {"kind": "tree", "w": 3},
+        {"kind": "bush", "w": 3},
+        {"kind": "tallGrass", "w": 4},
+        {"kind": "flower", "w": 2},
+        {"kind": "fern", "w": 1}
+      ]
+    },
+    "K": {
+      "wood": [{"kind": "tree", "w": 3}, {"kind": "pine", "w": 3}, {"kind": "birchTree", "w": 3}],
+      "wild": [
+        {"kind": "tree", "w": 2},
+        {"kind": "birchTree", "w": 2},
+        {"kind": "pine", "w": 1},
+        {"kind": "bush", "w": 2},
+        {"kind": "tallGrass", "w": 3},
+        {"kind": "flower", "w": 1}
+      ]
+    },
+    "B": {
+      "wood": [{"kind": "snowSpruce", "w": 4}, {"kind": "birchTree", "w": 2}, {"kind": "pine", "w": 3}],
+      "wild": [
+        {"kind": "snowSpruce", "w": 3},
+        {"kind": "birchTree", "w": 2},
+        {"kind": "pine", "w": 2},
+        {"kind": "fern", "w": 1},
+        {"kind": "mushroom", "w": 1},
+        {"kind": "tallGrass", "w": 1},
+        {"kind": "rock", "w": 1}
+      ]
+    },
+    "N": {
+      "wood": [{"kind": "snowSpruce", "w": 1}, {"kind": "birchTree", "w": 1}],
+      "wild": [{"kind": "dryBush", "w": 3}, {"kind": "rock", "w": 3}, {"kind": "snowDrift", "w": 3}, {"kind": "tallGrass", "w": 1}]
+    },
+    "I": {"wood": [{"kind": "snowSpruce", "w": 1}], "wild": [{"kind": "snowDrift", "w": 6}, {"kind": "rock", "w": 2}, {"kind": "iceChunk", "w": 2}]}
+  },
+  "livesIn": {
+    "palm": "RSDMC",
+    "datePalm": "DWSTM",
+    "arecaPalm": "RSC",
+    "banana": "RSC",
+    "banyan": "RSC",
+    "frangipani": "RSC",
+    "flameTree": "RSC",
+    "bamboo": "RSCM",
+    "bougainvillea": "RSCMDT",
+    "baobab": "SDT",
+    "acacia": "RSDWT",
+    "eucalyptus": "RSTMCD",
+    "saguaro": "DW",
+    "joshuaTree": "DWT",
+    "cactus": "DWSTM",
+    "agave": "DWSTMC",
+    "oliveTree": "MTDC",
+    "cypress": "MTCD",
+    "lavender": "MTC",
+    "tulipBed": "CKM",
+    "planeTree": "MCKTSD",
+    "sakura": "CKM",
+    "ginkgo": "CKM",
+    "birchTree": "CKBN",
+    "pine": "MCKBNT",
+    "snowSpruce": "KBNI",
+    "tree": "RSMCKT",
+    "bush": "RSTMCKB",
+    "flower": "RSTMCKBN",
+    "fern": "RSMCKB",
+    "hedge": "MCKTS",
+    "snowDrift": "BNI",
+    "iceChunk": "NI",
+    "ricePaddy": "RSCKM",
+    "teaBush": "RSC",
+    "vineRow": "MTCK",
+    "sunflower": "MTCKS",
+    "wheat": "MTCKSDW",
+    "cornStalks": "RSTMCKDW",
+    "jacaranda": "RSCMTD",
+    "poplar": "MCKBTWDSN",
+    "stonePine": "MCT",
+    "orangeTree": "MCTSD",
+    "ipeTree": "RSCTM",
+    "royalPalm": "RSCM",
+    "breadfruitTree": "RSC",
+    "weepingWillow": "CKMSTD",
+    "liveOak": "CSRM",
+    "sugarMaple": "KCB",
+    "pricklyPear": "DWSTMC",
+    "hydrangea": "CKMS",
+    "lotusPond": "RSCMTKD",
+    "coffeeBush": "RSCTM",
+    "holmOak": "MTCSD",
+    "ravenala": "RSC",
+    "waterCoconut": "RSC"
+  },
+  "riceLands": ["vietnam", "thai", "japan", "korea", "china", "india"],
+  "names": {
+    "props": [
+      "cactus", "chaiStall", "coconutCart", "cornCart", "deadTree", "dominoTable", "drumGrill", "dryBush", "eggPhoneBooth", "exerciseBars",
+      "fishballCart", "flowerBarrow", "gelatoCart", "herbDrinkCart", "hotDogStand", "iceChunk", "jerrycanCart", "juiceCart", "kvassTank",
+      "lanternPost", "mushroom", "noodleCart", "paletaCart", "parasolTable", "phoneCreditStand", "pojangmacha", "pretzelCart", "publicBarbecue",
+      "rock", "sabilFountain", "samovarStall", "sortingBins", "steamerStall", "sugarcanePress", "surfboardRack", "sweepWell", "tallGrass",
+      "textileStall", "tumbleweed", "waysideShrine", "xiangqiTable"
+    ],
+    "animals": ["arcticfox", "boar", "buffalo", "camel", "capybara", "cat", "croc", "crow", "dairycow", "deer", "dog", "donkey", "dromedary", "duck", "elephant", "emu", "flamingo", "frog", "giraffe", "goat", "goose", "gull", "hen", "horse", "husky", "hyena", "kangaroo", "koala", "lion", "llama", "monkey", "moose", "panda", "peacock", "penguin", "pig", "pigeon", "piranha", "polarbear", "rabbit", "raccoon", "rat", "reindeer", "rooster", "scorpion", "seal", "sheep", "shepherd", "shiba", "sikadeer", "snake", "squirrel", "vulture", "warthog", "waterbuffalo", "wolf", "yellowcow", "zebra", "zebu"],
+    "roofThings": [
+      "tank", "tankBlack", "tankBlue", "woodTank", "solarHeater", "solar", "ac", "vent", "chimney", "dish", "skylight", "laundry", "stair", "plants",
+      "chair", "coop"
+    ]
+  }
+}

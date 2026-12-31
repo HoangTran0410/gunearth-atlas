@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "oman-mountains-and-coast",
+  "name": "The mountains and coast of Oman",
+  "vi": "Núi và bờ biển Oman",
+  "area": [[[26.4,56.2],[24.5,57],[22.5,60],[19,58],[16.8,55],[17.5,53],[19,52],[22.7,55.2],[24.8,56]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 9, "colors": ["#f4f0e4", "#e8e2d0"]}, {"kind": "dome", "w": 1, "colors": ["#d8a850", "#f4f0e4"]}], "walls": [{"color": "#f7f5ee", "skin": "plaster"}, {"color": "#f2efe6", "skin": "plaster"}, {"color": "#fbfaf4", "skin": "plaster"}, {"color": "#eeeade", "skin": "plaster"}]}}
+}

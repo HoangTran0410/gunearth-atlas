@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "dnieper-lands",
+  "name": "The lands of the Dnieper",
+  "vi": "Vùng sông Dnieper",
+  "area": [[[51.5,23.7],[52.4,33.3],[50,40.1],[47.1,38.3],[45.3,36.6],[44.4,33.7],[45.3,29.8],[46.4,30.2],[48.2,28.3],[48.5,26.7],[48,23.5],[49,22.8]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 3, "colors": ["#8a4034", "#3f7a5c"], "cover": "metalSheet"}, {"kind": "gable", "w": 3, "colors": ["#3f6a92", "#8a4034"], "cover": "metalSheet"}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}], "walls": [{"color": "#f0ece0", "skin": "plaster"}, {"color": "#e8d498", "skin": "plaster"}, {"color": "#c89c74", "skin": "brick"}, {"color": "#c8ccc8", "skin": "panel"}]}}
+}

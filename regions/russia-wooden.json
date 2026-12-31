@@ -47,5 +47,11 @@
     {"kind": "bench", "room": "kitchen", "w": 3},
     {"kind": "woodenChest", "room": "bed", "w": 3}
   ],
+  "local": {
+    "street": [{"kind": "kvassTank", "w": 2}, {"kind": "samovarStall", "w": 1}],
+    "yard": [{"kind": "sweepWell", "w": 1}, {"kind": "woodPile", "w": 2}],
+    "market": ["samovarStall"],
+    "drop": ["well"]
+  },
   "sources": ["https://gw2ru.com/arts/72909-russian-window-decoration-nalichniki", "https://www.themoscowtimes.com/2021/07/22/ivan-khafizov-is-a-man-on-a-mission-to-save-nalichniki-a74585/pdf", "https://www.nalichniki.com/?lang=en"]
 }

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "upper-guinea-coast",
+  "name": "The Upper Guinea coast",
+  "vi": "Bờ biển Thượng Guinea",
+  "area": [[[10.5,-8],[10.8,0.2],[6.2,1.6],[4.4,-2],[4.2,-7.6]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 5, "colors": ["#8c3428", "#2f6c8c", "#9ca0a4"], "cover": "metalSheet", "slope": 0.4}, {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}, {"kind": "court", "w": 1, "colors": ["#b8a890"]}]}}
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "ceylon",
+  "name": "The island of Ceylon",
+  "vi": "Đảo Tích Lan",
+  "area": [[[10,79.6],[9.5,80.6],[7,82.2],[5.8,80.6],[7,79.6]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 6, "colors": ["#bc5c3c", "#9c4c34"]}, {"kind": "gable", "w": 3, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}, {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]}}
+}

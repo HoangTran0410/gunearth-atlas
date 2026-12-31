@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "central-maghreb",
+  "name": "The central Maghreb",
+  "vi": "Trung Maghreb",
+  "area": [[[35.1,-2.2],[37.3,3],[37.6,7.8],[33.5,7.5],[30.3,9.5],[23,12],[19,5],[29,-8.7],[32,-1.2]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 7, "colors": ["#e8e2d2", "#d8d0bc"]}, {"kind": "court", "w": 2, "colors": ["#f0ece0"]}, {"kind": "hip", "w": 1, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]}], "walls": [{"color": "#f7f5ee", "skin": "plaster"}, {"color": "#f2efe6", "skin": "plaster"}, {"color": "#fbfaf4", "skin": "plaster"}, {"color": "#eeeade", "skin": "plaster"}, {"color": "#bc7450", "skin": "brick"}], "things": [{"kind": "dish", "w": 5}, {"kind": "laundry", "w": 1}, {"kind": "tank", "w": 1}]}}
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "bohemia-and-moravia",
+  "name": "Bohemia and Moravia",
+  "vi": "Bohemia và Moravia",
+  "area": [[[51.1,14.4],[50.3,17],[49.5,18.8],[48.7,17],[48.6,14.5],[50.2,12.1]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 7, "colors": ["#c0472a", "#ac3a22", "#d05a34"], "slope": 1}, {"kind": "hip", "w": 2, "colors": ["#b44028"]}, {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}]}}
+}

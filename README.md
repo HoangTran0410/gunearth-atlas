@@ -5,7 +5,7 @@ Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gune
 **[Open the viewer](https://hoangtran0410.github.io/gunearth-atlas/viewer/)** and walk round a model with the game's camera.
 
 
-`regions/` and `things/` say what makes each part of the world look like itself away from the landmarks (ground, houses, roofs, trees, street things, homes): see [REGIONS.md](REGIONS.md).
+`bases/` holds the general looks of houses, streets and plants, `animals/` says where each species lives. `regions/` and `things/` say what makes each part of the world look like itself away from the landmarks (ground, houses, roofs, trees, street things, homes): see [REGIONS.md](REGIONS.md).
 
 ## Where things are
 

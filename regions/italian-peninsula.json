@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "italian-peninsula",
+  "name": "The Italian peninsula and islands",
+  "vi": "Bán đảo và các đảo Ý",
+  "area": [[[44,7.4],[45.9,7],[46.3,11],[46.6,13.7],[45.6,13.7],[44,13],[42,15],[40.5,18.6],[36.5,15.5],[37.7,12],[39,8],[41.3,9]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 6, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"}, {"kind": "gable", "w": 3, "colors": ["#b56a48", "#9c5a40", "#c4845c"], "cover": "roundTiles"}, {"kind": "flat", "w": 1, "colors": ["#b47860"]}]}}
+}

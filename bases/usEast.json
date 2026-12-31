@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "usEast",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#505257", "#6e5a4a", "#46505c", "#7e5844", "#5e6468"], "slope": 0.6},
+        {"kind": "hip", "w": 1.5, "colors": ["#505257", "#6e5a4a", "#46505c", "#7e5844", "#5e6468"]},
+        {"kind": "flat", "w": 3, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]},
+        {"kind": "flat", "w": 0.5, "colors": ["#d2d2cc"]}
+      ],
+      "things": [
+        {"kind": "ac", "w": 5},
+        {"kind": "vent", "w": 2},
+        {"kind": "woodTank", "w": 1},
+        {"kind": "skylight", "w": 1},
+        {"kind": "stair", "w": 1}
+      ],
+      "per": 1.8,
+      "rim": "#9c9890",
+      "onSlope": 0.45
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "tree", "w": 5}, {"kind": "planeTree", "w": 3}, {"kind": "ginkgo", "w": 1}],
+    "shrubs": [{"kind": "bush", "w": 2}, {"kind": "hedge", "w": 1}, {"kind": "planter", "w": 1}],
+    "street": [
+      {"kind": "hydrant", "w": 3},
+      {"kind": "blueMailbox", "w": 2},
+      {"kind": "trashCan", "w": 2},
+      {"kind": "bench", "w": 1},
+      {"kind": "schoolBusStop", "w": 1},
+      {"kind": "streetSign", "w": 2}
+    ],
+    "yard": [{"kind": "wheelieBin", "w": 3}, {"kind": "hedge", "w": 2}, {"kind": "picnicTable", "w": 1}],
+    "crops": [{"kind": "cornStalks", "w": 4}, {"kind": "wheat", "w": 2}, {"kind": "haybale", "w": 1}],
+    "wild": []
+  }
+}

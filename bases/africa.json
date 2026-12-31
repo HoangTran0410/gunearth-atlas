@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "id": "africa",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.3},
+        {"kind": "hip", "w": 2, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 1.5, "colors": ["#b8a890", "#9c968a"]}
+      ],
+      "things": [{"kind": "dish", "w": 2}, {"kind": "tankBlack", "w": 2}, {"kind": "laundry", "w": 1}, {"kind": "solar", "w": 1}],
+      "per": 1.2,
+      "onSlope": 0.25
+    },
+    "village": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.3},
+        {"kind": "gable", "w": 3, "colors": ["#a89050", "#8c7440"], "cover": "thatch"},
+        {"kind": "flat", "w": 1, "colors": ["#c4825c", "#b26f4c", "#d09670"]}
+      ],
+      "things": [{"kind": "laundry", "w": 1}],
+      "onSlope": 0.1
+    }
+  },
+  "plants": {
+    "trees": [
+      {"kind": "acacia", "w": 4},
+      {"kind": "flameTree", "w": 2},
+      {"kind": "tree", "w": 2},
+      {"kind": "palm", "w": 1},
+      {"kind": "baobab", "w": 0.5}
+    ],
+    "shrubs": [{"kind": "bougainvillea", "w": 2}, {"kind": "banana", "w": 2}, {"kind": "bush", "w": 1}],
+    "street": [
+      {"kind": "spiceStall", "w": 2},
+      {"kind": "streetFood", "w": 2},
+      {"kind": "motorbike", "w": 3},
+      {"kind": "waterTank", "w": 1},
+      {"kind": "trashCan", "w": 0.5}
+    ],
+    "yard": [{"kind": "banana", "w": 3}, {"kind": "waterJar", "w": 3}, {"kind": "satelliteDish", "w": 1}],
+    "crops": [{"kind": "cornStalks", "w": 6}, {"kind": "banana", "w": 2}],
+    "wild": [{"kind": "acacia", "w": 3}, {"kind": "baobab", "w": 0.6}],
+    "pole": {"kind": "utilityPole", "w": 2}
+  },
+  "local": {
+    "street": [{"kind": "phoneCreditStand", "w": 3}, {"kind": "drumGrill", "w": 2}, {"kind": "jerrycanCart", "w": 1}],
+    "yard": [{"kind": "jerrycanCart", "w": 2}, {"kind": "drumGrill", "w": 1}],
+    "market": ["phoneCreditStand", "drumGrill", "jerrycanCart"]
+  }
+}

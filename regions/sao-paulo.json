@@ -34,5 +34,6 @@
     {"kind": "clayWaterFilter", "room": "kitchen", "w": 3},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "local": {"street": [{"kind": "eggPhoneBooth", "w": 3}, {"kind": "coconutCart", "w": 1}], "market": ["coconutCart"]},
   "sources": ["https://jornal.usp.br/?p=961723", "https://saopaulosecreto.com/historia-calcada-sao-paulo/", "https://pdf.blucher.com.br/designproceedings/cidi2025/1091392.pdf"]
 }

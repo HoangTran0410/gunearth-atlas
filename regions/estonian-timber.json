@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "estonian-timber",
+  "name": "The southern shore of the Gulf of Finland",
+  "vi": "Bờ nam vịnh Phần Lan",
+  "area": [[[59.8,23],[59.6,28.2],[57.9,27.8],[57.8,24.3],[58.3,21.8],[59.3,22]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#8c3a2c", "#4a4e54"], "cover": "metalSheet"}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}], "walls": [{"color": "#8c9c84", "skin": "boards"}, {"color": "#c8a870", "skin": "boards"}, {"color": "#a89890", "skin": "boards"}, {"color": "#d8d0c0", "skin": "boards"}]}}
+}

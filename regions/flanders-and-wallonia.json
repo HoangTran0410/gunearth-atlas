@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "flanders-and-wallonia",
+  "name": "Flanders and its neighbours",
+  "vi": "Flanders và vùng lân cận",
+  "area": [[[51.5,2.4],[51.5,5],[50.8,6.1],[50.1,6],[49.9,4.8],[50.3,4],[50.45,2.5],[51.1,2.2]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 5, "colors": ["#8c3f30", "#70342a"]}, {"kind": "gable", "w": 4, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate"}, {"kind": "flat", "w": 2, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}], "walls": [{"color": "#8c4432", "skin": "brick"}, {"color": "#6b382e", "skin": "brick"}, {"color": "#a4604a", "skin": "brick"}, {"color": "#4c3c36", "skin": "brick"}, {"color": "#ded2bc", "skin": "plaster"}]}}
+}

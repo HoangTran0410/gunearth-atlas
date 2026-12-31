@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "china",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 3, "colors": ["#596066", "#4c5258", "#666c70"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 6, "colors": ["#b4b2aa", "#9a9c98", "#a06a58"]}
+      ],
+      "things": [{"kind": "solarHeater", "w": 4}, {"kind": "ac", "w": 2}, {"kind": "vent", "w": 1}, {"kind": "tank", "w": 1}],
+      "per": 1.6,
+      "ridge": "#9a9e9c"
+    },
+    "village": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#596066", "#4c5258", "#666c70"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 1, "colors": ["#8c3f30"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "planeTree", "w": 4}, {"kind": "ginkgo", "w": 3}, {"kind": "tree", "w": 2}, {"kind": "banyan", "w": 1}],
+    "shrubs": [{"kind": "hedge", "w": 2}, {"kind": "bush", "w": 2}, {"kind": "planter", "w": 1}, {"kind": "bamboo", "w": 1}],
+    "street": [
+      {"kind": "streetFood", "w": 2},
+      {"kind": "bikeRack", "w": 3},
+      {"kind": "motorbike", "w": 2},
+      {"kind": "lanterns", "w": 2},
+      {"kind": "trashCan", "w": 2},
+      {"kind": "bench", "w": 1}
+    ],
+    "yard": [{"kind": "bamboo", "w": 2}, {"kind": "waterJar", "w": 1}, {"kind": "lanterns", "w": 1}, {"kind": "woodPile", "w": 1}],
+    "crops": [{"kind": "ricePaddy", "w": 5}, {"kind": "cornStalks", "w": 3}, {"kind": "teaBush", "w": 2}, {"kind": "wheat", "w": 2}],
+    "wild": [{"kind": "bamboo", "w": 3}],
+    "pole": {"kind": "utilityPole", "w": 2}
+  },
+  "local": {
+    "street": [{"kind": "steamerStall", "w": 3}],
+    "park": [{"kind": "xiangqiTable", "w": 2}, {"kind": "exerciseBars", "w": 2}],
+    "market": ["steamerStall"]
+  }
+}

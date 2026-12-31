@@ -50,5 +50,6 @@
     {"kind": "altar", "room": "living", "w": 1},
     {"kind": "table", "room": "kitchen", "w": 4}
   ],
+  "local": {"street": [{"kind": "herbDrinkCart", "w": 3}, {"kind": "textileStall", "w": 1}], "market": ["herbDrinkCart", "textileStall"]},
   "sources": ["https://en.wikipedia.org/wiki/Balconies_of_Lima", "https://aramcoworld.com/articles/2022/the-box-balconies-of-lima"]
 }

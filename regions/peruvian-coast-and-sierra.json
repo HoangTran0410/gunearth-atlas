@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "peruvian-coast-and-sierra",
+  "name": "The coast and sierra of Peru",
+  "vi": "Bờ biển và cao nguyên Peru",
+  "area": [[[-3.5,-80.5],[-4.5,-78],[-2,-75],[-4,-70],[-11,-69],[-14,-69],[-17.5,-69.5],[-18.4,-70.4],[-15,-76],[-6,-81.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 8, "colors": ["#b4785c", "#a89c88", "#c0a488"]}, {"kind": "gable", "w": 1, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"}], "walls": [{"color": "#b4603e", "skin": "brick"}, {"color": "#a4563a", "skin": "brick"}, {"color": "#c0946c", "skin": "mud"}, {"color": "#e8e4d8", "skin": "plaster"}], "things": [{"kind": "tankBlack", "w": 3}, {"kind": "laundry", "w": 2}, {"kind": "stair", "w": 2}, {"kind": "dish", "w": 1}], "per": 2}}
+}

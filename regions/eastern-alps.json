@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "eastern-alps",
+  "name": "The eastern Alps and the upper Danube",
+  "vi": "Đông Alps và thượng lưu Danube",
+  "area": [[[47.6,9.6],[47.75,11],[47.7,12.8],[48.8,13.5],[49,16],[48.3,17.1],[47.2,16.6],[46.4,16],[46.4,13.5],[46.3,11],[46.8,10.4]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#9c3c2c", "#b45034"]}, {"kind": "hip", "w": 3, "colors": ["#54504c"]}, {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}]}}
+}

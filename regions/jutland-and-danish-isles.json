@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "jutland-and-danish-isles",
+  "name": "Jutland and the Danish islands",
+  "vi": "Jutland và các đảo Đan Mạch",
+  "area": [[[57.8,8],[57.8,11],[56.1,12.65],[55.6,12.75],[54.55,12],[54.55,8.3],[55.5,8]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 8, "colors": ["#b4462c", "#c4582f", "#34383e"], "slope": 1}, {"kind": "flat", "w": 1.5, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}], "walls": [{"color": "#b8583c", "skin": "brick"}, {"color": "#9c4632", "skin": "brick"}, {"color": "#e8c060", "skin": "plaster"}, {"color": "#f0ece0", "skin": "plaster"}]}}
+}

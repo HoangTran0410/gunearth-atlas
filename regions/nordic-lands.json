@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "nordic-lands",
+  "name": "The Nordic and Baltic lands",
+  "vi": "Bắc Âu và Baltic",
+  "base": "nordic",
+  "area": [[[66.5,4],[66.5,31.5],[60,31.5],[54.5,31.5],[54.5,24],[54.8,21],[55,15],[55,8],[58,4]]]
+}

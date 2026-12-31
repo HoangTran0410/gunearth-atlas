@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "libyan-coast",
+  "name": "The Libyan coast and desert",
+  "vi": "Bờ biển và sa mạc Libya",
+  "area": [[[33.2,11.6],[32,20],[33,23],[31.8,25],[22,25],[23,12],[30.3,9.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 9, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]}, {"kind": "court", "w": 1, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]}]}}
+}

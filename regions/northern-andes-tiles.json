@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "northern-andes-tiles",
+  "name": "The northern Andes",
+  "vi": "Bắc Andes",
+  "area": [[[12.6,-71.6],[7.3,-71.5],[6,-70],[1,-75],[1.2,-79],[7.2,-78],[9,-76.5],[10.7,-75.7],[11,-75]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#c06438", "#ac5430"], "cover": "roundTiles"}, {"kind": "flat", "w": 4, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]}], "walls": [{"color": "#b86040", "skin": "brick"}, {"color": "#a45438", "skin": "brick"}, {"color": "#f2eee0", "skin": "plaster"}, {"color": "#e8b860", "skin": "plaster"}]}}
+}

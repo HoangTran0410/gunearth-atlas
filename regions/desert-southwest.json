@@ -4,7 +4,7 @@
   "name": "The desert Southwest (Santa Fe, Arizona, New Mexico)",
   "vi": "Sa mạc Tây Nam nước Mỹ",
   "base": "usWest",
-  "area": [[[37, -114.8], [37, -105], [34, -103], [31.8, -103], [31.8, -106.5], [31.3, -111], [32.6, -114.8]]],
+  "area": [[[37, -114.8], [37, -105], [34, -103], [31.55, -103], [31.55, -106.3], [31.65, -106.65], [31.3, -111], [32.6, -114.8]]],
   "tell": ["rounded earth-coloured adobe houses", "flat roofs with beam ends", "red chilli strings", "cactus and gravel yards"],
   "paves": [
     {"kind": "dust", "colors": ["#c29a70", "#b07f5c"], "w": 6},

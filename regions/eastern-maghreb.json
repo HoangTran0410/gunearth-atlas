@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "eastern-maghreb",
+  "name": "The eastern Maghreb",
+  "vi": "Đông Maghreb",
+  "area": [[[37.6,7.8],[37.6,11.2],[33.2,11.6],[30.3,9.5],[33.5,7.5]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 6, "colors": ["#f6f4ee", "#ecebe4", "#ffffff"]}, {"kind": "court", "w": 2, "colors": ["#f6f4ee", "#ecebe4", "#ffffff"]}, {"kind": "dome", "w": 1.5, "colors": ["#f8f6f0"]}], "walls": [{"color": "#f7f5ee", "skin": "plaster"}, {"color": "#f2efe6", "skin": "plaster"}, {"color": "#fbfaf4", "skin": "plaster"}, {"color": "#eeeade", "skin": "plaster"}], "things": [{"kind": "dish", "w": 2}, {"kind": "laundry", "w": 1}, {"kind": "tank", "w": 1}], "rim": "#3f7cc0"}}
+}

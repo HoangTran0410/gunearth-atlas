@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "low-countries",
+  "name": "The Low Countries and French Flanders",
+  "vi": "Vùng Đất Thấp và Flanders",
+  "base": "dutch",
+  "area": [[[51.2,2.3],[53.6,4.5],[53.6,7.1],[50.8,6.1],[50.3,6],[50.3,4.5],[50.45,2.5]]]
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "colchis-and-kartli",
+  "name": "The valleys south of the Great Caucasus",
+  "vi": "Thung lũng nam Đại Kavkaz",
+  "area": [[[43.6,40],[42.8,43.7],[41.9,46.5],[41.1,46.3],[41.3,43.2],[41.4,41.4]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 6, "colors": ["#9c4a38", "#8c9498"], "cover": "metalSheet"}, {"kind": "flat", "w": 3, "colors": ["#52565c", "#60615d", "#494c50"]}]}}
+}

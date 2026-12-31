@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "maldive-atolls",
+  "name": "The Maldive atolls",
+  "vi": "Các rạn đảo Maldives",
+  "base": "india",
+  "area": [[[7.5,72],[7.5,74],[-1,74],[-1,72]]]
+}

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "pearl-river-mouth",
+  "name": "The mouth of the Pearl River",
+  "vi": "Cửa sông Châu Giang",
+  "area": [[[22.75,113.7],[22.75,114.45],[22.1,114.45],[22.1,113.8]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 1, "colors": ["#8a9490", "#6c8c80", "#9c9c94"]}], "things": [{"kind": "ac", "w": 4}, {"kind": "tank", "w": 2}, {"kind": "vent", "w": 1}, {"kind": "stair", "w": 1}, {"kind": "laundry", "w": 1}], "per": 2.2}}
+}

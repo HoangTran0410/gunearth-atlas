@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "senegal-coast",
+  "name": "The Senegal and Gambia coast",
+  "vi": "Bờ biển Senegal và Gambia",
+  "area": [[[16.6,-16.7],[16.6,-13.5],[14.5,-11.5],[12.3,-12],[12.3,-17],[14.7,-17.8]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 7, "colors": ["#d8c4a0", "#c4ac88"]}, {"kind": "gable", "w": 3, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}], "walls": [{"color": "#f0e0c0", "skin": "plaster"}, {"color": "#e8b880", "skin": "plaster"}, {"color": "#f4f0e4", "skin": "plaster"}, {"color": "#d89870", "skin": "plaster"}]}}
+}

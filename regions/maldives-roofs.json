@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "maldives-roofs",
+  "name": "Island roofs of the Maldives",
+  "vi": "Mái nhà đảo Maldives",
+  "area": [[[7.5,72],[7.5,74],[-1,74],[-1,72]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#3f74b0", "#b44034", "#c4c8c8"], "cover": "metalSheet", "slope": 0.35}, {"kind": "flat", "w": 4, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]}], "walls": [{"color": "#e8a25c", "skin": "plaster"}, {"color": "#54a8ae", "skin": "plaster"}, {"color": "#e8d26c", "skin": "plaster"}, {"color": "#d86c66", "skin": "plaster"}, {"color": "#8ab86c", "skin": "plaster"}, {"color": "#f2e8d2", "skin": "plaster"}, {"color": "#c87498", "skin": "plaster"}]}}
+}

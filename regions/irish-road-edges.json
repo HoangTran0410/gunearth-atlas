@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "irish-road-edges",
+  "name": "Yellow road edges of the south of Ireland",
+  "vi": "Vạch mép đường vàng miền nam Ireland",
+  "area": [[[54.4,-9.5],[54.45,-8.2],[54.2,-7.8],[54.4,-7],[54.1,-6.2],[52,-6],[51.3,-10],[53.5,-10.8]]],
+  "roads": {"gutter": {"color": "#d8b83c", "width": 1.8, "lines": 1}}
+}

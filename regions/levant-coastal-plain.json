@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "levant-coastal-plain",
+  "name": "The southern Levant coast",
+  "vi": "Đồng bằng ven biển nam Levant",
+  "area": [[[33.1,35],[33.3,35.65],[32.7,35.6],[32,35.35],[31,35.45],[29.45,34.95],[31.2,34.2]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 8, "colors": ["#e4e0d4", "#d4d0c4"]}, {"kind": "hip", "w": 2, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]}], "walls": [{"color": "#e8d8b0", "skin": "stone"}, {"color": "#dccaa0", "skin": "stone"}, {"color": "#f0e6cc", "skin": "stone"}], "things": [{"kind": "solarHeater", "w": 8}, {"kind": "tank", "w": 2}, {"kind": "ac", "w": 1}]}}
+}

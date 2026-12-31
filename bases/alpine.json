@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "alpine",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 9, "colors": ["#5c4438", "#74503c", "#8a4a38", "#4a4440"], "slope": 0.45},
+        {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ],
+      "things": [{"kind": "chimney", "w": 3}, {"kind": "solar", "w": 1}, {"kind": "skylight", "w": 1}],
+      "onSlope": 0.6,
+      "ridge": "#9c8a78"
+    }
+  },
+  "plants": {
+    "trees": [{"kind": "pine", "w": 4}, {"kind": "tree", "w": 2}, {"kind": "birchTree", "w": 1}],
+    "shrubs": [{"kind": "bush", "w": 2}, {"kind": "planter", "w": 2}, {"kind": "flower", "w": 1}],
+    "street": [
+      {"kind": "fountain", "w": 0.6},
+      {"kind": "bench", "w": 3},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "streetSign", "w": 1},
+      {"kind": "bollard", "w": 1}
+    ],
+    "yard": [{"kind": "woodPile", "w": 5}, {"kind": "haybale", "w": 2}, {"kind": "picnicTable", "w": 1}, {"kind": "waterTank", "w": 0.3}],
+    "crops": [{"kind": "haybale", "w": 3}, {"kind": "wheat", "w": 2}, {"kind": "cornStalks", "w": 1}],
+    "wild": [{"kind": "pine", "w": 2}, {"kind": "flower", "w": 1}]
+  },
+  "local": {"street": [{"kind": "pretzelCart", "w": 2}, {"kind": "waysideShrine", "w": 1}], "market": ["pretzelCart"]}
+}

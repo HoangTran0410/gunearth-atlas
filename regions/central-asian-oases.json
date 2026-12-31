@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "central-asian-oases",
+  "name": "The oasis towns of Central Asia",
+  "vi": "Phố ốc đảo Trung Á",
+  "area": [[[45.5,58],[45,61],[42.5,66],[42,70],[41.5,73],[39.5,72],[37.5,68],[37.5,66],[39,62.5],[42,56]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 5, "colors": ["#c4825c", "#b26f4c", "#d09670"]}, {"kind": "gable", "w": 4, "colors": ["#b8bcbc", "#9ca4a8"], "cover": "slate"}, {"kind": "dome", "w": 0.8, "colors": ["#2f9ca8"]}], "walls": [{"color": "#e2cda2", "skin": "plaster"}, {"color": "#d5bc8e", "skin": "plaster"}, {"color": "#ecdcbc", "skin": "plaster"}, {"color": "#c7a676", "skin": "plaster"}], "things": [{"kind": "dish", "w": 1}, {"kind": "tank", "w": 1}]}}
+}

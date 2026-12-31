@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "bulgarian-plains",
+  "name": "Thrace and the Balkan range",
+  "vi": "Thrace và dãy Balkan",
+  "area": [[[44.2,22.4],[43.8,26],[44.2,28.6],[42,28.8],[41.4,26],[41,23],[42.2,23],[43,21.8]]],
+  "above": {"town": {"roofs": [{"kind": "hip", "w": 6, "colors": ["#b45838", "#9c4830"]}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}], "things": [{"kind": "solarHeater", "w": 2}, {"kind": "chimney", "w": 1}, {"kind": "dish", "w": 1}, {"kind": "ac", "w": 1}]}}
+}

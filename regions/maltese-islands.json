@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "maltese-islands",
+  "name": "The Maltese islands",
+  "vi": "Quần đảo Malta",
+  "area": [[[36.15,14.1],[36.15,14.65],[35.75,14.65],[35.75,14.1]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 1, "colors": ["#dcc492", "#e6d0a0"]}], "walls": [{"color": "#e0c286", "skin": "stone"}, {"color": "#d4b478", "skin": "stone"}], "things": [{"kind": "tank", "w": 4}, {"kind": "solar", "w": 1}, {"kind": "ac", "w": 1}, {"kind": "laundry", "w": 1}]}}
+}

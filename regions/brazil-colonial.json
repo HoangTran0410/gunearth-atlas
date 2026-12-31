@@ -44,5 +44,6 @@
     {"kind": "table", "room": "kitchen", "w": 3},
     {"kind": "altar", "room": "living", "w": 2}
   ],
+  "local": {"street": [{"kind": "eggPhoneBooth", "w": 2}, {"kind": "coconutCart", "w": 3}], "market": ["coconutCart"]},
   "sources": ["https://en.wikivoyage.org/wiki/Ouro_Preto", "https://en.wikipedia.org/wiki/Colonial_architecture_of_Brazil", "https://artsandculture.google.com/story/historic-town-of-ouro-preto-brazil-unesco/pgUhKzLZOMHvKg?hl=en"]
 }

@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "southern-african-road-edges",
+  "name": "Southern African road edges",
+  "vi": "Vạch mép đường miền nam châu Phi",
+  "area": [[[-17,11.7],[-17.4,24],[-17.8,25.3],[-22.2,29.3],[-22.4,31.3],[-26,32],[-27,32.9],[-30,31.4],[-34,26.5],[-35,20],[-34.2,18.1],[-28.5,16.4]]],
+  "roads": {"gutter": {"color": "#d8b83c", "width": 1.8, "lines": 1}}
+}

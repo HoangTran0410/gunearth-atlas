@@ -53,5 +53,6 @@
     {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
     {"kind": "table", "room": "kitchen", "w": 3}
   ],
+  "local": {"street": [{"kind": "herbDrinkCart", "w": 2}, {"kind": "coconutCart", "w": 2}], "market": ["coconutCart", "textileStall"]},
   "sources": ["https://colombia.travel/en/salento", "https://archdaily.com/939644/11-colombian-houses-that-feature-exposed-brick", "https://www.archdaily.com/1114037/bahareque-an-earthquake-resistant-construction-technique-in-colombia"]
 }

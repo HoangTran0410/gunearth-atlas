@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "atlas-mountains-and-coast",
+  "name": "The Atlas and the Atlantic coast",
+  "vi": "Dãy Atlas và bờ Đại Tây Dương",
+  "area": [[[35.9,-5.9],[35.2,-2.2],[32,-1.2],[29,-8.7],[27.6,-13.2],[29,-11.5],[33.5,-8.5]]],
+  "above": {"town": {"roofs": [{"kind": "court", "w": 4, "colors": ["#c4825c", "#b26f4c", "#d09670"]}, {"kind": "flat", "w": 6, "colors": ["#c4825c", "#b26f4c", "#d09670", "#d8b48c"]}], "walls": [{"color": "#c88860", "skin": "mud"}, {"color": "#b87650", "skin": "mud"}, {"color": "#d8a078", "skin": "mud"}, {"color": "#cc946c", "skin": "mud"}], "things": [{"kind": "dish", "w": 4}, {"kind": "laundry", "w": 2}, {"kind": "plants", "w": 1}, {"kind": "stair", "w": 1}], "per": 1.6, "rim": "#e8c4a0"}, "village": {"roofs": [{"kind": "court", "w": 3, "colors": ["#c4825c", "#b26f4c", "#d09670"]}, {"kind": "flat", "w": 7, "colors": ["#c4825c", "#b26f4c", "#d09670"]}], "walls": [{"color": "#c88860", "skin": "mud"}, {"color": "#b87650", "skin": "mud"}, {"color": "#d8a078", "skin": "mud"}, {"color": "#cc946c", "skin": "mud"}]}}
+}

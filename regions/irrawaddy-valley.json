@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "irrawaddy-valley",
+  "name": "The Irrawaddy valley",
+  "vi": "Thung lũng Irrawaddy",
+  "area": [[[28.3,97],[24,98.5],[21.5,100.5],[20,99],[16,98.5],[10,98.8],[10,98],[16,94],[21,92.5],[24.5,94],[27,95]]],
+  "above": {"town": {"roofs": [{"kind": "gable", "w": 7, "colors": ["#8c5c44", "#aab0b0", "#6c8c8c", "#9c3c2c"], "cover": "metalSheet", "slope": 0.35}, {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]}}
+}

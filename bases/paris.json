@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "id": "paris",
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "mansard", "w": 6, "colors": ["#8c9aab", "#7b8999", "#9eabb8"]},
+        {"kind": "flat", "w": 2, "colors": ["#8c9aab", "#7b8999", "#9eabb8"]},
+        {"kind": "gable", "w": 2, "colors": ["#8c9aab", "#7b8999", "#9eabb8"], "cover": "metalSheet"},
+        {"kind": "hip", "w": 1, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate"}
+      ],
+      "walls": [
+        {"color": "#eadfc4", "skin": "stone"},
+        {"color": "#e0d2b2", "skin": "stone"},
+        {"color": "#f0e8d2", "skin": "stone"},
+        {"color": "#d8caa8", "skin": "stone"}
+      ],
+      "things": [{"kind": "chimney", "w": 7}, {"kind": "skylight", "w": 3}, {"kind": "vent", "w": 1}],
+      "per": 1.8,
+      "onSlope": 0.9
+    },
+    "village": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#a85840", "#8c4a38"]},
+        {"kind": "gable", "w": 3, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate"},
+        {"kind": "hip", "w": 1, "colors": ["#b56a48", "#9c5a40", "#c4845c"]}
+      ],
+      "things": [{"kind": "chimney", "w": 4}, {"kind": "skylight", "w": 1}],
+      "onSlope": 0.7
+    },
+    "tower": {"roofs": [{"kind": "flat", "w": 1, "colors": ["#8c9aab", "#7b8999", "#9eabb8", "#8d8b84"]}]}
+  },
+  "plants": {
+    "trees": [{"kind": "planeTree", "w": 6}, {"kind": "tree", "w": 1}],
+    "shrubs": [{"kind": "planter", "w": 2}, {"kind": "hedge", "w": 1}, {"kind": "bush", "w": 1}],
+    "street": [
+      {"kind": "cafeTable", "w": 5},
+      {"kind": "morrisColumn", "w": 2},
+      {"kind": "newsKiosk", "w": 2},
+      {"kind": "bollard", "w": 4},
+      {"kind": "bench", "w": 2},
+      {"kind": "trashCan", "w": 1},
+      {"kind": "busShelter", "w": 1},
+      {"kind": "fountain", "w": 0.2}
+    ],
+    "yard": [{"kind": "hedge", "w": 3}, {"kind": "woodPile", "w": 1}, {"kind": "picnicTable", "w": 1}],
+    "crops": [{"kind": "wheat", "w": 4}, {"kind": "vineRow", "w": 3}, {"kind": "sunflower", "w": 2}, {"kind": "lavender", "w": 1}],
+    "wild": []
+  },
+  "local": {
+    "street": [{"kind": "flowerBarrow", "w": 2}, {"kind": "parasolTable", "w": 2}],
+    "market": ["flowerBarrow"],
+    "lamp": {"kind": "lanternPost", "share": 0.55}
+  }
+}

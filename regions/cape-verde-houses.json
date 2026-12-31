@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "cape-verde-houses",
+  "name": "The painted houses of Cape Verde",
+  "vi": "Nhà sơn màu ở Cape Verde",
+  "area": [[[17.5,-26],[17.5,-22],[14.5,-22],[14.5,-26]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 6, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]}, {"kind": "gable", "w": 3, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"}], "walls": [{"color": "#e8a25c", "skin": "plaster"}, {"color": "#54a8ae", "skin": "plaster"}, {"color": "#e8d26c", "skin": "plaster"}, {"color": "#d86c66", "skin": "plaster"}, {"color": "#8ab86c", "skin": "plaster"}, {"color": "#f2e8d2", "skin": "plaster"}, {"color": "#c87498", "skin": "plaster"}]}}
+}

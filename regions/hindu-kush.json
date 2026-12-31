@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "hindu-kush",
+  "name": "The Hindu Kush uplands",
+  "vi": "Vùng núi Hindu Kush",
+  "area": [[[37.3,61.5],[37.5,66],[37.3,71.5],[35.5,71.5],[34.2,71],[32,69.5],[30,66.5],[29.5,61],[33,60.8]]],
+  "above": {"town": {"roofs": [{"kind": "flat", "w": 8, "colors": ["#c4825c", "#b26f4c", "#d09670"]}, {"kind": "court", "w": 2, "colors": ["#c4825c", "#b26f4c", "#d09670"]}], "walls": [{"color": "#c88860", "skin": "mud"}, {"color": "#b87650", "skin": "mud"}, {"color": "#d8a078", "skin": "mud"}, {"color": "#cc946c", "skin": "mud"}], "things": [{"kind": "laundry", "w": 1}, {"kind": "dish", "w": 1}]}, "village": {"roofs": [{"kind": "court", "w": 3, "colors": ["#c4825c", "#b26f4c", "#d09670"]}, {"kind": "flat", "w": 7, "colors": ["#c4825c", "#b26f4c", "#d09670"]}], "walls": [{"color": "#c88860", "skin": "mud"}, {"color": "#b87650", "skin": "mud"}, {"color": "#d8a078", "skin": "mud"}, {"color": "#cc946c", "skin": "mud"}]}}
+}

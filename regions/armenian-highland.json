@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "armenian-highland",
+  "name": "The Armenian highland",
+  "vi": "Cao nguyên Armenia",
+  "area": [[[41.3,43.2],[41.3,45],[39,46.8],[38.8,45.5],[39.8,43]]],
+  "above": {"town": {"walls": [{"color": "#d89c84", "skin": "stone"}, {"color": "#c88470", "skin": "stone"}, {"color": "#e0b098", "skin": "stone"}, {"color": "#a87c70", "skin": "stone"}], "roofs": [{"kind": "hip", "w": 4, "colors": ["#8c9498", "#9c5440"], "cover": "metalSheet"}, {"kind": "flat", "w": 5, "colors": ["#52565c", "#60615d", "#494c50"]}]}}
+}

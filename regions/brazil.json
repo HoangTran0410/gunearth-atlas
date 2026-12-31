@@ -56,5 +56,23 @@
     {"kind": "table", "room": "kitchen", "w": 3},
     {"kind": "bed", "room": "bed", "w": 4}
   ],
+  "always": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 4, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 3, "colors": ["#c0c4c4", "#9ca0a2"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 3, "colors": ["#b4aca0", "#c47c60"]}
+      ],
+      "things": [
+        {"kind": "tankBlue", "w": 5},
+        {"kind": "solar", "w": 1},
+        {"kind": "ac", "w": 1},
+        {"kind": "dish", "w": 1},
+        {"kind": "laundry", "w": 1}
+      ],
+      "per": 2
+    }
+  },
+  "local": {"street": [{"kind": "eggPhoneBooth", "w": 3}, {"kind": "coconutCart", "w": 3}], "market": ["coconutCart"]},
   "sources": ["https://www.archdaily.com/912905/brazilian-houses-16-projects-with-tile-roofs", "https://repositorio.ufpe.br/jspui/bitstream/123456789/17323/1/Disserta%c3%a7%c3%a3o%20corrigida.pdf", "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140083/1/Especies-Arboreas-Brasileiras-vol-1-Ipe-Amarelo.pdf"]
 }
