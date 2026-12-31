@@ -1,4 +1,4 @@
-{"format":1,"id":"chiang-kai-shek-hall","name":"Chiang Kai-shek Memorial Hall","size":[54.2,54.2],"height":76,"colors":{},"parts":[
+{"format":1,"id":"chiang-kai-shek-hall","name":"Chiang Kai-shek Memorial Hall","facts": {"en": ["It is a memorial to Chiang Kai-shek, who was President of the Republic of China.", "It was put up while Taiwan was under martial law.", "Set in a park, it has a theatre to one side and a concert hall to the other.", "Some compare it to the Lincoln Memorial."], "vi": ["Công trình tưởng niệm Tưởng Giới Thạch, cựu tổng thống Trung Hoa Dân Quốc.", "Đài được dựng vào thời Đài Loan còn bị thiết quân luật.", "Đài nằm giữa công viên, hai bên là Nhà hát Quốc gia và Phòng hòa nhạc Quốc gia.", "Có người ví nơi đây như Đài tưởng niệm Lincoln của Đài Loan."]}, "size":[54.2,54.2],"height":76,"colors":{},"parts":[
  {"t":"box","at":[0,0,0],"size":[54.2,54.2,9],"color":"#d9d6cc","mat":"stone"},
  {"t":"box","at":[0,0,9],"size":[55,55,0.8],"color":"#efede4","mat":"stone"},
  {"t":"box","at":[0,-2,9.8],"size":[45,45,9],"color":"#e4e1d8","mat":"stone"},

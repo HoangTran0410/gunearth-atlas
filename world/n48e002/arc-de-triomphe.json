@@ -3,7 +3,7 @@
  "id": "arc-de-triomphe",
  "name": "Arc de Triomphe",
  "open": true,
- "size": [45,22],
+ "facts": {"en": ["The arch honours those who died for France in the Revolutionary and Napoleonic Wars.", "Jean-François Chalgrin drew it up in 1806, taking Rome's Arch of Titus as his model.", "It is about 50 metres tall and 45 metres wide, with twelve avenues spreading out around it.", "Beneath it lies an unknown soldier of the First World War, beside a flame kept always burning."], "vi": ["Khải hoàn môn tôn vinh những người ngã xuống vì nước Pháp thời Cách mạng và thời Napoleon.", "Jean-François Chalgrin thiết kế năm 1806, lấy cảm hứng từ cổng Titus ở Rome.", "Cổng cao gần 50 mét, rộng 45 mét, quanh nó là mười hai đại lộ tỏa ra như hình sao.", "Dưới vòm là mộ người lính vô danh thời Thế chiến thứ nhất, có ngọn lửa cháy mãi."]}, "size": [45,22],
  "height": 50,
  "colors": {"stone":"#dccfb1","trim":"#eee4ca","relief":"#c3b291","dark":"#9d8e70"},
  "solids": [

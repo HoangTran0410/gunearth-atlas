@@ -3,7 +3,7 @@
  "id": "altare-della-patria",
  "name": "Victor Emmanuel II Monument",
  "note": "White marble terraces and stairs, equestrian statue, curved colonnade between two temple-front pavilions carrying bronze chariots. Front to +y.",
- "size": [147.4,159.1],
+ "facts": {"en": ["The monument is for Victor Emmanuel II, who became unified Italy's first king.", "Giuseppe Sacconi designed it, and building ran from 1885 to 1935.", "Stairways link its three levels, crowned by a long colonnade.", "It holds the shrine of Italy's Unknown Soldier."], "vi": ["Đài tôn vinh Victor Emmanuel II, vị vua đầu tiên của nước Ý thống nhất.", "Giuseppe Sacconi thiết kế, việc xây dựng kéo dài từ 1885 đến 1935.", "Cầu thang nối ba tầng sân, phía trên là một hàng cột dài.", "Nơi đây có đài thờ Chiến sĩ Vô danh của Ý."]}, "size": [147.4,159.1],
  "height": 81,
  "colors": {"marble":"#f1ede2","light":"#faf7ee","shade":"#d9d3c4","dim":"#b9b2a2","bronze":"#4f6a55","gold":"#c9a443","step":"#c4bdab","floor":"#d2ccbd","dark":"#7d766a"},
  "parts": [

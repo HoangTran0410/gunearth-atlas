@@ -1,4 +1,4 @@
-{"format":1,"id":"walt-disney-concert-hall","name":"Walt Disney Concert Hall","size":[142.3,96.4],"height":40,"parts":[
+{"format":1,"id":"walt-disney-concert-hall","name":"Walt Disney Concert Hall","facts": {"en": ["Architect Frank Gehry designed the hall, which opened on 23 October 2003.", "Lillian Disney started it with a 50 million dollar gift in 1987.", "It seats 2,265 and is home to the Los Angeles Philharmonic.", "Both its architecture and its sound have won high praise."], "vi": ["Kiến trúc sư Frank Gehry thiết kế nhà hát này, khai trương ngày 23/10/2003.", "Dự án khởi đầu từ món quà 50 triệu đô la của bà Lillian Disney năm 1987.", "Khán phòng có 2.265 chỗ và là nhà của dàn nhạc giao hưởng Los Angeles.", "Cả kiến trúc lẫn âm thanh của nơi này đều được khen ngợi hết lời."]}, "size":[142.3,96.4],"height":40,"parts":[
 {"t":"box","at":[0,0,0],"size":[140,94,3],"color":"#d8c8a8","mat":"stone"},
 {"t":"box","at":[-30,-33,3],"size":[58,18,11],"storey":4,"color":"#d6c29c","mat":"windows"},
 {"t":"box","at":[-30,-33,14],"size":[58,18,0.6],"color":"#b8a888"},

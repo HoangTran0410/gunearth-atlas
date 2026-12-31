@@ -1,4 +1,4 @@
-{"format":1,"id":"griffith-observatory","name":"Griffith Observatory","size":[53.4,71.7],"height":27,"parts":[
+{"format":1,"id":"griffith-observatory","name":"Griffith Observatory","facts": {"en": ["Entry has been free since it opened in 1935, as Griffith J. Griffith asked in his will.", "Its 30 cm Zeiss telescope has had more than 9 million people peer through it.", "That makes it the most looked-through telescope in the world.", "From the south slope of Mount Hollywood you can see downtown and the Pacific Ocean."], "vi": ["Vào cửa miễn phí từ khi mở năm 1935, đúng theo di chúc của ông Griffith J. Griffith.", "Hơn 9 triệu người đã ghé mắt nhìn qua kính thiên văn Zeiss 30 cm ở đây.", "Nhờ vậy, đây là chiếc kính thiên văn được nhiều người nhìn qua nhất thế giới.", "Từ sườn nam núi Hollywood có thể ngắm trung tâm thành phố và Thái Bình Dương."]}, "size":[53.4,71.7],"height":27,"parts":[
 {"t":"box","at":[0,0,0],"size":[40,58,1],"color":"#cfc9ba","mat":"stone"},
 {"t":"box","at":[2,0,1],"size":[24,50,9],"color":"#f0ece0","mat":"stone"},
 {"t":"box","at":[2,0,10],"size":[24.8,50.8,0.8],"color":"#d8d2c0"},

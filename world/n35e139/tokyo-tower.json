@@ -2,6 +2,7 @@
   "format": 1,
   "id": "tokyo-tower",
   "name": "Tokyo Tower",
+  "facts": {"en": ["Finished in 1958, this 332.9 m lattice tower took its idea from the Eiffel Tower.", "Its white and orange paint follows air safety rules.", "Repainting happens every five years and takes a whole year.", "Visitors can go up to two observation decks, at 150 m and 249.6 m."], "vi": ["Tháp khung thép cao 332,9 m, xong năm 1958, lấy ý tưởng từ tháp Eiffel.", "Màu sơn trắng và cam là để đúng quy định an toàn hàng không.", "Cứ năm năm tháp được sơn lại một lần, mỗi lần mất cả năm.", "Khách có thể lên hai đài quan sát ở độ cao 150 m và 249,6 m."]},
   "size": [90, 90],
   "height": 333,
   "open": true,

@@ -2,6 +2,7 @@
   "format": 1,
   "id": "marina-bay-sands",
   "name": "Marina Bay Sands",
+  "facts": {"en": ["When it opened in 2010, it was called the costliest stand-alone casino property on Earth, at S$8 billion.", "A 340-metre SkyPark sits across the tops of its three towers and can hold 3,902 people.", "The rooftop platform juts 66.5 metres past the north tower and carries a 150-metre infinity pool.", "Architect Moshe Safdie designed the 20-hectare resort, which includes a hotel with 1,850 rooms."], "vi": ["Lúc khai trương năm 2010, đây được xem là khu casino đắt nhất thế giới, tốn 8 tỷ đô Singapore.", "Vườn trên không dài 340 m bắc ngang đỉnh ba tòa tháp, đủ chỗ cho 3.902 người.", "Phần sàn trên nóc chìa ra khỏi tháp phía bắc 66,5 m, trên đó có hồ bơi vô cực dài 150 m.", "Kiến trúc sư Moshe Safdie thiết kế khu nghỉ rộng 20 ha, có khách sạn 1.850 phòng."]},
   "size": [342, 59],
   "height": 200,
   "note": "Three towers of two leaning slabs each, one boat-shaped sky deck with pool and palms across them.",

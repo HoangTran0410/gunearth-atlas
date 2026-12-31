@@ -2,6 +2,7 @@
   "format": 1,
   "id": "djenne-mosque",
   "name": "Great Mosque of Djenne",
+  "facts": {"en": ["It is the largest building in the world made of sun-dried mud brick.", "A first mosque stood here around the 13th century, while the present one dates from 1907.", "It rises in Djenné, a Malian town where the Bani River floods the land.", "UNESCO listed it in 1988 together with the old towns of Djenné."], "vi": ["Đây là công trình bằng gạch bùn phơi nắng lớn nhất thế giới.", "Nơi này có thánh đường từ khoảng thế kỷ 13, còn tòa hiện nay được dựng năm 1907.", "Công trình nằm ở thị trấn Djenné, trên vùng đất ngập lũ của sông Bani, Mali.", "UNESCO công nhận thánh đường cùng phố cổ Djenné là di sản thế giới năm 1988."]},
   "size": [75, 75],
   "height": 20,
   "note": "Mud-brick hall on a plinth, three front towers with pinnacles and wooden beams, buttresses, walled court behind.",

@@ -29,6 +29,7 @@ Units are **metres**. `x` runs along the building, `y` across it (**+y points do
 | `solids` | what blocks a person: `{ "pts": [[x, y], ...] }` or `{ "at": [x, y], "r": n }`. Without it the whole footprint does. |
 | `footprint` | outline `[[x, y], ...]` when it is not a rectangle. |
 | `author`, `source`, `note` | plain text. |
+| `facts` | things worth knowing about the real place: `{ "en": ["..."], "vi": ["..."] }`, 1 to 6 short sentences, the same ones in both languages, in your own words and checked. A place that stands in a `family-*` model has its `facts` in its row of `places.json`. |
 
 ## Parts
 
@@ -59,7 +60,7 @@ Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gol
 
 ## Limits
 
-9,000 triangles, 60 kB, 1,500 parts. Most models need 300 to 3,000 triangles.
+9,000 triangles, 64 kB, 1,500 parts. Most models need 300 to 3,000 triangles.
 
 ## Places
 

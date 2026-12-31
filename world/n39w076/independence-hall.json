@@ -1,4 +1,4 @@
-{"format":1,"id":"independence-hall","name":"Independence Hall","size":[83,23.3],"height":51,"front":"+y","parts":[
+{"format":1,"id":"independence-hall","name":"Independence Hall","facts": {"en": ["The Declaration of Independence was adopted here on 4 July 1776.", "The US Constitution was debated and drafted inside these walls in 1787.", "Finished in 1753, it was first called the Pennsylvania State House.", "The brick building is in the Georgian style, known for its symmetry."], "vi": ["Bản Tuyên ngôn Độc lập Mỹ được thông qua tại đây ngày 4/7/1776.", "Hiến pháp Mỹ cũng được bàn thảo và soạn ra ở tòa nhà này năm 1787.", "Công trình xong năm 1753, lúc đầu gọi là Trụ sở bang Pennsylvania.", "Tòa nhà gạch theo phong cách Georgia, nổi bật ở sự cân đối."]}, "size":[83,23.3],"height":51,"front":"+y","parts":[
 {"t":"box","at":[0,-4,0],"size":[32.6,13.6,10.5],"color":"#a4503c","mat":"brick"},
 {"t":"box","at":[0,-4,4.9],"size":[33,14,0.5],"color":"#f0ece0"},
 {"t":"box","at":[0,-4,10.5],"size":[33.4,14.4,0.8],"color":"#f0ece0"},

@@ -1,4 +1,4 @@
-{"format":1,"id":"tian-tan-buddha","name":"Tian Tan Buddha","size":[30,30],"height":34,"open":true,"solids":[{"at":[0,0],"r":15}],"colors":{},"parts":[
+{"format":1,"id":"tian-tan-buddha","name":"Tian Tan Buddha","facts": {"en": ["This large bronze statue of Gautama Buddha was completed in 1993.", "It sits at Ngong Ping on Lantau Island, near Po Lin Monastery."], "vi": ["Tượng Phật Thích Ca bằng đồng cỡ lớn này được hoàn thành năm 1993.", "Tượng ngự tại Ngong Ping trên đảo Lantau, gần tu viện Po Lin."]}, "size":[30,30],"height":34,"open":true,"solids":[{"at":[0,0],"r":15}],"colors":{},"parts":[
  {"t":"cyl","at":[0,0,0],"r":15,"h":3.4,"color":"#c4beb0","mat":"stone","sides":24},
  {"t":"cyl","at":[0,0,3.4],"r":12.4,"h":3.2,"color":"#d8d3c6","mat":"stone","sides":24},
  {"t":"cyl","at":[0,0,6.6],"r":9.8,"h":3,"color":"#e6e2d6","mat":"stone","sides":24},

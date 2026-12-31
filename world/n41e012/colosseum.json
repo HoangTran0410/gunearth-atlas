@@ -3,7 +3,7 @@
  "id": "colosseum",
  "name": "Colosseum",
  "note": "North half of the outer wall stands to full height.",
- "size": [188,156],
+ "facts": {"en": ["It is the largest amphitheatre the ancient world ever built.", "Work began in 72 under Emperor Vespasian and finished in 80 under Titus.", "Crowds of 50,000 to 80,000 watched gladiators, animal hunts and even mock sea battles.", "Later it served as housing, workshops, a fortress and a stone quarry."], "vi": ["Đây là đấu trường lớn nhất mà thế giới cổ đại từng xây.", "Công trình khởi công năm 72 thời hoàng đế Vespasian, xong năm 80 thời Titus.", "Từ 50.000 đến 80.000 người đến xem võ sĩ giác đấu, săn thú, cả hải chiến giả.", "Về sau nơi này thành nhà ở, xưởng thợ, pháo đài và chỗ lấy đá."]}, "size": [188,156],
  "height": 48,
  "colors": {"travertine":"#d6c29a","cornice":"#e6d6b2","rim":"#d8c49c","inner":"#cfb68e","brick":"#b59270"},
  "parts": [

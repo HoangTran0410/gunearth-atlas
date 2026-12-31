@@ -1,4 +1,4 @@
-{"format":1,"id":"giant-wild-goose-pagoda","name":"Giant Wild Goose Pagoda","size":[26.7,26.7],"height":64,"colors":{},"parts":[
+{"format":1,"id":"giant-wild-goose-pagoda","name":"Giant Wild Goose Pagoda","facts": {"en": ["It was first built in 652 under the monk and translator Xuanzang.", "Its purpose was to store the scriptures and images he carried back from India.", "The first tower had five storeys, while the pagoda you see has seven.", "Successful exam candidates in Tang times wrote their names at this temple."], "vi": ["Tháp được xây lần đầu năm 652 dưới sự chỉ đạo của nhà sư, dịch giả Huyền Trang.", "Đây là nơi cất kinh Phật và tượng ảnh mà Huyền Trang mang từ Ấn Độ về.", "Tháp ban đầu chỉ có năm tầng, còn tháp ngày nay có bảy tầng.", "Thời Đường, người đỗ đạt thường đề tên mình tại ngôi chùa này."]}, "size":[26.7,26.7],"height":64,"colors":{},"parts":[
  {"t":"box","at":[0,0,0],"size":[26.7,26.7,1.5],"color":"#a9a294","mat":"stone"},
  {"t":"box","at":[0,0,1.5],"size":[25,25,2],"color":"#c3bba9","mat":"stone"},
  {"t":"slab","at":[0,0,0],"pts":[[13.35,0],[10,0],[10,3.5],[13.35,0.3]],"d":5,"color":"#d5cfbf","mat":"stone","turn":90},

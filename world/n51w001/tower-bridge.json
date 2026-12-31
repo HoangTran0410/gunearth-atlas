@@ -4,7 +4,7 @@
  "name": "Tower Bridge",
  "open": true,
  "note": "Flat deck on the ground, road passes through both towers.",
- "size": [244,32],
+ "facts": {"en": ["Built from 1886 to 1894, the bridge crosses the Thames next to the Tower of London.", "The middle of the deck lifts up so that ships can pass.", "It has two 65 metre towers joined high up by two walkways.", "It used to run purely on water pressure and switched to electro-hydraulic power in 1972."], "vi": ["Cầu được xây từ 1886 đến 1894, bắc qua sông Thames ngay cạnh Tháp London.", "Đoạn giữa mặt cầu có thể nâng lên cho tàu thuyền đi qua.", "Hai tháp cầu cao 65 mét, nối với nhau bằng hai lối đi bộ trên cao.", "Xưa cầu nâng hoàn toàn bằng sức nước ép, từ năm 1972 chuyển sang dùng điện kết hợp thủy lực."]}, "size": [244,32],
  "height": 65,
  "colors": {"stone":"#d2c3a2","trim":"#ece2c8","slate":"#607f8e","blue":"#4f8fbf","white":"#e8edf0"},
  "solids": [

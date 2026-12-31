@@ -1,4 +1,4 @@
-{"format":1,"id":"moulin-rouge","name":"Moulin Rouge","size":[30,24],"height":30,"parts":[
+{"format":1,"id":"moulin-rouge","name":"Moulin Rouge","facts": {"en": ["This Paris cabaret was founded in 1889 by Charles Zidler and Joseph Oller.", "The modern style of can-can dancing is said to have been born here.", "A fire destroyed the first building in 1915, and it reopened in 1925.", "A red windmill on the roof is its trademark, and the name means Red Mill."], "vi": ["Quán ca vũ này ở Paris do Charles Zidler và Joseph Oller lập năm 1889.", "Đây được xem là cái nôi của điệu nhảy can-can kiểu hiện đại.", "Nhà hát đầu tiên bị lửa thiêu năm 1915, đến năm 1925 mới mở lại.", "Chiếc cối xay gió đỏ trên mái là dấu hiệu riêng, tên quán cũng có nghĩa là Cối Xay Đỏ."]}, "size":[30,24],"height":30,"parts":[
 {"t":"box","at":[0,-2,0],"size":[30,18,15],"storey":3.6,"color":"#e3d3bc","mat":"windows"},
 {"t":"box","at":[0,-2,15],"size":[30.6,18.6,0.8],"color":"#cbb89a","mat":"stone"},
 {"t":"box","at":[0,-2,15.8],"size":[28,16,1.2],"color":"#6d727a","mat":"tiles"},

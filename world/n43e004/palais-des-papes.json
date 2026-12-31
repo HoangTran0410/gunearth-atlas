@@ -3,7 +3,7 @@
  "id": "palais-des-papes",
  "name": "Palais des Papes",
  "note": "Pale stone fortress palace: square crenellated towers, tall pointed wall arches, twin pencil turrets over the gate (west, -y), cloister in the north (+x), great courtyard.",
- "size": [175.9,111.4],
+ "facts": {"en": ["In the 14th century popes ruled Western Christianity from this fortress-palace.", "Six papal elections were held inside its walls.", "It is one of the largest medieval Gothic buildings in Europe.", "UNESCO made it a World Heritage Site in 1995."], "vi": ["Vào thế kỷ 14, các giáo hoàng điều hành Giáo hội phương Tây từ cung điện kiêm pháo đài này.", "Đã có sáu cuộc bầu giáo hoàng diễn ra bên trong cung.", "Đây là một trong những công trình Gothic thời Trung cổ lớn nhất châu Âu.", "UNESCO công nhận nơi này là Di sản Thế giới năm 1995."]}, "size": [175.9,111.4],
  "height": 50,
  "colors": {"stone":"#d9c9a3","light":"#e6d9b7","shade":"#c4b28c","tile":"#b98a63","lead":"#b7a88a","pave":"#c6b794","dark":"#4f4334"},
  "parts": [

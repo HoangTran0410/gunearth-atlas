@@ -4,7 +4,7 @@
  "name": "Santiago de Compostela Cathedral",
  "front": "+x",
  "note": "Baroque Obradoiro front with two towers and double stair (+x, west), tiled cross roof, octagonal crossing dome, clock tower, cloister to the south.",
- "size": [108.3,108.5],
+ "facts": {"en": ["The apostle Saint James the Great is said to be buried here.", "It marks the traditional end of the Way of St James pilgrimage.", "Pilgrims have been coming since the early Middle Ages.", "The Romanesque building later gained Gothic and Baroque additions."], "vi": ["Tương truyền tông đồ Thánh Giacôbê được chôn cất tại đây.", "Đây là đích đến truyền thống của con đường hành hương Thánh Giacôbê.", "Người hành hương đã tìm đến nơi này từ đầu thời Trung cổ.", "Công trình gốc kiểu Roman về sau được thêm các phần Gothic và Baroque."]}, "size": [108.3,108.5],
  "height": 74,
  "colors": {"granite":"#b5a583","light":"#cdbd97","dark":"#8d7f60","tile":"#a5603f","tiled":"#8f5036","lead":"#7d7468","glass":"#41372a","moss":"#a39560","pave":"#b7b0a0"},
  "parts": [

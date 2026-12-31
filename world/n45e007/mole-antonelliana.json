@@ -3,7 +3,7 @@
  "id": "mole-antonelliana",
  "name": "Mole Antonelliana",
  "note": "Square base with porch, tall four-sided curved dome, two-storey colonnaded temple and a very tall thin spire with a star.",
- "size": [43.8,50.8],
+ "facts": {"en": ["The landmark is named after its architect, Alessandro Antonelli.", "It was first meant to be a synagogue but now holds the National Museum of Cinema.", "Construction ran from 1863 to 1889, ending after the architect had died.", "It appears on the Italian 2 cent euro coin."], "vi": ["Công trình mang tên chính kiến trúc sư tạo ra nó, Alessandro Antonelli.", "Ban đầu định làm giáo đường Do Thái, nay lại là Bảo tàng Điện ảnh Quốc gia.", "Việc xây kéo dài từ 1863 đến 1889, xong thì kiến trúc sư đã qua đời.", "Hình tòa tháp được in trên đồng xu 2 xu euro của Ý."]}, "size": [43.8,50.8],
  "height": 167,
  "colors": {"stucco":"#c8b48c","trim":"#e6dabb","dome":"#77877f","rib":"#c9bea0","dark":"#5a4a38","terra":"#a8684c","gold":"#d9b24a"},
  "parts": [

@@ -2,6 +2,7 @@
   "format": 1,
   "id": "wat-arun",
   "name": "Wat Arun",
+  "facts": {"en": ["Its name means Temple of Dawn, after Aruna, a Hindu god linked to the rising sun.", "It faces the Chao Phraya River from the western bank.", "A temple has been here since at least the 17th century.", "The famous tall spire was added in the early 1800s, under Kings Rama II and Rama III."], "vi": ["Tên chùa nghĩa là Chùa Bình Minh, lấy theo Aruna, vị thần Hindu gắn với nắng sớm.", "Chùa nằm ở bờ tây sông Chao Phraya.", "Nơi đây đã có chùa ít nhất từ thế kỷ 17.", "Ngọn tháp cao nổi tiếng được dựng đầu thế kỷ 19, dưới thời vua Rama II và Rama III."]},
   "size": [56, 55],
   "height": 82,
   "colors": {"pave": "#b9b0a0", "white": "#e6e0d2", "trim": "#c9b89a", "deck": "#a99f8e", "deckg": "#7f9c84", "decko": "#b98a62", "niche": "#5a4a40", "green": "#4f8a6a", "orange": "#c8733a", "blue": "#4a72a0", "gold": "#d9ac3e", "stair": "#bdb4a2", "tilegreen": "#3f7a55"},

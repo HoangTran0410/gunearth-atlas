@@ -133,6 +133,7 @@ body.exploring #hero { opacity: 0; visibility: hidden; transform: translateX(-24
 .where p { display: flex; align-items: center; gap: 6px; }
 .where .i { width: 16px; height: 16px; }
 .look { color: #d5e0e2; }
+.worth { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 #panel label:not(.switch) { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
 #panel input:not([type=checkbox]), #panel textarea { width: 100%; background: var(--night); color: var(--text); font-size: 16px; }
 #panel textarea { border: 1px solid var(--line); border-radius: var(--r); padding: 8px; font: 12px/1.5 ui-monospace, Menlo, monospace; }

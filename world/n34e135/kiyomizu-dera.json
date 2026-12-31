@@ -1,4 +1,4 @@
-{"format":1,"id":"kiyomizu-dera","name":"Kiyomizu-dera","size":[43.7,36.5],"height":28,"colors":{},"parts":[
+{"format":1,"id":"kiyomizu-dera","name":"Kiyomizu-dera","facts": {"en": ["The name of this Kyoto temple means Pure Water Monastery.", "It is older than Kyoto's time as the capital called Heian-kyo.", "Pilgrims honouring Kannon make it stop number 16 on the Saigoku route.", "Every 12 December since 1995, the Kanji of the Year ceremony is held here."], "vi": ["Tên ngôi chùa có nghĩa là Thanh Thủy Tự, tức chùa Nước Trong.", "Chùa có từ trước cả khi Kyoto trở thành kinh đô với tên Heian-kyo.", "Đây là điểm dừng thứ 16 trên đường hành hương Saigoku thờ Quan Âm.", "Từ năm 1995, cứ ngày 12/12 chùa lại tổ chức lễ công bố chữ Hán của năm."]}, "size":[43.7,36.5],"height":28,"colors":{},"parts":[
  {"t":"box","at":[0,-8.5,0],"size":[43.7,19.5,10.4],"taper":[0.93,0.88],"color":"#7d776a","mat":"stone"},
  {"t":"box","at":[0,-7,10.1],"size":[40.4,17.2,0.3],"color":"#8a867a","mat":"stone"},
  {"t":"cyl","at":[-17,4,0],"r":0.55,"h":10.4,"color":"#8a5c38","mat":"wood","sides":6},

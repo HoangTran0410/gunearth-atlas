@@ -2,6 +2,7 @@
   "format": 1,
   "id": "dubai-frame",
   "name": "Dubai Frame",
+  "facts": {"en": ["The giant picture frame in Zabeel Park is 150.24 metres tall and 95.53 metres wide.", "It holds the record as the largest frame in the world.", "From it you can see old Dubai to the north and the newer city to the south.", "Fernando Donis, who conceived it, has alleged that he was denied credit for the design."], "vi": ["Khung tranh khổng lồ trong công viên Zabeel cao 150,24 m, rộng 95,53 m.", "Công trình giữ kỷ lục là chiếc khung lớn nhất thế giới.", "Đứng trên đó, phía bắc là Dubai xưa, phía nam là khu đô thị mới.", "Fernando Donis, người nghĩ ra ý tưởng, tố rằng ông không được ghi nhận là tác giả."]},
   "size": [105, 16],
   "height": 150,
   "open": true,

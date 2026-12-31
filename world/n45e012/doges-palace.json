@@ -3,7 +3,7 @@
  "id": "doges-palace",
  "name": "Doge's Palace",
  "note": "Two tiers of pointed arcades under a pink and white diamond-patterned wall, white crest along the eaves, courtyard. +x is the lagoon front (south), +y the Piazzetta (west); the north-west corner of the block is the basilica.",
- "size": [145.8,77.2],
+ "facts": {"en": ["The Doge, the elected ruler of the Venetian Republic, lived here.", "The same palace also held government offices and a jail.", "It was first built in 810 and rebuilt in 1340.", "Its style is Venetian Gothic, and it became a museum in 1923."], "vi": ["Đây là nơi ở của Tổng trấn, người được bầu ra đứng đầu Cộng hòa Venice.", "Trong cung còn có các cơ quan chính quyền và cả nhà tù.", "Cung được xây lần đầu năm 810 rồi dựng lại năm 1340.", "Công trình theo lối Gothic Venice và trở thành bảo tàng năm 1923."]}, "size": [145.8,77.2],
  "height": 29,
  "footprint": [[-72.9,-38.6],[72.9,-38.6],[72.9,38.6],[-13,38.6],[-13,-13],[-72.9,-13]],
  "colors": {"pink":"#e6bfae","rose":"#c4766a","white":"#f3ede0","stone":"#d8cfbc","lead":"#8f8b86","tile":"#b0664f","pave":"#cdbfa8","shade":"#5a4a42","brick":"#c08a70"},

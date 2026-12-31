@@ -2,6 +2,7 @@
   "format": 1,
   "id": "cot-co-ha-noi",
   "name": "Cột cờ Hà Nội",
+  "facts": {"en": ["The tower is 33.4 metres tall, or 41 metres counting the flag.", "It used to belong to the old Hanoi Citadel, now World Heritage.", "It is one of the symbols of Hanoi."], "vi": ["Cột cờ cao 33,4 m, tính cả lá cờ là 41 m.", "Công trình từng thuộc thành cổ Hà Nội, một di sản thế giới.", "Đây là một trong những biểu tượng của Hà Nội."]},
   "size": [41, 41],
   "height": 41,
   "colors": {"brick": "#a98a5c", "tower": "#b99a68", "floor": "#8f7c5c", "trim": "#cbb88e", "cap": "#c2ad82", "dark": "#3b2f22", "roofc": "#7a5a3c"},

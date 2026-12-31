@@ -2,6 +2,7 @@
   "format": 1,
   "id": "cn-tower",
   "name": "CN Tower",
+  "facts": {"en": ["Completed in 1976, the tower is 553.3 m high.", "CN is short for Canadian National, the railway firm behind the tower.", "For 32 years, up to 2007, no free-standing structure on Earth was taller.", "A revolving restaurant turns about 350 m above the ground."], "vi": ["Tháp hoàn thành năm 1976, cao 553,3 m.", "Hai chữ CN là viết tắt của Canadian National, công ty đường sắt đã xây tháp.", "Suốt 32 năm, đến 2007, đây là công trình đứng độc lập cao nhất thế giới.", "Trên tháp có nhà hàng xoay ở độ cao khoảng 350 m."]},
   "size": [60, 60],
   "height": 553,
   "colors": {"conc": "#cdc9bd", "concd": "#aeaaa0", "white": "#ecece8", "glass": "#48606e", "red": "#c4463a", "dark": "#5a5c60", "paving": "#c2bcae", "steel": "#d0d4d8"},

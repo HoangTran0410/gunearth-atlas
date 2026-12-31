@@ -2,6 +2,7 @@
   "format": 1,
   "id": "hungarian-parliament",
   "name": "Hungarian Parliament",
+  "facts": {"en": ["Hungary's lawmakers have met in this building in Budapest since 1902.", "The National Assembly that sits here has a single chamber of 199 members.", "Its members are elected for terms of four years."], "vi": ["Các nhà làm luật Hungary họp trong tòa nhà này ở Budapest từ năm 1902.", "Quốc hội họp tại đây chỉ có một viện, gồm 199 đại biểu.", "Mỗi nhiệm kỳ của đại biểu kéo dài bốn năm."]},
   "size": [268, 120],
   "height": 96,
   "colors": {"stone": "#ece3cc", "trim": "#d8ccac", "tile": "#9c4a38", "red": "#a8432f", "rib": "#c9b490", "gold": "#d8b048", "dark": "#6e5c48", "paving": "#c9c2b0"},

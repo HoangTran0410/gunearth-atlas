@@ -1,4 +1,4 @@
-{"format":1,"id":"forbidden-city-taihe","name":"Hall of Supreme Harmony","size":[67,39.5],"height":35,"colors":{},"parts":[
+{"format":1,"id":"forbidden-city-taihe","name":"Hall of Supreme Harmony","facts": {"en": ["It is the largest hall in the Forbidden City and stands on three marble terraces.", "Ming and Qing emperors held their coronations and weddings here.", "No bigger wooden building survives anywhere in China.", "Dragons decorate the hall, and the six pillars nearest the throne are covered in gold."], "vi": ["Đây là điện lớn nhất Tử Cấm Thành, đặt trên ba tầng nền đá cẩm thạch.", "Các hoàng đế nhà Minh và nhà Thanh đăng cơ, làm lễ thành hôn tại đây.", "Đây là công trình gỗ lớn nhất còn lại ở Trung Quốc.", "Hình rồng có ở khắp điện, sáu cột gần ngai vàng nhất được thếp vàng."]}, "size":[67,39.5],"height":35,"colors":{},"parts":[
  {"t":"box","at":[0,0,0],"size":[67,39.5,2.3],"color":"#d6d1c4","mat":"stone"},
  {"t":"box","at":[0,0,2.3],"size":[67,39.5,0.3],"color":"#e8e4da","mat":"stone"},
  {"t":"box","at":[-31.9,19.35,2.6],"size":[0.6,0.6,1],"color":"#fbf9f2"},

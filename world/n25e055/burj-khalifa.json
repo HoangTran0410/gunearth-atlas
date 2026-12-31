@@ -2,6 +2,7 @@
   "format": 1,
   "id": "burj-khalifa",
   "name": "Burj Khalifa",
+  "facts": {"en": ["Counted to its very tip, the tower reaches 829.8 metres.", "Construction began in 2004, and the building opened in 2010.", "Some of its steel was salvaged from a demolished palace in East Berlin.", "It was called Burj Dubai until the opening, when it was renamed for the UAE president."], "vi": ["Tính cả phần chóp, tòa tháp cao tới 829,8 m.", "Khởi công năm 2004, tòa nhà mở cửa vào năm 2010.", "Một phần thép được tận dụng từ một cung điện đã phá dỡ ở Đông Berlin.", "Tháp vốn tên Burj Dubai, đến lễ khai trương thì đổi theo tên tổng thống UAE."]},
   "size": [110, 100],
   "height": 828,
   "note": "Three-lobed silver glass tower stepping back in a spiral to a needle spire.",

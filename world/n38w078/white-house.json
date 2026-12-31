@@ -2,6 +2,7 @@
   "format": 1,
   "id": "white-house",
   "name": "The White House",
+  "facts": {"en": ["Irish-born architect James Hoban modelled it on Leinster House in Dublin.", "Every US president since John Adams in 1800 has lived here.", "British troops set it on fire in 1814, and it had to be rebuilt.", "The first Oval Office appeared when the West Wing was enlarged in 1909."], "vi": ["Kiến trúc sư gốc Ireland James Hoban thiết kế dựa theo Leinster House ở Dublin.", "Mọi tổng thống Mỹ từ John Adams năm 1800 trở đi đều sống ở đây.", "Năm 1814, quân Anh phóng hỏa tòa nhà và người Mỹ phải xây lại.", "Phòng Bầu Dục đầu tiên ra đời khi Cánh Tây được mở rộng năm 1909."]},
   "size": [52, 26],
   "height": 21,
   "colors": {"white": "#f8f8f4", "trim": "#e4e2da", "deck": "#b4b6b4", "lead": "#c8c8c4", "dark": "#4a505c", "paving": "#cfc9bc", "red": "#c0392b", "blue": "#2c4a8c", "wood": "#6a5038"},

@@ -2,7 +2,7 @@
  "format": 1,
  "id": "mont-saint-michel",
  "name": "Mont Saint-Michel Abbey",
- "size": [80,50],
+ "facts": {"en": ["It sits on a small tidal island about a kilometre off the coast of Normandy.", "Pilgrims could walk over at low tide, while the rising sea held attackers off.", "It was never conquered in the Hundred Years' War, and a small garrison beat off the English in 1433.", "The abbey was later used as a prison."], "vi": ["Tu viện nằm trên một đảo nhỏ cách bờ Normandy khoảng một kilômét, lên xuống theo con triều.", "Khách hành hương đi bộ qua khi triều xuống, còn khi triều lên thì kẻ tấn công chịu thua.", "Suốt Chiến tranh Trăm Năm nó không thất thủ, năm 1433 một nhóm lính ít ỏi còn đánh lui quân Anh.", "Về sau tu viện bị dùng làm nhà tù."]}, "size": [80,50],
  "height": 92,
  "colors": {"granite":"#c2b498","trim":"#d8ccb0","slate":"#55606e","dark":"#413c35","rock":"#8f877a","gold":"#f0c44a"},
  "parts": [

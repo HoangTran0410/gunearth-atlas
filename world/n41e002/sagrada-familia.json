@@ -3,7 +3,7 @@
  "id": "sagrada-familia",
  "name": "Sagrada Família",
  "front": "+x",
- "size": [120,80],
+ "facts": {"en": ["Work started in 1882, and Antoni Gaudí took charge the following year.", "Under a quarter of it had been built by the time Gaudí died in 1926.", "Gaudí spent the rest of his life on it and is buried in its crypt.", "A fire set in 1936 partly destroyed his original plans."], "vi": ["Nhà thờ khởi công năm 1882, năm sau thì Antoni Gaudí lên làm kiến trúc sư trưởng.", "Khi Gaudí mất năm 1926, công trình mới xong chưa tới một phần tư.", "Gaudí dành trọn quãng đời còn lại cho nơi này và được chôn dưới hầm nhà thờ.", "Một vụ đốt phá năm 1936 đã làm mất một phần bản vẽ gốc của ông."]}, "size": [120,80],
  "height": 172,
  "colors": {"stone":"#c6a478","trim":"#dcc59c","dark":"#83694a","roofs":"#a98d66","gold":"#e8bb42","white":"#f2efe2","red":"#b9432f","green":"#5f8a4c"},
  "parts": [

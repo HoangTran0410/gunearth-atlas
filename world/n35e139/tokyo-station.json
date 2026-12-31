@@ -1,4 +1,4 @@
-{"format":1,"id":"tokyo-station","name":"Tokyo Station","size":[319.4,72],"height":44,"colors":{},"parts":[
+{"format":1,"id":"tokyo-station","name":"Tokyo Station","facts": {"en": ["It opened in 1914, joining rail lines that used to end at separate stations.", "Bombing in 1945 damaged it badly, but trains were soon running again.", "The first dedicated high-speed line, to Osaka, began running from here in 1964.", "More than 4,000 trains arrive and leave every day."], "vi": ["Ga mở cửa năm 1914, gom các tuyến tàu vốn kết thúc ở những ga khác nhau về một nơi.", "Trận ném bom năm 1945 làm ga hư hại nặng nhưng tàu sớm chạy lại.", "Năm 1964, tuyến tàu cao tốc chuyên dụng đầu tiên thế giới nối ga này với Osaka.", "Mỗi ngày có hơn 4.000 chuyến tàu đến và đi."]}, "size":[319.4,72],"height":44,"colors":{},"parts":[
  {"t":"box","at":[-56,-4,0],"size":[62,26,17],"color":"#b0503a","mat":"brick"},
  {"t":"box","at":[-56,-4,5.6],"size":[62.6,26.6,1],"color":"#e8e2d4","mat":"stone"},
  {"t":"box","at":[-56,-4,11.4],"size":[62.6,26.6,1],"color":"#e8e2d4","mat":"stone"},

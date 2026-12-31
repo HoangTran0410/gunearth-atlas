@@ -2,7 +2,7 @@
  "format": 1,
  "id": "india-gate",
  "name": "India Gate",
- "size": [23.1,15.2],
+ "facts": {"en": ["The arch honours 74,187 Indian soldiers who died between 1914 and 1921.", "Architect Sir Edwin Lutyens modelled it on ancient Roman triumphal arches.", "Names of about 13,300 servicemen of the British Empire are carved on it.", "After the 1971 war, an eternal flame for the unknown soldier was set beneath the arch."], "vi": ["Cổng tưởng niệm 74.187 binh sĩ Ấn Độ đã ngã xuống từ 1914 đến 1921.", "Kiến trúc sư Edwin Lutyens thiết kế theo kiểu khải hoàn môn La Mã cổ.", "Trên thân cổng khắc tên khoảng 13.300 quân nhân của Đế quốc Anh.", "Sau cuộc chiến năm 1971, ngọn lửa vĩnh cửu cho chiến sĩ vô danh được đặt dưới vòm."]}, "size": [23.1,15.2],
  "height": 42,
  "open": true,
  "solids": [{"pts":[[-10.5,-6.5],[-4.5,-6.5],[-4.5,-2.3],[-10.5,-2.3]]},{"pts":[[-10.5,2.3],[-4.5,2.3],[-4.5,6.5],[-10.5,6.5]]},{"pts":[[4.5,-6.5],[10.5,-6.5],[10.5,-2.3],[4.5,-2.3]]},{"pts":[[4.5,2.3],[10.5,2.3],[10.5,6.5],[4.5,6.5]]}],

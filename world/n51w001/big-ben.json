@@ -2,7 +2,7 @@
  "format": 1,
  "id": "big-ben",
  "name": "Big Ben",
- "size": [15,15],
+ "facts": {"en": ["Big Ben is really the nickname of the great bell, which weighs 13.7 tonnes.", "The tower was finished in 1859 and renamed Elizabeth Tower in 2012.", "It is 96 metres tall, with 334 steps up to the bells and clock faces 6.9 metres across.", "The clock can be fine-tuned by adding or removing old pennies on its pendulum."], "vi": ["Thật ra Big Ben là biệt danh của quả chuông lớn nặng 13,7 tấn bên trong tháp.", "Tháp hoàn thành năm 1859, đến năm 2012 được đổi tên thành tháp Elizabeth.", "Tháp cao 96 mét, leo 334 bậc mới tới gác chuông, mặt đồng hồ rộng 6,9 mét.", "Muốn chỉnh đồng hồ nhanh chậm, người ta thêm hoặc bớt đồng xu cũ trên quả lắc."]}, "size": [15,15],
  "height": 96,
  "colors": {"stone":"#c9a96e","trim":"#e2c993","dark":"#3a3f36","gold":"#e6bd45","slate":"#47564e"},
  "parts": [

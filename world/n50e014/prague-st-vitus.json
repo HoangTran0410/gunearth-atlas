@@ -1,4 +1,4 @@
-{"format": 1, "id": "prague-st-vitus", "name": "St. Vitus Cathedral", "size": [125.5, 59.6], "height": 102,
+{"format": 1, "id": "prague-st-vitus", "name": "St. Vitus Cathedral", "facts": {"en": ["No church in the Czech Republic is bigger or matters more than this Gothic one in Prague Castle.", "Many kings of Bohemia and several Holy Roman Emperors are buried inside.", "It is 124 metres long, and its main tower rises 102.8 metres."], "vi": ["Nhà thờ Gothic trong lâu đài Prague là thánh đường lớn nhất và quan trọng nhất nước Séc.", "Đây là nơi an nghỉ của nhiều vua xứ Bohemia và hoàng đế La Mã Thần thánh.", "Nhà thờ dài 124 mét, tháp chính cao 102,8 mét."]}, "size": [125.5, 59.6], "height": 102,
   "parts": [
     {"t":"box","at":[2,0,0],"color":"#8a8070","mat":"stone","size":[84,34,17],"top":"#5d646b"},
     {"t":"box","at":[2,0,17],"color":"#8a8070","mat":"stone","size":[84,17,16]},

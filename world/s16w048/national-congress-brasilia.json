@@ -2,6 +2,7 @@
   "format": 1,
   "id": "national-congress-brasilia",
   "name": "National Congress of Brazil",
+  "facts": {"en": ["Brazil's lawmakers meet here, split into a Senate and a Chamber of Deputies.", "Senators serve eight years, three for each of the 26 states and for the capital district.", "Deputy seats follow population, from at least 8 to at most 70 per state."], "vi": ["Đây là nơi Quốc hội Brazil họp, gồm hai viện là Thượng viện và Hạ viện.", "Mỗi bang trong 26 bang và Đặc khu Liên bang có ba thượng nghị sĩ, nhiệm kỳ tám năm.", "Số ghế hạ viện chia theo dân số, mỗi bang ít nhất 8 và nhiều nhất 70 ghế."]},
   "size": [200, 80],
   "height": 100,
   "colors": {"white": "#f0f0ec", "whited": "#d8d8d2", "bowl": "#b4b6b0", "glass": "#5c7484", "greeng": "#6c8c84", "dark": "#40484e", "deck": "#c6c6c0", "grass": "#6c9050", "paving": "#cbc7bc"},

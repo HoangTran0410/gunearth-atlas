@@ -2,7 +2,7 @@
  "format": 1,
  "id": "wat-phra-kaew",
  "name": "Temple of the Emerald Buddha",
- "size": [54,34],
+ "facts": {"en": ["Thais regard it as their most sacred Buddhist temple.", "King Rama I ordered construction to begin in 1783.", "It lies within the Grand Palace and guards the Emerald Buddha, protector image of the nation.", "Every king after Rama I has added to it or restored it, and donated treasures."], "vi": ["Người Thái coi đây là ngôi chùa thiêng liêng nhất nước.", "Vua Rama I ra lệnh khởi công xây chùa năm 1783.", "Chùa nằm trong Hoàng cung, thờ Phật Ngọc, pho tượng được xem là vật hộ quốc.", "Các đời vua sau đều tự tay lo tôn tạo, tu bổ và dâng báu vật cho chùa."]}, "size": [54,34],
  "height": 28,
  "colors": {"gold":"#e6b83a","orange":"#d8641f","green":"#2f7a48","marble":"#e9e5da","gilt":"#c99a2e","mosaic":"#2e5f8a","dark":"#6a2418"},
  "parts": [

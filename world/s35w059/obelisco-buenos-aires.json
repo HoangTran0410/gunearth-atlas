@@ -1,4 +1,4 @@
-{"format":1,"id":"obelisco-buenos-aires","name":"Obelisco de Buenos Aires","size":[7,7],"height":68,"open":true,"solids":[{"pts":[[-3.5,-3.5],[3.5,-3.5],[3.5,3.5],[-3.5,3.5]]}],"parts":[
+{"format":1,"id":"obelisco-buenos-aires","name":"Obelisco de Buenos Aires","facts": {"en": ["It was put up in 1936 to mark 400 years since the city was first founded.", "The obelisk is made of reinforced concrete.", "It stands where Corrientes and 9 de Julio avenues cross."], "vi": ["Tháp được dựng năm 1936 để kỷ niệm 400 năm ngày lập thành phố lần đầu.", "Cả ngọn tháp được làm bằng bê tông cốt thép.", "Nó đứng ở nơi đại lộ Corrientes giao với đại lộ 9 de Julio."]}, "size":[7,7],"height":68,"open":true,"solids":[{"pts":[[-3.5,-3.5],[3.5,-3.5],[3.5,3.5],[-3.5,3.5]]}],"parts":[
 {"t":"box","at":[0,0,0],"size":[6.8,6.8,61],"taper":0.52,"color":"#f2f0e8","mat":"stone"},
 {"t":"box","at":[0,0,61],"size":[3.5,3.5,6.5],"taper":0,"color":"#dcdcd4","mat":"stone"},
 {"t":"box","at":[0,3.45,0],"size":[1.6,0.5,2.6],"color":"#4a3c30","mat":"wood"},

@@ -1,4 +1,4 @@
-{"format": 1, "id": "spasskaya-tower", "name": "Spasskaya Tower", "size": [25.6, 18.2], "height": 71, "front": "+x",
+{"format": 1, "id": "spasskaya-tower", "name": "Spasskaya Tower", "facts": {"en": ["Of the towers along the Kremlin's east wall in Moscow, this is the chief one.", "It looks out over Red Square.", "Its name is also translated as the Saviour Tower."], "vi": ["Đây là tòa tháp chính trên bức tường phía đông của điện Kremlin ở Moscow.", "Tháp nhìn thẳng ra Quảng trường Đỏ.", "Tên tháp còn được hiểu là Tháp Đấng Cứu Thế."]}, "size": [25.6, 18.2], "height": 71, "front": "+x",
   "parts": [
     {"t":"box","at":[7.35,0,0],"color":"#a8402c","mat":"brick","size":[10.5,16,19],"top":"#7a756c"},
     {"t":"box","at":[7.5,0,19],"color":"#eee8da","size":[10.8,16.8,1.2],"top":"#8c3424"},

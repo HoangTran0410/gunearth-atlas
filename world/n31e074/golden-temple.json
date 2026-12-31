@@ -2,6 +2,7 @@
   "format": 1,
   "id": "golden-temple",
   "name": "Golden Temple",
+  "facts": {"en": ["This is the holiest site of the Sikh faith, set beside a sacred pool finished in 1577.", "A free community kitchen serves a vegetarian meal to any visitor, whoever they are.", "It was destroyed several times by invading armies and built again each time.", "Maharaja Ranjit Singh covered the inner shrine in gold leaf in 1830, giving it its name."], "vi": ["Đây là nơi linh thiêng nhất của đạo Sikh, nằm cạnh hồ thiêng được đào xong năm 1577.", "Bếp ăn chung ở đây mời mọi khách một bữa chay miễn phí, không phân biệt ai.", "Đền nhiều lần bị các đạo quân xâm lược phá hủy và lần nào cũng được dựng lại.", "Năm 1830, vua Ranjit Singh dát vàng lá lên điện thờ chính, từ đó có tên Đền Vàng."]},
   "size": [20, 20],
   "height": 19,
   "note": "Marble ground floor, gilded upper floor, corner kiosks and the ribbed lotus dome.",

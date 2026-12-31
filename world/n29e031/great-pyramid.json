@@ -2,7 +2,7 @@
  "format": 1,
  "id": "great-pyramid",
  "name": "Great Pyramid of Giza",
- "size": [232,225],
+ "facts": {"en": ["It was the tomb of Pharaoh Khufu, built around 2600 BC over about 26 years.", "Once 146.6 metres high, it outtopped everything people built for over 3,700 years.", "Builders quarried about 2.3 million big blocks, some 6 million tonnes of stone.", "Of the ancient world's seven wonders, only this one survives mostly whole."], "vi": ["Đây là lăng mộ pharaoh Khufu, xây khoảng năm 2600 trước Công nguyên, mất chừng 26 năm.", "Cao 146,6 m, nó là công trình nhân tạo cao nhất suốt hơn 3.700 năm.", "Ước tính phải dùng 2,3 triệu khối đá lớn, nặng tổng cộng 6 triệu tấn.", "Trong bảy kỳ quan thế giới cổ đại, chỉ mình nó còn gần như nguyên vẹn."]}, "size": [232,225],
  "height": 139,
  "front": "+y",
  "colors": {"stone":"#d0b078"},

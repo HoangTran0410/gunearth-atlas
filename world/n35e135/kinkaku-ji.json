@@ -2,6 +2,7 @@
   "format": 1,
   "id": "kinkaku-ji",
   "name": "Kinkaku-ji",
+  "facts": {"en": ["This Zen temple in Kyoto is nicknamed for its Golden Pavilion.", "The top two floors of the pavilion are covered in very thin gold leaf.", "An arson attack destroyed the pavilion, and it was rebuilt in 1955.", "The temple's official name, Rokuon-ji, means Deer Garden Temple."], "vi": ["Ngôi chùa Thiền ở Kyoto này được gọi theo tên Gác Vàng nổi tiếng của nó.", "Hai tầng trên cùng của gác được dát một lớp vàng lá cực mỏng.", "Gác từng bị kẻ phóng hỏa thiêu rụi và được dựng lại năm 1955.", "Tên chính thức của chùa là Rokuon-ji, nghĩa là chùa Vườn Nai."]},
   "size": [12, 9],
   "height": 12,
   "colors": { "stone": "#9d978a", "wood": "#8a6a48", "white": "#ece6d6", "dark": "#3c3228", "gold": "#e8b730", "golddark": "#c4941f", "shingle": "#66503c"},

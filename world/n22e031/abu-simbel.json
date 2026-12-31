@@ -2,7 +2,7 @@
  "format": 1,
  "id": "abu-simbel",
  "name": "Abu Simbel",
- "size": [38,10],
+ "facts": {"en": ["Two giant temples were carved into a mountainside for Pharaoh Ramesses II in the 1200s BC.", "Colossal figures of the pharaoh line the front, with his family far smaller at his feet.", "In 1968 the whole complex was moved uphill to escape the rising waters of Lake Nasser.", "The temples now sit in an artificial hill built around a domed structure."], "vi": ["Hai ngôi đền khổng lồ được đục vào núi cho pharaoh Ramesses II vào thế kỷ 13 trước Công nguyên.", "Mặt tiền là những tượng vua to lớn, vợ con chỉ là các hình nhỏ dưới chân.", "Năm 1968, cả quần thể được dời lên cao để khỏi chìm dưới hồ Nasser.", "Ngôi đền nay nằm trong một quả đồi nhân tạo dựng quanh kết cấu mái vòm."]}, "size": [38,10],
  "height": 33,
  "open": true,
  "solids": [{"pts":[[-19,-5],[-2,-5],[-2,-1],[-19,-1]]},{"pts":[[2,-5],[19,-5],[19,-1],[2,-1]]},{"pts":[[-15,-2],[-9.6,-2],[-9.6,4.6],[-15,4.6]]},{"pts":[[-8.7,-2],[-3.3,-2],[-3.3,4.6],[-8.7,4.6]]},{"pts":[[3.3,-2],[8.7,-2],[8.7,4.6],[3.3,4.6]]},{"pts":[[9.6,-2],[15,-2],[15,4.6],[9.6,4.6]]},{"pts":[[-19,-2],[-16.2,-2],[-16.2,1.5],[-19,1.5]]},{"pts":[[16.2,-2],[19,-2],[19,1.5],[16.2,1.5]]},{"pts":[[-2,-5],[2,-5],[2,-2],[-2,-2]]}],

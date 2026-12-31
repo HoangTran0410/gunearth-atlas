@@ -2,7 +2,7 @@
  "format": 1,
  "id": "qutub-minar",
  "name": "Qutub Minar",
- "size": [13.6,13.6],
+ "facts": {"en": ["This minaret in south Delhi is also a victory tower.", "Qutb ud-Din Aibak began it, and most of it was built between 1199 and 1220.", "It has 399 steps.", "UNESCO protects the whole Qutb complex that it belongs to."], "vi": ["Ngọn tháp thánh đường ở nam Delhi này cũng là tháp mừng chiến thắng.", "Qutb ud-Din Aibak khởi công, phần lớn tháp được xây từ 1199 đến 1220.", "Bên trong tháp có 399 bậc thang.", "Tháp thuộc quần thể Qutb, một di sản thế giới của UNESCO."]}, "size": [13.6,13.6],
  "height": 73,
  "colors": {"red":"#b4603c","dark":"#84422c","white":"#e8ddc8","trim":"#cf8058"},
  "parts": [

@@ -1,4 +1,4 @@
-{"format":1,"id":"centre-pompidou","name":"Centre Pompidou","size":[166,64],"height":46.5,"parts":[
+{"format":1,"id":"centre-pompidou","name":"Centre Pompidou","facts": {"en": ["Renzo Piano, Richard Rogers and their team designed it in a high-tech style.", "It opened in 1977 and is named after the French president who ordered it.", "Inside are a huge public library and Europe's largest museum of modern art."], "vi": ["Renzo Piano, Richard Rogers cùng nhóm của họ thiết kế tòa nhà theo phong cách công nghệ cao.", "Trung tâm mở cửa năm 1977, mang tên vị tổng thống Pháp đã đặt hàng xây nó.", "Bên trong có một thư viện công cộng rất lớn và bảo tàng nghệ thuật hiện đại lớn nhất châu Âu."]}, "size":[166,64],"height":46.5,"parts":[
 {"t":"box","at":[0,0,0],"size":[158,44,42],"storey":7,"color":"#8fa6b4","mat":"glass"},
 {"t":"box","at":[0,0,6.5],"size":[160,45.6,0.9],"color":"#e9ecee","mat":"metal"},
 {"t":"box","at":[0,0,13.5],"size":[160,45.6,0.9],"color":"#e9ecee","mat":"metal"},

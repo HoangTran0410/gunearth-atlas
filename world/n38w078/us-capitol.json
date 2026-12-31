@@ -3,6 +3,7 @@
   "id": "us-capitol",
   "name": "United States Capitol",
   "front": "+y",
+  "facts": {"en": ["Congress first met in this building in November 1800.", "British forces partly destroyed it in 1814, and it was restored within five years.", "The huge dome was finished around 1866, just after the Civil War.", "Washington's street numbers and four quadrants all start from this spot."], "vi": ["Quốc hội Mỹ họp lần đầu tại tòa nhà này vào tháng 11/1800.", "Năm 1814, quân Anh phá hủy một phần, chưa đầy năm năm sau đã phục dựng xong.", "Mái vòm khổng lồ được hoàn thành khoảng năm 1866, ngay sau Nội chiến.", "Số nhà và bốn khu của thủ đô Washington đều tính từ điểm này."]},
   "size": [229, 107],
   "height": 88,
   "colors": {"white": "#f4f2ec", "trim": "#e2ded2", "stone": "#d8d2c4", "lead": "#aeb4b4", "deck": "#96999a", "dark": "#4c525e", "bronze": "#5e6e5c", "paving": "#cbc4b4"},

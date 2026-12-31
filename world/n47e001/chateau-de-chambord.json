@@ -3,7 +3,7 @@
  "id": "chateau-de-chambord",
  "name": "Château de Chambord",
  "note": "White keep with four fat round towers, slate cones, a forest of chimneys and the tall central lantern; low enclosure wings round the court to +y.",
- "size": [155,115],
+ "facts": {"en": ["King Francis I had it built from 1519 to 1547 as a hunting lodge, though he lived in other castles.", "It is the biggest castle in the Loire Valley and mixes medieval French shapes with Renaissance style.", "Leonardo da Vinci may have had a hand in its design.", "During the Second World War, artworks from the Louvre were moved here."], "vi": ["Vua Francis I cho xây từ 1519 đến 1547 để làm nơi nghỉ khi đi săn, còn ông vẫn sống ở lâu đài khác.", "Đây là lâu đài lớn nhất thung lũng sông Loire, pha giữa dáng trung cổ Pháp và kiểu Phục Hưng.", "Có thể Leonardo da Vinci đã góp ý vào bản thiết kế.", "Trong Thế chiến thứ hai, nhiều tác phẩm của bảo tàng Louvre được đưa về đây cất giữ."]}, "size": [155,115],
  "height": 56,
  "colors": {"white":"#ece5d3","trim":"#f7f2e4","slate":"#4f5a68","dark":"#3b404c","glass":"#4c5060","lead":"#69737f","pave":"#cdbd9a"},
  "parts": [

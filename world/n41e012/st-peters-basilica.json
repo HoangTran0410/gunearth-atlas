@@ -3,7 +3,7 @@
  "id": "st-peters-basilica",
  "name": "St. Peter's Basilica",
  "front": "+x",
- "size": [220,150],
+ "facts": {"en": ["The present church took 120 years to build, from 1506 to 1626.", "Bramante, Michelangelo and Maderno shaped the design, and Bernini made the square.", "Go by interior size and no church on Earth is bigger.", "Catholic tradition says Saint Peter is buried directly below the high altar."], "vi": ["Nhà thờ hiện nay được xây suốt 120 năm, từ 1506 đến 1626.", "Bramante, Michelangelo, Maderno lo thiết kế chính, còn Bernini làm quảng trường.", "Tính theo lòng nhà thờ, đây là nhà thờ lớn nhất thế giới.", "Người Công giáo tin rằng mộ Thánh Phêrô nằm ngay dưới bàn thờ chính."]}, "size": [220,150],
  "height": 137,
  "colors": {"stone":"#ddd0b2","trim":"#ece3cb","lead":"#8398a4","rib":"#d9dcd6","dark":"#554d40","gold":"#e5bd4c","tile":"#b3714f"},
  "parts": [

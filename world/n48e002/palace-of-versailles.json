@@ -3,7 +3,7 @@
  "id": "palace-of-versailles",
  "name": "Palace of Versailles",
  "note": "U-shaped courts stepping inwards from the gilded gate, very long north and south wings, blue-grey mansard roofs, the tall royal chapel. +x is north, +y the town side.",
- "size": [422.9,149.7],
+ "facts": {"en": ["French kings lived here with their court and government from 1682 to 1789.", "Louis XIV made it the grandest building project of his reign, to glorify the monarchy.", "The palace has about 2,300 rooms.", "The park covers 815 hectares, though before the Revolution it was nearly ten times larger."], "vi": ["Vua Pháp cùng triều đình và chính phủ ở hẳn đây từ năm 1682 đến 1789.", "Louis XIV biến nó thành công trình lớn nhất đời mình để phô trương uy quyền hoàng gia.", "Cung điện có khoảng 2.300 căn phòng.", "Công viên rộng 815 héc-ta, mà trước Cách mạng còn rộng gần gấp mười lần."]}, "size": [422.9,149.7],
  "height": 30,
  "colors": {"stone":"#e3cfa4","trim":"#f1e6c8","brick":"#b96d50","slate":"#56616d","lead":"#6d7a87","gold":"#dcb443","pave":"#c9b999","marble":"#e8e2d2","black":"#6a6660"},
  "parts": [

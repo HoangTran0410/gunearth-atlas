@@ -2,6 +2,7 @@
   "format": 1,
   "id": "shwedagon",
   "name": "Shwedagon Pagoda",
+  "facts": {"en": ["The gilded pagoda is 112 metres tall and crowns a 51-metre hill in Yangon.", "Believers say it keeps relics of four Buddhas, including eight hairs of Gautama.", "Myanmar's Buddhists hold no pagoda more sacred than this one.", "City rules limit building heights so that it keeps dominating the skyline."], "vi": ["Ngôi tháp dát vàng cao 112 m, ngự trên ngọn đồi cao 51 m ở Yangon.", "Phật tử tin tháp lưu giữ xá lợi của bốn vị Phật, có tám sợi tóc của Phật Thích Ca.", "Đây là ngôi chùa tháp thiêng liêng nhất Myanmar.", "Thành phố giới hạn chiều cao nhà cửa để tháp luôn nổi bật trên đường chân trời."]},
   "size": [112, 109],
   "height": 99,
   "note": "Golden bell stupa on stepped terraces, ring of small stupas, four tiered prayer halls.",

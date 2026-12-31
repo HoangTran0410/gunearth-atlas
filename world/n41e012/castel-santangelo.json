@@ -4,7 +4,7 @@
  "name": "Castel Sant'Angelo",
  "front": "+x",
  "note": "Great round brick drum inside a square bastioned wall, papal apartments on top, bronze angel. +x is south, towards the bridge.",
- "size": [119.7,125.6],
+ "facts": {"en": ["Emperor Hadrian ordered it as a tomb for himself and his family.", "Popes later turned the round building into a fortress and castle.", "At one time no building in Rome rose higher.", "Its name means Castle of the Holy Angel, after Saint Michael."], "vi": ["Hoàng đế Hadrian cho xây nơi này làm lăng mộ cho ông và gia đình.", "Về sau các giáo hoàng biến khối nhà tròn thành pháo đài và lâu đài.", "Đây từng là công trình cao nhất thành Rome.", "Tên gọi nghĩa là Lâu đài Thiên Thần, gắn với Tổng lãnh thiên thần Michael."]}, "size": [119.7,125.6],
  "height": 48,
  "colors": {"brick":"#bb8a62","drum":"#c49a70","trim":"#e0cfa8","tile":"#a85f42","pave":"#b3a58c","dark":"#4a3a2e","bronze":"#4c6b5c","dirt":"#9b8a6a"},
  "parts": [

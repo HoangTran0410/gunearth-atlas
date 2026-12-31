@@ -2,6 +2,7 @@
   "format": 1,
   "id": "cctv-headquarters",
   "name": "CCTV Headquarters",
+  "facts": {"en": ["The skyscraper is made of two towers joined together and has 51 floors.", "It is the home of China Central Television.", "Rem Koolhaas and Ole Scheeren led the design, with Cecil Balmond on engineering.", "It was named the best tall building in the world for 2013."], "vi": ["Tòa nhà chọc trời 51 tầng này gồm hai tháp nối liền vào nhau.", "Đây là trụ sở của Đài Truyền hình Trung ương Trung Quốc.", "Rem Koolhaas và Ole Scheeren phụ trách kiến trúc, Cecil Balmond lo phần kết cấu.", "Công trình được bầu là nhà cao tầng đẹp nhất thế giới năm 2013."]},
   "size": [160, 140],
   "height": 234,
   "footprint": [[-78, -68], [78, -68], [78, 68], [30, 68], [30, -20], [-78, -20]],

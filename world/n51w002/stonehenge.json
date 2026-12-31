@@ -3,7 +3,7 @@
  "id": "stonehenge",
  "name": "Stonehenge",
  "open": true,
- "size": [33,33],
+ "facts": {"en": ["It was built in stages from about 3100 BC to about 1600 BC.", "The big outer stones are around 4 metres tall and weigh about 25 tons each.", "The stones on top are locked in place with carved joints, as in woodwork.", "The layout lines up with sunrise in midsummer and sunset in midwinter."], "vi": ["Công trình được dựng qua nhiều đợt, từ khoảng năm 3100 đến 1600 trước Công nguyên.", "Những tảng đá lớn vòng ngoài cao chừng 4 mét, mỗi tảng nặng khoảng 25 tấn.", "Đá nằm ngang phía trên được gài vào đá đứng bằng mộng, giống như làm đồ gỗ.", "Cả công trình thẳng hàng với mặt trời mọc ngày hạ chí và lặn ngày đông chí."]}, "size": [33,33],
  "height": 7,
  "solids": [
   {"at":[14.9,1.5],"r":1.1},

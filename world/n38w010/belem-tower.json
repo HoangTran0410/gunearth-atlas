@@ -3,7 +3,7 @@
  "id": "belem-tower",
  "name": "Belém Tower",
  "note": "Four-storey limestone tower on a hexagonal river bastion (+y, south), domed corner turrets, shield merlons.",
- "size": [25.1,31.6],
+ "facts": {"en": ["Portuguese explorers set off from and returned to this 16th-century fort.", "The four-storey tower is 30 m tall and built of local limestone.", "It is in the Manueline style, with turrets inspired by Moorish design.", "It rose on a little island near the shore, not mid-river as people often claim."], "vi": ["Pháo đài thế kỷ 16 này là nơi các nhà thám hiểm Bồ Đào Nha ra khơi và trở về.", "Tháp bốn tầng cao 30 m, xây bằng đá vôi khai thác trong vùng.", "Công trình theo lối Manueline, có các chòi nhỏ gợi nét kiến trúc Moor.", "Tháp được xây trên đảo nhỏ sát bờ sông Tagus, không phải giữa dòng như nhiều người kể."]}, "size": [25.1,31.6],
  "height": 30,
  "colors": {"stone":"#e8ddc0","trim":"#f4ecd6","shade":"#c9bb98","pave":"#d2c6a6","glass":"#3d3a38","red":"#a34a38"},
  "parts": [

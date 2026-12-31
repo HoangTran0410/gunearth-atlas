@@ -2,7 +2,7 @@
  "format": 1,
  "id": "lotus-temple",
  "name": "Lotus Temple",
- "size": [68.2,68.7],
+ "facts": {"en": ["It is a Baháʼí House of Worship shaped like a half-open lotus.", "Its 27 petals, clad in marble, circle a central hall in three layers of nine.", "Architect Fariborz Sahba designed it, and it opened on 1 January 1987.", "By 2014 it had drawn more than 100 million visitors."], "vi": ["Đây là đền thờ của đạo Baháʼí, mang hình đóa sen hé nở.", "Đóa sen có 27 cánh ốp đá cẩm thạch, xếp ba vòng chín cánh quanh sảnh giữa.", "Kiến trúc sư Fariborz Sahba thiết kế, đền mở cửa ngày 1/1/1987.", "Tính đến 2014, nơi đây đã đón hơn 100 triệu lượt khách."]}, "size": [68.2,68.7],
  "height": 34,
  "colors": {"white":"#f2f0e8","outer":"#e4e2da","inner":"#fbfaf4","shade":"#c6c5bf","water":"#3f9fc4","paving":"#b8735a"},
  "parts": [

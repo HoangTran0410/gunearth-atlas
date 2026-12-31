@@ -2,7 +2,7 @@
  "format": 1,
  "id": "abraj-al-bait",
  "name": "Makkah Royal Clock Tower",
- "size": [80,80],
+ "facts": {"en": ["The central tower of seven hotel skyscrapers carries the largest clock faces in the world.", "Guinness World Records lists it as the tallest clock tower on Earth.", "The whole complex cost 15 billion US dollars.", "It stands about 300 metres from the Great Mosque, where an Ottoman fortress was torn down."], "vi": ["Tháp giữa của cụm bảy tòa khách sạn chọc trời mang những mặt đồng hồ lớn nhất thế giới.", "Sách Kỷ lục Guinness ghi nhận đây là tháp đồng hồ cao nhất hành tinh.", "Cả tổ hợp tiêu tốn 15 tỷ đô la Mỹ.", "Công trình cách Đại Thánh đường chừng 300 m, trên nền một pháo đài Ottoman đã bị phá."]}, "size": [80,80],
  "height": 601,
  "colors": {"stone":"#c9b796","trim":"#e2d5b6","green":"#2a6a50","gold":"#d8ac44","white":"#f6f4ea","dark":"#23241f"},
  "parts": [

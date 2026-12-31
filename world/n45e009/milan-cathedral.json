@@ -3,7 +3,7 @@
  "id": "milan-cathedral",
  "name": "Milan Cathedral",
  "front": "+x",
- "size": [158,93],
+ "facts": {"en": ["It took nearly six centuries to complete.", "Work began in 1386, and the last details were finished in 1965.", "No church within Italy itself is bigger.", "It is dedicated to the birth of the Virgin Mary."], "vi": ["Phải mất gần sáu thế kỷ nhà thờ này mới hoàn thiện.", "Khởi công năm 1386, những chi tiết cuối cùng đến năm 1965 mới xong.", "Đây là nhà thờ lớn nhất trong lãnh thổ nước Ý.", "Nhà thờ được dâng kính ngày sinh của Đức Mẹ Maria."]}, "size": [158,93],
  "height": 108,
  "colors": {"marble":"#e4ddd4","white":"#f3efe8","pink":"#d9b0a0","roofs":"#b3a79d","dark":"#5a5660","gold":"#e8bf45"},
  "parts": [

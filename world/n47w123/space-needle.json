@@ -4,6 +4,7 @@
   "name": "Space Needle",
   "open": true,
   "solids": [{"at": [0, 0], "r": 8.5}, {"at": [0, 19.5], "r": 3.5}, {"at": [-16.9, -9.8], "r": 3.5}, {"at": [16.9, -9.8], "r": 3.5}],
+  "facts": {"en": ["This observation tower was built for the 1962 World's Fair in Seattle.", "Rising 184 metres, it once stood higher than anything else west of the Mississippi River.", "It is designed to withstand winds of 320 km/h and earthquakes up to magnitude 9.", "A lift takes visitors to the deck, 160 metres up, in 41 seconds."], "vi": ["Tháp ngắm cảnh này được dựng cho Hội chợ Thế giới năm 1962 ở Seattle.", "Tháp cao 184 mét, từng là công trình cao nhất phía tây sông Mississippi.", "Tháp được thiết kế để chịu gió 320 km/h và động đất tới 9 độ.", "Thang máy đưa khách lên đài ngắm cao 160 mét chỉ trong 41 giây."]},
   "size": [42, 42],
   "height": 184,
   "colors": {"white": "#ecece6", "shade": "#d4d4ce", "orange": "#d87840", "glass": "#4a6478", "steel": "#aab2ba", "paving": "#c4beb0", "dark": "#585c60", "gold": "#e8b040"},

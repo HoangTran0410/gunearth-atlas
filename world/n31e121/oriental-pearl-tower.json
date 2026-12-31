@@ -2,6 +2,7 @@
   "format": 1,
   "id": "oriental-pearl-tower",
   "name": "Oriental Pearl Tower",
+  "facts": {"en": ["This futuristic TV tower was built from 1991 to 1994.", "It was China's tallest structure until a nearby skyscraper passed it in 2007.", "The tower has fifteen observation decks."], "vi": ["Tháp truyền hình dáng vẻ tương lai này được xây từ năm 1991 đến 1994.", "Đây là công trình cao nhất Trung Quốc cho đến khi một nhà chọc trời gần đó vượt qua năm 2007.", "Trên tháp có tới mười lăm đài quan sát."]},
   "size": [60, 60],
   "height": 468,
   "open": true,

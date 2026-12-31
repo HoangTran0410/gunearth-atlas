@@ -2,7 +2,7 @@
  "format": 1,
  "id": "kingdom-centre",
  "name": "Kingdom Centre",
- "size": [79.3,44.4],
+ "facts": {"en": ["The Riyadh skyscraper has 41 floors and stands 302.3 metres tall.", "On completion in 2002 it topped every other building in the country.", "It is known for its distinctive arch with a skybridge.", "Inside are a mall, a hotel, flats, offices and even a mosque."], "vi": ["Tòa nhà chọc trời ở Riyadh có 41 tầng, cao 302,3 m.", "Lúc hoàn thành năm 2002, đây là công trình cao nhất Ả Rập Xê Út.", "Tháp nổi bật nhờ hình vòm độc đáo có cầu nối trên cao.", "Bên trong có trung tâm mua sắm, khách sạn, căn hộ, văn phòng và cả thánh đường."]}, "size": [79.3,44.4],
  "height": 302,
  "colors": {"glass":"#7c98b4","inner":"#56708c","crown":"#c2ced8","rim":"#dce4ea"},
  "parts": [

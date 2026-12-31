@@ -2,6 +2,7 @@
   "format": 1,
   "id": "lang-bac",
   "name": "Lăng Chủ tịch Hồ Chí Minh",
+  "facts": {"en": ["This is the resting place of President Ho Chi Minh.", "The large building stands in the middle of Ba Đình Square.", "On this square he read the Declaration of Independence on 2 September 1945."], "vi": ["Đây là nơi an nghỉ của Chủ tịch Hồ Chí Minh.", "Công trình bề thế nằm giữa quảng trường Ba Đình.", "Cũng tại quảng trường này, ngày 2/9/1945 Người đọc Tuyên ngôn Độc lập."]},
   "size": [41, 36],
   "height": 22,
   "colors": {"base": "#8d8a86", "pave": "#b4afa6", "gone": "#6f6c6a", "gtwo": "#9b9791", "col": "#b9b5ae", "top": "#8f8b85", "roofc": "#b2aea7", "dark": "#2c2826", "band": "#8a2a28"},

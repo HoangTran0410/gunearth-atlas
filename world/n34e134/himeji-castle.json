@@ -1,4 +1,4 @@
-{"format":1,"id":"himeji-castle","name":"Himeji Castle","size":[30,25.7],"height":46,"colors":{},"parts":[
+{"format":1,"id":"himeji-castle","name":"Himeji Castle","facts": {"en": ["Its brilliant white walls earned it the nickname White Heron Castle.", "It began as a fort on Himeyama hill in 1333.", "Lord Ikeda Terumasa rebuilt it on a grand scale from 1601 to 1609.", "The complex has 83 structures, with clever defences from feudal times."], "vi": ["Vẻ trắng sáng rực rỡ khiến nơi này được gọi là Lâu đài Hạc Trắng.", "Khởi đầu của nó là một đồn lũy dựng trên đồi Himeyama năm 1333.", "Lãnh chúa Ikeda Terumasa xây lại thành một quần thể lớn từ năm 1601 đến 1609.", "Quần thể gồm 83 công trình cùng hệ thống phòng thủ tinh vi thời phong kiến."]}, "size":[30,25.7],"height":46,"colors":{},"parts":[
  {"t":"box","at":[0,0,0],"size":[30,25.7,14.5],"taper":[0.82,0.8],"color":"#8d877a","mat":"stone","top":"#6f6a5e"},
  {"t":"box","at":[0,0,14.5],"size":[23,19,4.6],"color":"#f4f2ec"},
  {"t":"box","at":[-8.62,-9.5,16.11],"size":[0.7,0.5,1.4],"color":"#3a3d42"},

@@ -2,6 +2,7 @@
   "format": 1,
   "id": "meskel-st-george-lalibela",
   "name": "Church of Saint George, Lalibela",
+  "facts": {"en": ["The church is carved from a single mass of rock.", "It is one of 11 rock-cut churches in the town of Lalibela, Ethiopia.", "King Lalibela of the Zagwe dynasty ordered it built, and the town took his name.", "The Ethiopian Orthodox Church honours that king as a saint."], "vi": ["Cả nhà thờ được đục đẽo từ một khối đá liền.", "Đây là một trong 11 nhà thờ tạc vào đá ở thị trấn Lalibela, Ethiopia.", "Vua Lalibela triều Zagwe cho xây công trình này, và thị trấn mang luôn tên ông.", "Giáo hội Chính thống Ethiopia tôn vị vua này làm thánh."]},
   "size": [12, 12],
   "height": 12,
   "note": "Cross-shaped red tuff church with three nested crosses in relief on its roof (the pit is not drawn).",

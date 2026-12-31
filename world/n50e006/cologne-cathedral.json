@@ -3,7 +3,7 @@
  "id": "cologne-cathedral",
  "name": "Cologne Cathedral",
  "front": "+x",
- "size": [144,86],
+ "facts": {"en": ["Building began in 1248 but stopped around 1560, and was only finished in 1880.", "At 157 metres it is the tallest church with two spires in the world.", "It was planned to hold the relics of the Three Kings.", "The final work still followed the original medieval plan."], "vi": ["Nhà thờ khởi công năm 1248, bỏ dở khoảng năm 1560, mãi đến 1880 mới xong.", "Cao 157 mét, đây là nhà thờ hai tháp cao nhất thế giới.", "Nó được dựng lên để cất giữ thánh tích của Ba Vua.", "Dù hoàn tất muộn, công trình vẫn làm đúng theo bản vẽ thời trung cổ."]}, "size": [144,86],
  "height": 157,
  "colors": {"stone":"#7a7262","trim":"#a39a85","copper":"#607872","dark":"#2e2c2c"},
  "parts": [

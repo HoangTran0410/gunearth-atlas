@@ -3,7 +3,7 @@
  "id": "st-pauls-cathedral",
  "name": "St Paul's Cathedral",
  "front": "+x",
- "size": [158,75],
+ "facts": {"en": ["Sir Christopher Wren designed it as part of rebuilding London after the Great Fire.", "The present domed church was completed in 1710, on a site of worship dating back to 604.", "At 111 metres, it was London's tallest building from 1710 to 1963.", "Funerals for Admiral Nelson and Winston Churchill were held here."], "vi": ["Sir Christopher Wren thiết kế nhà thờ khi London được dựng lại sau Đại hỏa hoạn.", "Nhà thờ mái vòm này xong năm 1710, còn việc thờ phụng tại đây có từ năm 604.", "Cao 111 mét, đây là công trình cao nhất London từ 1710 đến 1963.", "Tang lễ của Đô đốc Nelson và Winston Churchill đã được cử hành tại đây."]}, "size": [158,75],
  "height": 111,
  "colors": {"stone":"#ddd6c5","trim":"#eee9da","lead":"#8b959b","dark":"#4c4a46","gold":"#e5bd4c"},
  "parts": [

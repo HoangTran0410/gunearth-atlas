@@ -1,4 +1,4 @@
-{"format":1,"id":"pyramid-of-the-sun","name":"Pyramid of the Sun","size":[236.2,221.9],"height":65,"front":"+y","parts":[
+{"format":1,"id":"pyramid-of-the-sun","name":"Pyramid of the Sun","facts": {"en": ["It is the largest building in the ancient city of Teotihuacan.", "It is believed to have been built around the year 200.", "It stands along the Avenue of the Dead, near the Pyramid of the Moon.", "It ranks among the largest buildings of ancient Mesoamerica."], "vi": ["Đây là công trình lớn nhất trong thành cổ Teotihuacan.", "Người ta cho rằng kim tự tháp được xây vào khoảng năm 200.", "Nó nằm bên Đại lộ Người Chết, gần Kim tự tháp Mặt Trăng.", "Đây cũng là một trong những công trình lớn nhất vùng Trung Mỹ cổ đại."]}, "size":[236.2,221.9],"height":65,"front":"+y","parts":[
 {"t":"box","at":[7,0,0],"size":[222,218.67,18],"taper":[0.85,0.85],"color":"#a8987e","mat":"stone"},
 {"t":"box","at":[7,0,18],"size":[192,189,1],"color":"#c8b898","mat":"stone"},
 {"t":"box","at":[7,0,19],"size":[176,173.36,15],"taper":[0.83,0.83],"color":"#9c8c72","mat":"stone"},

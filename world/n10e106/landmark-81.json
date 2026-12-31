@@ -2,6 +2,7 @@
   "format": 1,
   "id": "landmark-81",
   "name": "Landmark 81",
+  "facts": {"en": ["The skyscraper has 81 storeys and reaches 461.2 metres.", "It rises on the west bank of the Saigon River, just south of Saigon Bridge.", "The site was once the Newport logistics base.", "Inside are a hotel, luxury flats, a shopping mall, restaurants and an observation deck."], "vi": ["Tòa nhà chọc trời này có 81 tầng, cao 461,2 m.", "Tháp mọc bên bờ tây sông Sài Gòn, ngay phía nam cầu Sài Gòn.", "Khu đất này trước kia là căn cứ kho vận Tân Cảng.", "Bên trong có khách sạn, căn hộ cao cấp, trung tâm mua sắm, nhà hàng và đài quan sát."]},
   "size": [60, 55],
   "height": 461,
   "colors": {"pave": "#b8b4aa", "podium": "#7c9aa8", "roofc": "#8496a2", "frame": "#e2eaee", "dark": "#27343d", "glass": "#4d7f9f", "glassb": "#6a9cba", "crown": "#c6d4da"},

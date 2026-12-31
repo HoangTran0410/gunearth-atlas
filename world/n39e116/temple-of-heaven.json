@@ -2,6 +2,7 @@
   "format": 1,
   "id": "temple-of-heaven",
   "name": "Temple of Heaven",
+  "facts": {"en": ["It belongs to the Temple of Heaven, a complex of imperial buildings in southeast Beijing.", "Emperors came here each year to pray to Heaven for a good harvest.", "Ming emperors used the site, and the Qing dynasty later restored it.", "UNESCO listed the complex in 1998, praising how its layout pictures the cosmos."], "vi": ["Điện thuộc Thiên Đàn, quần thể công trình hoàng gia ở phía đông nam Bắc Kinh.", "Hằng năm hoàng đế đến đây cầu trời cho mùa màng bội thu.", "Các vua nhà Minh từng tới làm lễ, sau đó nhà Thanh cho trùng tu nơi này.", "UNESCO công nhận quần thể năm 1998, khen cách bố trí thể hiện quan niệm về vũ trụ."]},
   "size": [36, 36],
   "height": 38,
   "colors": {"marble": "#dcd8cc", "white": "#f2efe6", "carve": "#b9b4a6", "red": "#a8321f", "dred": "#7e2416", "dark": "#3a1810", "gold": "#dcae3e", "green": "#2f7a68", "blue": "#22468c", "ridge": "#3a62ab"},

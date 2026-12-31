@@ -2,6 +2,7 @@
   "format": 1,
   "id": "potala-palace",
   "name": "Potala Palace",
+  "facts": {"en": ["Dalai Lamas used it as their winter palace, and from 1649 to 1959 it was their residence.", "The 5th Dalai Lama had the building we see today started in 1645.", "Copper was poured into the foundations to protect the thick stone walls against earthquakes.", "It climbs 13 storeys on a hill about 3,700 m above sea level and holds more than 1,000 rooms."], "vi": ["Đây từng là cung điện mùa đông của các Đạt Lai Lạt Ma, nơi họ ở từ năm 1649 đến 1959.", "Công trình hiện nay được khởi công năm 1645 theo lệnh của Đạt Lai Lạt Ma đời thứ 5.", "Người xưa đổ đồng vào móng để những bức tường đá dày chống chịu được động đất.", "Cung cao 13 tầng, nằm trên ngọn đồi cao chừng 3.700 m so với mực nước biển, có hơn 1.000 phòng."]},
   "size": [380, 104],
   "height": 117,
   "colors": {"hill": "#8c7b60", "hillb": "#7f7a58", "white": "#efeae0", "whiteb": "#f8f5ee", "terrace": "#b59a7c", "terraceb": "#9a7f66", "maroon": "#6e2a26", "maroonb": "#5a201e", "red": "#96342a", "yellow": "#d9a83c", "gold": "#e8b83a", "dark": "#2a2220", "stair": "#c8bda8"},

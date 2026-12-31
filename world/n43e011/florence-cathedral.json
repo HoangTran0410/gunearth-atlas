@@ -3,7 +3,7 @@
  "id": "florence-cathedral",
  "name": "Florence Cathedral",
  "front": "+x",
- "size": [153,90],
+ "facts": {"en": ["Work began in 1296 to a plan by Arnolfo di Cambio, and it was consecrated in 1436.", "Brunelleschi engineered its eight-sided dome.", "That dome is still the largest ever built from masonry.", "Green, pink and white marble panels cover the outside."], "vi": ["Nhà thờ khởi công năm 1296 theo thiết kế của Arnolfo di Cambio, cung hiến năm 1436.", "Brunelleschi là người tính toán và dựng nên mái vòm tám cạnh.", "Đến nay đó vẫn là mái vòm xây bằng gạch đá lớn nhất từng có.", "Mặt ngoài được ốp cẩm thạch màu xanh lá, hồng và trắng."]}, "size": [153,90],
  "height": 114,
  "colors": {"marble":"#e8e2d2","green":"#5d7a68","pink":"#cf9d8c","white":"#f4efe0","terra":"#bb5a34","dark":"#42403a","gold":"#e5bd4c"},
  "parts": [

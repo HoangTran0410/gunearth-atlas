@@ -3,7 +3,7 @@
  "id": "london-eye",
  "name": "London Eye",
  "open": true,
- "size": [120,20],
+ "facts": {"en": ["First named the Millennium Wheel, this giant ride turns beside the Thames.", "It is 135 metres tall with a wheel 120 metres across.", "Unusually, it is held only on one side, by a frame shaped like the letter A.", "No Ferris wheel anywhere stood higher at the time of its public opening in 2000."], "vi": ["Vòng quay khổng lồ bên bờ nam sông Thames ban đầu có tên là Vòng quay Thiên niên kỷ.", "Công trình cao 135 mét, đường kính vòng quay 120 mét.", "Điểm lạ là nó chỉ được đỡ từ một phía, bằng một khung hình chữ A.", "Khi mở cửa đón khách năm 2000, đây là vòng đu quay cao nhất thế giới."]}, "size": [120,20],
  "height": 135,
  "solids": [
   {"pts":[[-18,-2],[18,-2],[18,8],[-18,8]]},

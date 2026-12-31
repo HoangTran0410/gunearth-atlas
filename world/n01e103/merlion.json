@@ -3,7 +3,7 @@
  "id": "merlion",
  "name": "Merlion",
  "front": "+x",
- "size": [4,4],
+ "facts": {"en": ["This mascot of Singapore has a lion's head on the body of a fish.", "The fish half recalls the days when the island was a fishing village called Temasek, or sea town.", "The lion head stands for Singapura, the old name that means lion city.", "Aquarium curator Alec Fraser-Brunner designed it as a tourism board logo, used from 1964 to 1997."], "vi": ["Linh vật của Singapore có đầu sư tử gắn trên thân cá.", "Thân cá gợi nhớ thời hòn đảo còn là làng chài tên Temasek, nghĩa là phố biển.", "Đầu sư tử tượng trưng cho tên cũ Singapura, nghĩa là thành phố sư tử.", "Ông Alec Fraser-Brunner, người quản lý một thủy cung, vẽ nó làm biểu trưng du lịch dùng từ 1964 đến 1997."]}, "size": [4,4],
  "height": 9,
  "open": true,
  "solids": [{"at":[0,0],"r":1.8}],

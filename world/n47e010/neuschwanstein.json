@@ -3,7 +3,7 @@
  "id": "neuschwanstein",
  "name": "Neuschwanstein Castle",
  "front": "+x",
- "size": [135,40],
+ "facts": {"en": ["King Ludwig II ordered it as a remote retreat from Munich and as a tribute to the composer Wagner.", "It was built from 1869 to 1892 and modelled on the castles of medieval knights.", "Guinness World Records lists it as the world's tallest castle, at 65 metres.", "It stands on a rugged hill above a narrow gorge at the edge of the Alps."], "vi": ["Vua Ludwig II cho xây làm nơi lánh xa Munich, cũng là để tỏ lòng mến mộ nhà soạn nhạc Wagner.", "Lâu đài được dựng từ 1869 đến 1892, phỏng theo thành của các hiệp sĩ thời trung cổ.", "Sách kỷ lục Guinness ghi đây là lâu đài cao nhất thế giới, 65 mét.", "Nó đứng trên đồi đá hiểm trở, bên hẻm núi hẹp ở rìa dãy Alps."]}, "size": [135,40],
  "height": 80,
  "colors": {"white":"#eeeae0","trim":"#cfc9bc","slate":"#4c6288","red":"#b05a44","dark":"#3f434c","rock":"#8d887c"},
  "parts": [

@@ -2,7 +2,7 @@
  "format": 1,
  "id": "museum-of-the-future",
  "name": "Museum of the Future",
- "size": [139.6,38.6],
+ "facts": {"en": ["The building is shaped like a torus, a ring with a hole in it.", "Its windows form an Arabic poem about the future, written by the ruler of Dubai.", "Seven floors of exhibits look ahead at science, technology and new ideas.", "The museum opened on 22 February 2022."], "vi": ["Tòa nhà có hình vòng xuyến, giống chiếc nhẫn khổng lồ rỗng giữa.", "Các ô cửa sổ chính là bài thơ tiếng Ả Rập về tương lai do quốc vương Dubai sáng tác.", "Bảy tầng trưng bày khám phá tương lai của khoa học, công nghệ và sáng tạo.", "Bảo tàng mở cửa ngày 22/2/2022."]}, "size": [139.6,38.6],
  "height": 77,
  "colors": {"steel":"#c4cbd2","ink":"#2c4056"},
  "parts": [

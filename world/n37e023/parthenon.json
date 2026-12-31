@@ -2,6 +2,7 @@
   "format": 1,
   "id": "parthenon",
   "name": "Parthenon",
+  "facts": {"en": ["Greeks built this temple to Athena to give thanks for beating the Persian invaders.", "Work began in 447 BC, and the main building was done by 438 BC.", "It has also served as a treasury, a Christian church and a mosque.", "In 1687 a Venetian bomb blew up the ammunition stored inside and wrecked much of it."], "vi": ["Người Hy Lạp xây đền thờ nữ thần Athena để tạ ơn chiến thắng quân Ba Tư xâm lược.", "Đền khởi công năm 447 trước Công nguyên, phần chính xong năm 438 trước Công nguyên.", "Nơi đây từng làm kho bạc, rồi nhà thờ Kitô giáo và thánh đường Hồi giáo.", "Năm 1687, đạn pháo quân Venice làm nổ kho thuốc súng bên trong, phá hỏng đền nặng nề."]},
   "size": [70, 31],
   "height": 18,
   "colors": {"marble": "#efe4ca", "step": "#d9ccac", "frieze": "#ddcca4", "trig": "#b7a37c", "inner": "#e0d4b6"},

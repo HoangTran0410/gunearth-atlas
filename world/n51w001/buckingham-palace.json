@@ -1,4 +1,4 @@
-{"format": 1, "id": "buckingham-palace", "name": "Buckingham Palace", "size": [216.8, 143.8], "height": 25,
+{"format": 1, "id": "buckingham-palace", "name": "Buckingham Palace", "facts": {"en": ["It began in 1703 as a large town house for the Duke of Buckingham.", "George III bought it in 1761 as a private home for his queen.", "It became the monarch's London residence when Queen Victoria took the throne in 1837.", "The palace lost its chapel to German bombing in the Second World War."], "vi": ["Ban đầu, năm 1703, đây chỉ là một dinh thự lớn xây cho Công tước Buckingham.", "Năm 1761, vua George III mua lại làm nhà riêng cho hoàng hậu.", "Từ khi Nữ hoàng Victoria lên ngôi năm 1837, nơi đây thành chỗ ở của vua Anh tại London.", "Trong Thế chiến thứ hai, bom Đức đã phá hủy nhà nguyện của cung điện."]}, "size": [216.8, 143.8], "height": 25,
   "parts": [
     {"t":"box","at":[0,50.5,0],"color":"#ddd3bb","mat":"windows","size":[93.8,17,18.5],"storey":5,"top":"#7d7f7c"},
     {"t":"box","at":[0,50.5,18.5],"color":"#ece5d0","mat":"stone","size":[95,18.2,0.8],"top":"#b9b4a6"},

@@ -1,4 +1,4 @@
-{"format": 1, "id": "reichstag", "name": "Reichstag Building", "size": [137.7, 103.9], "height": 47,
+{"format": 1, "id": "reichstag", "name": "Reichstag Building", "facts": {"en": ["Designed by Paul Wallot, it was built from 1884 to 1894 to house the German parliament.", "A fire in 1933 badly damaged it and helped the Nazis tighten their grip on power.", "Norman Foster redesigned it between 1995 and 1999 after Germany was reunified.", "Visitors can walk inside the glass dome above the debating chamber."], "vi": ["Tòa nhà do Paul Wallot thiết kế, xây từ 1884 đến 1894 làm trụ sở quốc hội Đức.", "Vụ cháy năm 1933 làm nó hư hại nặng và giúp Đức Quốc xã siết chặt quyền lực.", "Sau khi nước Đức thống nhất, Norman Foster thiết kế lại tòa nhà từ 1995 đến 1999.", "Khách có thể đi dạo bên trong mái vòm kính ngay trên phòng họp."]}, "size": [137.7, 103.9], "height": 47,
   "parts": [
     {"t":"box","at":[0,34.5,0],"color":"#c4baa4","mat":"windows","size":[96,19,24],"storey":8,"top":"#8a948f"},
     {"t":"box","at":[0,34.5,24],"color":"#d6cdb8","mat":"stone","size":[97,20,1],"top":"#9aa39e"},

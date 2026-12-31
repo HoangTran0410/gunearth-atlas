@@ -1,4 +1,4 @@
-{"format": 1, "id": "windsor-castle", "name": "Windsor Castle", "size": [300, 130], "height": 45,
+{"format": 1, "id": "windsor-castle", "name": "Windsor Castle", "facts": {"en": ["William the Conqueror built the first castle here in the 11th century.", "Monarchs have used it since Henry I, making it Europe's longest-occupied palace.", "It began as a mound with walled yards, and stone walls gradually took over.", "It held out through a long siege in the early 13th century."], "vi": ["William Nhà Chinh Phạt dựng tòa thành đầu tiên tại đây vào thế kỷ 11.", "Các vua Anh dùng nó từ thời Henry I, nên đây là cung điện có người ở lâu đời nhất châu Âu.", "Lúc đầu nó là gò đất đắp cao với các sân có rào, về sau dần được thay bằng tường đá.", "Đầu thế kỷ 13, tòa thành đã trụ vững qua một cuộc vây hãm kéo dài."]}, "size": [300, 130], "height": 45,
   "parts": [
     {"t":"poly","color":"#b3a58c","pts":[[-138,-6],[-40,-6],[-40,36],[-120,34]],"h":0.4},
     {"t":"cyl","at":[8,-4,0],"color":"#a3997f","mat":"stone","r":34,"h":12,"r2":21,"sides":16},

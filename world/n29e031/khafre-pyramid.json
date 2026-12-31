@@ -2,7 +2,7 @@
  "format": 1,
  "id": "khafre-pyramid",
  "name": "Pyramid of Khafre",
- "size": [211.6,210.5],
+ "facts": {"en": ["It is the tomb of Pharaoh Khafre, who ruled around 2558 to 2532 BC.", "It is the second largest of the three pyramids of Giza and stands in the middle.", "It alone of the three still has some of its outer casing at the top."], "vi": ["Đây là lăng mộ pharaoh Khafre, người trị vì khoảng 2558 đến 2532 trước Công nguyên.", "Nó lớn thứ nhì trong ba kim tự tháp Giza và nằm ở giữa.", "Chỉ riêng nó còn giữ được một phần lớp đá ốp ở trên đỉnh."]}, "size": [211.6,210.5],
  "height": 136,
  "colors": {"stone":"#c8a870"},
  "parts": [

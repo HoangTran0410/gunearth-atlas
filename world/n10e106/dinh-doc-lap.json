@@ -2,6 +2,7 @@
   "format": 1,
   "id": "dinh-doc-lap",
   "name": "Dinh Độc Lập",
+  "facts": {"en": ["Architect Ngô Viết Thụ designed the palace.", "It was the home and office of the president of South Vietnam.", "On 30 April 1975 a Liberation Army tank crashed through its gates, and the war ended.", "Also called Reunification Hall, it now hosts state events and is open as a museum."], "vi": ["Dinh do kiến trúc sư Ngô Viết Thụ thiết kế.", "Đây từng là nơi ở và làm việc của tổng thống Việt Nam Cộng hòa.", "Ngày 30/4/1975, xe tăng Quân Giải phóng húc đổ cổng dinh, đánh dấu chiến tranh kết thúc.", "Còn gọi là Hội trường Thống Nhất, nơi này tổ chức sự kiện nhà nước và mở cửa làm bảo tàng."]},
   "size": [86, 77],
   "height": 26,
   "colors": { "pave": "#cfc8b8", "white": "#efece2", "base": "#d8d2c2", "roofc": "#c4c0b4", "glass": "#5f7680", "dark": "#384650", "screen": "#f6f3ea"},

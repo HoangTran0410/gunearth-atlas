@@ -2,6 +2,7 @@
   "format": 1,
   "id": "ngo-mon",
   "name": "Ngọ Môn",
+  "facts": {"en": ["Its name means Meridian Gate, and it is also called the South Gate.", "It is the main gate into the Imperial City inside the citadel of Huế."], "vi": ["Ngọ Môn nghĩa là cổng hướng chính Ngọ, tức cổng phía nam.", "Đây là cổng chính vào Hoàng thành, nằm trong Kinh thành Huế."]},
   "size": [56, 26],
   "height": 17,
   "open": true,

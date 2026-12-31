@@ -2,6 +2,7 @@
   "format": 1,
   "id": "transamerica-pyramid",
   "name": "Transamerica Pyramid",
+  "facts": {"en": ["This 48-storey pyramid-shaped skyscraper stands 260 m tall.", "Completed in 1972, it was drawn up by William Pereira and Harry D. Som.", "It was San Francisco's tallest building until 2017.", "The company that gave it its name moved away, but still shows the tower in its logo."], "vi": ["Tòa nhà chọc trời hình kim tự tháp này cao 260 m, gồm 48 tầng.", "William Pereira và Harry D. Som thiết kế, công trình hoàn thành năm 1972.", "Đây là tòa nhà cao nhất San Francisco cho đến năm 2017.", "Công ty đặt tên cho tháp đã dời đi nhưng vẫn giữ hình nó trên biểu trưng."]},
   "size": [53, 53],
   "height": 260,
   "colors": {"white": "#e8e4d8", "shade": "#d0ccc0", "cap": "#c8ccd0", "dark": "#4a5058", "glass": "#5c7488", "paving": "#c2bcae"},

@@ -2,6 +2,7 @@
   "format": 1,
   "id": "kuwait-towers",
   "name": "Kuwait Towers",
+  "facts": {"en": ["Three slender towers stand on a point of land reaching into the Persian Gulf.", "They were officially opened in March 1979.", "They were the last group of a water tower system with 34 towers in all.", "Their style is very different from the other five groups."], "vi": ["Ba ngọn tháp thanh mảnh đứng trên mũi đất nhô ra Vịnh Ba Tư.", "Công trình chính thức khánh thành tháng 3/1979.", "Đây là cụm cuối cùng trong hệ thống tháp nước gồm tất cả 34 tháp.", "Kiểu dáng của chúng khác hẳn năm cụm còn lại."]},
   "size": [90, 40],
   "height": 187,
   "open": true,

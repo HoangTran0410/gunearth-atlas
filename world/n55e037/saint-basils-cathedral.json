@@ -2,6 +2,7 @@
   "format": 1,
   "id": "saint-basils-cathedral",
   "name": "Saint Basil's Cathedral",
+  "facts": {"en": ["Ivan the Terrible ordered it to mark the capture of Kazan and Astrakhan.", "Construction took from 1555 to 1561, and today it is a museum.", "It has nine onion domes, one for each of the churches joined inside it.", "Its overall form suggests a bonfire with flames leaping upward."], "vi": ["Ivan Bạo Chúa cho xây nhà thờ để mừng chiến thắng chiếm được Kazan và Astrakhan.", "Công trình xây từ 1555 đến 1561, nay là bảo tàng.", "Chín mái vòm hình củ hành ứng với chín nhà thờ nhỏ ghép lại bên trong.", "Cả tòa nhà có dáng như ngọn lửa trại bốc lên trời."]},
   "size": [45, 40],
   "height": 65,
   "colors": {"brick": "#b04c38", "white": "#efe9dc", "green": "#2f8a62", "red": "#c43c30", "blue": "#2f68b0", "yellow": "#e4b332", "gold": "#e8bc40", "roof": "#3c8c6c", "dark": "#7c342a"},

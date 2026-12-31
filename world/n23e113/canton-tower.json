@@ -2,6 +2,7 @@
   "format": 1,
   "id": "canton-tower",
   "name": "Canton Tower",
+  "facts": {"en": ["The sightseeing and television tower in Guangzhou stands 604 metres tall.", "It started operating in September 2010, ready for that year's Asian Games.", "For a short while no tower on Earth was taller, until Tokyo Skytree came along."], "vi": ["Tháp truyền hình kiêm ngắm cảnh ở Quảng Châu cao 604 m.", "Tháp đi vào hoạt động ngày 29/9/2010, kịp cho Á vận hội.", "Nó từng là tháp cao nhất thế giới trong thời gian ngắn, rồi bị Tokyo Skytree vượt qua."]},
   "size": [80, 60],
   "height": 600,
   "open": true,

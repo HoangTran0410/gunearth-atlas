@@ -2,6 +2,7 @@
   "format": 1,
   "id": "cathedral-of-brasilia",
   "name": "Cathedral of Bras\u00edlia",
+  "facts": {"en": ["Famous Brazilian architect Oscar Niemeyer designed it.", "Joaquim Cardozo was the engineer who worked out its structure.", "It was completed and dedicated on 31 May 1970."], "vi": ["Kiến trúc sư Brazil nổi tiếng Oscar Niemeyer là người thiết kế nhà thờ.", "Kỹ sư Joaquim Cardozo lo phần tính toán kết cấu.", "Nhà thờ hoàn thành và được cung hiến ngày 31 tháng 5 năm 1970."]},
   "size": [70, 70],
   "height": 40,
   "colors": {"white": "#f4f4f0", "whited": "#dcdcd6", "blue": "#5a98c8", "blued": "#3c74b0", "teal": "#62b4b8", "green": "#4c9c84", "water": "#3f7f9c", "paving": "#cac6bc", "dark": "#3a4048", "bronze": "#68645c"},

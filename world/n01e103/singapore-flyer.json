@@ -2,7 +2,7 @@
  "format": 1,
  "id": "singapore-flyer",
  "name": "Singapore Flyer",
- "size": [150,28],
+ "facts": {"en": ["The giant observation wheel officially opened on 15 April 2008.", "It reaches 165 metres and was the tallest Ferris wheel in the world when finished.", "Its 28 air-conditioned capsules can each carry 28 people.", "A Las Vegas wheel opened in 2014 and beat its height by just 2.6 metres."], "vi": ["Vòng quay ngắm cảnh khổng lồ này chính thức mở cửa ngày 15/4/2008.", "Cao 165 m, nó là vòng đu quay cao nhất thế giới vào lúc hoàn thành.", "Vòng quay có 28 khoang máy lạnh, mỗi khoang chở được 28 người.", "Năm 2014, một vòng quay ở Las Vegas đã vượt nó, chỉ cao hơn đúng 2,6 m."]}, "size": [150,28],
  "height": 165,
  "open": true,
  "solids": [{"pts":[[-62,-14],[62,-14],[62,14],[-62,14]]}],

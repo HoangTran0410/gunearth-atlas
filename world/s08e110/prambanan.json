@@ -2,7 +2,7 @@
  "format": 1,
  "id": "prambanan",
  "name": "Prambanan",
- "size": [32.5,32.5],
+ "facts": {"en": ["This 9th-century Hindu temple group honours Brahma, Vishnu and Shiva.", "The tall central temple rises 47 metres.", "It originally had 240 temples.", "It is Indonesia's largest Hindu temple site."], "vi": ["Quần thể đền Ấn Độ giáo từ thế kỷ 9 này thờ ba vị thần Brahma, Vishnu và Shiva.", "Ngôi đền chính ở giữa vươn cao 47 mét.", "Ban đầu quần thể có tới 240 ngôi đền.", "Đây là khu đền Ấn Độ giáo lớn nhất Indonesia."]}, "size": [32.5,32.5],
  "height": 47,
  "colors": {"stone":"#77736a","light":"#97928a","dark":"#56534c","mid":"#68655d","floor":"#8a857a","door":"#2c2a26"},
  "parts": [

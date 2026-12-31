@@ -2,6 +2,7 @@
   "format": 1,
   "id": "masjid-al-haram",
   "name": "The Kaaba",
+  "facts": {"en": ["The name means the Cube: a stone building inside Islam's holiest mosque.", "Muslims all over the world turn towards it when they pray.", "Pilgrims walk around it seven times, moving anticlockwise.", "The present structure was built after a fire damaged the earlier one during a siege in 683."], "vi": ["Kaaba nghĩa là khối lập phương, ngôi nhà đá nằm giữa thánh đường thiêng nhất đạo Hồi.", "Tín đồ khắp thế giới đều hướng về đây khi cầu nguyện.", "Người hành hương đi vòng quanh Kaaba bảy lượt, ngược chiều kim đồng hồ.", "Tòa hiện nay được dựng lại sau khi công trình cũ bị cháy trong cuộc vây thành năm 683."]},
   "size": [13, 11],
   "height": 13,
   "note": "The Kaaba alone: the black-draped cube with its gold band on a low marble base.",

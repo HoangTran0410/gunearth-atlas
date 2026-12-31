@@ -1,4 +1,4 @@
-{"format":1,"id":"tiananmen","name":"Tiananmen","size":[118.3,38.9],"height":35,"colors":{},"parts":[
+{"format":1,"id":"tiananmen","name":"Tiananmen","facts": {"en": ["First raised in 1420, this gate led into the emperor's home.", "Mao Zedong announced the People's Republic from its balcony in 1949.", "A large portrait of Mao hangs on it.", "A wide avenue separates the gate from the square to its south."], "vi": ["Cổng này được xây lần đầu năm 1420, là lối vào nơi ở của hoàng đế.", "Năm 1949, Mao Trạch Đông đứng trên lầu cổng tuyên bố lập nước Cộng hòa Nhân dân.", "Trên cổng treo một bức chân dung lớn của Mao.", "Đại lộ Trường An ngăn cổng với quảng trường ở phía nam."]}, "size":[118.3,38.9],"height":35,"colors":{},"parts":[
  {"t":"box","at":[0,0,0],"size":[118.3,38.9,1.6],"color":"#e8e4da","mat":"stone"},
  {"t":"box","at":[0,0,1.6],"size":[116,37,11.6],"taper":[0.98,0.93],"color":"#a5321f"},
  {"t":"box","at":[0,0,13.2],"size":[114,35,0.6],"color":"#e8e4da","mat":"stone"},

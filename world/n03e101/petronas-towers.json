@@ -2,6 +2,7 @@
   "format": 1,
   "id": "petronas-towers",
   "name": "Petronas Towers",
+  "facts": {"en": ["The twin skyscrapers have 88 floors each and rise 451.9 metres.", "The two towers are linked to each other.", "From 1998 they held the world height record until Taipei 101 took it in 2004.", "As a pair, they even stand taller than New York's original World Trade Center towers did."], "vi": ["Cặp tháp chọc trời này mỗi tòa 88 tầng, cao 451,9 m.", "Hai tòa tháp được nối liền với nhau.", "Từ 1998 đến 2004, đây là công trình cao nhất thế giới, cho tới khi bị Taipei 101 vượt qua.", "Xét về tháp đôi, chúng còn cao hơn cả tòa tháp đôi cũ của Trung tâm Thương mại Thế giới ở New York."]},
   "size": [110, 50],
   "height": 452,
   "note": "Two eight-point star towers with steel bands and needle spires, joined by the skybridge.",

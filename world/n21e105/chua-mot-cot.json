@@ -2,6 +2,7 @@
   "format": 1,
   "id": "chua-mot-cot",
   "name": "Chùa Một Cột",
+  "facts": {"en": ["The famous part is a small temple resting on a single pillar.", "That temple is called the Lotus Pedestal.", "First built in 1049, the pagoda got additions and reached its finished form in 1105.", "It is seen as one of the two most iconic temples in Vietnam, with the Perfume Pagoda."], "vi": ["Điểm độc đáo nhất là ngôi điện nhỏ đặt trên đúng một cây cột.", "Ngôi điện ấy có tên Liên Hoa Đài, nghĩa là đài sen.", "Chùa được dựng năm 1049, sau bổ sung và hoàn chỉnh vào năm 1105.", "Cùng với chùa Hương, đây được xem là một trong hai ngôi chùa tiêu biểu nhất Việt Nam."]},
   "size": [7, 7],
   "height": 8,
   "open": true,

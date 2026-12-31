@@ -1,4 +1,4 @@
-{"format": 1, "id": "church-on-spilled-blood", "name": "Church of the Savior on Blood", "size": [57.8, 39.5], "height": 81,
+{"format": 1, "id": "church-on-spilled-blood", "name": "Church of the Savior on Blood", "facts": {"en": ["It marks the spot where Emperor Alexander II was assassinated in 1881.", "The words about spilled blood refer to that killing.", "The imperial family paid for it, and construction ran from 1883 to 1907."], "vi": ["Nhà thờ được dựng đúng nơi Hoàng đế Alexander II bị ám sát năm 1881.", "Chữ Máu Đổ trong tên gọi nhắc đến chính vụ ám sát ấy.", "Hoàng gia Romanov chi tiền xây, công trình kéo dài từ 1883 đến 1907."]}, "size": [57.8, 39.5], "height": 81,
   "parts": [
     {"t":"box","at":[-2,0,0],"color":"#8d8278","mat":"stone","size":[32,32,3]},
     {"t":"box","at":[-2,0,3],"color":"#a85440","mat":"brick","size":[32,32,20],"top":"#3c8c80"},

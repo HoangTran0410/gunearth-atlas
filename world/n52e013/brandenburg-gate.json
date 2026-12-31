@@ -3,7 +3,7 @@
  "id": "brandenburg-gate",
  "name": "Brandenburg Gate",
  "open": true,
- "size": [63,12],
+ "facts": {"en": ["The Prussian king had it built from 1788 to 1791 on the site of an older city gate.", "On top is a bronze chariot drawn by four horses, by sculptor Johann Gottfried Schadow.", "During the Cold War the Berlin Wall blocked it, and it marked the divided city."], "vi": ["Vua Phổ cho xây cổng từ 1788 đến 1791 trên nền một cổng thành cũ.", "Trên đỉnh cổng là cỗ xe tứ mã bằng đồng của nhà điêu khắc Johann Gottfried Schadow.", "Thời Chiến tranh Lạnh, Bức tường Berlin chặn lối cổng, biến nó thành dấu mốc chia đôi thành phố."]}, "size": [63,12],
  "height": 26,
  "colors": {"stone":"#d3c299","trim":"#e6d9b6","shade":"#a8976f","copper":"#4e9a86","tile":"#a5604a"},
  "solids": [

@@ -2,6 +2,7 @@
   "format": 1,
   "id": "lincoln-memorial",
   "name": "Lincoln Memorial",
+  "facts": {"en": ["Architect Henry Bacon gave the memorial the form of a classical temple.", "Daniel Chester French designed the great marble statue of Lincoln inside.", "Two famous speeches by Lincoln are carved on its walls.", "Martin Luther King Jr. gave his I Have a Dream speech here in 1963."], "vi": ["Kiến trúc sư Henry Bacon dựng đài tưởng niệm theo dáng một ngôi đền cổ điển.", "Daniel Chester French thiết kế pho tượng Lincoln lớn bằng cẩm thạch bên trong.", "Tường đài khắc hai bài diễn văn nổi tiếng của Lincoln.", "Năm 1963, Martin Luther King đọc bài diễn văn Tôi có một giấc mơ tại đây."]},
   "size": [58, 36],
   "height": 30,
   "colors": {"white": "#f0ece0", "trim": "#e0dac8", "base": "#d2cbb8", "deck": "#c4bfae", "dark": "#55504a", "shade": "#8a8474", "statue": "#e8e4da", "paving": "#c8c0ae"},

@@ -2,6 +2,7 @@
   "format": 1,
   "id": "taipei-101",
   "name": "Taipei 101",
+  "facts": {"en": ["The 101-storey tower is 508 metres tall and was the world's tallest from 2004 to 2009.", "Its Toshiba lifts set a speed record, whisking riders up 84 floors in 37 seconds.", "It is designed to withstand the earthquakes and tropical storms of the region.", "Its New Year's Eve fireworks are a regular sight on television."], "vi": ["Tháp 101 tầng cao 508 m, là tòa nhà cao nhất thế giới từ 2004 đến 2009.", "Thang máy Toshiba đưa khách từ tầng 5 lên tầng 89 trong 37 giây, kỷ lục thời bấy giờ.", "Công trình được thiết kế để chịu được động đất và bão nhiệt đới trong vùng.", "Màn pháo hoa đêm giao thừa trên tháp thường xuyên lên sóng truyền hình."]},
   "size": [62, 62],
   "height": 508,
   "colors": {"pave": "#b4aea4", "glass": "#4f8f7e", "glassb": "#5da08d", "trim": "#b9d4c8", "roofc": "#86a89c", "deck": "#5f7a72", "gold": "#d9b64e", "steel": "#d8dcde", "dark": "#243c36"},

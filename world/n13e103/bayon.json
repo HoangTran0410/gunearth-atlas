@@ -2,7 +2,7 @@
  "format": 1,
  "id": "bayon",
  "name": "Bayon",
- "size": [69,63.7],
+ "facts": {"en": ["King Jayavarman VII built it around 1200 at the centre of his capital, Angkor Thom.", "Its towers are famous for calm, smiling stone faces carved on every side.", "The faces are often thought to portray the king himself.", "Long wall carvings show battles of history, religion and everyday Khmer life."], "vi": ["Vua Jayavarman VII dựng đền khoảng năm 1200, ngay giữa kinh đô Angkor Thom của ông.", "Đền nổi tiếng với những gương mặt đá mỉm cười hiền hòa tạc bốn phía trên các ngọn tháp.", "Nhiều người cho rằng đó chính là khuôn mặt nhà vua.", "Những mảng phù điêu dài kể chuyện lịch sử, tín ngưỡng và đời thường của người Khmer."]}, "size": [69,63.7],
  "height": 43,
  "colors": {"stone":"#8d8773","face":"#a39c86","lit":"#bab29a","shade":"#6d6857","line":"#45423a","crown":"#7d7866","moss":"#6e7357","floor":"#999381","warm":"#9a8a6e"},
  "parts": [

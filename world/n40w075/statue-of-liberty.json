@@ -4,6 +4,7 @@
   "name": "Statue of Liberty",
   "open": true,
   "solids": [{"pts": [[-13, -13], [13, -13], [13, 13], [-13, 13]]}],
+  "facts": {"en": ["France gave the statue to America; Bartholdi sculpted it and Eiffel built its frame.", "It was shipped from Paris in 214 wooden crates and dedicated in 1886.", "A broken chain lies at her left foot, marking the end of slavery.", "Her tablet carries the date of the Declaration of Independence in Roman numerals."], "vi": ["Pháp tặng Mỹ pho tượng này, Bartholdi tạc hình còn Eiffel làm bộ khung.", "Tượng được tháo rời, chở từ Paris sang trong 214 thùng gỗ và khánh thành năm 1886.", "Dưới chân trái có sợi xích đứt, đánh dấu việc xóa bỏ chế độ nô lệ.", "Tấm bảng trên tay ghi ngày Tuyên ngôn Độc lập bằng chữ số La Mã."]},
   "size": [47, 47],
   "height": 93,
   "colors": {"copper": "#74b49c", "copperd": "#5c9c86", "gran": "#cdc3aa", "grand": "#b5aa92", "fort": "#a89e8a", "paving": "#c6beac", "gold": "#f0c040", "flame": "#f8a830", "dark": "#5a5448"},

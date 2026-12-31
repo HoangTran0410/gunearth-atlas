@@ -2,7 +2,7 @@
  "format": 1,
  "id": "berlin-tv-tower",
  "name": "Berlin TV Tower",
- "size": [32,32],
+ "facts": {"en": ["East Germany built it from 1965 to 1969 to broadcast and to show off communist power.", "With its antenna it reaches 368 metres, the tallest structure in Germany.", "There is an observation deck with a bar at 203 metres, and a revolving restaurant."], "vi": ["Đông Đức xây tháp từ 1965 đến 1969 để phát sóng, cũng là để phô trương sức mạnh.", "Tính cả ăng-ten, tháp cao 368 mét, là công trình cao nhất nước Đức.", "Trên tháp có đài ngắm cảnh kèm quầy bar ở độ cao 203 mét và một nhà hàng xoay."]}, "size": [32,32],
  "height": 368,
  "parts": [
   {"t":"cyl","at":[0,0,0],"r":14,"h":0.6,"color":"#aca89c","sides":24,"mat":"stone"},

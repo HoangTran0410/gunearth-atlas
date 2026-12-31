@@ -2,6 +2,7 @@
   "format": 1,
   "id": "chua-cau-hoi-an",
   "name": "Chùa Cầu",
+  "facts": {"en": ["It is a footbridge with a temple built on it, in Hội An.", "Japanese merchants built it in the late 16th century.", "It has been repaired and renovated many times since."], "vi": ["Đây là chiếc cầu đi bộ có cả một ngôi chùa nằm trên, ở phố cổ Hội An.", "Thương nhân Nhật Bản dựng cầu vào cuối thế kỷ 16.", "Qua nhiều thế kỷ, cầu đã được sửa chữa và trùng tu nhiều lần."]},
   "size": [18, 6],
   "height": 7,
   "open": true,

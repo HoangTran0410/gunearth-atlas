@@ -1,4 +1,4 @@
-{"format":1,"id":"n-seoul-tower","name":"N Seoul Tower","size":[16.6,16.4],"height":237,"colors":{},"parts":[
+{"format":1,"id":"n-seoul-tower","name":"N Seoul Tower","facts": {"en": ["The 236 m tower stands on the summit of Namsan mountain in the middle of Seoul.", "It was the first tower in Korea to serve several TV and radio broadcasters.", "It goes by several names, and locals often just say Namsan Tower or Seoul Tower.", "Visitors find observation levels, shops and restaurants up there."], "vi": ["Ngọn tháp cao 236 m đứng trên đỉnh núi Namsan ngay giữa Seoul.", "Đây là tháp đầu tiên của Hàn Quốc phục vụ nhiều đài truyền hình và phát thanh.", "Tháp có nhiều tên, dân địa phương thường gọi gọn là tháp Namsan hay tháp Seoul.", "Trên tháp có các tầng ngắm cảnh, cửa hàng và nhà hàng."]}, "size":[16.6,16.4],"height":237,"colors":{},"parts":[
  {"t":"cyl","at":[0,0,0],"r":8.3,"h":8,"color":"#b4b2aa","mat":"stone","sides":16},
  {"t":"cyl","at":[0,0,8],"r":8.3,"h":0.8,"color":"#6a7078","mat":"plain","sides":16},
  {"t":"lathe","at":[0,0,8.8],"profile":[[6,0],[4.6,40],[4.2,126]],"sides":14,"color":"#dcd9d0","mat":"stone"},

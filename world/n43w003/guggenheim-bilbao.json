@@ -2,7 +2,7 @@
  "format": 1,
  "id": "guggenheim-bilbao",
  "name": "Guggenheim Museum Bilbao",
- "size": [160,90],
+ "facts": {"en": ["Frank Gehry designed this museum of modern art beside the Nervión River.", "King Juan Carlos I opened it on 18 October 1997 with 250 works on show.", "It drew so many visitors that people named the idea the Bilbao effect.", "Architecture experts rank it among the most important buildings since 1980."], "vi": ["Frank Gehry thiết kế bảo tàng nghệ thuật hiện đại này bên dòng sông Nervión.", "Vua Juan Carlos I khai mạc ngày 18/10/1997 với triển lãm 250 tác phẩm.", "Bảo tàng hút khách đến mức người ta đặt ra cái tên hiệu ứng Bilbao.", "Giới kiến trúc xếp nó vào hàng công trình quan trọng nhất kể từ năm 1980."]}, "size": [160,90],
  "height": 50,
  "colors": {"titanium":"#c3c8c8","light":"#dde0dc","shade":"#a7adb2","limestone":"#d8c499","glass":"#6f9cb0"},
  "parts": [

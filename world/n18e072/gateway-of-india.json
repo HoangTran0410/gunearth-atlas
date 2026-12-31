@@ -2,7 +2,7 @@
  "format": 1,
  "id": "gateway-of-india",
  "name": "Gateway of India",
- "size": [43.5,20.1],
+ "facts": {"en": ["It recalls the 1911 landing of George V, the first reigning British monarch to come to India.", "It is made of basalt, stands 26 metres high and was completed in 1924.", "Architect George Wittet mixed Indian and Muslim styles with 16th-century Gujarati touches.", "The last British troops left India through this gateway in 1948."], "vi": ["Cổng ghi dấu vua George V cập bến năm 1911, vị vua Anh đầu tiên đến Ấn Độ.", "Công trình bằng đá bazan, cao 26 m, hoàn thành năm 1924.", "Kiến trúc sư George Wittet pha trộn phong cách Ấn và Hồi giáo với nét Gujarat thế kỷ 16.", "Toán lính Anh cuối cùng đã rời Ấn Độ qua chiếc cổng này năm 1948."]}, "size": [43.5,20.1],
  "height": 26,
  "open": true,
  "solids": [{"pts":[[-11,-9],[-5,-9],[-5,-7],[-11,-7]]},{"pts":[[5,-9],[11,-9],[11,-7],[5,-7]]},{"pts":[[-11,7],[-5,7],[-5,9],[-11,9]]},{"pts":[[5,7],[11,7],[11,9],[5,9]]},{"pts":[[-13.2,-7],[-9.5,-7],[-9.5,-5.6],[-13.2,-5.6]]},{"pts":[[-21,-7],[-17.8,-7],[-17.8,-5.6],[-21,-5.6]]},{"pts":[[-13.2,5.6],[-9.5,5.6],[-9.5,7],[-13.2,7]]},{"pts":[[-21,5.6],[-17.8,5.6],[-17.8,7],[-21,7]]},{"pts":[[9.5,-7],[13.2,-7],[13.2,-5.6],[9.5,-5.6]]},{"pts":[[17.8,-7],[21,-7],[21,-5.6],[17.8,-5.6]]},{"pts":[[9.5,5.6],[13.2,5.6],[13.2,7],[9.5,7]]},{"pts":[[17.8,5.6],[21,5.6],[21,7],[17.8,7]]}],

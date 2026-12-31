@@ -2,6 +2,7 @@
   "format": 1,
   "id": "thap-rua",
   "name": "Tháp Rùa",
+  "facts": {"en": ["This small tower stands right in the middle of Hoàn Kiếm Lake, the Sword Lake.", "It is one of the best known symbols of Hanoi and of Vietnam."], "vi": ["Ngọn tháp nhỏ đứng ngay giữa hồ Hoàn Kiếm, hay còn gọi là hồ Gươm.", "Đây là một trong những hình ảnh quen thuộc nhất của Hà Nội và cả Việt Nam."]},
   "size": [7, 5],
   "height": 9,
   "colors": {"wall": "#bdb193", "trim": "#cfc5a8", "moss": "#8a8a66", "dark": "#38342a", "tile": "#6f6a54"},

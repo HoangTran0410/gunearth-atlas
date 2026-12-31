@@ -3,7 +3,7 @@
  "id": "notre-dame-de-paris",
  "name": "Notre-Dame de Paris",
  "front": "+x",
- "size": [128,48],
+ "facts": {"en": ["Work on the cathedral began in 1163 and was mostly finished by 1260.", "It was a pioneer of the rib vault and the flying buttress, and has huge colourful rose windows.", "Much of its religious art was damaged or destroyed during the French Revolution.", "Victor Hugo's novel about the hunchback stirred interest that led to a major restoration."], "vi": ["Nhà thờ khởi công năm 1163 và cơ bản xong vào năm 1260.", "Đây là công trình đi đầu dùng vòm có gân và trụ chống bay, lại có cửa sổ hoa hồng khổng lồ.", "Thời Cách mạng Pháp, nhiều tượng và tranh thờ ở đây bị phá hỏng.", "Tiểu thuyết về chàng gù của Victor Hugo khiến người ta chú ý, rồi nhà thờ được đại tu."]}, "size": [128,48],
  "height": 96,
  "colors": {"stone":"#d3c8ac","trim":"#e6ddc4","lead":"#68727d","glass":"#3d4660","dark":"#4a4236"},
  "parts": [

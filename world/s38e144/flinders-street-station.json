@@ -1,4 +1,4 @@
-{"format":1,"id":"flinders-street-station","name":"Flinders Street Station","size":[130,30],"height":40,"front":"+y","parts":[
+{"format":1,"id":"flinders-street-station","name":"Flinders Street Station","facts": {"en": ["The station opened in 1854, making it the oldest in Australia, though the building is newer.", "It was the end of Australia's first railway line.", "In the 1920s it reputedly handled more passengers than any other station on Earth.", "Its main platform is the second longest in Australia."], "vi": ["Ga mở từ năm 1854, lâu đời nhất nước Úc, dù tòa nhà bây giờ được xây sau này.", "Đây từng là ga cuối của tuyến đường sắt đầu tiên ở Úc.", "Người ta kể rằng thập niên 1920, đây là ga hành khách đông nhất thế giới.", "Sân ga chính của nó dài thứ nhì nước Úc."]}, "size":[130,30],"height":40,"front":"+y","parts":[
 {"t":"box","at":[8,3,0],"size":[100,18,3],"color":"#8c8478","mat":"stone"},
 {"t":"box","at":[8,3,3],"size":[99.7,17.7,13],"color":"#dca83c","mat":"brick"},
 {"t":"box","at":[8,3,7.4],"size":[100,18,0.6],"color":"#a84830"},

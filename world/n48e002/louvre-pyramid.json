@@ -3,7 +3,7 @@
  "id": "louvre-pyramid",
  "name": "Louvre Pyramid",
  "open": true,
- "size": [35,35],
+ "facts": {"en": ["Architect I. M. Pei designed this glass and metal pyramid, finished in 1989.", "It is the main entrance to the Louvre and lets daylight into the hall underground.", "Three smaller pyramids around it also work as skylights.", "A second pyramid hangs upside down to light the passages below."], "vi": ["Kiến trúc sư I. M. Pei thiết kế kim tự tháp bằng kính và kim loại này, hoàn thành năm 1989.", "Đây là lối vào chính của bảo tàng Louvre, đưa ánh sáng xuống sảnh ngầm bên dưới.", "Ba kim tự tháp nhỏ xung quanh cũng làm nhiệm vụ lấy sáng.", "Còn có một kim tự tháp treo ngược để chiếu sáng cho lối đi ngầm."]}, "size": [35,35],
  "height": 22,
  "solids": [
   {"pts":[[-17,-17],[17,-17],[17,17],[-17,17]]},

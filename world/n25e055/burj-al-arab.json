@@ -2,6 +2,7 @@
   "format": 1,
   "id": "burj-al-arab",
   "name": "Burj Al Arab",
+  "facts": {"en": ["This luxury hotel is shaped to look like the sail of a dhow, an Arab boat.", "It stands on an artificial island 280 metres off Jumeirah Beach.", "A helipad sits near the roof, 210 metres above the ground.", "About 39% of its height is space that nobody can occupy."], "vi": ["Khách sạn hạng sang này có dáng như cánh buồm của thuyền dhow Ả Rập.", "Công trình nằm trên đảo nhân tạo cách bãi biển Jumeirah 280 m.", "Gần nóc có sân đỗ trực thăng, cao 210 m so với mặt đất.", "Khoảng 39% chiều cao của tòa nhà là phần không thể sử dụng làm phòng."]},
   "size": [100, 80],
   "height": 321,
   "note": "White sail between two glass wings on a mast, round helipad and sky bar, on its own island.",

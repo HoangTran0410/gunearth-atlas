@@ -2,6 +2,7 @@
   "format": 1,
   "id": "hagia-sophia",
   "name": "Hagia Sophia",
+  "facts": {"en": ["Emperor Justinian I had this building put up between 532 and 537.", "Two Greek geometers designed it, with a huge dome that was daring for its age.", "For over five centuries no church anywhere was larger.", "It has been a church, a mosque, a museum and then a mosque again."], "vi": ["Hoàng đế Justinian I cho xây công trình này từ năm 532 đến 537.", "Hai nhà hình học Hy Lạp thiết kế nó với mái vòm khổng lồ, rất táo bạo thời bấy giờ.", "Suốt hơn năm trăm năm, đây là nhà thờ lớn nhất thế giới.", "Nơi này từng là nhà thờ, thánh đường, bảo tàng rồi lại thành thánh đường."]},
   "size": [82, 73],
   "height": 55,
   "front": "+x",

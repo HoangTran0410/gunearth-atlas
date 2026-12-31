@@ -2,6 +2,7 @@
   "format": 1,
   "id": "cho-ben-thanh",
   "name": "Chợ Bến Thành",
+  "facts": {"en": ["It is one of the oldest surviving structures in Ho Chi Minh City and a symbol of the city.", "The market has nearly 1,500 stalls and more than 6,000 small traders.", "Goods range from everyday items to luxury products, sold both wholesale and retail.", "When the day market closes at 6 pm, a night market takes over until 10 pm."], "vi": ["Chợ là một trong những công trình xưa nhất còn lại và là biểu tượng của Sài Gòn.", "Trong chợ có gần 1.500 sạp với hơn 6.000 hộ kinh doanh nhỏ.", "Hàng hóa đủ loại từ đồ dùng hằng ngày đến hàng xa xỉ, bán cả sỉ lẫn lẻ.", "6 giờ chiều chợ ngày đóng cửa thì chợ đêm họp tiếp đến 10 giờ."]},
   "size": [138, 100],
   "height": 28,
   "colors": {"pave": "#aaa08e", "cream": "#e8d9a8", "trim": "#c9b47c", "tile": "#b4533a", "tiledk": "#9a4632", "dark": "#3c2c22", "sign": "#2f5d50", "relief": "#8a7a4a"},

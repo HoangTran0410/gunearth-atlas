@@ -2,6 +2,7 @@
   "format": 1,
   "id": "sydney-opera-house",
   "name": "Sydney Opera House",
+  "facts": {"en": ["Danish architect Jørn Utzon won an international contest with his design in 1957.", "Utzon resigned partway, amid delays and rising costs, and an Australian team finished it.", "Queen Elizabeth II opened it in 1973.", "The building and its grounds fill all of Bennelong Point beside the harbour."], "vi": ["Kiến trúc sư Đan Mạch Jørn Utzon thắng cuộc thi thiết kế quốc tế năm 1957.", "Giữa chừng Utzon bỏ việc vì chậm tiến độ, đội vốn, và một nhóm người Úc làm nốt.", "Nữ hoàng Elizabeth II khánh thành nhà hát năm 1973.", "Công trình chiếm trọn mũi đất Bennelong bên cảng Sydney."]},
   "size": [170, 115],
   "height": 65,
   "front": "+x",

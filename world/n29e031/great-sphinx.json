@@ -2,6 +2,7 @@
   "format": 1,
   "id": "great-sphinx",
   "name": "Great Sphinx",
+  "facts": {"en": ["The human-headed lion was carved from the limestone bedrock of the Giza Plateau.", "It is 73 metres long and 20 metres high.", "Whose face it shows is still disputed; Khufu and Khafre are among the suggestions.", "Napoleon's cannons did not shoot off its nose; the damage points to rods or chisels."], "vi": ["Tượng mình sư tử đầu người được đẽo thẳng từ nền đá vôi của cao nguyên Giza.", "Tượng dài 73 m, cao 20 m.", "Khuôn mặt là của ai vẫn còn tranh cãi, Khufu và Khafre là hai cái tên được nhắc đến.", "Mũi tượng không phải do đại bác của Napoleon bắn, dấu vết cho thấy bị đục phá."]},
   "size": [73, 19],
   "height": 20,
   "front": "+x",

@@ -3,7 +3,7 @@
  "id": "leaning-tower-of-pisa",
  "name": "Leaning Tower of Pisa",
  "note": "Leans about 4 degrees towards -x.",
- "size": [16,16],
+ "facts": {"en": ["This bell tower began to lean during building because the ground was too soft.", "Repairs from 1993 to 2001 eased the tilt from 5.5 degrees to about 4.", "It is about 56 m tall and weighs an estimated 14,500 tonnes.", "Construction began in the 12th century and was only finished in the 14th."], "vi": ["Tháp chuông này nghiêng ngay khi đang xây vì nền đất quá mềm.", "Đợt gia cố từ 1993 đến 2001 đã giảm độ nghiêng từ 5,5 độ xuống còn khoảng 4 độ.", "Tháp cao chừng 56 m, nặng ước tính 14.500 tấn.", "Công trình bắt đầu từ thế kỷ 12 và mãi đến thế kỷ 14 mới xong."]}, "size": [16,16],
  "height": 56,
  "colors": {"white":"#f0ebdd","shade":"#a9a191","trim":"#dcd3bd","terra":"#c9a98a"},
  "parts": [

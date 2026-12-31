@@ -2,7 +2,7 @@
  "format": 1,
  "id": "sheikh-zayed-mosque",
  "name": "Sheikh Zayed Grand Mosque",
- "size": [230,180],
+ "facts": {"en": ["It was built from 1994 to 2007 and is the largest mosque in the United Arab Emirates.", "The complex covers more than 12 hectares, not counting gardens and parking.", "Sheikh Zayed, who launched the project, died in 2004 and is buried in its courtyard.", "A smaller replica of it stands in Surakarta, Indonesia."], "vi": ["Xây từ 1994 đến 2007, đây là thánh đường lớn nhất Các Tiểu vương quốc Ả Rập Thống nhất.", "Quần thể rộng hơn 12 ha, chưa tính sân vườn và bãi đỗ xe.", "Sheikh Zayed, người khởi xướng công trình, mất năm 2004 và được chôn trong sân thánh đường.", "Ở thành phố Surakarta của Indonesia có một bản sao thu nhỏ của công trình."]}, "size": [230,180],
  "height": 107,
  "colors": {"white":"#f7f6f1","trim":"#e7e2d4","shade":"#d4d1c8","gold":"#cfa544","dark":"#5a5a5e","paving":"#cdc8bc","water":"#3f9ab8"},
  "parts": [

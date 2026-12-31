@@ -1,4 +1,4 @@
-{"format":1,"id":"willis-tower","name":"Willis Tower","size":[69.9,70.8],"height":527,"parts":[
+{"format":1,"id":"willis-tower","name":"Willis Tower","facts": {"en": ["Opened in 1973 at 442.3 m, it was the world's tallest building for nearly 25 years.", "Its structure is a cluster of nine square tubes, and only two reach the very top.", "Many people still call it by its old name, the Sears Tower.", "More than 1.7 million people a year visit its Skydeck."], "vi": ["Mở cửa năm 1973, cao 442,3 m, tòa nhà giữ ngôi cao nhất thế giới gần 25 năm.", "Khung nhà là chín ống vuông ghép lại, chỉ có hai ống vươn đến tận đỉnh.", "Nhiều người vẫn quen gọi nó bằng tên cũ là tháp Sears.", "Mỗi năm có hơn 1,7 triệu người lên đài ngắm cảnh Skydeck."]}, "size":[69.9,70.8],"height":527,"parts":[
 {"t":"box","at":[-22.86,-22.86,0],"size":[22.56,22.56,205],"storey":8,"color":"#2e2e34","mat":"windows"},
 {"t":"box","at":[-22.86,-22.86,205],"size":[22.56,22.56,1.6],"top":"#54545c","color":"#77777f","mat":"metal"},
 {"t":"box","at":[-22.86,-22.86,206.6],"size":[19.46,19.46,0.5],"color":"#2a2a30"},

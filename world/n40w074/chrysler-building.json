@@ -2,6 +2,7 @@
   "format": 1,
   "id": "chrysler-building",
   "name": "Chrysler Building",
+  "facts": {"en": ["This 319 m Art Deco skyscraper was finished in 1930.", "It was the world's first building of the supertall class.", "Its builders raced two rival New York towers for the height record.", "It held that record for only 11 months."], "vi": ["Tòa nhà chọc trời kiểu Art Deco cao 319 m này hoàn thành năm 1930.", "Đây là công trình siêu cao đầu tiên trên thế giới.", "Nó từng đua với số 40 phố Wall và tòa Empire State để giành ngôi cao nhất.", "Kỷ lục ấy nó chỉ giữ được vỏn vẹn 11 tháng."]},
   "size": [62, 60],
   "height": 319,
   "colors": {"brick": "#c3beb4", "dark": "#57554f", "steel": "#d8e0e8", "white": "#f4f8fc", "steeld": "#a2adba", "tri": "#3a3e46", "paving": "#b9b3a6", "deck": "#8f918f", "red": "#8a5a48"},

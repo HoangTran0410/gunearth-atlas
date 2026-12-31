@@ -2,6 +2,7 @@
   "format": 1,
   "id": "borobudur",
   "name": "Borobudur",
+  "facts": {"en": ["This Buddhist temple in Central Java is built of nine stacked levels topped by a central dome.", "It carries 2,672 carved panels and once had 504 Buddha statues.", "Around the dome sit 72 Buddhas, each inside a bell-like stupa pierced with holes.", "It was abandoned for centuries, until Raffles drew world attention to it in 1814."], "vi": ["Ngôi đền Phật giáo ở Trung Java gồm chín tầng chồng lên nhau, trên cùng là một mái vòm lớn.", "Đền có 2.672 bức phù điêu và ban đầu có 504 pho tượng Phật.", "Quanh mái vòm là 72 tượng Phật, mỗi tượng ngồi trong một tháp hình chuông đục lỗ.", "Đền bị bỏ hoang nhiều thế kỷ, đến năm 1814 nhờ Raffles mà cả thế giới mới biết."]},
   "size": [127, 126],
   "height": 35,
   "note": "Six square redented terraces, three round ones with 72 bell stupas, one great stupa, four stairs.",

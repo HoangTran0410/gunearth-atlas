@@ -2,7 +2,7 @@
  "format": 1,
  "id": "patuxai",
  "name": "Patuxai",
- "size": [24.9,23.3],
+ "facts": {"en": ["The name means Victory Gate, and it was built between 1957 and 1968.", "It is dedicated to those who fought for independence from France.", "It looks like the Arc de Triomphe in Paris, yet its design is Lao.", "Its decoration includes creatures from mythology."], "vi": ["Tên gọi nghĩa là Cổng Chiến Thắng, công trình xây từ 1957 đến 1968.", "Đài dành để tưởng nhớ những người đã chiến đấu giành độc lập khỏi Pháp.", "Dáng giống Khải Hoàn Môn ở Paris nhưng lối thiết kế lại đậm chất Lào.", "Trên cổng trang trí nhiều linh vật trong thần thoại."]}, "size": [24.9,23.3],
  "height": 55,
  "open": true,
  "solids": [{"pts":[[-12.399999999999999,-11.25],[-4.8,-11.25],[-4.8,-3.9499999999999997],[-12.399999999999999,-3.9499999999999997]]},{"pts":[[-12.399999999999999,3.9499999999999997],[-4.8,3.9499999999999997],[-4.8,11.25],[-12.399999999999999,11.25]]},{"pts":[[4.8,-11.25],[12.399999999999999,-11.25],[12.399999999999999,-3.9499999999999997],[4.8,-3.9499999999999997]]},{"pts":[[4.8,3.9499999999999997],[12.399999999999999,3.9499999999999997],[12.399999999999999,11.25],[4.8,11.25]]}],

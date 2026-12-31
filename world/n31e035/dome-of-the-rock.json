@@ -2,6 +2,7 @@
   "format": 1,
   "id": "dome-of-the-rock",
   "name": "Dome of the Rock",
+  "facts": {"en": ["Caliph Abd al-Malik ordered this eight-sided shrine, first built around 691 to 692.", "It is the oldest work of Islamic architecture still standing in the world.", "Muslims believe Muhammad's Night Journey began from the rock at its centre.", "Its octagon shape and mosaics were modelled on nearby Byzantine churches and palaces."], "vi": ["Đền tám cạnh này được xây khoảng năm 691 đến 692 theo lệnh của vua Hồi Abd al-Malik.", "Đây là công trình kiến trúc Hồi giáo lâu đời nhất thế giới còn đứng vững.", "Người Hồi giáo tin rằng chuyến Dạ Hành của Muhammad bắt đầu từ tảng đá ở chính giữa.", "Dáng bát giác và tranh khảm được làm theo các nhà thờ, cung điện Byzantine gần đó."]},
   "size": [49, 49],
   "height": 36,
   "note": "Blue tiled octagon with four portals, a windowed drum and the single golden dome.",

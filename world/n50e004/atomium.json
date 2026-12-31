@@ -4,6 +4,7 @@
   "name": "Atomium",
   "open": true,
   "solids": [{"at": [0, 0], "r": 13}],
+  "facts": {"en": ["It was built as the star attraction of the 1958 World's Fair in Brussels.", "It copies the unit cell of an iron crystal, enlarged 165 billion times.", "The structure is 102 metres tall, with nine steel-clad spheres each 18 metres across.", "Stairs, escalators and a lift run inside the tubes that link the spheres."], "vi": ["Công trình được dựng làm điểm nhấn cho Hội chợ Thế giới năm 1958 ở Brussels.", "Nó mô phỏng một ô tinh thể sắt được phóng to 165 tỷ lần.", "Công trình cao 102 mét, gồm chín quả cầu bọc thép, mỗi quả rộng 18 mét.", "Trong các ống nối giữa các quả cầu có cầu thang, thang cuốn và thang máy."]},
   "size": [80, 80],
   "height": 102,
   "colors": {"ball": "#d3dae2", "band": "#8f9aa6", "tube": "#b4bec8", "glass": "#7d9db4", "paving": "#c6c2b8"},

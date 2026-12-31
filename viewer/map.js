@@ -5,7 +5,7 @@
  */
 import { AttributionControl, Map as MapLibre, NavigationControl, setWorkerUrl } from './vendor/maplibre/maplibre-gl.js';
 import { eastSea } from '../lib/eastsea.js';
-import { validate } from '../lib/validate.js';
+import { factsError, validate } from '../lib/validate.js';
 import { cleanName, corners, measure, slug } from './geo.js';
 import { lang, nameOf, t } from './i18n.js';
 import { FAMOUS, markerCanvas } from './marker.js';
@@ -151,19 +151,30 @@ export async function createMap({ places, loadModels }) {
   const maker = makerOf({ open, stats, primary, button, links });
 
   let asking = 0;
+  /** Things worth knowing: on the row of the place, else on its own model. */
+  async function worth(p) {
+    let f = p.facts;
+    if (!f && p.done) {
+      const path = (await loadModels()).find((m) => m.id === p.model)?.path;
+      f = path && (await fetch(`../${path}`).then((r) => r.json()).catch(() => null))?.facts;
+    }
+    return f && !factsError(f) && el('ul', { className: 'worth' }, ...f[lang].map((textContent) => el('li', { textContent })));
+  }
   async function showPlace(at) {
     const mine = ++asking;
     const p = await whole(at);
     if (mine !== asking) return;
     if (!p) return note(t('This place cannot be loaded.'));
+    const known = await worth(p);
+    if (mine !== asking) return;
     close();
     if (p.done) {
-      open(nameOf(p), stage(p.model), heading(p), facts(p), p.look && para(p.look, 'look'),
+      open(nameOf(p), stage(p.model), heading(p), facts(p), p.look && para(p.look, 'look'), known,
         primary('cube', t('Open in 3D'), () => (location.hash = `#/landmarks/${p.model}`)),
         button('map', t('Stand it on the map'), () => compare(p)),
         links(p.lat, p.lon));
     } else {
-      open(nameOf(p), stage(null), heading(p), facts(p), p.look && para(p.look, 'look'),
+      open(nameOf(p), stage(null), heading(p), facts(p), p.look && para(p.look, 'look'), known,
         primary('spark', t('Make this one'), () => maker({ id: p.model, name: p.name, lat: p.lat, lon: p.lon, length: p.size[0], width: p.size[1], turn: p.turn, h: p.h }, [t('The row of this place is in the repo already.')])),
         p.family && button('map', t('See the stand-in on the map'), () => compare(p)),
         links(p.lat, p.lon));

@@ -3,7 +3,7 @@
  "id": "st-marks-basilica",
  "name": "St Mark's Basilica",
  "front": "+x",
- "size": [76,62],
+ "facts": {"en": ["Relics of Saint Mark, who protects the city, rest here.", "The present church, the third on the site, was probably begun in 1063.", "It was the private chapel of the Doge until the republic fell in 1797.", "Rare marbles and precious stones were added over its brick walls to show off wealth."], "vi": ["Nơi đây lưu giữ thánh tích của Thánh Máccô, thánh bảo trợ của Venice.", "Nhà thờ hiện nay là tòa thứ ba tại đây, có lẽ khởi công năm 1063.", "Trước khi nước cộng hòa sụp đổ năm 1797, đây là nhà nguyện riêng của Tổng trấn.", "Tường gạch được phủ thêm cẩm thạch hiếm và đá quý để phô bày sự giàu có."]}, "size": [76,62],
  "height": 43,
  "colors": {"stone":"#cbb394","marble":"#dccbb0","white":"#eee6d4","lead":"#8f9a9e","gold":"#dcae48","dark":"#4a3f36","bronze":"#6f8a6a"},
  "parts": [

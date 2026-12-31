@@ -2,6 +2,7 @@
   "format": 1,
   "id": "boudhanath",
   "name": "Boudhanath Stupa",
+  "facts": {"en": ["The giant stupa in Kathmandu is laid out like a huge mandala.", "The present structure most likely dates from the 14th century.", "It stands on an old trade route, where Tibetan merchants stopped to rest and pray.", "It is believed to hold bone relics of the Buddha Shakyamuni and the Buddha Kassapa."], "vi": ["Đại bảo tháp ở Kathmandu được bố trí như một mạn đà la khổng lồ.", "Công trình hiện nay nhiều khả năng có từ thế kỷ 14.", "Tháp nằm trên đường buôn cổ, nơi thương nhân Tây Tạng dừng chân nghỉ ngơi và cầu nguyện.", "Tương truyền trong tháp có xá lợi xương của Phật Thích Ca và Phật Ca Diếp."]},
   "size": [90, 90],
   "height": 36,
   "note": "Stepped mandala terraces, white dome with saffron arcs, gilded tower with painted eyes, prayer flags.",

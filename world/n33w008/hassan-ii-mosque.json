@@ -2,7 +2,7 @@
  "format": 1,
  "id": "hassan-ii-mosque",
  "name": "Hassan II Mosque",
- "size": [200,100],
+ "facts": {"en": ["Its minaret stands 210 m high and shines a laser toward Mecca.", "Designed by Michel Pinseau, it was finished in 1993 by craftspeople from all over Morocco.", "It sits on a headland over the Atlantic, so people can pray above the sea.", "The roof can slide open, and up to 105,000 worshippers fit inside and outside."], "vi": ["Tháp cầu nguyện cao 210 m, trên đỉnh có tia laser chiếu về hướng Mecca.", "Michel Pinseau thiết kế, thợ khắp Maroc cùng xây và hoàn thành năm 1993.", "Thánh đường nằm trên mũi đất nhìn ra Đại Tây Dương, người ta cầu nguyện ngay trên mặt biển.", "Mái có thể mở ra, sức chứa cả trong lẫn ngoài lên tới 105.000 người."]}, "size": [200,100],
  "height": 210,
  "colors": {"stone":"#dccbaa","trim":"#efe3c6","green":"#22806a","gold":"#d2a842","dark":"#4e3826","mosaic":"#3f8a78","paving":"#c4b498"},
  "parts": [

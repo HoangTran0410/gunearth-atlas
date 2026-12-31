@@ -1,4 +1,4 @@
-{"format": 1, "id": "fishermans-bastion", "name": "Fisherman's Bastion", "size": [100, 20], "height": 25,
+{"format": 1, "id": "fishermans-bastion", "name": "Fisherman's Bastion", "facts": {"en": ["The present terraces were built from 1895 to 1902 on a stretch of the old Buda Castle walls.", "Its seven pointed towers stand for the seven chiefs who founded Hungary in 895.", "The name likely comes from the fishermen's guild that guarded this part of the wall in the Middle Ages.", "The front facing the Danube is about 140 metres long."], "vi": ["Công trình hiện nay được xây từ 1895 đến 1902 trên một đoạn tường cũ của lâu đài Buda.", "Bảy tòa tháp nhọn tượng trưng cho bảy thủ lĩnh đã lập nên nước Hungary năm 895.", "Tên gọi có lẽ đến từ phường chài từng canh giữ đoạn tường này thời trung cổ.", "Mặt tiền nhìn ra sông Danube dài khoảng 140 mét."]}, "size": [100, 20], "height": 25,
   "parts": [
     {"t":"box","at":[0,-3.5,0],"color":"#ece8dc","mat":"stone","size":[98,11,6],"top":"#c9bfa8"},
     {"t":"arch","at":[-36.5,-6.5,6],"color":"#f6f3ea","mat":"stone","size":[13,0.9,5],"open":[3.33,3.8],"count":3},

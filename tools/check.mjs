@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { atlasIndex } from './atlas.mjs';
 import { join } from 'node:path';
-import { validate } from '../lib/validate.js';
+import { factsError, validate } from '../lib/validate.js';
 import { compile, MAX_BYTES } from '../lib/compile.js';
 import { ROOT, bytes, load, modelIds, modelPath, scan } from './files.mjs';
 import { cellOf } from '../lib/cell.js';
@@ -25,7 +25,7 @@ for (const id of only.length ? only : ids) {
   } catch (err) { say(f, [err.message]); }
 }
 const USES = ['worship', 'museum', 'office', 'civic', 'hotel'];
-const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', use: 'u', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', look: 's' };
+const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', use: 'u', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', look: 's', facts: 'f' };
 const NEED = ['id', 'name', 'lat', 'lon', 'model', 'size', 'turn', 'h', 'look', 'use'];
 const seen = new Map();
 const usedIn = new Map(); // model id -> the cells whose places name it
@@ -49,7 +49,7 @@ for (const [dir, hasPlaces] of tree.cells) {
     for (const [k, t] of Object.entries(KEYS)) {
       const v = r[k];
       if (v === undefined) continue;
-      const ok = t === 's' ? typeof v === 'string' && v.length <= 300 && !/[<>{}\\]/.test(v) : t === 'n' ? Number.isFinite(v) : t === 'b' ? typeof v === 'boolean' : t === 'c' ? /^#[0-9a-f]{6}$/i.test(v) : t === 'u' ? USES.includes(v) : Array.isArray(v) && v.length === 2 && v.every((q) => q > 0 && q <= 600);
+      const ok = t === 'f' ? !factsError(v) : t === 's' ? typeof v === 'string' && v.length <= 300 && !/[<>{}\\]/.test(v) : t === 'n' ? Number.isFinite(v) : t === 'b' ? typeof v === 'boolean' : t === 'c' ? /^#[0-9a-f]{6}$/i.test(v) : t === 'u' ? USES.includes(v) : Array.isArray(v) && v.length === 2 && v.every((q) => q > 0 && q <= 600);
       if (!ok) no(`${k} is not valid`);
     }
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.id)) no('id: lower case letters, digits, single dashes');

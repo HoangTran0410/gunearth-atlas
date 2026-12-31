@@ -2,6 +2,7 @@
   "format": 1,
   "id": "birds-nest",
   "name": "Beijing National Stadium (Bird's Nest)",
+  "facts": {"en": ["The stadium is famous under its nickname, the Bird's Nest.", "Completed in June 2008, it was designed for that year's Summer Olympics.", "It seats 80,000, or 91,000 with temporary seats.", "It later served the 2022 Winter Olympics too."], "vi": ["Sân vận động này nổi tiếng với biệt danh Tổ Chim.", "Sân xong tháng 6/2008, được thiết kế cho Thế vận hội mùa hè năm đó.", "Sân có 80.000 chỗ, thêm ghế tạm thì lên tới 91.000.", "Về sau nơi này còn phục vụ Thế vận hội mùa đông 2022."]},
   "size": [331, 277],
   "height": 69,
   "colors": {"plaza": "#b9b4aa", "red": "#b0322a", "seatred": "#c0453a", "seat": "#d9d2c6", "roofm": "#cfd2d4", "roofouter": "#b4b8bc", "steel": "#80868e", "steeld": "#6c727a", "track": "#b5563c", "grass": "#4f9447"},

@@ -3,6 +3,7 @@
   "id": "hallgrimskirkja",
   "name": "Hallgr\u00edmskirkja",
   "front": "+x",
+  "facts": {"en": ["No church in Iceland is bigger, and its tower reaches 74.5 metres.", "It is known for its curving spire and the wings on both sides.", "It is named after the poet and priest Hallgrímur Pétursson, who wrote the Passion Hymns.", "It was completed in 1986."], "vi": ["Cao 74,5 mét, đây là nhà thờ lớn nhất Iceland.", "Nhà thờ nổi bật với ngọn tháp uốn cong và hai cánh xòe sang hai bên.", "Tên nhà thờ lấy theo Hallgrímur Pétursson, nhà thơ kiêm mục sư viết các bài Thánh ca Khổ nạn.", "Công trình hoàn thành năm 1986."]},
   "size": [70, 35],
   "height": 75,
   "colors": {"conc": "#d8d6cf", "shade": "#c4c2ba", "tile": "#868c90", "door": "#5a4a3c", "glass": "#56687a", "paving": "#b8b2a6", "copper": "#6c8a80", "white": "#eceae3"},

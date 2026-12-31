@@ -2,7 +2,7 @@
  "format": 1,
  "id": "charminar",
  "name": "Charminar",
- "size": [28.4,27.8],
+ "facts": {"en": ["Built in 1591, its name means four minarets.", "The four towers are joined and held by four great arches.", "For 396 years, until 1987, nothing in Hyderabad stood higher.", "A mosque sits on the top floor, and busy markets crowd around the base."], "vi": ["Công trình xây năm 1591, tên gọi nghĩa là bốn ngọn tháp.", "Bốn tháp được nối và đỡ bằng bốn vòm cổng lớn.", "Suốt 396 năm, đến tận 1987, không gì ở Hyderabad cao hơn nó.", "Tầng trên cùng có một thánh đường, còn dưới chân là chợ búa tấp nập."]}, "size": [28.4,27.8],
  "height": 56,
  "open": true,
  "solids": [{"at":[-10.4,-10.1],"r":2.6},{"at":[-10.4,10.1],"r":2.6},{"at":[10.4,-10.1],"r":2.6},{"at":[10.4,10.1],"r":2.6},{"pts":[[-10,-10],[-5.5,-10],[-5.5,-5.5],[-10,-5.5]]},{"pts":[[-10,5.5],[-5.5,5.5],[-5.5,10],[-10,10]]},{"pts":[[5.5,-10],[10,-10],[10,-5.5],[5.5,-5.5]]},{"pts":[[5.5,5.5],[10,5.5],[10,10],[5.5,10]]}],

@@ -1,4 +1,4 @@
-{"format":1,"id":"osaka-castle","name":"Osaka Castle","size":[42,37],"height":55,"colors":{},"parts":[
+{"format":1,"id":"osaka-castle","name":"Osaka Castle","facts": {"en": ["This is one of the most famous landmarks in Japan.", "The castle played a major part in uniting the country in the 16th century.", "That was during the Azuchi-Momoyama period of Japanese history."], "vi": ["Đây là một trong những danh thắng nổi tiếng nhất Nhật Bản.", "Lâu đài giữ vai trò lớn trong việc thống nhất đất nước vào thế kỷ 16.", "Giai đoạn đó trong lịch sử Nhật được gọi là thời Azuchi-Momoyama."]}, "size":[42,37],"height":55,"colors":{},"parts":[
  {"t":"box","at":[0,0,0],"size":[42,37,13],"taper":[0.84,0.82],"color":"#9a9484","mat":"stone","top":"#7a7466"},
  {"t":"box","at":[0,0,13],"size":[32,27,6],"color":"#f0ece0"},
  {"t":"box","at":[-12.8,-13.5,15.4],"size":[0.8,0.5,1.5],"color":"#23241f"},

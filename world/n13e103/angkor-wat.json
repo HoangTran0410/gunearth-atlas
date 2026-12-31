@@ -2,6 +2,7 @@
   "format": 1,
   "id": "angkor-wat",
   "name": "Angkor Wat",
+  "facts": {"en": ["King Suryavarman II had it built from 1113 to 1150 as a Hindu temple to the god Vishnu.", "It slowly became a Buddhist temple from the late 1200s and is still used for worship.", "Unlike most temples of Angkor, it faces west.", "A wide moat surrounds the site, and its towers are read as the sacred Mount Meru."], "vi": ["Vua Suryavarman II cho xây từ năm 1113 đến 1150 để làm đền Hindu thờ thần Vishnu.", "Từ cuối thế kỷ 13, đền dần thành chùa Phật giáo và đến nay vẫn là nơi thờ phụng.", "Khác với phần lớn đền đài ở Angkor, công trình này quay mặt về hướng tây.", "Hào nước rộng bao quanh, còn cụm tháp được hiểu là hình ảnh núi thiêng Meru."]},
   "size": [120, 115],
   "height": 65,
   "note": "Three galleries stepping up, five lotus-bud towers in a quincunx, steep stairs, causeway at the front.",

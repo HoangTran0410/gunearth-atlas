@@ -3,6 +3,7 @@
   "id": "flatiron-building",
   "name": "Flatiron Building",
   "footprint": [[29, -13.5], [29, 13.5], [-24, 4], [-29, 1.5], [-29, -1.5], [-24, -4]],
+  "facts": {"en": ["Its triangle shape looks like an old cast-iron clothes iron, hence the name.", "Daniel Burnham and Frederick Dinkelberg designed it, and it opened in 1902.", "Doubters called it Burnham's Folly, unsure that it would stand firm.", "The steel-framed building has 22 storeys and is 93.6 m tall."], "vi": ["Hình tam giác trông như cái bàn là gang ngày xưa nên tòa nhà có tên Flatiron.", "Daniel Burnham và Frederick Dinkelberg thiết kế, công trình mở cửa năm 1902.", "Nhiều người ngờ nó không đứng vững nên gọi là Trò dại của Burnham.", "Tòa nhà khung thép này có 22 tầng, cao 93,6 m."]},
   "size": [58, 27],
   "height": 87,
   "colors": {"lime": "#d9c9a6", "base": "#c9bc9e", "trim": "#efe2c2", "deck": "#a89c84", "dark": "#4a443a", "terra": "#c4a87c", "paving": "#b9b3a6", "glass": "#6e8494"},

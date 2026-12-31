@@ -1,4 +1,4 @@
-{"format": 1, "id": "elbphilharmonie", "name": "Elbphilharmonie", "size": [108.3, 83.3], "height": 110,
+{"format": 1, "id": "elbphilharmonie", "name": "Elbphilharmonie", "facts": {"en": ["A 1963 brick warehouse beside the Elbe serves as the base for this concert hall.", "Its glass upper part looks like a hoisted sail, a wave or an iceberg.", "Swiss firm Herzog & de Meuron designed it, and it opened in 2017.", "At 108 metres, it is the tallest inhabited building in Hamburg."], "vi": ["Nhà hát hòa nhạc này được đặt trên nóc một nhà kho gạch cũ xây năm 1963 bên sông Elbe.", "Phần kính phía trên trông như cánh buồm căng, con sóng hay một tảng băng trôi.", "Hãng kiến trúc Thụy Sĩ Herzog & de Meuron thiết kế, công trình khai trương năm 2017.", "Cao 108 mét, đây là tòa nhà có người ở cao nhất Hamburg."]}, "size": [108.3, 83.3], "height": 110,
   "parts": [
     {"t":"poly","color":"#a0583c","mat":"windows","pts":[[-54,-13],[54,-41.5],[52,41.5],[-54,9]],"h":34,"storey":4.2,"top":"#8f8a80"},
     {"t":"poly","at":[0,0,34],"color":"#7a4030","mat":"brick","pts":[[-54.22,-13.05],[54.22,-41.67],[52.21,41.67],[-54.22,9.04]],"h":3,"top":"#b7b2a6"},

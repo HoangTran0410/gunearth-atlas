@@ -1,3 +1,3 @@
 [
-{"id":"wat-chedi-luang","name":"Wat Chedi Luang","vi":"Chùa Chedi Luang","lat":18.787,"lon":98.9865,"model":"wat-chedi-luang","family":"family-stupa","size":[59,58],"turn":88,"h":60,"wall":"#a5603f","roof":"#8a4c32","look":"Huge broken-topped red brick chedi with stairs and elephant heads.","use":"worship"}
+{"id":"wat-chedi-luang","name":"Wat Chedi Luang","vi":"Chùa Chedi Luang","lat":18.787,"lon":98.9865,"model":"wat-chedi-luang","family":"family-stupa","size":[59,58],"turn":88,"h":60,"wall":"#a5603f","roof":"#8a4c32","look":"Huge broken-topped red brick chedi with stairs and elephant heads.","use":"worship","facts":{"en": ["The name means Temple of the Great Stupa.", "You find it in the old heart of Chiang Mai.", "Its grounds were once three separate temples."], "vi": ["Tên chùa nghĩa là Chùa Đại Bảo Tháp.", "Chùa nằm ngay trong khu phố cổ Chiang Mai.", "Khuôn viên chùa ngày nay vốn là đất của ba ngôi chùa riêng."]}}
 ]

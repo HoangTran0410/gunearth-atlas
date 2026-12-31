@@ -2,6 +2,7 @@
   "format": 1,
   "id": "taj-mahal",
   "name": "Taj Mahal",
+  "facts": {"en": ["Emperor Shah Jahan ordered it in 1631 as a tomb for his late wife, Mumtaz Mahal.", "Shah Jahan himself is also entombed here.", "A workforce of over 20,000 raised it, and the last parts were finished in 1653.", "The white marble is inlaid with semi-precious stones."], "vi": ["Hoàng đế Shah Jahan cho xây năm 1631 làm lăng cho người vợ quá cố Mumtaz Mahal.", "Chính Shah Jahan về sau cũng được an táng tại đây.", "Hơn 20.000 thợ và nghệ nhân góp sức, cả quần thể hoàn tất năm 1653.", "Nền đá cẩm thạch trắng được khảm những viên đá bán quý."]},
   "size": [95, 95],
   "height": 73,
   "note": "Chamfered marble mausoleum, four great arches, onion dome, four chhatris, a minaret at each plinth corner.",

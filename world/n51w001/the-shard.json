@@ -1,4 +1,4 @@
-{"format": 1, "id": "the-shard", "name": "The Shard", "size": [60, 45], "height": 310,
+{"format": 1, "id": "the-shard", "name": "The Shard", "facts": {"en": ["Italian architect Renzo Piano designed this glass tower shaped like a sharp pyramid.", "Its 309.6 metres beat every other building in Britain and Western Europe.", "It has 95 storeys and was opened in 2012.", "The viewing deck on the 72nd floor is 244 metres up and open to the air."], "vi": ["Kiến trúc sư người Ý Renzo Piano thiết kế tòa tháp kính nhọn như kim tự tháp này.", "Cao 309,6 mét, đây là tòa nhà cao nhất nước Anh và cả Tây Âu.", "Tòa tháp có 95 tầng, khánh thành năm 2012.", "Đài ngắm cảnh ở tầng 72, cao 244 mét, có cả khu đứng ngoài trời."]}, "size": [60, 45], "height": 310,
   "parts": [
     {"t":"poly","color":"#93bdd3","mat":"glass","pts":[[-28.5,-11.4],[-16.15,-21.38],[13.3,-21.38],[28.5,-8.55],[28.5,10.45],[15.2,21.38],[-14.25,21.38],[-28.5,12.35]],"h":250,"taper":0.28,"top":"#7fa6bc","storey":8},
     {"t":"mesh","color":"#e6f4fb","mat":"glass","verts":[[-29.33,-12.36,7],[-17.47,-22.02,7],[-2.53,-3.19,296],[-3.04,-1.28,310]],"faces":[[0,1,2,3]],"storey":7},

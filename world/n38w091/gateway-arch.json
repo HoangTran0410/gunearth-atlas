@@ -4,6 +4,7 @@
   "name": "Gateway Arch",
   "open": true,
   "solids": [{"pts": [[-97, -8], [-79, -8], [-79, 8], [-97, 8]]}, {"pts": [[79, -8], [97, -8], [97, 8], [79, 8]]}],
+  "facts": {"en": ["At 192 m, this stainless steel curve is the tallest arch in the world.", "Eero Saarinen designed it in 1947, and construction ran from 1963 to 1965.", "The monument recalls how the young United States pushed west.", "It stands where St. Louis was founded in 1764, on the bank of the Mississippi."], "vi": ["Cao 192 m, vòng cung bọc thép không gỉ này là cổng vòm cao nhất thế giới.", "Eero Saarinen thiết kế năm 1947, công trình được xây từ 1963 đến 1965.", "Cổng vòm kỷ niệm công cuộc mở mang về phía tây của nước Mỹ.", "Vị trí này chính là nơi thành phố St. Louis được lập năm 1764, bên sông Mississippi."]},
   "size": [192, 17],
   "height": 192,
   "colors": {"steel": "#cdd5dd", "steeld": "#aab4c0", "paving": "#c2bdb0", "dark": "#5a6470"},

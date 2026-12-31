@@ -1,4 +1,4 @@
-{"format":1,"id":"maracana","name":"Maracanã Stadium","size":[481.9,332.8],"height":32,"parts":[
+{"format":1,"id":"maracana","name":"Maracanã Stadium","facts": {"en": ["The stadium opened in 1950 to host the football World Cup.", "A record 173,850 people watched Uruguay beat Brazil here in the deciding game of 1950.", "The 1963 Fla-Flu derby between two Rio clubs drew 194,603 spectators.", "Its official name honours a journalist, Mário Filho."], "vi": ["Sân mở cửa năm 1950 để tổ chức World Cup bóng đá.", "Kỷ lục 173.850 người đã chứng kiến Uruguay hạ Brazil ở trận quyết định năm 1950.", "Trận derby Fla-Flu năm 1963 giữa hai đội bóng Rio thu hút tới 194.603 khán giả.", "Tên chính thức của sân vinh danh nhà báo Mário Filho."]}, "size":[481.9,332.8],"height":32,"parts":[
 {"t":"box","at":[0,0,0],"size":[478,70,0.3],"color":"#aaa69c","mat":"stone"},
 {"t":"cyl","at":[0,0,0],"r":165,"h":0.5,"sides":48,"color":"#b8b4aa","mat":"stone"},
 {"t":"beam","a":[170,0,0],"b":[163,0,28],"w":2.2,"color":"#e8e6de"},

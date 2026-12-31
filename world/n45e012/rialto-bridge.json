@@ -3,7 +3,7 @@
  "id": "rialto-bridge",
  "name": "Rialto Bridge",
  "note": "Single white stone arch over the canal, two rows of arcaded shops climbing to a central portal, lead roofs.",
- "size": [48,22.9],
+ "facts": {"en": ["Of the Grand Canal's four bridges, this one is the oldest.", "The first crossing here, in 1173, was a bridge of boats.", "Antonio da Ponte's single stone arch was built from 1588 to 1591, with shops on top.", "A rival architect predicted it would collapse, but it still stands."], "vi": ["Đây là cây cầu lâu đời nhất trong bốn cầu bắc qua Kênh Lớn.", "Cây cầu đầu tiên ở đây, năm 1173, là cầu phao ghép từ thuyền.", "Cầu đá một nhịp của Antonio da Ponte xây từ 1588 đến 1591, trên cầu có các dãy tiệm.", "Một kiến trúc sư khác từng đoán cầu sẽ sập, vậy mà nó vẫn đứng vững."]}, "size": [48,22.9],
  "height": 15,
  "open": true,
  "solids": [{"pts":[[-19,2.2],[19,2.2],[19,6.4],[-19,6.4]]},{"pts":[[-19,-6.4],[19,-6.4],[19,-2.2],[-19,-2.2]]}],

@@ -3,6 +3,7 @@
   "id": "eiffel-tower",
   "name": "Eiffel Tower",
   "note": "Four lattice legs that curve in, three platforms, an arch between each pair of legs.",
+  "facts": {"en": ["Gustave Eiffel's company built it from 1887 to 1889 as the centrepiece of the World's Fair.", "Some leading French artists hated its design at first, yet it became a symbol of the country.", "It stands 330 metres tall, about the height of an 81-storey building.", "It was the tallest human-made structure on Earth for 41 years."], "vi": ["Công ty của Gustave Eiffel dựng tháp từ 1887 đến 1889 làm điểm nhấn cho Hội chợ Thế giới.", "Ban đầu nhiều nghệ sĩ Pháp chê thiết kế, vậy mà sau này nó thành biểu tượng của cả nước.", "Tháp cao 330 mét, ngang một tòa nhà 81 tầng.", "Suốt 41 năm, đây là công trình cao nhất do con người dựng nên."]},
   "size": [125, 125],
   "height": 330,
   "open": true,

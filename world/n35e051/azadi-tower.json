@@ -2,6 +2,7 @@
   "format": 1,
   "id": "azadi-tower",
   "name": "Azadi Tower",
+  "facts": {"en": ["Iran's last Shah ordered it to celebrate 2,500 years of the Persian Empire.", "Completed in 1971, the tower is about 45 m tall and fully clad in cut marble.", "Architect Hossein Amanat won a competition with a design drawing on old Iranian styles.", "Its first name, Shahyad, meant the Shah's memorial; the name now means freedom."], "vi": ["Vị vua cuối cùng của Iran cho xây tháp nhân lễ 2.500 năm đế chế Ba Tư.", "Hoàn thành năm 1971, tháp cao khoảng 45 m và được ốp kín bằng đá cẩm thạch.", "Kiến trúc sư Hossein Amanat thắng cuộc thi với thiết kế lấy cảm hứng từ kiến trúc Iran xưa.", "Tên cũ Shahyad có nghĩa là đài tưởng niệm vua, còn tên mới nghĩa là Tự Do."]},
   "size": [69, 40],
   "height": 45,
   "open": true,

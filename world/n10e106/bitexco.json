@@ -2,6 +2,7 @@
   "format": 1,
   "id": "bitexco",
   "name": "Tòa nhà Bitexco Financial",
+  "facts": {"en": ["The tower has 68 floors above ground, 3 basements and a height of 262.5 metres.", "Designer Carlos Zapata took its unusual shape from the lotus, Vietnam's national flower.", "It was the country's tallest building from 2010 until January 2011, only a few months.", "In 2013 CNN put it among 25 great skyscraper icons."], "vi": ["Tháp cao 262,5 m, gồm 68 tầng nổi và 3 tầng hầm.", "Kiến trúc sư Carlos Zapata lấy cảm hứng cho dáng tháp lạ mắt từ hoa sen, quốc hoa Việt Nam.", "Tòa nhà chỉ giữ ngôi cao nhất Việt Nam vài tháng, từ 2010 đến tháng 1/2011.", "Năm 2013, đài CNN xếp tháp vào nhóm 25 tòa nhà chọc trời mang tính biểu tượng."]},
   "size": [45, 40],
   "height": 262,
   "colors": {"pave": "#b8b4aa", "podium": "#6c93a8", "roofc": "#a6a49c", "frame": "#dfe6ea", "dark": "#2c3a44", "glass": "#4f86ab", "glassb": "#5b95b8", "heli": "#4c5a60"},

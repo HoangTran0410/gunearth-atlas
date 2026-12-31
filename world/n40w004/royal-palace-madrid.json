@@ -3,7 +3,7 @@
  "id": "royal-palace-madrid",
  "name": "Royal Palace of Madrid",
  "note": "Square white palace around a courtyard, slate roofs, balustrade with statues, chapel dome to the north, the arms of the Armoury Square to the south. +x is north.",
- "size": [170,160],
+ "facts": {"en": ["With 3,418 rooms, it is the largest royal palace in Europe.", "An older fortress-palace on this spot burned down on 24 December 1734.", "The new palace for the Bourbon kings was built between 1738 and 1755.", "It is the Spanish royal family's official residence, used mainly for state ceremonies."], "vi": ["Với 3.418 phòng, đây là cung điện hoàng gia lớn nhất châu Âu.", "Tòa lâu đài cũ ở chỗ này bị cháy rụi đúng ngày 24/12/1734.", "Cung điện mới cho triều Bourbon được xây từ năm 1738 đến 1755.", "Đây là nơi ở chính thức của hoàng gia Tây Ban Nha, chủ yếu dùng cho nghi lễ quốc gia."]}, "size": [170,160],
  "height": 34,
  "colors": {"white":"#e9e3d2","trim":"#f6f1e2","base":"#c3bba8","slate":"#6e747c","lead":"#59636e","pave":"#cdbf9f","glass":"#4a5262","iron":"#3c3c40","green":"#5f7f47"},
  "parts": [

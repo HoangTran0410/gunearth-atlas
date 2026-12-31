@@ -1,4 +1,4 @@
-{"format": 1, "id": "schonbrunn-palace", "name": "Schönbrunn Palace", "size": [180, 60], "height": 30,
+{"format": 1, "id": "schonbrunn-palace", "name": "Schönbrunn Palace", "facts": {"en": ["This was the main summer home of the Habsburg rulers of Austria.", "The Baroque palace has 1,441 rooms.", "Its name means beautiful spring, after a well that supplied water to the court.", "The palace and its gardens have a history of more than 300 years."], "vi": ["Đây từng là nơi nghỉ hè chính của dòng họ Habsburg trị vì nước Áo.", "Cung điện kiểu Baroque này có tới 1.441 căn phòng.", "Tên cung nghĩa là suối đẹp, lấy từ một giếng nước từng cấp nước cho triều đình.", "Cung điện và khu vườn đã trải qua hơn 300 năm lịch sử."]}, "size": [180, 60], "height": 30,
   "parts": [
     {"t":"box","at":[0,-2,0],"color":"#e2ca86","mat":"stone","size":[48,28,4]},
     {"t":"box","at":[0,-2,4],"color":"#eac35c","mat":"windows","size":[48,28,17],"storey":5.5},

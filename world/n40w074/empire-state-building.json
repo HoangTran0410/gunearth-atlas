@@ -2,6 +2,7 @@
   "format": 1,
   "id": "empire-state-building",
   "name": "Empire State Building",
+  "facts": {"en": ["The Art Deco tower has 102 floors and reaches 443.2 m with its antenna.", "It opened in 1931, only thirteen and a half months after work started.", "The design changed fifteen times to make sure it would be the world's tallest.", "It held that world title until the World Trade Center passed it in 1970."], "vi": ["Tòa tháp kiểu Art Deco có 102 tầng, tính cả ăng-ten cao 443,2 m.", "Nó mở cửa năm 1931, chỉ mười ba tháng rưỡi sau ngày khởi công.", "Bản thiết kế sửa tới mười lăm lần để chắc chắn đây là tòa nhà cao nhất thế giới.", "Ngôi vị ấy được giữ đến năm 1970, khi Trung tâm Thương mại Thế giới vượt qua."]},
   "size": [130, 60],
   "height": 443,
   "colors": {"lime": "#d0c6ae", "limed": "#b7ad97", "spandrel": "#8d877c", "metal": "#c4ccd2", "metald": "#8c969e", "deck": "#9aa0a4", "glass": "#7d95a8", "paving": "#b9b3a6", "dark": "#4c463c"},

@@ -2,7 +2,7 @@
  "format": 1,
  "id": "pha-that-luang",
  "name": "Pha That Luang",
- "size": [100.9,95.5],
+ "facts": {"en": ["This gold-covered Buddhist stupa stands in Vientiane, the capital of Laos.", "Its Lao name means Great Stupa.", "It is thought to date back to the 3rd century.", "Invasions meant it had to be rebuilt, including work in the 1930s."], "vi": ["Ngôi bảo tháp dát vàng này nằm ở Viêng Chăn, thủ đô nước Lào.", "Tên tiếng Lào có nghĩa là Đại Bảo Tháp.", "Người ta cho rằng tháp đã có từ thế kỷ 3.", "Do các cuộc xâm lăng, tháp phải dựng lại nhiều lần, trong đó có đợt vào thập niên 1930."]}, "size": [100.9,95.5],
  "height": 44,
  "colors": {"gold":"#e8b52c","light":"#f5cc4a","deep":"#c4901c","red":"#a8432c","white":"#eee7d4","paving":"#cbbfa2"},
  "parts": [
