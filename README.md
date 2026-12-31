@@ -2,7 +2,14 @@
 
 Hand-made 3D models of the world's famous buildings, for [GunEarth](https://gunearth.pages.dev), a top-down game that you can play on the real map of the Earth. A model is one small JSON file. The game puts it at the real place.
 
-**[Open the viewer](https://hoangtran0410.github.io/gunearth-atlas/viewer/)** and walk round a model with the game's camera.
+**[Open the viewer](https://hoangtran0410.github.io/gunearth-atlas/viewer/)**: it shows everything in the atlas, in English or Vietnamese.
+
+- **Landmarks** (`#/landmarks/<id>`): the models on the world map; walk round one with the game's camera.
+- **Regions** (`#/regions/<id>`): the areas on a map, what their ground, roofs, homes, trees and things look like, and a street corner drawn from that data.
+- **Animals** (`#/animals/<id>`): where each species lives, and who lives at a point you tap.
+- **Things** (`#/things/<id>`): every thing, to scale beside a person.
+
+It is plain ES modules with no build step: `npm run view`, then open <http://localhost:4173>.
 
 
 `bases/` holds the general looks of houses, streets and plants, `animals/` says where each species lives. `regions/` and `things/` say what makes each part of the world look like itself away from the landmarks (ground, houses, roofs, trees, street things, homes): see [REGIONS.md](REGIONS.md).
@@ -49,7 +56,7 @@ Open the repo in Claude Code and type `/new-landmark big-ben`. Other tools: tell
 | `npm run check` | checks every model and place |
 | `npm run shot -- <id>` | picture of a model in `.shots/` |
 | `npm run where -- <lat> <lon>` | the folder of a coordinate |
-| `npm run index` | rewrites `index/places.json`, `models/index.json` and `WANTED.md` |
+| `npm run index` | rewrites the lists in `index/` (places, regions, animals, things), `models/index.json` and `WANTED.md` |
 
 ## What makes a good model
 

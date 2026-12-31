@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /** node tools/check.mjs [id...]: every rule a model and a place must follow. Exit code 1 = something is wrong. */
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { atlasIndex } from './atlas.mjs';
 import { join } from 'node:path';
 import { validate } from '../lib/validate.js';
 import { compile, MAX_BYTES } from '../lib/compile.js';
@@ -84,5 +85,9 @@ if (!only.length) {
   const real = [...tree.cells].filter(([, has]) => has).flatMap(([c]) => load(join(ROOT, c, 'places.json')).map((r) => `${c}/places.json ${r.id} ${r.lat} ${r.lon}`));
   if (listed.sort().join() !== real.sort().join()) say('index/places.json', ['is not up to date: npm run index']);
 }
+if (!only.length)
+  try {
+    for (const [file, text] of Object.entries(atlasIndex())) if (!existsSync(join(ROOT, file)) || readFileSync(join(ROOT, file), 'utf8') !== text) say(file, ['is not up to date: npm run index']);
+  } catch (e) { say('index', [`cannot be built: ${e.message}`]); }
 if (!only.length) console.log(`${ids.size} models, ${seen.size} places, ${wanted} places still wait for a model of their own`);
 process.exit(bad ? 1 : 0);

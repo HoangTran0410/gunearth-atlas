@@ -1,18 +1,13 @@
 /** The first page: the world map (map.js, loaded only when shown) or every model as a picture, with one search box for both. */
 import { countryOf } from './countries.js';
 import { icon } from './icons.js';
+import { countryName, lang, nameOf, otherName, t } from './i18n.js';
+import { $, el, plain } from './ui.js';
 
-const $ = (id) => document.getElementById(id);
-export const plain = (t) => t.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toLowerCase();
-const el = (tag, props, ...kids) => {
-  const e = Object.assign(document.createElement(tag), props);
-  e.append(...kids.filter(Boolean));
-  return e;
-};
 
 export function gallery(loadPlaces, loadModels) {
   let places = [];
-  const about = (p) => plain(`${p.name} ${p.vi} ${p.id} ${countryOf(p.id)?.[0] ?? ''}`);
+  const about = (p) => plain(`${p.name} ${p.vi} ${p.id} ${countryOf(p.id)?.[0] ?? ''} ${countryName(countryOf(p.id)?.[0]) ?? ''}`);
   const ready = loadPlaces().then((l) => {
     places = l;
     const done = l.filter((p) => p.done).length;
@@ -32,7 +27,7 @@ export function gallery(loadPlaces, loadModels) {
     if (tiles.length) return;
     failed = false;
     $('grid').replaceChildren(...Array.from({ length: 12 }, () => el('li', { className: 'skeleton', ariaHidden: 'true' })));
-    $('count').textContent = 'Loading the models';
+    $('count').textContent = t('Loading the models');
     const [models] = await Promise.all([loadModels(), ready]);
     if (tiles.length) return;
     if (!models.length) {
@@ -48,15 +43,17 @@ export function gallery(loadPlaces, loadModels) {
       img.onload = () => img.classList.add('in');
       img.onerror = () => img.replaceWith(icon('cube')); // no picture yet
       img.src = `thumbs/${m.id}.webp`;
-      const meta = family ? `Used by ${used.length} ${used.length === 1 ? 'place' : 'places'}` : [where?.[0], `${m.height} m`].filter(Boolean).join(' · ');
-      const a = el('a', { href: `#${m.id}` }, el('span', { className: 'pic' }, img), el('span', { className: 'name', textContent: m.name }), el('span', { className: 'meta', textContent: meta }));
-      return { li: el('li', {}, a), family, name: m.name, height: m.height, region: where?.[1] ?? '', text: [plain(`${m.name} ${m.id}`), ...used.map(about)].join(' ') };
+      const meta = family ? t(used.length === 1 ? 'Used by {n} place' : 'Used by {n} places', { n: used.length }) : [countryName(where?.[0]), `${m.height} m`].filter(Boolean).join(' · ');
+      const own = used.find((p) => p.id === m.id);
+      const title = own ? nameOf(own) : m.name;
+      const a = el('a', { href: `#/landmarks/${m.id}` }, el('span', { className: 'pic' }, img), el('span', { className: 'name', textContent: title }), el('span', { className: 'meta', textContent: meta }));
+      return { li: el('li', {}, a), family, name: title, height: m.height, region: where?.[1] ?? '', text: [plain(`${m.name} ${m.id}`), ...used.map(about)].join(' ') };
     });
-    heading = el('li', { className: 'heading', textContent: 'Building families' });
+    heading = el('li', { className: 'heading', textContent: t('Building families') });
     order();
   }
   function order() {
-    const by = $('sort').value === 'tall' ? (a, b) => b.height - a.height : (a, b) => a.name.localeCompare(b.name);
+    const by = $('sort').value === 'tall' ? (a, b) => b.height - a.height : (a, b) => a.name.localeCompare(b.name, lang);
     tiles.sort((a, b) => a.family - b.family || by(a, b));
     $('grid').replaceChildren(...tiles.filter((t) => !t.family).map((t) => t.li), heading, ...tiles.filter((t) => t.family).map((t) => t.li));
     search();
@@ -77,9 +74,9 @@ export function gallery(loadPlaces, loadModels) {
     } else pic.append(icon('wanted'));
     const b = el('button', { type: 'button' }, pic,
       el('span', { className: 'what' },
-        el('strong', { textContent: p.name }),
-        p.vi && el('span', { textContent: p.vi }),
-        el('small', { textContent: [countryOf(p.id)?.[0], `${p.h} m`, p.done ? '' : 'wanted'].filter(Boolean).join(' · ') })));
+        el('strong', { textContent: nameOf(p) }),
+        otherName(p) && el('span', { textContent: otherName(p) }),
+        el('small', { textContent: [countryName(countryOf(p.id)?.[0]), `${p.h} m`, p.done ? '' : t('wanted')].filter(Boolean).join(' · ') })));
     b.onclick = async () => {
       $('results').hidden = true;
       (await load())?.go(p);
@@ -94,31 +91,31 @@ export function gallery(loadPlaces, loadModels) {
       if (!t.li.hidden) n++;
     }
     if (heading) heading.hidden = region === 'family' || !tiles.some((t) => t.family && !t.li.hidden);
-    if (tiles.length) $('count').textContent = `${n} of ${tiles.length} models`;
+    if (tiles.length) $('count').textContent = t('{n} of {all} models', { n, all: tiles.length });
     else if (failed) $('count').textContent = '';
     $('empty').hidden = !(failed || (tiles.length && !n));
-    $('empty-text').textContent = failed ? 'The list of models did not load. Check your connection and try again.' : 'Nothing matches. Try fewer letters or another region.';
-    $('clear').textContent = failed ? 'Try again' : 'Show all models';
+    $('empty-text').textContent = t(failed ? 'The list of models did not load. Check your connection and try again.' : 'Nothing matches. Try fewer letters or another region.');
+    $('clear').textContent = t(failed ? 'Try again' : 'Show all models');
 
     const asking = view === 'map' && words().length > 0;
     $('results').hidden = !asking;
     if (!asking) return $('results').replaceChildren();
     const found = places.filter((p) => has(about(p))).sort((a, b) => b.done - a.done).slice(0, 8);
     $('results').replaceChildren(...found.map(result));
-    if (!found.length) $('results').append(el('p', { textContent: places.length ? 'No place has this name.' : 'The places are still loading.' }));
+    if (!found.length) $('results').append(el('p', { textContent: t(places.length ? 'No place has this name.' : 'The places are still loading.') }));
   }
 
   function fail(why) {
     map = null;
     show('pictures');
-    $('note').textContent = `The map cannot be shown: ${why} Here is the gallery.`;
+    $('note').textContent = t('The map cannot be shown: {why} Here is the gallery.', { why });
     $('note').hidden = false;
   }
   /** The map, built the first time it is asked for. */
   function load() {
     map ??= (async () => {
-      if (!document.createElement('canvas').getContext('webgl2')) throw new Error('this browser has no WebGL 2.');
-      if (!navigator.onLine) throw new Error('you are offline.');
+      if (!document.createElement('canvas').getContext('webgl2')) throw new Error(t('this browser has no WebGL 2.'));
+      if (!navigator.onLine) throw new Error(t('you are offline.'));
       $('loading').hidden = false;
       const { createMap } = await import('./map.js');
       await ready;

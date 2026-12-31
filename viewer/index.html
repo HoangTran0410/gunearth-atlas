@@ -3,119 +3,131 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07131d">
-<meta name="description" content="Hand-made 3D models of the world's landmarks, on a map of the Earth. Free to use (CC0).">
-<title>Tessrift landmarks</title>
+<meta name="description" content="Landmarks in 3D, the look of every region and where animals live, on a map of the Earth. Free to use (CC0).">
+<title>Tessrift atlas</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 4 10v13l12 7 12-7V10z' fill='%23f4b942'/%3E%3Cpath d='M16 17 4 10l12-7 12 7z' fill='%23ffe0a3'/%3E%3Cpath d='M16 17v13L4 23V10z' fill='%23c98d22'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/bricolage-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
 <body class="gallery mapping">
-<section id="gallery" aria-label="All landmarks">
+<section id="gallery" aria-label="Atlas" data-t-label>
   <header class="bar">
-    <a class="brand" href="./">
+    <a class="brand" href="#/landmarks" aria-label="Tessrift atlas">
       <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 10v13l12 7 12-7V10z" fill="#f4b942"/><path d="M16 17 4 10l12-7 12 7z" fill="#ffe0a3"/><path d="M16 17v13L4 23V10z" fill="#c98d22"/></svg>
-      <span>Tessrift <small>landmarks</small></span>
+      <span>Tessrift <small>atlas</small></span>
     </a>
-    <div class="finder">
+    <nav class="sections" aria-label="Sections" data-t-label>
+      <a href="#/landmarks" data-page="landmarks" data-t>Landmarks</a>
+      <a href="#/regions" data-page="regions" data-t>Regions</a>
+      <a href="#/animals" data-page="animals" data-t>Animals</a>
+      <a href="#/things" data-page="things" data-t>Things</a>
+    </nav>
+    <div class="finder" data-pane="landmarks">
       <i data-icon="search"></i>
-      <input id="search" type="search" placeholder="Find a landmark" aria-label="Search by name" autocomplete="off" aria-controls="results">
+      <input id="search" type="search" placeholder="Find a landmark" aria-label="Search by name" data-t-label autocomplete="off" aria-controls="results">
       <div id="results" class="card" hidden></div>
     </div>
-    <div class="seg views" role="group" aria-label="View">
-      <button data-view="map" aria-pressed="true"><i data-icon="globe"></i><span>Map</span></button>
-      <button data-view="pictures" aria-pressed="false"><i data-icon="grid"></i><span>Gallery</span></button>
+    <div class="seg views" role="group" aria-label="View" data-t-label data-pane="landmarks">
+      <button data-view="map" aria-pressed="true"><i data-icon="globe"></i><span data-t>Map</span></button>
+      <button data-view="pictures" aria-pressed="false"><i data-icon="grid"></i><span data-t>Gallery</span></button>
     </div>
-    <button id="browse" class="tool" aria-label="Open a model file" title="Open a model file"><i data-icon="open"></i></button>
-    <a class="tool" href="https://github.com/HoangTran0410/gunearth-atlas" aria-label="Source on GitHub" title="Source on GitHub"><i data-icon="code"></i></a>
+    <button id="browse" class="tool" aria-label="Open a model file" title="Open a model file" data-t-label data-pane="landmarks"><i data-icon="open"></i></button>
+    <button id="lang" class="tool" type="button"></button>
+    <a class="tool code" href="https://github.com/HoangTran0410/gunearth-atlas" aria-label="Source on GitHub" title="Source on GitHub" data-t-label><i data-icon="code"></i></a>
   </header>
   <p id="note" role="alert" hidden></p>
 
+  <div class="pane" data-pane="landmarks">
   <div id="mapview">
     <div id="map"></div>
-    <div id="loading" role="status"><span class="spinner" aria-hidden="true"></span>Loading the globe</div>
+    <div id="loading" role="status"><span class="spinner" aria-hidden="true"></span><span data-t>Loading the globe</span></div>
     <div id="hero">
-      <h1>The world’s landmarks, built by hand in 3D</h1>
-      <p class="pitch">Tiny models you can walk round, standing on their real spot on Earth. Free for anyone to use.</p>
+      <h1 data-t>The world’s landmarks, built by hand in 3D</h1>
+      <p class="pitch" data-t>Tiny models you can walk round, standing on their real spot on Earth. Free for anyone to use.</p>
       <dl class="counts">
-        <div><dt>in 3D</dt><dd id="n-done">&nbsp;</dd></div>
-        <div><dt>on the map</dt><dd id="n-all">&nbsp;</dd></div>
-        <div class="open"><dt>waiting</dt><dd id="n-wanted">&nbsp;</dd></div>
+        <div><dt data-t>in 3D</dt><dd id="n-done">&nbsp;</dd></div>
+        <div><dt data-t>on the map</dt><dd id="n-all">&nbsp;</dd></div>
+        <div class="open"><dt data-t>waiting</dt><dd id="n-wanted">&nbsp;</dd></div>
       </dl>
       <div class="cta">
-        <button id="surprise" class="btn primary"><i data-icon="dice"></i>Take me to one</button>
-        <a class="btn" href="https://github.com/HoangTran0410/gunearth-atlas#draw-a-landmark"><i data-icon="spark"></i>Draw one</a>
+        <button id="surprise" class="btn primary"><i data-icon="dice"></i><span data-t>Take me to one</span></button>
+        <a class="btn" href="https://github.com/HoangTran0410/gunearth-atlas#draw-a-landmark"><i data-icon="spark"></i><span data-t>Draw one</span></a>
       </div>
     </div>
     <div id="controls">
-      <button id="world" class="tool" aria-label="Show the whole world" title="Show the whole world"><i data-icon="globe"></i></button>
-      <button id="aerial" class="tool" aria-pressed="false" aria-label="Aerial photo (USA)" title="Aerial photo (USA)"><i data-icon="photo"></i></button>
+      <button id="world" class="tool" aria-label="Show the whole world" title="Show the whole world" data-t-label><i data-icon="globe"></i></button>
+      <button id="aerial" class="tool" aria-pressed="false" aria-label="Aerial photo (USA)" title="Aerial photo (USA)" data-t-label><i data-icon="photo"></i></button>
     </div>
-    <div class="seg filter" role="group" aria-label="Places">
-      <button data-show="all" aria-pressed="true"><i data-icon="all"></i>All</button>
-      <button data-show="done" aria-pressed="false"><i data-icon="done"></i>Done</button>
-      <button data-show="wanted" aria-pressed="false"><i data-icon="wanted"></i>Wanted</button>
+    <div class="seg filter" role="group" aria-label="Places" data-t-label>
+      <button data-show="all" aria-pressed="true"><i data-icon="all"></i><span data-t>All</span></button>
+      <button data-show="done" aria-pressed="false"><i data-icon="done"></i><span data-t>Done</span></button>
+      <button data-show="wanted" aria-pressed="false"><i data-icon="wanted"></i><span data-t>Wanted</span></button>
     </div>
-    <div id="panel" class="card" role="region" aria-label="Place" tabindex="-1" hidden></div>
+    <div id="panel" class="card" role="region" aria-label="Place" data-t-label tabindex="-1" hidden></div>
   </div>
 
   <div id="pictures" hidden>
     <div class="shelf">
-      <h2>Model gallery</h2>
+      <h2 data-t>Model gallery</h2>
       <p id="count" role="status"></p>
-      <label class="sort">Sort <select id="sort"><option value="name">A to Z</option><option value="tall">Tallest first</option></select></label>
+      <label class="sort"><span data-t>Sort</span> <select id="sort"><option value="name" data-t>A to Z</option><option value="tall" data-t>Tallest first</option></select></label>
     </div>
-    <div class="chips" role="group" aria-label="Region">
-        <button data-region="" aria-pressed="true">All</button>
-        <button data-region="Asia" aria-pressed="false">Asia</button>
-        <button data-region="Europe" aria-pressed="false">Europe</button>
-        <button data-region="Africa" aria-pressed="false">Africa</button>
-        <button data-region="America" aria-pressed="false">Americas</button>
-        <button data-region="Oceania" aria-pressed="false">Oceania</button>
-        <button data-region="family" aria-pressed="false">Families</button>
+    <div class="chips" role="group" aria-label="Region" data-t-label>
+        <button data-region="" aria-pressed="true" data-t>All</button>
+        <button data-region="Asia" aria-pressed="false" data-t>Asia</button>
+        <button data-region="Europe" aria-pressed="false" data-t>Europe</button>
+        <button data-region="Africa" aria-pressed="false" data-t>Africa</button>
+        <button data-region="America" aria-pressed="false" data-t>Americas</button>
+        <button data-region="Oceania" aria-pressed="false" data-t>Oceania</button>
+        <button data-region="family" aria-pressed="false" data-t>Families</button>
     </div>
     <ul id="grid"></ul>
     <div id="empty" class="state" hidden>
       <i data-icon="search"></i>
       <p id="empty-text"></p>
-      <button id="clear" class="btn primary">Show all models</button>
+      <button id="clear" class="btn primary" data-t>Show all models</button>
     </div>
   </div>
+  </div>
+  <div class="pane atlas" data-pane="regions" id="regions" hidden></div>
+  <div class="pane atlas" data-pane="animals" id="animals" hidden></div>
+  <div class="pane atlas" data-pane="things" id="things" hidden></div>
 </section>
 
-<aside aria-label="Model">
-  <button id="all" class="btn back"><i data-icon="back"></i>All landmarks</button>
+<aside aria-label="Model" data-t-label>
+  <button id="all" class="btn back"><i data-icon="back"></i><span data-t>All landmarks</span></button>
   <div class="title">
-    <h1 id="title">Model</h1>
+    <h1 id="title" data-t>Model</h1>
     <p id="sub"></p>
   </div>
   <dl id="info" class="stats"></dl>
-  <button id="onmap" class="btn primary" hidden><i data-icon="map"></i>Compare on the map</button>
+  <button id="onmap" class="btn primary" hidden><i data-icon="map"></i><span data-t>Compare on the map</span></button>
   <fieldset id="walking" hidden>
-    <legend>Walking</legend>
-    <label class="switch"><span>Walls block</span><input id="walls" type="checkbox" role="switch"></label>
-    <label class="switch"><span>Has rooms</span><input id="rooms" type="checkbox" role="switch"></label>
+    <legend data-t>Walking</legend>
+    <label class="switch"><span data-t>Walls block</span><input id="walls" type="checkbox" role="switch"></label>
+    <label class="switch"><span data-t>Has rooms</span><input id="rooms" type="checkbox" role="switch"></label>
   </fieldset>
   <fieldset class="paints">
-    <legend>Colours</legend>
-    <label><input id="wall" type="color" value="#d8cfbd" aria-label="Wall colour" title="$wall"><i data-icon="wall"></i>Wall</label>
-    <label><input id="roof" type="color" value="#a5533c" aria-label="Roof colour" title="$roof"><i data-icon="roof"></i>Roof</label>
+    <legend data-t>Colours</legend>
+    <label><input id="wall" type="color" value="#d8cfbd" aria-label="Wall colour" title="$wall" data-t-label><i data-icon="wall"></i><span data-t>Wall</span></label>
+    <label><input id="roof" type="color" value="#a5533c" aria-label="Roof colour" title="$roof" data-t-label><i data-icon="roof"></i><span data-t>Roof</span></label>
   </fieldset>
-  <label class="file"><input id="file" type="file" accept=".json,application/json"><i data-icon="open"></i><span>Open or drop a model file</span></label>
-  <a class="howto" href="https://github.com/HoangTran0410/gunearth-atlas"><i data-icon="spark"></i>How to add a landmark</a>
+  <label class="file"><input id="file" type="file" accept=".json,application/json"><i data-icon="open"></i><span data-t>Open or drop a model file</span></label>
+  <a class="howto" href="https://github.com/HoangTran0410/gunearth-atlas"><i data-icon="spark"></i><span data-t>How to add a landmark</span></a>
 </aside>
 <main>
-  <canvas id="c" tabindex="0" aria-label="Model view"></canvas>
-  <div id="busy" role="status" hidden><span class="spinner" aria-hidden="true"></span>Building the model</div>
+  <canvas id="c" tabindex="0" aria-label="Model view" data-t-label></canvas>
+  <div id="busy" role="status" hidden><span class="spinner" aria-hidden="true"></span><span data-t>Building the model</span></div>
   <p id="errors" role="alert"></p>
   <div class="zoom">
-    <button id="zin" class="tool" aria-label="Zoom in"><i data-icon="plus"></i></button>
-    <button id="zout" class="tool" aria-label="Zoom out"><i data-icon="minus"></i></button>
+    <button id="zin" class="tool" aria-label="Zoom in" data-t-label><i data-icon="plus"></i></button>
+    <button id="zout" class="tool" aria-label="Zoom out" data-t-label><i data-icon="minus"></i></button>
   </div>
   <div id="dock">
-    <div class="seg modes" role="group" aria-label="Camera">
-      <button data-mode="walk" aria-pressed="false"><i data-icon="walk"></i>Walk</button>
-      <button data-mode="orbit" aria-pressed="true"><i data-icon="orbit"></i>Orbit</button>
-      <button data-mode="pan" aria-pressed="false"><i data-icon="pan"></i>Pan</button>
+    <div class="seg modes" role="group" aria-label="Camera" data-t-label>
+      <button data-mode="walk" aria-pressed="false"><i data-icon="walk"></i><span data-t>Walk</span></button>
+      <button data-mode="orbit" aria-pressed="true"><i data-icon="orbit"></i><span data-t>Orbit</span></button>
+      <button data-mode="pan" aria-pressed="false"><i data-icon="pan"></i><span data-t>Pan</span></button>
     </div>
     <p id="hint"></p>
   </div>

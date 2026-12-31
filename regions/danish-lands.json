@@ -1,8 +1,8 @@
 {
   "format": 1,
   "id": "danish-lands",
-  "name": "Jutland,  the Danish islands and Scania",
-  "vi": "Jutland,  đảo Đan Mạch và Skåne",
+  "name": "Jutland, the Danish islands and Scania",
+  "vi": "Jutland, đảo Đan Mạch và Skåne",
   "base": "german",
   "area": [[[54.8,8],[57.8,8],[57.8,11],[56.4,12.6],[56.3,14.6],[55.3,14.6],[54.5,12],[54.8,10]]]
 }

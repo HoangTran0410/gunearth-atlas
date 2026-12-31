@@ -1,8 +1,8 @@
 {
   "format": 1,
   "id": "swiss-plateau-and-alps",
-  "name": "The Swiss plateau,  the upper Rhine knee and the western Alps",
-  "vi": "Cao nguyên Thụy Sĩ,  khúc sông Rhine và tây Alps",
+  "name": "The Swiss plateau, the upper Rhine knee and the western Alps",
+  "vi": "Cao nguyên Thụy Sĩ, khúc sông Rhine và tây Alps",
   "area": [[[47.75,7.4],[47.75,9],[47.6,9.6],[46.8,10.4],[46.2,10],[45.9,8.5],[45.9,7],[46.2,6],[46.9,6.4],[47.6,7.2]]],
   "above": {"town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#8c4434", "#5c4438"]}, {"kind": "hip", "w": 3, "colors": ["#6e3c30"]}, {"kind": "flat", "w": 3, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}]}}
 }
