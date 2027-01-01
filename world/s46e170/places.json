@@ -1,3 +1,4 @@
 [
-{"id":"dunedin-railway-station","name":"Dunedin Railway Station","vi":"Ga xe lửa Dunedin","lat":-45.8752,"lon":170.509,"model":"dunedin-railway-station","size":[101,23],"turn":133,"h":37,"wall":"#57534f","roof":"#a24a36","look":"A long dark stone station with pale trim, a red roof and a tall clock tower","use":"civic"}
+{"id":"dunedin-railway-station","name":"Dunedin Railway Station","vi":"Ga xe lửa Dunedin","lat":-45.8752,"lon":170.509,"model":"dunedin-railway-station","size":[101,23],"turn":133,"h":37,"wall":"#57534f","roof":"#a24a36","look":"A long dark stone station with pale trim, a red roof and a tall clock tower","use":"civic"},
+{"id":"moeraki-boulders","name":"Moeraki Boulders","vi":"Đá tròn Moeraki","lat":-45.34517,"lon":170.82624,"model":"moeraki-boulders","size":[24,10],"turn":0,"h":2.8,"look":"Large round grey stone balls with yellow cracks lying on a sandy beach","use":"civic","bare":true}
 ]

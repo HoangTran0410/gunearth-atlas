@@ -84,6 +84,7 @@ What moves is a `group` of its own, marked in `note`, with `at` at the point it 
 | `open` | as above |
 | `wall`, `roof` | colours for a family model |
 | `look` | what makes it recognisable |
+| `globe` | `true`: too big to stand in a match (a mountain, a canyon). Shown on the globe and in the viewer only; the model is a compact scale piece, and the real size is told in its `facts`. |
 
 ## The lists
 

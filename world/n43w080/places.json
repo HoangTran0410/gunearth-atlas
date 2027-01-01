@@ -1,3 +1,4 @@
 [
-{"id":"cn-tower","name":"CN Tower","vi":"Tháp CN","lat":43.64257,"lon":-79.38706,"model":"cn-tower","size":[60,60],"turn":0,"h":553,"wall":"#c8c4b8","roof":"#a8acb0","look":"Tapering three-finned concrete needle with a doughnut pod, a small upper pod and long antenna","use":"museum"}
+{"id":"cn-tower","name":"CN Tower","vi":"Tháp CN","lat":43.64257,"lon":-79.38706,"model":"cn-tower","size":[60,60],"turn":0,"h":553,"wall":"#c8c4b8","roof":"#a8acb0","look":"Tapering three-finned concrete needle with a doughnut pod, a small upper pod and long antenna","use":"museum"},
+{"id":"niagara-horseshoe-falls","name":"Horseshoe Falls, Niagara","vi":"Thác Móng Ngựa, Niagara","lat":43.0773,"lon":-79.0756,"model":"niagara-horseshoe-falls","size":[210,160],"turn":0,"h":38,"globe":true,"open":true,"bare":true,"look":"A wide horseshoe of green-white water falling into a cloud of spray.","use":"civic"}
 ]

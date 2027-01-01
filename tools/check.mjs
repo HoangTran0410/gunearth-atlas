@@ -27,7 +27,7 @@ for (const id of only.length ? only.filter((i) => !built.has(i)) : ids) {
   } catch (err) { say(f, [err.message]); }
 }
 const USES = ['worship', 'museum', 'office', 'civic', 'hotel'];
-const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', use: 'u', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', look: 's', facts: 'f' };
+const KEYS = { id: 's', name: 's', vi: 's', lat: 'n', lon: 'n', model: 's', family: 's', size: 'v', turn: 'n', use: 'u', h: 'n', wall: 'c', roof: 'c', bare: 'b', open: 'b', globe: 'b', look: 's', facts: 'f' };
 const NEED = ['id', 'name', 'lat', 'lon', 'model', 'size', 'turn', 'h', 'look', 'use'];
 const seen = new Map();
 const usedIn = new Map(); // model id -> the cells whose places name it

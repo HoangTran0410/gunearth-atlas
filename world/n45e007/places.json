@@ -1,3 +1,4 @@
 [
-{"id":"mole-antonelliana","name":"Mole Antonelliana","lat":45.069016,"lon":7.693205,"model":"mole-antonelliana","family":"family-modern-hall","size":[43.8,50.8],"turn":27.5,"h":167,"wall":"#c8b48c","roof":"#8a9a94","look":"Square base, tall square dome and a very thin multi-stage spire","use":"museum"}
+{"id":"mole-antonelliana","name":"Mole Antonelliana","lat":45.069016,"lon":7.693205,"model":"mole-antonelliana","family":"family-modern-hall","size":[43.8,50.8],"turn":27.5,"h":167,"wall":"#c8b48c","roof":"#8a9a94","look":"Square base, tall square dome and a very thin multi-stage spire","use":"museum"},
+{"id":"matterhorn","name":"Matterhorn","vi":"Núi Matterhorn","lat":45.9764,"lon":7.6586,"model":"matterhorn","size":[142,136],"turn":0,"h":112,"look":"Steep four sided rock pyramid with sharp ridges, a leaning tip and snow on its ledges","use":"civic","bare":true,"globe":true}
 ]
