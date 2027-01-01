@@ -30,8 +30,7 @@
   "windows": ["balcony", "small", "shutters"],
   "trees": [
     {"kind": "eucalyptus", "w": 5},
-    {"kind": "tree", "w": 1}
-  ],
+    {"kind": "tree", "w": 1}, {"kind": "araucaria", "w": 1}],
   "shrubs": [
     {"kind": "agave", "w": 2},
     {"kind": "bush", "w": 2}
@@ -48,6 +47,9 @@
     {"kind": "table", "room": "kitchen", "w": 3},
     {"kind": "bench", "room": "living", "w": 2}
   ],
-  "local": {"street": [{"kind": "herbDrinkCart", "w": 3}, {"kind": "textileStall", "w": 2}], "market": ["textileStall", "herbDrinkCart"]},
+  "local": {
+    "street": [{"kind": "herbDrinkCart", "w": 3}, {"kind": "textileStall", "w": 2}, {"kind": "animita", "w": 0.7}],
+    "market": ["textileStall","herbDrinkCart"]
+  },
   "sources": ["https://www.salkantaytrekking.com/blog/?p=12567", "https://www.smartcitiesdive.com/ex/sustainablecitiescollective/three-architectural-periods-peru/1063941/", "https://www.worldhistory.org/Inca_Architecture"]
 }

@@ -1,0 +1,19 @@
+{"format":1,"id":"pasabag-fairy-chimneys","name":"Fairy Chimneys of Paşabağ","note":"Group of pale rock cones, each wearing a dark mushroom-like cap","facts":{"en":["Wind and rain wore away soft volcanic ash, while harder rock on top shielded each column.","Some chimneys here have two or three caps.","Hermits once carved small rooms inside them."],"vi":["Gió mưa bào mòn lớp tro núi lửa mềm, còn đá cứng phía trên che chở từng cột.","Một số \"ống khói\" ở đây đội hai, ba chiếc mũ đá.","Xưa kia các ẩn sĩ từng đục phòng nhỏ bên trong."]},"size":[37.7,29.5],"height":20,"open":true,"colors":{"tuff":"#e2cca6","shade":"#cdb189","cap":"#6f5a4a","dark":"#4a382a"},"solids":[{"at":[0,-3],"r":5},{"at":[-12,3],"r":4},{"at":[11,4],"r":4},{"at":[6,-11],"r":3},{"at":[-8,-10],"r":3}],
+"parts":[
+{"t":"lathe","at":[0,-3,0],"profile":[[6.25,0],[4.25,5],[3,11],[1.7000000000000002,15.2]],"color":"$tuff","sides":10,"mat":"stone"},
+{"t":"lathe","at":[0,-3,14.8],"profile":[[1.5,0],[3.5,0.6],[3.3000000000000003,2],[1.7000000000000002,4],[0,5.2]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"lathe","at":[-12,3,0],"profile":[[5,0],[3.4,3.75],[2.4,8.25],[1.36,11.4]],"color":"$shade","sides":10,"mat":"stone"},
+{"t":"lathe","at":[-12,3,11.1],"profile":[[1.2,0],[2.8,0.44999999999999996],[2.64,1.5],[1.36,3],[0,3.9000000000000004]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"lathe","at":[11,4,0],"profile":[[5.5,0],[3.74,3.25],[2.64,7.15],[1.4960000000000002,9.88]],"color":"$tuff","sides":10,"mat":"stone"},
+{"t":"lathe","at":[11,4,9.62],"profile":[[1.32,0],[3.08,0.39],[2.9040000000000004,1.3],[1.4960000000000002,2.6],[0,3.38]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"lathe","at":[6,-11,0],"profile":[[3.75,0],[2.55,4],[1.7999999999999998,8.8],[1.02,12.16]],"color":"$shade","sides":10,"mat":"stone"},
+{"t":"lathe","at":[6,-11,11.84],"profile":[[0.8999999999999999,0],[2.0999999999999996,0.48],[1.98,1.6],[1.02,3.2],[0,4.16]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"lathe","at":[-8,-10,0],"profile":[[3.75,0],[2.55,2.75],[1.7999999999999998,6.050000000000001],[1.02,8.36]],"color":"$tuff","sides":10,"mat":"stone"},
+{"t":"lathe","at":[-8,-10,8.14],"profile":[[0.8999999999999999,0],[2.0999999999999996,0.32999999999999996],[1.98,1.1],[1.02,2.2],[0,2.8600000000000003]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"lathe","at":[-3,9,0],"profile":[[3.25,0],[2.21,2],[1.56,4.4],[0.8840000000000001,6.08]],"color":"$shade","sides":10,"mat":"stone"},
+{"t":"lathe","at":[-3,9,5.92],"profile":[[0.78,0],[1.8199999999999998,0.24],[1.7160000000000002,0.8],[0.8840000000000001,1.6],[0,2.08]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"lathe","at":[16,-6,0],"profile":[[3,0],[2.04,2.25],[1.44,4.95],[0.8160000000000001,6.84]],"color":"$tuff","sides":10,"mat":"stone"},
+{"t":"lathe","at":[16,-6,6.66],"profile":[[0.72,0],[1.68,0.27],[1.584,0.9],[0.8160000000000001,1.8],[0,2.34]],"color":"$cap","sides":9,"mat":"stone"},
+{"t":"slab","at":[0,2.4,3.2],"pts":[[-0.7,0],[-0.7,1.7],[-0.65,1.97],[-0.49,2.19],[-0.27,2.35],[0,2.4],[0.27,2.35],[0.49,2.19],[0.65,1.97],[0.7,1.7],[0.7,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[-12,7.1,1.5],"pts":[[-0.6,0],[-0.6,1.4],[-0.55,1.63],[-0.42,1.82],[-0.23,1.95],[0,2],[0.23,1.95],[0.42,1.82],[0.55,1.63],[0.6,1.4],[0.6,0]],"d":0.4,"color":"$dark"}
+]}

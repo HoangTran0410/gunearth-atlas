@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "id": "port-lockroy",
+  "name": "Port Lockroy",
+  "facts": {
+    "en": [
+      "Britain set up this base on a tiny island in 1944.",
+      "Restored in 1996, it is now a museum with a working post office.",
+      "Gentoo penguins nest all around the huts in summer."
+    ],
+    "vi": [
+      "Anh lập căn cứ này trên một đảo nhỏ năm 1944.",
+      "Phục dựng năm 1996, nay nó là bảo tàng kiêm bưu điện vẫn hoạt động.",
+      "Mùa hè, chim cánh cụt gentoo làm tổ khắp quanh nhà."
+    ]
+  },
+  "size": [
+    27,
+    17
+  ],
+  "height": 10,
+  "colors": {
+    "black": "#26282b",
+    "red": "#d2372b",
+    "roofing": "#4a4f55",
+    "white": "#eef1f2",
+    "rock": "#77706a"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 2, 0], "size": [20, 8, 0.6], "color": "$rock", "mat": "stone"},
+    {"t": "box", "at": [0, 2, 0.6], "size": [19, 7, 3.4], "color": "$black", "mat": "wood"},
+    {"t": "roof", "at": [0, 2, 4.0], "size": [19.6, 7.6], "h": 2.6, "kind": "gable", "gable": "$black", "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [-7.5, 5.5, 1.6], "size": [1.7, 0.3, 1.5], "color": "$red"},
+    {"t": "box", "at": [-4.5, 5.5, 1.6], "size": [1.7, 0.3, 1.5], "color": "$red"},
+    {"t": "box", "at": [6.5, 5.5, 1.6], "size": [1.7, 0.3, 1.5], "color": "$red"},
+    {"t": "box", "at": [-7.5, 5.6, 1.85], "size": [1.1, 0.3, 1], "color": "$white"},
+    {"t": "box", "at": [-4.5, 5.6, 1.85], "size": [1.1, 0.3, 1], "color": "$white"},
+    {"t": "box", "at": [6.5, 5.6, 1.85], "size": [1.1, 0.3, 1], "color": "$white"},
+    {"t": "box", "at": [0.5, 5.5, 0.6], "size": [1.5, 0.35, 2.4], "color": "$red"},
+    {"t": "box", "at": [-9.5, 2, 1.6], "size": [0.3, 1.8, 1.5], "color": "$red"},
+    {"t": "box", "at": [9.5, 2, 1.6], "size": [0.3, 1.8, 1.5], "color": "$red"},
+    {"t": "box", "at": [3, -6, 0], "size": [12, 7, 0.6], "color": "$rock", "mat": "stone"},
+    {"t": "box", "at": [3, -6, 0.6], "size": [11, 6, 2.8], "color": "$black", "mat": "wood"},
+    {"t": "roof", "at": [3, -6, 3.4], "size": [11.6, 6.6], "h": 2, "kind": "gable", "gable": "$black", "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [-0.5, -3.0, 1.6], "size": [1.7, 0.3, 1.5], "color": "$red"},
+    {"t": "box", "at": [2.5, -3.0, 1.6], "size": [1.7, 0.3, 1.5], "color": "$red"},
+    {"t": "box", "at": [5.5, -3.0, 1.6], "size": [1.7, 0.3, 1.5], "color": "$red"},
+    {"t": "box", "at": [-0.5, -2.9, 1.85], "size": [1.1, 0.3, 1], "color": "$white"},
+    {"t": "box", "at": [2.5, -2.9, 1.85], "size": [1.1, 0.3, 1], "color": "$white"},
+    {"t": "box", "at": [5.5, -2.9, 1.85], "size": [1.1, 0.3, 1], "color": "$white"},
+    {"t": "box", "at": [3.5, -3.0, 0.6], "size": [1.5, 0.35, 2.4], "color": "$red"},
+    {"t": "box", "at": [-2.5, -6, 1.6], "size": [0.3, 1.8, 1.5], "color": "$red"},
+    {"t": "box", "at": [8.5, -6, 1.6], "size": [0.3, 1.8, 1.5], "color": "$red"},
+    {"t": "box", "at": [-6, 2, 6], "size": [0.8, 0.8, 2], "color": "$red"},
+    {"t": "cyl", "at": [12.5, 5, 0], "r": 0.15, "h": 10, "sides": 6, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [13.9, 5, 8], "size": [2.8, 0.2, 1.8], "color": "$red"}
+  ]
+}

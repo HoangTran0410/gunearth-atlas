@@ -1,0 +1,18 @@
+{
+  "id": "cheeseBarrow",
+  "name": "Cheese barrow",
+  "vi": "Cáng phô mai",
+  "group": "street",
+  "size": [
+    1.8,
+    1,
+    1.2
+  ],
+  "colors": [
+    "#f2c12e",
+    "#9a6a38"
+  ],
+  "look": "wooden hand barrow of round yellow cheeses",
+  "above": "rows of yellow wheels on a long frame",
+  "rank": 2
+}

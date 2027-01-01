@@ -1,0 +1,16 @@
+{"format":1,"id":"grand-turk-lighthouse","name":"Grand Turk Lighthouse","facts":{"en":["The iron tower was made in England and put up in 1852.","It warns ships off the reef north of Grand Turk.","It is about 18 m tall."],"vi":["Tháp sắt được chế tạo ở Anh và dựng tại đây năm 1852.","Nó cảnh báo tàu thuyền tránh rạn san hô phía bắc đảo Grand Turk.","Tháp cao khoảng 18 m."]},"size":[28,12],"height":18,"colors":{"white":"#f4f2ec","base":"#c8bea6","red":"#b4362e","rail":"#8a2f28","dark":"#3f4248"},
+"parts":[
+{"t":"cyl","at":[0,0,0.55],"r":3.2,"r2":2.87,"h":4.13,"color":"$white","mat":"metal","sides":16},
+{"t":"cyl","at":[0,0,4.68],"r":2.87,"r2":2.53,"h":4.13,"color":"$white","mat":"metal","sides":16},
+{"t":"cyl","at":[0,0,8.8],"r":2.53,"r2":2.2,"h":4.13,"color":"$white","mat":"metal","sides":16},
+{"t":"cyl","at":[0,0,0],"r":4.2,"h":0.55,"color":"$base","sides":16},
+{"t":"cyl","at":[0,0,12.92],"r":2.9,"h":0.46,"color":"$rail","sides":16},
+{"t":"cyl","at":[0,0,13.38],"r":2.7,"r2":2.7,"h":0.83,"color":"$rail","sides":16},
+{"t":"cyl","at":[0,0,14.22],"r":2,"h":2.03,"color":"#3d5a6c","mat":"glass","sides":12},
+{"t":"dome","at":[0,0,16.25],"r":2.24,"h":1.48,"color":"$red"},
+{"t":"cyl","at":[0,0,17.72],"r":0.18,"h":1.11,"color":"$rail","sides":6},
+{"t":"box","at":[0,3.2,0.55],"size":[1.3,0.5,2.31],"color":"$dark"},
+{"t":"box","at":[-9,1,0],"size":[8,6,3.4],"color":"$white"},
+{"t":"roof","at":[-9,1,3.4],"size":[9,7],"h":2.2,"kind":"hip","color":"$red","mat":"tiles"},
+{"t":"box","at":[-9,4.1,0],"size":[1.4,0.3,2.3],"color":"$dark"}
+]}

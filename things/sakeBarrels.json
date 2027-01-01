@@ -1,0 +1,18 @@
+{
+  "id": "sakeBarrels",
+  "name": "Sake barrels",
+  "vi": "Thùng rượu sake",
+  "group": "street",
+  "size": [
+    2,
+    0.9,
+    1.5
+  ],
+  "colors": [
+    "#efe9d6",
+    "#c0392b"
+  ],
+  "look": "white straw wrapped barrels stacked in a wooden rack",
+  "above": "rows of white discs with red and blue rings",
+  "rank": 2
+}

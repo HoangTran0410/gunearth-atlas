@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "hippo",
+  "name": "Hippopotamus",
+  "vi": "Hà mã",
+  "lives": [
+    {"area": [[[-29, 14], [-29, 33], [-5, 40], [12, 42], [14, -16], [4, -8], [-18, 12]]], "habitats": ["shore"], "climates": "RSTWM", "w": 1.5}
+  ]
+}

@@ -1,3 +1,4 @@
 [
-{"id":"el-jem","name":"Amphitheatre of El Jem","vi":"Đấu trường El Jem","lat":35.296421,"lon":10.706955,"model":"el-jem","size":[146.6,128],"turn":350.5,"h":36,"wall":"#d0a870","roof":"#b89058","look":"Oval Roman amphitheatre of tawny arcades towering over a low town.","use":"museum"}
+{"id":"el-jem","name":"Amphitheatre of El Jem","vi":"Đấu trường El Jem","lat":35.296421,"lon":10.706955,"model":"el-jem","size":[146.6,128],"turn":350.5,"h":36,"wall":"#d0a870","roof":"#b89058","look":"Oval Roman amphitheatre of tawny arcades towering over a low town.","use":"museum"},
+{"id":"kairouan-mosque","name":"Great Mosque of Kairouan","vi":"Đại Thánh đường Kairouan","lat":35.681617,"lon":10.10401,"model":"kairouan-mosque","size":[129,80.2],"turn":58,"h":35,"look":"A long walled courtyard with a thick three-step square minaret at one end and white ribbed domes over the hall at the other.","use":"worship"}
 ]

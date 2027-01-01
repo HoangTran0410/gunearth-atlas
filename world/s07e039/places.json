@@ -1,3 +1,4 @@
 [
-{"id":"old-fort-zanzibar","name":"Old Fort of Zanzibar","vi":"Pháo đài cổ Zanzibar","lat":-6.161421,"lon":39.189026,"model":"old-fort-zanzibar","size":[80.9,100.9],"turn":71,"h":15,"wall":"#c8b094","roof":"#a88c6c","open":true,"look":"Square coral-stone fort with round crenellated towers round an open yard.","use":"museum"}
+{"id":"old-fort-zanzibar","name":"Old Fort of Zanzibar","vi":"Pháo đài cổ Zanzibar","lat":-6.161421,"lon":39.189026,"model":"old-fort-zanzibar","size":[80.9,100.9],"turn":71,"h":15,"wall":"#c8b094","roof":"#a88c6c","open":true,"look":"Square coral-stone fort with round crenellated towers round an open yard.","use":"museum"},
+{"id":"askari-monument","name":"Askari Monument","vi":"Tượng đài Askari","lat":-6.81663,"lon":39.28948,"model":"askari-monument","size":[13.7,13.7],"turn":0,"h":9.1,"open":true,"look":"A bronze soldier with a rifle and bayonet on a square stone pedestal in the middle of a roundabout.","use":"civic"}
 ]

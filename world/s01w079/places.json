@@ -1,3 +1,4 @@
 [
-{"id":"basilica-del-voto-nacional","name":"Basilica of the National Vow","vi":"Vương cung thánh đường Quito","lat":-0.214684,"lon":-78.507281,"model":"basilica-del-voto-nacional","family":"family-cathedral","size":[133.4,37.4],"turn":128.5,"h":115,"wall":"#a8a498","roof":"#6c7470","look":"Grey neo-gothic with two tall clock towers and a rear spire","use":"worship"}
+{"id":"basilica-del-voto-nacional","name":"Basilica of the National Vow","vi":"Vương cung thánh đường Quito","lat":-0.214684,"lon":-78.507281,"model":"basilica-del-voto-nacional","family":"family-cathedral","size":[133.4,37.4],"turn":128.5,"h":115,"wall":"#a8a498","roof":"#6c7470","look":"Grey neo-gothic with two tall clock towers and a rear spire","use":"worship"},
+{"id":"mitad-del-mundo","name":"Middle of the World Monument","vi":"Đài tưởng niệm Giữa Thế giới","lat":-0.0022,"lon":-78.45588,"model":"mitad-del-mundo","size":[16,70],"turn":90,"h":30.9,"look":"Square tapering stone tower with a metal globe on top and a yellow line running from it","use":"museum"}
 ]

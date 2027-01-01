@@ -1,0 +1,18 @@
+{
+  "id": "dovecote",
+  "name": "Dovecote",
+  "vi": "Tháp chim bồ câu",
+  "group": "yard",
+  "size": [
+    3,
+    3,
+    5
+  ],
+  "colors": [
+    "#e8dcc0",
+    "#d9c7a2"
+  ],
+  "look": "whitewashed mud pigeon tower full of holes and perches",
+  "above": "pale dome ringed with dark holes and sticks",
+  "rank": 2
+}

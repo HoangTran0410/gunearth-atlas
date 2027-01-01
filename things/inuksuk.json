@@ -1,0 +1,17 @@
+{
+  "id": "inuksuk",
+  "name": "Inuksuk",
+  "vi": "Trụ đá hình người",
+  "group": "street",
+  "size": [
+    1.6,
+    0.6,
+    2
+  ],
+  "colors": [
+    "#a39c90"
+  ],
+  "look": "flat stones stacked in the shape of a person",
+  "above": "cross of grey slabs with a round head stone",
+  "rank": 2
+}

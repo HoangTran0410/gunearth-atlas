@@ -30,8 +30,7 @@
       {"kind": "trashCan", "w": 2},
       {"kind": "bench", "w": 1},
       {"kind": "schoolBusStop", "w": 1},
-      {"kind": "streetSign", "w": 2}
-    ],
+      {"kind": "streetSign", "w": 2}, {"kind": "newsRacks", "w": 0.8}],
     "yard": [{"kind": "wheelieBin", "w": 3}, {"kind": "hedge", "w": 2}, {"kind": "picnicTable", "w": 1}],
     "crops": [{"kind": "cornStalks", "w": 4}, {"kind": "wheat", "w": 2}, {"kind": "haybale", "w": 1}],
     "wild": []

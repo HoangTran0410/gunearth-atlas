@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "mangal-mahadev",
+  "name": "Mangal Mahadev",
+  "facts": {"en":["This statue of the Hindu god Shiva is 33 m tall.","It stands at the entrance to Ganga Talao, a sacred crater lake.","It was unveiled in 2007.","Huge numbers of pilgrims walk here for Maha Shivaratri."],"vi":["Tượng thần Shiva của đạo Hindu cao 33 m.","Tượng đứng ở lối vào Ganga Talao, hồ miệng núi lửa linh thiêng.","Tượng được khánh thành năm 2007.","Rất đông người hành hương đi bộ tới đây dịp lễ Maha Shivaratri."]},
+  "size": [16,15.2],
+  "height": 33,
+  "colors": {"stone":"#d8cfbc","pave":"#c0b6a2","skin":"#c89a78","hide":"#d08a3c","hair":"#4a3428","gold":"#e0b040","snake":"#4c6a48","white":"#e8e4da"},
+  "parts": [
+    {"t":"box","at":[0,0,0],"size":[16,14,1],"color":"$pave"},
+    {"t":"box","at":[0,0,1],"size":[10,9,3],"color":"$stone"},
+    {"t":"box","at":[0,0,4],"size":[10.6,9.6,0.5],"color":"$gold"},
+    {"t":"tube","path":[[-1.5,0,4.5],[-1.4,0,9],[-1,0,14]],"r":[0.9,1.1,1.5],"color":"$skin"},
+    {"t":"tube","path":[[1.5,0,4.5],[1.4,0,9],[1,0,14]],"r":[0.9,1.1,1.5],"color":"$skin"},
+    {"t":"lathe","at":[0,0,9],"profile":[[2.9,0],[3,3],[2.4,6.5],[1.8,7.5]],"color":"$hide"},
+    {"t":"lathe","at":[0,0,16],"profile":[[1.9,0],[2.1,3],[3,6],[2.6,7.6],[1,8.4]],"color":"$skin"},
+    {"t":"cyl","at":[0,0,24],"r":0.9,"h":1.4,"color":"$skin"},
+    {"t":"lathe","at":[0,0,25.2],"profile":[[0.8,0],[1.7,1.4],[1.6,3],[0.9,4]],"color":"$skin"},
+    {"t":"lathe","at":[0,-0.3,28.4],"profile":[[1.7,0],[1.3,1.6],[0.6,2.2],[0.9,3.2],[0,4.4]],"color":"$hair"},
+    {"t":"box","at":[0,1.6,27.6],"size":[0.3,0.2,0.8],"color":"$gold"},
+    {"t":"tube","path":[[-2.6,0,22.5],[-4.8,0.3,18.5],[-5.2,2,17]],"r":[1,0.8,0.6],"color":"$skin"},
+    {"t":"tube","path":[[2.6,0,22.5],[4.6,0.5,19.5],[2.6,2.8,20]],"r":[1,0.8,0.6],"color":"$skin"},
+    {"t":"box","at":[2.4,3.1,19.8],"size":[1.2,0.4,1.6],"color":"$skin"},
+    {"t":"tube","path":[[-3,1.4,24],[-1.6,2.2,22],[0.6,2.4,21.4],[2.2,1.4,23]],"r":0.35,"color":"$snake"},
+    {"t":"beam","a":[-5.4,2.2,4.5],"b":[-5.4,2.2,29],"w":0.35,"color":"$gold"},
+    {"t":"beam","a":[-6.8,2.2,29],"b":[-4,2.2,29],"w":0.35,"color":"$gold"},
+    {"t":"beam","a":[-6.8,2.2,29],"b":[-6.8,2.2,32],"w":0.35,"color":"$gold"},
+    {"t":"beam","a":[-4,2.2,29],"b":[-4,2.2,32],"w":0.35,"color":"$gold"},
+    {"t":"beam","a":[-5.4,2.2,29],"b":[-5.4,2.2,33],"w":0.35,"color":"$gold"},
+    {"t":"box","at":[4.5,5,1],"size":[2,3.6,1.6],"color":"$white"},
+    {"t":"box","at":[4.5,7,2],"size":[1.2,1.2,1.4],"color":"$white"}
+  ]
+}

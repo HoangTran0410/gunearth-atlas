@@ -1,0 +1,18 @@
+{
+  "id": "saxaul",
+  "name": "Saxaul",
+  "vi": "Bụi saxaul",
+  "group": "shrub",
+  "size": [
+    2.2,
+    2.2,
+    1.8
+  ],
+  "colors": [
+    "#8a7a62",
+    "#9aa888"
+  ],
+  "look": "grey green desert shrub of thin crooked branches",
+  "above": "star of crooked grey sticks",
+  "rank": 2
+}

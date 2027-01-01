@@ -32,8 +32,7 @@
   "trees": [
     {"kind": "tree", "w": 4},
     {"kind": "ipeTree", "w": 3},
-    {"kind": "palm", "w": 2}
-  ],
+    {"kind": "palm", "w": 2}, {"kind": "ceibaTree", "w": 0.5}],
   "shrubs": [
     {"kind": "banana", "w": 3},
     {"kind": "bamboo", "w": 2},

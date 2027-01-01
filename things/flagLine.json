@@ -1,0 +1,18 @@
+{
+  "id": "flagLine",
+  "name": "Flag line",
+  "vi": "Hàng cờ dẫn đường",
+  "group": "yard",
+  "size": [
+    5,
+    0.3,
+    1.8
+  ],
+  "colors": [
+    "#c0392b",
+    "#c9a45c"
+  ],
+  "look": "row of bamboo poles with coloured route flags",
+  "above": "small flags in a straight line",
+  "rank": 2
+}

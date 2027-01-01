@@ -41,8 +41,7 @@
       {"kind": "bench", "w": 2},
       {"kind": "trashCan", "w": 1},
       {"kind": "busShelter", "w": 1},
-      {"kind": "fountain", "w": 0.2}
-    ],
+      {"kind": "fountain", "w": 0.2}, {"kind": "wallaceFountain", "w": 0.5}],
     "yard": [{"kind": "hedge", "w": 3}, {"kind": "woodPile", "w": 1}, {"kind": "picnicTable", "w": 1}],
     "crops": [{"kind": "wheat", "w": 4}, {"kind": "vineRow", "w": 3}, {"kind": "sunflower", "w": 2}, {"kind": "lavender", "w": 1}],
     "wild": []

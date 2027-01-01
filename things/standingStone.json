@@ -1,0 +1,18 @@
+{
+  "id": "standingStone",
+  "name": "Standing stone",
+  "vi": "Đá dựng",
+  "group": "shrub",
+  "size": [
+    1.4,
+    1.2,
+    2.6
+  ],
+  "colors": [
+    "#8d8a82",
+    "#c9c46a"
+  ],
+  "look": "single tall grey stone with lichen",
+  "above": "angular grey slab",
+  "rank": 2
+}

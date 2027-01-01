@@ -1,3 +1,4 @@
 [
-{"id":"san-francisco-la-paz","name":"Basilica of San Francisco La Paz","vi":"Nhà thờ San Francisco La Paz","lat":-16.49648,"lon":-68.1374,"model":"san-francisco-la-paz","family":"family-cathedral","size":[64,31],"turn":150,"h":35,"wall":"#b89c7c","roof":"#a85c40","look":"Carved mestizo stone front with one bell tower and tiled roof","use":"worship"}
+{"id":"san-francisco-la-paz","name":"Basilica of San Francisco La Paz","vi":"Nhà thờ San Francisco La Paz","lat":-16.49648,"lon":-68.1374,"model":"san-francisco-la-paz","family":"family-cathedral","size":[64,31],"turn":150,"h":35,"wall":"#b89c7c","roof":"#a85c40","look":"Carved mestizo stone front with one bell tower and tiled roof","use":"worship"},
+{"id":"tiwanaku-gate-of-the-sun","name":"Gate of the Sun, Tiwanaku","vi":"Cổng Mặt Trời ở Tiwanaku","lat":-16.55441,"lon":-68.67393,"model":"tiwanaku-gate-of-the-sun","size":[5.2,1.6],"turn":270,"h":3.4,"look":"Single block stone doorway with a carved figure and rows of small reliefs over the opening","use":"museum"}
 ]

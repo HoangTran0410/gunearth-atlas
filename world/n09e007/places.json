@@ -1,3 +1,4 @@
 [
-{"id":"national-mosque-abuja","name":"Abuja National Mosque","vi":"Thánh đường Quốc gia Abuja","lat":9.060196,"lon":7.489794,"model":"national-mosque-abuja","size":[73,72.7],"turn":0.5,"h":120,"wall":"#d8c8a8","roof":"#d9a62e","look":"Golden dome with four slim minarets.","use":"worship"}
+{"id":"national-mosque-abuja","name":"Abuja National Mosque","vi":"Thánh đường Quốc gia Abuja","lat":9.060196,"lon":7.489794,"model":"national-mosque-abuja","size":[73,72.7],"turn":0.5,"h":120,"wall":"#d8c8a8","roof":"#d9a62e","look":"Golden dome with four slim minarets.","use":"worship"},
+{"id":"zuma-rock","name":"Zuma Rock","vi":"Núi đá Zuma","lat":9.13054,"lon":7.23491,"model":"zuma-rock","size":[557.2,456.6],"turn":0,"h":300,"look":"A colossal bare granite dome with dark vertical streaks rising straight out of the plain.","use":"civic"}
 ]

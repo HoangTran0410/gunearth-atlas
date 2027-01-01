@@ -26,5 +26,9 @@
     "crops": [{"kind": "haybale", "w": 3}, {"kind": "wheat", "w": 2}, {"kind": "cornStalks", "w": 1}],
     "wild": [{"kind": "pine", "w": 2}, {"kind": "flower", "w": 1}]
   },
-  "local": {"street": [{"kind": "pretzelCart", "w": 2}, {"kind": "waysideShrine", "w": 1}], "market": ["pretzelCart"]}
+  "local": {
+    "street": [{"kind": "pretzelCart", "w": 2}, {"kind": "waysideShrine", "w": 1}],
+    "market": ["pretzelCart","milkChurns"],
+    "yard": [{"kind": "milkChurns", "w": 2}, {"kind": "woodPile", "w": 4}]
+  }
 }

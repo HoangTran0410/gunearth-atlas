@@ -1,0 +1,14 @@
+{"format":1,"id":"leshan-giant-buddha","name":"Leshan Giant Buddha","note":"Giant seated Buddha carved into a red sandstone cliff above a river, hands on knees","facts":{"en":["Carving took about 90 years and finished in the year 803.","At 71 metres it is the largest ancient stone Buddha in the world.","A monk began it in the hope of calming the dangerous river below."],"vi":["Việc tạc tượng kéo dài khoảng 90 năm, hoàn tất năm 803.","Cao 71 mét, đây là tượng Phật đá cổ lớn nhất thế giới.","Một nhà sư khởi công với mong muốn chế ngự khúc sông hung dữ bên dưới."]},"size":[62,50],"height":71,"colors":{"cliff":"#a4694a","stone":"#c49a78","light":"#d4ad8a","dark":"#5c4a3c","moss":"#77805a"},
+"parts":[
+{"t":"box","at":[0,-19,0],"size":[50,12,62],"color":"$cliff","taper":[0.86,0.8],"mat":"stone","top":"$moss"},
+{"t":"group","at":[26,-4,0],"mirror":"x","parts":[{"t":"box","at":[0,0,0],"size":[10,30,36],"color":"$cliff","taper":[0.8,0.65],"mat":"stone","top":"$moss"}]},
+{"t":"box","at":[0,2,0],"size":[36,32,4],"color":"$dark","top":"$stone"},
+{"t":"group","at":[9,14,4],"mirror":"x","parts":[{"t":"box","at":[0,0,0],"size":[8,13,4],"color":"$light"},{"t":"box","at":[0,-3,4],"size":[8,8,24],"color":"$stone","taper":0.95},{"t":"tube","path":[[0,-2,27],[-2,-12,24]],"r":5,"color":"$stone"},{"t":"cyl","at":[0,-1,26],"r":4.8,"h":4,"color":"$light"}]},
+{"t":"lathe","at":[0,-7,22],"profile":[[12,0],[9.5,10],[12,24],[12.5,30],[8,34],[4,36]],"color":"$stone","sides":12,"scale":[1,0.55,1]},
+{"t":"group","mirror":"x","parts":[{"t":"tube","path":[[11.5,-7,50],[15,-4,38],[12,6,32],[9,11,30]],"r":[4.2,3.4,3,2.6],"color":"$stone"}]},
+{"t":"lathe","at":[0,-6,56],"profile":[[3.5,0],[6.2,3],[6.8,7.5],[6,11],[0,12]],"color":"$light","sides":14},
+{"t":"lathe","at":[0,-6.5,65.5],"profile":[[6.6,0],[5.4,2.6],[2.8,3.8],[2.4,4.6],[0,5.5]],"color":"$dark","sides":14},
+{"t":"group","at":[7,-5.6,59],"mirror":"x","parts":[{"t":"box","at":[0,0,0],"size":[1.2,1.6,5.5],"color":"$stone"}]},
+{"t":"box","at":[0,0.6,64],"size":[5,0.4,0.6],"color":"$dark"},
+{"t":"box","at":[0,0.8,59.6],"size":[3.6,0.4,0.7],"color":"$dark"}
+]}

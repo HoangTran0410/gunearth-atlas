@@ -1,3 +1,4 @@
 [
-{"id":"ryugyong-hotel","name":"Ryugyong Hotel","vi":"Khách sạn Ryugyong","lat":39.036651,"lon":125.73087,"model":"ryugyong-hotel","size":[178,184],"turn":0,"h":330,"wall":"#6c90b0","roof":"#8ca0b0","look":"Huge three-winged glass pyramid that ends in a sharp cone.","use":"hotel"}
+{"id":"ryugyong-hotel","name":"Ryugyong Hotel","vi":"Khách sạn Ryugyong","lat":39.036651,"lon":125.73087,"model":"ryugyong-hotel","size":[178,184],"turn":0,"h":330,"wall":"#6c90b0","roof":"#8ca0b0","look":"Huge three-winged glass pyramid that ends in a sharp cone.","use":"hotel"},
+{"id":"juche-tower","name":"Juche Tower","vi":"Tháp Chủ Thể","lat":39.017636,"lon":125.763594,"model":"juche-tower","size":[60,58],"turn":103,"h":170,"wall":"#d8d2c4","roof":"#c8321f","look":"Very tall pale tapering stone tower topped by a red flame, on a broad plinth by the river","use":"museum"}
 ]

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "stanley-cathedral-whalebone-arch",
+  "name": "Christ Church Cathedral and Whalebone Arch",
+  "facts": {"en": ["The cathedral in Stanley was consecrated in 1892.", "The arch beside it was put up in 1933 from the jawbones of two blue whales.", "It marked a hundred years of British rule on the islands."], "vi": ["Nhà thờ chính tòa ở Stanley được thánh hiến năm 1892.", "Chiếc cổng bên cạnh dựng năm 1933 từ xương hàm của hai con cá voi xanh.", "Cổng đánh dấu 100 năm người Anh cai quản quần đảo."]},
+  "size": [48, 24],
+  "height": 18.3,
+  "colors": {"brick": "#9b4a3a", "stone": "#aaa294", "roof": "#a8332b", "bone": "#ece4d0", "glass": "#39506a", "dark": "#3a2a24"},
+  "parts": [
+    {"t":"group","at":[-9,-3,0],"parts":[{"t":"box","at":[2,-6,0],"size":[26,11,8],"color":"$brick","mat":"brick"},{"t":"roof","at":[2,-6,8],"size":[27,12],"h":6,"kind":"gable","color":"$roof","gable":"$brick"},{"t":"box","at":[2,-6,0],"size":[26.4,11.4,1.4],"color":"$stone","mat":"stone"},{"t":"box","at":[-8,-0.2,0],"size":[1.2,1,6.5],"color":"$stone","mat":"stone","taper":[1,0.4]},{"t":"box","at":[-3,-0.2,0],"size":[1.2,1,6.5],"color":"$stone","mat":"stone","taper":[1,0.4]},{"t":"box","at":[2,-0.2,0],"size":[1.2,1,6.5],"color":"$stone","mat":"stone","taper":[1,0.4]},{"t":"box","at":[7,-0.2,0],"size":[1.2,1,6.5],"color":"$stone","mat":"stone","taper":[1,0.4]},{"t":"box","at":[12,-0.2,0],"size":[1.2,1,6.5],"color":"$stone","mat":"stone","taper":[1,0.4]},{"t":"box","at":[-5.5,-0.45,2.8],"size":[1.3,0.3,3],"color":"$glass"},{"t":"box","at":[-0.5,-0.45,2.8],"size":[1.3,0.3,3],"color":"$glass"},{"t":"box","at":[4.5,-0.45,2.8],"size":[1.3,0.3,3],"color":"$glass"},{"t":"box","at":[9.5,-0.45,2.8],"size":[1.3,0.3,3],"color":"$glass"},{"t":"box","at":[-14,-6,0],"size":[7,8,13],"color":"$brick","mat":"brick"},{"t":"box","at":[-14,-6,13],"size":[7.6,8.6,0.8],"color":"$stone"},{"t":"roof","at":[-14,-6,13.8],"size":[7,8],"h":4.5,"kind":"pyramid","color":"$roof"},{"t":"box","at":[-14,-1.9,7],"size":[2.2,0.3,3.4],"color":"$glass"},{"t":"box","at":[-14,-1.9,0],"size":[2.6,0.3,4],"color":"$dark"}]},
+    {"t":"tube","path":[[22,-5.2,0],[22,-5.0,3.5],[22,-3.6,6.8],[22,-1.8,8.8],[22,0,10]],"r":[0.75,0.65,0.5,0.4,0.28],"sides":7,"smooth":2,"color":"$bone"},
+    {"t":"box","at":[22,-5.2,0],"size":[2,2,0.8],"color":"$stone","mat":"stone"},
+    {"t":"tube","path":[[22,5.2,0],[22,5.0,3.5],[22,3.6,6.8],[22,1.8,8.8],[22,0,10]],"r":[0.75,0.65,0.5,0.4,0.28],"sides":7,"smooth":2,"color":"$bone"},
+    {"t":"box","at":[22,5.2,0],"size":[2,2,0.8],"color":"$stone","mat":"stone"}
+  ]
+}

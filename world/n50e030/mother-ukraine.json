@@ -1,0 +1,18 @@
+{"format":1,"id":"mother-ukraine","name":"Mother Ukraine Monument","facts":{"en":["The statue was unveiled in 1981 above the Dnipro river.","With its base it stands about 102 metres tall.","In 2023 the Soviet emblem on the shield was replaced with the Ukrainian trident."],"vi":["Tượng được khánh thành năm 1981 bên sông Dnipro.","Tính cả bệ, công trình cao khoảng 102 mét.","Năm 2023 huy hiệu Liên Xô trên khiên được thay bằng cây đinh ba của Ukraina."]},"size":[64,64],"height":102,"colors":{"stone":"#c6c0b2","dark":"#8d877a","steel":"#c3cad1","shade":"#a7afb8","gold":"#d8a93a"},
+"parts":[
+{"t":"cyl","at":[0,0,0],"r":32,"h":8,"sides":20,"color":"$stone","mat":"stone"},
+{"t":"cyl","at":[0,0,8],"r":26,"h":12,"r2":18,"sides":20,"color":"$stone","mat":"windows"},
+{"t":"cyl","at":[0,0,20],"r":15,"h":20,"r2":10,"sides":16,"color":"$dark","mat":"stone"},
+{"t":"tube","path":[[0,0,40],[0,0,54],[0,0,65],[0,0,73],[0,0,80]],"r":[8.5,6,3.8,5,2],"sides":12,"color":"$steel","mat":"metal"},
+{"t":"dome","at":[0,0.3,80],"r":2.8,"h":5.5,"sides":10,"color":"$steel","mat":"metal"},
+{"t":"dome","at":[0,-0.8,81],"r":3,"h":4.8,"sides":10,"color":"$shade","mat":"metal"},
+{"t":"tube","path":[[-3.5,0,75],[-10,1,77],[-13,1.5,85]],"r":[1.8,1.4,1.1],"sides":8,"color":"$steel","mat":"metal"},
+{"t":"box","at":[-13,1.5,85],"size":[4,1.2,1],"color":"$shade","mat":"metal"},
+{"t":"slab","pts":[[-1.1,86],[1.1,86],[0.9,99],[0,102],[-0.9,99]],"d":0.6,"at":[-13,1.5,0],"color":"$steel","mat":"metal"},
+{"t":"tube","path":[[3.5,0,75],[9,1,75],[12,2,81]],"r":[1.8,1.4,1.1],"sides":8,"color":"$steel","mat":"metal"},
+{"t":"slab","pts":[[-4.5,92],[4.5,92],[4.5,83],[0,77],[-4.5,83]],"d":1,"at":[12.5,3,0],"color":"$shade","mat":"metal"},
+{"t":"box","at":[12.5,3.7,82],"size":[0.7,0.4,8],"color":"$gold","mat":"gold"},
+{"t":"box","at":[10.7,3.7,83],"size":[0.7,0.4,7],"color":"$gold","mat":"gold"},
+{"t":"box","at":[14.3,3.7,83],"size":[0.7,0.4,7],"color":"$gold","mat":"gold"},
+{"t":"box","at":[12.5,3.7,83],"size":[4.3,0.4,0.7],"color":"$gold","mat":"gold"}
+]}

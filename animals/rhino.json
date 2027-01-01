@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "rhino",
+  "name": "Rhinoceros",
+  "vi": "Tê giác",
+  "lives": [
+    {"area": [[[-34, 17], [-34, 28], [-5, 42], [5, 42], [5, 30], [-17, 12]]], "habitats": ["wild"], "climates": "SDTWMC", "w": 0.5},
+    {"area": [[[26, 83], [26, 95], [28, 95], [28, 83]]], "habitats": ["wild", "wood"], "w": 0.6}
+  ]
+}

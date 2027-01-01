@@ -48,5 +48,6 @@
     {"kind": "table", "room": "kitchen", "w": 3},
     {"kind": "tv", "room": "living", "w": 3}
   ],
+  "shrubs": [{"kind": "bush", "w": 2}, {"kind": "hedge", "w": 1}, {"kind": "agave", "w": 1}, {"kind": "grassTree", "w": 0.7}],
   "sources": ["https://en.wikipedia.org/wiki/Terrace_houses_in_Australia", "https://apps.environment.nsw.gov.au/dpcheritageapp/ViewHeritageItemDetails.aspx?ID=2421493", "https://chatterton.com.au/victorian-filligree-terraces-of-darlinghurst-and-paddington-nsw/"]
 }

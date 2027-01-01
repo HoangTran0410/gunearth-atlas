@@ -5,5 +5,13 @@
   "vi": "Vùng Bắc Cực",
   "base": "polar",
   "area": [[[66.5,-180],[66.5,180],[90,180],[90,-180]],
-    [[64,-180],[64,-168],[66.6,-168],[66.6,-180]]]
+    [[64,-180],[64,-168],[66.6,-168],[66.6,-180]]],
+  "tell": ["stone figures on the ridges", "kayaks up on racks", "hides laced in frames"],
+  "yard": [{"kind": "skinFrame", "w": 1}, {"kind": "kayakRack", "w": 1}, {"kind": "woodPile", "w": 2}],
+  "sources": ["https://en.wikipedia.org/wiki/Inuksuk"],
+  "local": {
+    "camp": [{"kind": "polarTent", "w": 1}, {"kind": "supplySledge", "w": 1}, {"kind": "skinFrame", "w": 1}, {"kind": "snowBlocks", "w": 1}, {"kind": "inuksuk", "w": 1}, {"kind": "whaleBones", "w": 1}],
+    "yard": [{"kind": "skinFrame", "w": 1}, {"kind": "kayakRack", "w": 0.7}, {"kind": "supplySledge", "w": 1}, {"kind": "fuelDrums", "w": 1}, {"kind": "woodPile", "w": 3}],
+    "street": [{"kind": "inuksuk", "w": 1}, {"kind": "streetSign", "w": 2}, {"kind": "trashCan", "w": 2}]
+  }
 }

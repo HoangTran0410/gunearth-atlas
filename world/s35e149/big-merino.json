@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "big-merino",
+  "name": "The Big Merino",
+  "facts": {
+    "en": [
+      "This concrete ram in Goulburn stands about 15 metres tall.",
+      "Opened in 1985, it honours the town's fine wool trade.",
+      "In 2007 it was moved closer to the highway exit."
+    ],
+    "vi": [
+      "Con cừu bê tông ở Goulburn cao khoảng 15 mét.",
+      "Khánh thành năm 1985 để tôn vinh nghề len hảo hạng của thị trấn.",
+      "Năm 2007 nó được dời đến gần lối ra đường cao tốc."
+    ]
+  },
+  "size": [
+    21,
+    9.6
+  ],
+  "height": 15.2,
+  "colors": {
+    "wool": "#ddd0ae",
+    "face": "#c9b488",
+    "horn": "#8a7450",
+    "eye": "#2a2420"
+  },
+  "parts": [
+    {"t": "cyl", "at": [-4.5, -2.6, 0], "r": 1.25, "h": 5, "sides": 9, "color": "$face"},
+    {"t": "cyl", "at": [-4.5, -2.6, 0], "r": 1.35, "h": 0.8, "sides": 9, "color": "$horn"},
+    {"t": "cyl", "at": [-4.5, 2.6, 0], "r": 1.25, "h": 5, "sides": 9, "color": "$face"},
+    {"t": "cyl", "at": [-4.5, 2.6, 0], "r": 1.35, "h": 0.8, "sides": 9, "color": "$horn"},
+    {"t": "cyl", "at": [3.5, -2.6, 0], "r": 1.25, "h": 5, "sides": 9, "color": "$face"},
+    {"t": "cyl", "at": [3.5, -2.6, 0], "r": 1.35, "h": 0.8, "sides": 9, "color": "$horn"},
+    {"t": "cyl", "at": [3.5, 2.6, 0], "r": 1.25, "h": 5, "sides": 9, "color": "$face"},
+    {"t": "cyl", "at": [3.5, 2.6, 0], "r": 1.35, "h": 0.8, "sides": 9, "color": "$horn"},
+    {"t": "tube", "path": [[-8.6, 0, 7.2], [-6.5, 0, 8], [-1, 0, 8.4], [3.5, 0, 8.6], [6, 0, 8.8]], "r": [1.2, 4, 4.6, 4.4, 2.2], "sides": 14, "smooth": 2, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [-5, 3, 9.6], "r": 1.7, "h": 1.87, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [-2, 3.4, 8], "r": 1.8, "h": 1.9800000000000002, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [1.5, 3.4, 10], "r": 1.6, "h": 1.7600000000000002, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [3.5, 3, 7.6], "r": 1.5, "h": 1.6500000000000001, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [-5, -3, 9.6], "r": 1.7, "h": 1.87, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [-2, -3.4, 8], "r": 1.8, "h": 1.9800000000000002, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [1.5, -3.4, 10], "r": 1.6, "h": 1.7600000000000002, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [3.5, -3, 7.6], "r": 1.5, "h": 1.6500000000000001, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [-3, 0, 11.2], "r": 1.9, "h": 2.09, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "dome", "at": [1, 0, 11.4], "r": 1.8, "h": 1.9800000000000002, "sides": 10, "color": "$wool", "mat": "plain"},
+    {"t": "tube", "path": [[4.5, 0, 9.5], [7, 0, 11.6], [8.2, 0, 12.6]], "r": [2.8, 2.4, 2.2], "sides": 12, "smooth": 2, "color": "$wool"},
+    {"t": "tube", "path": [[7.6, 0, 13.2], [9.6, 0, 11.6], [11.2, 0, 9.6]], "r": [2.1, 1.7, 1.1], "sides": 10, "smooth": 2, "color": "$face"},
+    {"t": "dome", "at": [7.6, 0, 13.8], "r": 1.8, "h": 1.4, "sides": 10, "color": "$wool"},
+    {"t": "tube", "path": [[7.8, -1.4, 14.2], [6.4, -2.8, 14], [5.8, -3.2, 12], [7.2, -3.2, 10.8], [8.6, -3, 11.8], [8.2, -2.8, 12.6]], "r": [0.9, 0.85, 0.75, 0.6, 0.45, 0.25], "sides": 7, "smooth": 3, "color": "$horn"},
+    {"t": "box", "at": [9.4, -1.55, 12], "size": [0.6, 0.4, 0.6], "color": "$eye"},
+    {"t": "tube", "path": [[7.8, 1.4, 14.2], [6.4, 2.8, 14], [5.8, 3.2, 12], [7.2, 3.2, 10.8], [8.6, 3, 11.8], [8.2, 2.8, 12.6]], "r": [0.9, 0.85, 0.75, 0.6, 0.45, 0.25], "sides": 7, "smooth": 3, "color": "$horn"},
+    {"t": "box", "at": [9.4, 1.55, 12], "size": [0.6, 0.4, 0.6], "color": "$eye"}
+  ]
+}

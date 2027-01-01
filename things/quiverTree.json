@@ -1,0 +1,18 @@
+{
+  "id": "quiverTree",
+  "name": "Quiver tree",
+  "vi": "Cây ống tên",
+  "group": "tree",
+  "size": [
+    4,
+    4,
+    5
+  ],
+  "colors": [
+    "#cfb27a",
+    "#7a9a68"
+  ],
+  "look": "pale forking trunk with a blue green rosette at each tip",
+  "above": "ring of spiky rosettes on pale limbs",
+  "rank": 2
+}

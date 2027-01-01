@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "ilulissat-zion-church",
+  "name": "Zion's Church, Ilulissat",
+  "facts": {
+    "en": [
+      "It was built in the late 18th century, when Ilulissat was a Danish trading post.",
+      "It looks out over Disko Bay, where huge icebergs drift past.",
+      "It was the largest building in Greenland when it was put up."
+    ],
+    "vi": [
+      "Nhà thờ được xây cuối thế kỷ 18, khi Ilulissat còn là trạm buôn bán của Đan Mạch.",
+      "Từ đây nhìn ra vịnh Disko, nơi những núi băng khổng lồ trôi qua.",
+      "Khi mới dựng, đây là công trình lớn nhất Greenland."
+    ]
+  },
+  "size": [
+    22,
+    11.4
+  ],
+  "height": 17,
+  "colors": {
+    "walls": "#3e342c",
+    "roofing": "#2d3034",
+    "white": "#f0efe8",
+    "glass": "#28394a",
+    "stone": "#8c8880"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [22, 11, 0.8], "color": "$stone", "mat": "stone"},
+    {"t": "box", "at": [0, 0, 0.8], "size": [21, 10, 5], "color": "$walls", "mat": "wood"},
+    {"t": "roof", "at": [0, 0, 5.8], "size": [22, 11.4], "h": 4.8, "kind": "gable", "gable": "$walls", "color": "$roofing", "mat": "tiles"},
+    {"t": "box", "at": [-7.5, 5, 2], "size": [1.7, 0.3, 2.8], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-4, 5, 2], "size": [1.7, 0.3, 2.8], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [3.5, 5, 2], "size": [1.7, 0.3, 2.8], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [7, 5, 2], "size": [1.7, 0.3, 2.8], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-7.5, 5.1, 2.3], "size": [1.1, 0.3, 2.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-4, 5.1, 2.3], "size": [1.1, 0.3, 2.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [3.5, 5.1, 2.3], "size": [1.1, 0.3, 2.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [7, 5.1, 2.3], "size": [1.1, 0.3, 2.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [0, 5.1, 0.8], "size": [2.2, 0.4, 3.4], "color": "$white", "mat": "wood"},
+    {"t": "box", "at": [10.5, 0, 2], "size": [0.3, 1.8, 2.8], "mirror": "x", "color": "$white"},
+    {"t": "box", "at": [-7, 0, 9], "size": [3, 3, 3.4], "color": "$walls", "mat": "wood"},
+    {"t": "box", "at": [-7, 1.55, 10], "size": [1.4, 0.2, 1.6], "mirror": "y", "color": "$white"},
+    {"t": "roof", "at": [-7, 0, 12.4], "size": [3.6, 3.6], "h": 3.4, "kind": "pyramid", "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [-7, 0, 15.6], "size": [0.2, 0.2, 1.4], "color": "$white"},
+    {"t": "box", "at": [-7, 0, 16.3], "size": [0.8, 0.2, 0.2], "color": "$white"}
+  ]
+}

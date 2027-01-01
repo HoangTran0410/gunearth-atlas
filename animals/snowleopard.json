@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "snowleopard",
+  "name": "Snow leopard",
+  "vi": "Báo tuyết",
+  "lives": [
+    {"area": [[[27, 68], [30, 95], [42, 100], [52, 105], [52, 85], [42, 68], [34, 68]]], "habitats": ["wild"], "w": 0.4}
+  ]
+}

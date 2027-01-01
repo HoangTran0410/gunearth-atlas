@@ -1,3 +1,4 @@
 [
-{"id":"union-buildings","name":"Union Buildings","vi":"Tòa nhà Liên hiệp Pretoria","lat":-25.740547,"lon":28.211902,"model":"union-buildings","size":[282,86],"turn":13,"h":60,"wall":"#c8a880","roof":"#a5503c","look":"Curved sandstone crescent with two domed clock towers and red roofs on a hill.","use":"civic"}
+{"id":"union-buildings","name":"Union Buildings","vi":"Tòa nhà Liên hiệp Pretoria","lat":-25.740547,"lon":28.211902,"model":"union-buildings","size":[282,86],"turn":13,"h":60,"wall":"#c8a880","roof":"#a5503c","look":"Curved sandstone crescent with two domed clock towers and red roofs on a hill.","use":"civic"},
+{"id":"voortrekker-monument","name":"Voortrekker Monument","vi":"Đài tưởng niệm Voortrekker","lat":-25.77638,"lon":28.1758,"model":"voortrekker-monument","size":[66,66],"turn":180,"h":41,"look":"A massive square granite block with a huge arched window on each side, on a hilltop.","use":"museum"}
 ]

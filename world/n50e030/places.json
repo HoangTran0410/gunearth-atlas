@@ -1,3 +1,4 @@
 [
-{"id":"saint-sophia-kyiv","name":"Saint Sophia Cathedral","vi":"Nhà thờ Thánh Sophia Kyiv","lat":50.452899,"lon":30.514275,"model":"saint-sophia-kyiv","size":[64.3,44.4],"turn":236,"h":46,"wall":"#f0ece0","roof":"#3f7c5c","look":"White walls with a cluster of green and gold domes, tall separate blue bell tower","use":"worship"}
+{"id":"saint-sophia-kyiv","name":"Saint Sophia Cathedral","vi":"Nhà thờ Thánh Sophia Kyiv","lat":50.452899,"lon":30.514275,"model":"saint-sophia-kyiv","size":[64.3,44.4],"turn":236,"h":46,"wall":"#f0ece0","roof":"#3f7c5c","look":"White walls with a cluster of green and gold domes, tall separate blue bell tower","use":"worship"},
+{"id":"mother-ukraine","name":"Mother Ukraine Monument","vi":"Tượng đài Mẹ Ukraina","lat":50.42655,"lon":30.56307,"model":"mother-ukraine","size":[64,64],"turn":280,"h":102,"wall":"#c9c4b8","roof":"#b8bec4","look":"Giant silver steel woman on a round museum base, raising a sword in one hand and a shield with a trident in the other","use":"museum"}
 ]

@@ -35,5 +35,9 @@
     "crops": [{"kind": "tulipBed", "w": 6}, {"kind": "wheat", "w": 2}, {"kind": "cornStalks", "w": 2}],
     "wild": []
   },
-  "local": {"street": [{"kind": "flowerBarrow", "w": 3}], "market": ["flowerBarrow"], "lamp": {"kind": "lanternPost", "share": 0.55}}
+  "local": {
+    "street": [{"kind": "flowerBarrow", "w": 3}, {"kind": "cheeseBarrow", "w": 1.5}],
+    "market": ["flowerBarrow","cheeseBarrow"],
+    "lamp": {"kind": "lanternPost", "share": 0.55}
+  }
 }

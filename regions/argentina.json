@@ -32,8 +32,7 @@
   "trees": [
     {"kind": "planeTree", "w": 5},
     {"kind": "jacaranda", "w": 3},
-    {"kind": "tree", "w": 2}
-  ],
+    {"kind": "tree", "w": 2}, {"kind": "araucaria", "w": 1}],
   "crops": [
     {"kind": "wheat", "w": 3},
     {"kind": "sunflower", "w": 2},
@@ -60,7 +59,7 @@
     {"kind": "wardrobe", "room": "bed", "w": 3}
   ],
   "local": {
-    "street": [{"kind": "flowerBarrow", "w": 2}],
+    "street": [{"kind": "flowerBarrow", "w": 2}, {"kind": "animita", "w": 0.7}],
     "park": [{"kind": "publicBarbecue", "w": 1}, {"kind": "picnicTable", "w": 5}],
     "lamp": {"kind": "lanternPost", "share": 0.55}
   },

@@ -1,0 +1,18 @@
+{
+  "id": "totemPole",
+  "name": "Totem pole",
+  "vi": "Cột totem",
+  "group": "street",
+  "size": [
+    2.4,
+    0.8,
+    3.6
+  ],
+  "colors": [
+    "#2f8c7a",
+    "#c0392b"
+  ],
+  "look": "carved cedar post with spread wings and a beaked face",
+  "above": "black and red wings with a yellow beak",
+  "rank": 2
+}

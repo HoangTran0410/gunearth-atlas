@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "redpanda",
+  "name": "Red panda",
+  "vi": "Gấu trúc đỏ",
+  "lives": [
+    {"area": [[[26, 83], [26, 105], [31, 105], [31, 83]]], "habitats": ["wood"], "w": 1.5}
+  ]
+}

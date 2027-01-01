@@ -1,0 +1,14 @@
+{"format":1,"id":"gergeti-trinity-church","name":"Gergeti Trinity Church","note":"Stone cross-shaped church with a conical-roofed drum and a separate bell tower on a mountain hill","facts":{"en":["It stands at about 2,170 metres under Mount Kazbek.","The church was built in the 14th century.","Hikers and jeeps climb up from the village of Stepantsminda."],"vi":["Nhà thờ nằm ở độ cao khoảng 2.170 mét dưới chân núi Kazbek.","Công trình được xây vào thế kỷ 14.","Người ta đi bộ hoặc đi xe địa hình lên từ làng Stepantsminda."]},"size":[32.7,18.7],"height":25.5,"colors":{"stone":"#bfa685","tile":"#8a6248","dark":"#4a3a2c","light":"#d5c1a0"},
+"parts":[
+{"t":"box","at":[1,0,0],"size":[17,9,9],"color":"$stone","mat":"stone"},
+{"t":"roof","at":[1,0,9],"size":[17.6,9.6],"h":3.5,"kind":"gable","color":"$tile","gable":"$stone"},
+{"t":"box","at":[2,0,0],"size":[8,13,10],"color":"$stone","mat":"stone"},
+{"t":"group","at":[2,0,10],"turn":90,"parts":[{"t":"roof","at":[0,0,0],"size":[13.6,8.6],"h":3.5,"kind":"gable","color":"$tile","gable":"$stone"}]},
+{"t":"cyl","at":[2,0,11],"r":3.6,"h":7.5,"color":"$light","sides":12,"mat":"stone"},
+{"t":"cyl","at":[2,0,18.5],"r":4.3,"h":6,"color":"$tile","r2":0.1,"sides":12,"mat":"tiles"},
+{"t":"cyl","at":[2,0,24],"r":0.15,"h":1.5,"color":"$dark"},
+{"t":"group","at":[2,0,0],"parts":[{"t":"group","repeat":{"ring":8},"parts":[{"t":"slab","at":[0,3.62,14],"pts":[[-0.4,0],[-0.4,3],[-0.37,3.15],[-0.28,3.28],[-0.15,3.37],[0,3.4],[0.15,3.37],[0.28,3.28],[0.37,3.15],[0.4,3],[0.4,0]],"d":0.4,"color":"$dark"}]}]},
+{"t":"slab","at":[2,6.6,0],"pts":[[-1.2,0],[-1.2,3.2],[-1.11,3.66],[-0.85,4.05],[-0.46,4.31],[0,4.4],[0.46,4.31],[0.85,4.05],[1.11,3.66],[1.2,3.2],[1.2,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[-4.5,4.6,3],"pts":[[-0.45,0],[-0.45,2.15],[-0.42,2.32],[-0.32,2.47],[-0.17,2.57],[0,2.6],[0.17,2.57],[0.32,2.47],[0.42,2.32],[0.45,2.15],[0.45,0]],"d":0.4,"color":"$dark"},
+{"t":"group","at":[-13,6,0],"parts":[{"t":"box","at":[0,0,0],"size":[5.5,5.5,9],"color":"$stone","mat":"stone"},{"t":"cyl","at":[0,0,9],"r":3,"h":3.4,"color":"$light","sides":8},{"t":"cyl","at":[0,0,12.4],"r":3.6,"h":4,"color":"$tile","r2":0.1,"sides":8},{"t":"slab","at":[0,2.9,4.5],"pts":[[-0.8,0],[-0.8,2.2],[-0.74,2.51],[-0.57,2.77],[-0.31,2.94],[0,3],[0.31,2.94],[0.57,2.77],[0.74,2.51],[0.8,2.2],[0.8,0]],"d":0.4,"color":"$dark"}]}
+]}

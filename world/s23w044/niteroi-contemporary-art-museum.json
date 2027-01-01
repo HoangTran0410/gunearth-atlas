@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "niteroi-contemporary-art-museum",
+  "name": "Niterói Contemporary Art Museum",
+  "facts": {"en": ["Oscar Niemeyer designed the museum, which opened in 1996.", "The saucer stands on a cliff above Guanabara Bay.", "A curving red ramp leads visitors up to the door."], "vi": ["Oscar Niemeyer thiết kế bảo tàng, mở cửa năm 1996.", "Khối hình đĩa bay đứng trên vách đá nhìn ra vịnh Guanabara.", "Đường dốc đỏ uốn lượn dẫn khách lên cửa."]},
+  "size": [62, 62],
+  "height": 17,
+  "colors": {"white": "#f2f1ec", "glass": "#22303e", "red": "#b8473a", "water": "#5f9fc4"},
+  "parts": [
+    {"t":"cyl","at":[0,0,0],"r":14,"h":0.5,"color":"$water","mat":"water","sides":28},
+    {"t":"cyl","at":[0,0,0],"r":4.5,"h":6,"color":"$white","sides":20},
+    {"t":"lathe","profile":[[4.5,6],[13,7.2],[20,9.6],[25,12]],"sides":36,"color":"$white"},
+    {"t":"cyl","at":[0,0,12],"r":25,"r2":23.2,"h":2.4,"color":"$glass","mat":"glass","sides":36},
+    {"t":"lathe","profile":[[23.2,14.4],[23.6,15],[20,16],[9,16.6],[0.1,17]],"sides":36,"color":"$white"},
+    {"t":"tube","path":[[26.73,13.62,0.6],[19.07,22.32,1.21],[8.87,27.31,1.83],[-2.2,27.98,2.44],[-12.45,24.44,3.06],[-20.37,17.4,3.67],[-24.86,8.08,4.29],[-25.42,-2.0,4.9],[-22.15,-11.28,5.51],[-15.73,-18.41,6.13],[-7.28,-22.42,6.74],[1.8,-22.86,7.36],[10.12,-19.86,7.97],[16.46,-14.06,8.59],[19.97,-6.49,9.2]],"r":1.5,"sides":6,"smooth":3,"color":"$red"},
+    {"t":"beam","a":[-2.2,27.98,0],"b":[-2.2,27.98,2.44],"w":0.8,"color":"$white"},
+    {"t":"beam","a":[-25.42,-2.0,0],"b":[-25.42,-2.0,4.9],"w":0.8,"color":"$white"},
+    {"t":"beam","a":[1.8,-22.86,0],"b":[1.8,-22.86,7.36],"w":0.8,"color":"$white"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "gibbs-hill-lighthouse",
+  "name": "Gibbs Hill Lighthouse",
+  "facts": {"en": ["The tower is made of cast iron plates and was first lit in 1846.", "It stands about 36 m tall on one of the high points of Bermuda.", "Visitors climb 185 steps to the gallery."], "vi": ["Tháp ghép từ các tấm gang, thắp đèn lần đầu năm 1846.", "Tháp cao khoảng 36 m, đứng trên một trong những điểm cao của Bermuda.", "Khách leo 185 bậc để lên tới ban công ngắm cảnh."]},
+  "size": [15, 15],
+  "height": 36,
+  "colors": {"white": "#f2efe6", "base": "#c9bfa8", "red": "#b83a30", "rail": "#9a3128", "dark": "#3f4650"},
+  "parts": [
+    {"t":"cyl","at":[0,0,0],"r":7,"h":1,"color":"$base","sides":20},
+    {"t":"cyl","at":[0,0,1.0],"r":4.6,"r2":4.07,"h":7.0,"color":"$white","mat":"metal","sides":16},
+    {"t":"cyl","at":[0,0,8.0],"r":4.07,"r2":3.55,"h":7.0,"color":"$white","mat":"metal","sides":16},
+    {"t":"cyl","at":[0,0,15.0],"r":3.55,"r2":3.02,"h":7.0,"color":"$white","mat":"metal","sides":16},
+    {"t":"cyl","at":[0,0,22.0],"r":3.02,"r2":2.5,"h":7.0,"color":"$white","mat":"metal","sides":16},
+    {"t":"cyl","at":[0,0,29],"r":3.77,"h":0.5,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,29.5],"r":3.51,"r2":3.51,"h":0.9,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,30.4],"r":2.6,"h":2.86,"color":"#3d5a6c","mat":"glass","sides":12},
+    {"t":"dome","at":[0,0,33.26],"r":2.91,"h":2.08,"color":"$red"},
+    {"t":"cyl","at":[0,0,35.34],"r":0.18,"h":1.2,"color":"$rail","sides":6},
+    {"t":"box","at":[0,4.6,1],"size":[2.2,1.4,3],"color":"$white"},
+    {"t":"roof","at":[0,4.6,4],"size":[2.6,1.8],"h":1,"kind":"gable","color":"$red"},
+    {"t":"box","at":[0,3.95,9],"size":[0.9,0.5,1.4],"color":"$dark"},
+    {"t":"box","at":[0,3.55,16],"size":[0.9,0.5,1.4],"color":"$dark"},
+    {"t":"box","at":[0,3.15,23],"size":[0.9,0.5,1.4],"color":"$dark"}
+  ]
+}

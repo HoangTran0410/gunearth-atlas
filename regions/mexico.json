@@ -34,8 +34,7 @@
     {"kind": "jacaranda", "w": 4},
     {"kind": "tree", "w": 3},
     {"kind": "palm", "w": 2},
-    {"kind": "flameTree", "w": 1}
-  ],
+    {"kind": "flameTree", "w": 1}, {"kind": "ceibaTree", "w": 0.5}],
   "shrubs": [
     {"kind": "bougainvillea", "w": 3},
     {"kind": "agave", "w": 3}
@@ -61,6 +60,9 @@
     {"kind": "clayWaterFilter", "room": "kitchen", "w": 2},
     {"kind": "table", "room": "kitchen", "w": 4}
   ],
-  "local": {"street": [{"kind": "cornCart", "w": 3}, {"kind": "paletaCart", "w": 2}], "market": ["cornCart", "paletaCart", "textileStall"]},
+  "local": {
+    "street": [{"kind": "cornCart", "w": 3}, {"kind": "paletaCart", "w": 2}, {"kind": "pinataStand", "w": 1}],
+    "market": ["cornCart","paletaCart","textileStall","pinataStand"]
+  },
   "sources": ["https://www.juliusbaer.com/en/insights/future-cities/running-out-of-water-in-a-liquid-paradise/", "https://mexiconewsdaily.com/news/jacarandas-are-blooming-in-mexico-city", "https://mexconnect.com/?p=3564"]
 }

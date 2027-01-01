@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "lemur",
+  "name": "Ring-tailed lemur",
+  "vi": "Vượn cáo đuôi vòng",
+  "lives": [
+    {"area": [[[-26, 43], [-26, 51], [-12, 51], [-12, 43]]], "habitats": ["wood"], "w": 3},
+    {"area": [[[-26, 43], [-26, 51], [-12, 51], [-12, 43]]], "habitats": ["wild", "village", "park"], "w": 1.5}
+  ]
+}

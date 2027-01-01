@@ -1,0 +1,4 @@
+[
+{"id":"uss-arizona-memorial","name":"USS Arizona Memorial","vi":"Đài tưởng niệm USS Arizona","lat":21.3649,"lon":-157.95,"model":"uss-arizona-memorial","size":[58,18],"turn":55,"h":13,"wall":"#f4f3ee","roof":"#b8b4a8","look":"A long white enclosed bridge with a dip in the middle and rows of openings, a rusty gun mount beside it","use":"museum","bare":true},
+{"id":"iolani-palace","name":"ʻIolani Palace","vi":"Cung điện ʻIolani","lat":21.3068,"lon":-157.8588,"model":"iolani-palace","size":[46,42],"turn":49,"h":30.4,"wall":"#e4d3ae","roof":"#7d8489","look":"A square cream palace with two storeys of verandas, corner towers and taller towers front and back","use":"museum"}
+]

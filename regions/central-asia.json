@@ -33,10 +33,7 @@
     {"kind": "tree", "w": 4},
     {"kind": "planeTree", "w": 2}
   ],
-  "shrubs": [
-    {"kind": "flowerBed", "w": 2},
-    {"kind": "bush", "w": 2}
-  ],
+  "shrubs": [{"kind": "flowerBed", "w": 2}, {"kind": "bush", "w": 2}, {"kind": "saxaul", "w": 1}],
   "street": [
     {"kind": "spiceStall", "w": 2},
     {"kind": "bench", "w": 1},

@@ -1,0 +1,4 @@
+[
+{"id":"qaitbay-citadel","name":"Citadel of Qaitbay","vi":"Thành Qaitbay","lat":31.213965,"lon":29.885624,"model":"qaitbay-citadel","size":[96.9,80.9],"turn":-25,"h":29,"look":"A pale stone sea fort: a square keep with round corner towers inside a low crenellated wall.","use":"museum"},
+{"id":"bibliotheca-alexandrina","name":"Bibliotheca Alexandrina","vi":"Thư viện Alexandrina","lat":31.20889,"lon":29.90917,"model":"bibliotheca-alexandrina","size":[215.5,160],"turn":-35,"h":34.5,"look":"A giant tilted disc of glass skylights leaning towards the sea, with a round planetarium ball beside it.","use":"museum"}
+]

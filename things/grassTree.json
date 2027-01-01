@@ -1,0 +1,18 @@
+{
+  "id": "grassTree",
+  "name": "Grass tree",
+  "vi": "Cây cỏ",
+  "group": "shrub",
+  "size": [
+    2,
+    2,
+    2.5
+  ],
+  "colors": [
+    "#8aa64a",
+    "#2c2620"
+  ],
+  "look": "black stump with a ball of thin leaves and a tall seed spear",
+  "above": "burst of fine green leaves with one brown spear",
+  "rank": 2
+}

@@ -1,0 +1,13 @@
+{"format":1,"id":"buzludzha","name":"Buzludzha Monument","facts":{"en":["It opened in 1981 as the ceremonial hall of the Bulgarian Communist Party.","It was abandoned after 1989 and fell into ruin.","It stands on a peak of about 1,400 metres in the Balkan Mountains."],"vi":["Công trình khai trương năm 1981 làm hội trường nghi lễ của Đảng Cộng sản Bulgaria.","Sau năm 1989 nó bị bỏ hoang và xuống cấp.","Đài nằm trên đỉnh núi cao khoảng 1.400 mét thuộc dãy Balkan."]},"size":[62,78],"height":70,"colors":{"concrete":"#b9b5aa","dark":"#8d887e","glass":"#3f4b55","lid":"#7c847e","red":"#c23a2e"},
+"parts":[
+{"t":"cyl","at":[0,8,0],"r":24,"h":4,"r2":19,"sides":24,"color":"$dark","mat":"stone"},
+{"t":"cyl","at":[0,8,4],"r":15,"h":7,"sides":24,"color":"$concrete","mat":"stone"},
+{"t":"lathe","at":[0,8,0],"profile":[[15,11],[29,17],[30,18.5]],"sides":28,"color":"$concrete","mat":"stone"},
+{"t":"cyl","at":[0,8,18.5],"r":29.2,"h":3,"sides":28,"color":"$glass","mat":"glass"},
+{"t":"lathe","at":[0,8,0],"profile":[[30,21.5],[30,23],[19,25],[17,27.5],[12,29.5],[0,30.5]],"sides":28,"color":"$lid","mat":"metal"},
+{"t":"box","at":[-5,-33,0],"size":[5,9,66],"taper":[0.85,0.9],"color":"$concrete","mat":"stone"},
+{"t":"box","at":[5,-33,0],"size":[5,9,66],"taper":[0.85,0.9],"color":"$concrete","mat":"stone"},
+{"t":"box","at":[0,-33,0],"size":[6,6,70],"taper":0.9,"color":"$dark","mat":"stone"},
+{"t":"slab","pts":[[0,65.6],[1.41,61.94],[5.33,61.73],[2.28,59.26],[3.29,55.47],[0,57.6],[-3.29,55.47],[-2.28,59.26],[-5.33,61.73],[-1.41,61.94]],"d":0.6,"at":[0,-28.6,0],"color":"$red","mat":"plain"},
+{"t":"slab","pts":[[0,65.6],[1.41,61.94],[5.33,61.73],[2.28,59.26],[3.29,55.47],[0,57.6],[-3.29,55.47],[-2.28,59.26],[-5.33,61.73],[-1.41,61.94]],"d":0.6,"at":[0,-37.4,0],"color":"$red","mat":"plain"}
+]}

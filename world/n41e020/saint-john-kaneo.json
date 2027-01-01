@@ -1,0 +1,21 @@
+{"format":1,"id":"saint-john-kaneo","name":"Church of Saint John at Kaneo","facts":{"en":["The church was built before 1447, probably in the 13th century.","It is dedicated to Saint John the Theologian.","It stands on a cliff above Lake Ohrid."],"vi":["Nhà thờ được xây trước năm 1447, có lẽ từ thế kỷ 13.","Nơi đây thờ Thánh Gioan Thần học gia.","Nó nằm trên vách đá nhìn xuống hồ Ohrid."]},"size":[20,16],"height":18,"colors":{"rock":"#a09680","stone":"#d8b890","brick":"#b8704c","tile":"#b5503a","dark":"#4a3428"},
+"parts":[
+{"t":"poly","pts":[[-10,-6],[-3,-8],[8,-7],[10,1],[6,8],[-6,8],[-10,3]],"h":3,"taper":0.92,"color":"$rock","mat":"stone"},
+{"t":"box","at":[0,0,3],"size":[15,7,5],"color":"$stone","mat":"brick"},
+{"t":"roof","at":[0,0,8],"size":[15.8,7.8],"h":2.4,"kind":"gable","gable":"$stone","mat":"tiles","color":"$tile"},
+{"t":"box","at":[0.5,0,3],"size":[6.5,12,6.2],"color":"$stone","mat":"brick"},
+{"t":"roof","at":[0.5,0,9.2],"size":[12.8,7.3],"h":2.4,"kind":"gable","turn":90,"gable":"$stone","mat":"tiles","color":"$tile"},
+{"t":"box","at":[0,0,5.4],"size":[15.2,7.2,0.5],"color":"$brick"},
+{"t":"box","at":[0.5,0,6.4],"size":[6.7,12.2,0.5],"color":"$brick"},
+{"t":"cyl","at":[7.5,0,3],"r":2.4,"h":4.4,"sides":10,"color":"$brick","mat":"brick"},
+{"t":"cyl","at":[7.5,0,7.4],"r":2.8,"h":1.4,"r2":0.2,"sides":10,"color":"$tile","mat":"tiles"},
+{"t":"cyl","at":[0.5,0,9],"r":2.9,"h":4.6,"sides":8,"color":"$brick","mat":"brick"},
+{"t":"box","at":[3.25,0,10],"size":[0.4,0.9,2.4],"repeat":{"ring":1},"color":"$dark","mat":"plain"},
+{"t":"box","at":[0.5,2.7,10],"size":[0.9,0.4,2.4],"color":"$dark"},
+{"t":"box","at":[-2.2,0,10],"size":[0.4,0.9,2.4],"color":"$dark"},
+{"t":"box","at":[0.5,-2.7,10],"size":[0.9,0.4,2.4],"color":"$dark"},
+{"t":"cyl","at":[0.5,0,13.6],"r":3.4,"h":3,"r2":0.2,"sides":8,"color":"$tile","mat":"tiles"},
+{"t":"beam","a":[0.5,0,16.4],"b":[0.5,0,18],"w":0.3,"color":"$dark"},
+{"t":"beam","a":[0,0,17.4],"b":[1,0,17.4],"w":0.3,"color":"$dark"},
+{"t":"box","at":[-7.6,0,3],"size":[0.4,2,3],"color":"$dark"}
+]}

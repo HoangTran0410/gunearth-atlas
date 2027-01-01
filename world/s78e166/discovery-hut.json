@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "discovery-hut",
+  "name": "Scott's Discovery Hut",
+  "facts": {
+    "en": [
+      "Robert Falcon Scott's first expedition put up this hut in 1902.",
+      "The kit was made in Australia, a design with wide verandas better suited to a warm land.",
+      "Later expeditions used it as a shelter, and old stores are still inside."
+    ],
+    "vi": [
+      "Đoàn thám hiểm đầu tiên của Robert Falcon Scott dựng nhà này năm 1902.",
+      "Bộ khung làm ở Úc, kiểu hiên rộng vốn hợp xứ nóng hơn.",
+      "Các đoàn sau dùng làm chỗ trú, đồ dự trữ cũ vẫn còn bên trong."
+    ]
+  },
+  "size": [
+    15.4,
+    15.4
+  ],
+  "height": 8.3,
+  "colors": {
+    "walls": "#7b5b42",
+    "roofing": "#9a8466",
+    "post": "#b79b74",
+    "dark": "#33271e"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [11, 11, 3.6], "color": "$walls", "mat": "wood"},
+    {"t": "roof", "at": [0, 0, 3.6], "size": [15.4, 15.4], "h": 3.8, "kind": "pyramid", "color": "$roofing", "mat": "wood"},
+    {"t": "box", "at": [0, 0, 6.9], "size": [1.4, 1.4, 1.4], "color": "$dark"},
+    {"t": "box", "at": [-7, -7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-7, 7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-3.5, -7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-3.5, 7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [0, -7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [0, 7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [3.5, -7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [3.5, 7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [7, -7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [7, 7, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-7, -3.5, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [7, -3.5, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-7, 0, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [7, 0, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-7, 3.5, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [7, 3.5, 0], "size": [0.35, 0.35, 3.8], "color": "$post", "mat": "wood"},
+    {"t": "box", "at": [-1.5, 5.6, 0], "size": [1.6, 0.3, 2.4], "color": "$dark", "mat": "wood"},
+    {"t": "box", "at": [2.5, 5.55, 1.3], "size": [1.4, 0.3, 1.2], "color": "$dark", "mat": "glass"},
+    {"t": "box", "at": [0, 0, 0], "size": [14.6, 14.6, 0.3], "color": "$post", "mat": "wood"}
+  ]
+}

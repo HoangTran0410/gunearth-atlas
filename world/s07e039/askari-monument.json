@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "askari-monument",
+  "name": "Askari Monument",
+  "facts": {"en":["It remembers the African soldiers and porters who died in the First World War in East Africa.","It was unveiled in 1927.","It stands on Samora Avenue, often taken as the centre of Dar es Salaam."],"vi":["Tượng tưởng niệm lính và phu khuân vác người châu Phi đã chết trong Thế chiến thứ nhất ở Đông Phi.","Tượng được khánh thành năm 1927.","Tượng đứng trên đại lộ Samora, thường được coi là trung tâm Dar es Salaam."]},
+  "size": [13.7,13.7],
+  "height": 9.1,
+  "open": true,
+  "solids": [{"at":[0,0],"r":2.6}],
+  "colors": {"stone":"#c9c0ae","light":"#e2dac8","bronze":"#4f5a4a","pave":"#bdb4a2"},
+  "parts": [
+    {"t":"cyl","at":[0,0,0],"r":7,"h":0.5,"color":"$pave","sides":16},
+    {"t":"box","at":[0,0,0.5],"size":[4.4,4.4,0.6],"color":"$stone"},
+    {"t":"box","at":[0,0,1.1],"size":[3,3,3.6],"color":"$stone","taper":0.85},
+    {"t":"box","at":[0,0,4.7],"size":[3.1,3.1,0.4],"color":"$light"},
+    {"t":"box","at":[0,1.5,2],"size":[1.6,0.15,1.8],"color":"$bronze"},
+    {"t":"beam","a":[-0.35,-0.5,5.1],"b":[-0.25,0,6.7],"w":0.55,"color":"$bronze"},
+    {"t":"beam","a":[0.35,0.8,5.1],"b":[0.25,0.1,6.7],"w":0.55,"color":"$bronze"},
+    {"t":"box","at":[0,0,6.6],"size":[1.1,0.8,1.6],"color":"$bronze","taper":1.15},
+    {"t":"dome","at":[0,0.05,8.3],"r":0.42,"h":0.75,"color":"$bronze","kind":"bell"},
+    {"t":"cyl","at":[0,0.05,8.75],"r":0.5,"h":0.35,"color":"$bronze"},
+    {"t":"box","at":[0,-0.55,7],"size":[0.9,0.55,1],"color":"$bronze"},
+    {"t":"beam","a":[0.5,0.1,8],"b":[0.7,0.9,7],"w":0.3,"color":"$bronze"},
+    {"t":"beam","a":[-0.5,0.1,8],"b":[-0.1,0.9,6.8],"w":0.3,"color":"$bronze"},
+    {"t":"beam","a":[-0.4,0,6.6],"b":[0.8,2.8,7],"w":0.22,"color":"$bronze"}
+  ]
+}

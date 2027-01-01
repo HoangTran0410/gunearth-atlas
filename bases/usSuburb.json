@@ -33,8 +33,7 @@
       {"kind": "wheelieBin", "w": 3},
       {"kind": "picnicTable", "w": 2},
       {"kind": "hedge", "w": 2},
-      {"kind": "satelliteDish", "w": 1}
-    ],
+      {"kind": "satelliteDish", "w": 1}, {"kind": "propaneTank", "w": 0.7}],
     "crops": [{"kind": "cornStalks", "w": 6}, {"kind": "wheat", "w": 3}, {"kind": "haybale", "w": 1}],
     "wild": [],
     "pole": {"kind": "utilityPole", "w": 2}

@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "vanuatu-parliament",
+  "name": "Parliament of Vanuatu",
+  "facts": {
+    "en": [
+      "Vanuatu's parliament meets in Port Vila, the capital.",
+      "The islands became independent in 1980."
+    ],
+    "vi": [
+      "Quốc hội Vanuatu họp ở thủ đô Port Vila.",
+      "Quần đảo này giành độc lập năm 1980."
+    ]
+  },
+  "size": [
+    52,
+    29
+  ],
+  "height": 19.2,
+  "colors": {
+    "walls": "#ede6d4",
+    "roofing": "#8a4b30",
+    "gablec": "#c89a5c",
+    "post": "#5b3a24",
+    "glass": "#2f4b59",
+    "base": "#9d968a"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [52, 26, 0.8], "color": "$base", "mat": "stone"},
+    {"t": "box", "at": [0, 0, 0.8], "size": [20, 20, 5], "color": "$walls"},
+    {"t": "group", "parts": [{"t": "roof", "at": [0, 0, 0], "size": [28, 24], "h": 13, "kind": "gable", "gable": "$gablec", "color": "$roofing", "mat": "wood"}], "at": [0, 0, 5.8], "turn": 90},
+    {"t": "box", "at": [0, 10.1, 1], "size": [10, 0.3, 4], "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-17, 0, 0.8], "size": [16, 18, 4.2], "mirror": "x", "color": "$walls"},
+    {"t": "box", "at": [-17, 9.1, 1.8], "size": [12, 0.3, 2], "mirror": "x", "color": "$glass", "mat": "glass"},
+    {"t": "roof", "at": [-17, 0, 5], "size": [18, 21], "h": 4, "kind": "hip", "mirror": "x", "color": "$roofing", "mat": "wood"},
+    {"t": "beam", "a": [-8, 13.4, 0.8], "b": [-8, 13.4, 6], "w": 0.6, "color": "$post", "mat": "wood"},
+    {"t": "beam", "a": [-3, 13.4, 0.8], "b": [-3, 13.4, 6], "w": 0.6, "color": "$post", "mat": "wood"},
+    {"t": "beam", "a": [3, 13.4, 0.8], "b": [3, 13.4, 6], "w": 0.6, "color": "$post", "mat": "wood"},
+    {"t": "beam", "a": [8, 13.4, 0.8], "b": [8, 13.4, 6], "w": 0.6, "color": "$post", "mat": "wood"},
+    {"t": "beam", "a": [-12, 14.1, 5.8], "b": [0, 14.1, 18.8], "w": 0.7, "color": "$post", "mat": "wood"},
+    {"t": "beam", "a": [12, 14.1, 5.8], "b": [0, 14.1, 18.8], "w": 0.7, "color": "$post", "mat": "wood"}
+  ]
+}

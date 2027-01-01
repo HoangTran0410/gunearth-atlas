@@ -1,0 +1,17 @@
+{
+  "id": "polarTent",
+  "name": "Polar tent",
+  "vi": "Lều vùng cực",
+  "group": "yard",
+  "size": [
+    2.4,
+    2.4,
+    2
+  ],
+  "colors": [
+    "#f07a24"
+  ],
+  "look": "orange four sided expedition tent with guy lines",
+  "above": "orange pyramid seen as four triangles",
+  "rank": 2
+}

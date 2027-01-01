@@ -1,0 +1,23 @@
+{"format":1,"id":"novosibirsk-opera","name":"Novosibirsk Opera and Ballet Theatre","note":"Huge silver-grey ribbed dome over a round hall, with a wide columned portico in front","facts":{"en":["It is the largest theatre building in Russia.","It opened in May 1945, days after the war in Europe ended.","The great dome is about 60 metres across."],"vi":["Đây là tòa nhà hát lớn nhất nước Nga.","Nhà hát khai trương tháng 5/1945, ít ngày sau khi chiến tranh ở châu Âu kết thúc.","Mái vòm lớn rộng khoảng 60 mét."]},"size":[91,109],"height":35.8,"colors":{"white":"#e9e3d4","shade":"#cbc3b0","dome":"#a7b5bb","dark":"#5c5a54"},
+"parts":[
+{"t":"cyl","at":[0,0,0],"r":33,"h":17,"color":"$white","sides":32,"mat":"windows","storey":5.6},
+{"t":"cyl","at":[0,0,17],"r":33.8,"h":1.5,"color":"$shade","sides":32},
+{"t":"cyl","at":[0,0,18.5],"r":30,"h":3,"color":"$white","sides":32},
+{"t":"dome","at":[0,0,21.5],"r":30,"h":14,"color":"$dome","sides":32,"mat":"metal"},
+{"t":"group","repeat":{"ring":16},"parts":[{"t":"tube","path":[[30,0,21.8],[28.4,0,26.6],[23.4,0,30.5],[15,0,33.6],[2,0,35.6]],"r":0.35,"color":"$shade","sides":4}]},
+{"t":"box","at":[0,-40,0],"size":[46,28,28],"color":"$white","mat":"windows","storey":6},
+{"t":"roof","at":[0,-40,28],"size":[47,29],"h":5,"kind":"hip","color":"$dome","mat":"metal"},
+{"t":"box","at":[0,36,0],"size":[52,14,3],"color":"$shade"},
+{"t":"box","at":[0,33,3],"size":[46,6,15],"color":"$shade","mat":"windows","storey":7},
+{"t":"cyl","at":[-21,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[-15,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[-9,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[-3,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[3,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[9,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[15,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"cyl","at":[21,40,3],"r":1.2,"h":12,"color":"$white","sides":10,"mat":"stone"},
+{"t":"box","at":[0,38,15],"size":[48,8,3],"color":"$white"},
+{"t":"slab","at":[0,39,18],"pts":[[-22,0],[22,0],[0,6]],"d":5,"color":"$white"},
+{"t":"group","at":[36,8,0],"mirror":"x","parts":[{"t":"box","at":[0,0,0],"size":[18,26,14],"color":"$white","mat":"windows","storey":4.6},{"t":"roof","at":[0,0,14],"size":[19,27],"h":3,"kind":"hip","color":"$dome"}]}
+]}

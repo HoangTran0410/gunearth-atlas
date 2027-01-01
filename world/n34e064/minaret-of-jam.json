@@ -1,0 +1,16 @@
+{"format":1,"id":"minaret-of-jam","name":"Minaret of Jam","note":"Very tall slim tapering brick tower in three stages with a turquoise inscription band","facts":{"en":["It was built around 1190 by the Ghurid dynasty.","It stands alone in a deep river valley in central Afghanistan.","A band of turquoise tiles carries the name of the sultan."],"vi":["Tháp được triều Ghurid dựng khoảng năm 1190.","Tháp đứng một mình trong thung lũng sông sâu ở miền trung Afghanistan.","Dải gạch men ngọc lam ghi tên vị quốc vương."]},"size":[10.3,10.9],"height":65,"colors":{"brick":"#c99d6c","band":"#9c7048","blue":"#2b9aa8","dark":"#4a3322"},
+"parts":[
+{"t":"cyl","at":[0,0,0],"r":5.6,"h":4,"color":"$band","sides":8,"mat":"stone"},
+{"t":"cyl","at":[0,0,4],"r":4.9,"h":34,"color":"$brick","r2":3.4,"sides":20,"mat":"brick"},
+{"t":"cyl","at":[0,0,24],"r":4.35,"h":2.6,"color":"$blue","r2":4.2,"sides":20},
+{"t":"cyl","at":[0,0,10],"r":4.836,"h":0.8,"color":"$band","sides":20},
+{"t":"cyl","at":[0,0,17],"r":4.5280000000000005,"h":0.8,"color":"$band","sides":20},
+{"t":"cyl","at":[0,0,31],"r":3.912000000000001,"h":0.8,"color":"$band","sides":20},
+{"t":"cyl","at":[0,0,38],"r":4.6,"h":1.2,"color":"$band","sides":20},
+{"t":"cyl","at":[0,0,39.2],"r":2.9,"h":15,"color":"$brick","r2":2.3,"sides":18,"mat":"brick"},
+{"t":"cyl","at":[0,0,54.2],"r":3.2,"h":1.2,"color":"$blue","sides":18},
+{"t":"cyl","at":[0,0,55.4],"r":1.9,"h":6,"color":"$brick","sides":14,"mat":"brick"},
+{"t":"group","repeat":{"ring":6},"parts":[{"t":"slab","at":[0,1.85,56],"pts":[[-0.4,0],[-0.4,3.2],[-0.37,3.35],[-0.28,3.48],[-0.15,3.57],[0,3.6],[0.15,3.57],[0.28,3.48],[0.37,3.35],[0.4,3.2],[0.4,0]],"d":0.4,"color":"$dark"}]},
+{"t":"dome","at":[0,0,61.4],"r":2.3,"h":3.6,"color":"$band","kind":"pointed","sides":14},
+{"t":"slab","at":[0,5.25,0],"pts":[[-0.8,0],[-0.8,2.04],[-0.68,2.48],[-0.36,2.8],[0,3],[0.36,2.8],[0.68,2.48],[0.8,2.04],[0.8,0]],"d":0.4,"color":"$dark"}
+]}

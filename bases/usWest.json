@@ -24,7 +24,7 @@
       {"kind": "trashCan", "w": 2},
       {"kind": "streetSign", "w": 1}
     ],
-    "yard": [{"kind": "mailbox", "w": 2}, {"kind": "wheelieBin", "w": 2}, {"kind": "satelliteDish", "w": 1}, {"kind": "agave", "w": 1}],
+    "yard": [{"kind": "mailbox", "w": 2}, {"kind": "wheelieBin", "w": 2}, {"kind": "satelliteDish", "w": 1}, {"kind": "agave", "w": 1}, {"kind": "propaneTank", "w": 0.7}],
     "crops": [{"kind": "wheat", "w": 3}, {"kind": "cornStalks", "w": 3}, {"kind": "vineRow", "w": 2}, {"kind": "haybale", "w": 1}],
     "wild": [{"kind": "saguaro", "w": 2}, {"kind": "joshuaTree", "w": 2}, {"kind": "agave", "w": 1}],
     "pole": {"kind": "utilityPole", "w": 1}

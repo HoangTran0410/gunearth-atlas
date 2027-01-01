@@ -1,0 +1,18 @@
+{
+  "id": "mudGranary",
+  "name": "Mud granary",
+  "vi": "Kho thóc đắp đất",
+  "group": "yard",
+  "size": [
+    2.2,
+    2.2,
+    2.6
+  ],
+  "colors": [
+    "#bf9366",
+    "#a8873a"
+  ],
+  "look": "round mud grain store under a pointed straw hat",
+  "above": "straw cone over a tan wall",
+  "rank": 2
+}

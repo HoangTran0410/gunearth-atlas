@@ -1,0 +1,18 @@
+{
+  "id": "amphoraStack",
+  "name": "Amphora stack",
+  "vi": "Giá chum gốm cổ",
+  "group": "yard",
+  "size": [
+    2,
+    1.2,
+    1
+  ],
+  "colors": [
+    "#b4694a",
+    "#6b4724"
+  ],
+  "look": "clay oil jars lying in a wooden rack",
+  "above": "three orange jars in a brown frame",
+  "rank": 2
+}

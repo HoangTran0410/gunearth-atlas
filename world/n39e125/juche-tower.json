@@ -1,0 +1,14 @@
+{"format":1,"id":"juche-tower","name":"Juche Tower","note":"Very tall pale tapering stone tower topped by a red flame, on a broad plinth by the river","facts":{"en":["It was unveiled in 1982 on the east bank of the Taedong River.","It stands about 170 metres tall including the 20-metre torch.","A lift goes up to a viewing platform under the flame."],"vi":["Tháp khánh thành năm 1982 bên bờ đông sông Đại Đồng.","Tháp cao khoảng 170 mét, tính cả ngọn đuốc 20 mét.","Thang máy đưa lên đài ngắm ngay dưới ngọn lửa."]},"size":[60,58],"height":170,"colors":{"stone":"#dcd6c6","shade":"#bfb8a6","red":"#d03a22","flame":"#ef7a2a","bronze":"#8a6a48"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[60,46,4],"color":"$shade","mat":"stone"},
+{"t":"box","at":[0,0,4],"size":[40,34,12],"color":"$stone","mat":"windows","storey":5},
+{"t":"box","at":[0,0,16],"size":[26,26,4],"color":"$shade"},
+{"t":"box","at":[0,0,20],"size":[17,17,127],"color":"$stone","taper":0.6,"mat":"stone"},
+{"t":"group","repeat":{"ring":4},"mirror":"x","parts":[{"t":"beam","a":[5,8.6,20],"b":[3,5.2,147],"w":1.1,"color":"$shade"}]},
+{"t":"box","at":[0,0,147],"size":[14,14,3],"color":"$shade"},
+{"t":"lathe","at":[0,0,150],"profile":[[3,0],[5.6,4],[6,8],[4.6,11],[4,12.5],[2.2,15],[1.6,17],[0,20]],"color":"$red","sides":9},
+{"t":"lathe","at":[1.6,0,156],"profile":[[0,0],[3.6,3],[2.4,7],[0,12]],"color":"$flame","sides":6},
+{"t":"group","at":[-7,27,0],"parts":[{"t":"cyl","at":[0,0,0],"r":2,"h":9,"color":"$bronze","r2":1.4},{"t":"dome","at":[0,0,9],"r":1.6,"h":2.4,"color":"$bronze"},{"t":"beam","a":[0,0,8],"b":[1.5,0,16],"w":0.8,"color":"$bronze"}]},
+{"t":"group","at":[0,27,0],"parts":[{"t":"cyl","at":[0,0,0],"r":2,"h":9,"color":"$bronze","r2":1.4},{"t":"dome","at":[0,0,9],"r":1.6,"h":2.4,"color":"$bronze"},{"t":"beam","a":[0,0,8],"b":[1.5,0,16],"w":0.8,"color":"$bronze"}]},
+{"t":"group","at":[7,27,0],"parts":[{"t":"cyl","at":[0,0,0],"r":2,"h":9,"color":"$bronze","r2":1.4},{"t":"dome","at":[0,0,9],"r":1.6,"h":2.4,"color":"$bronze"},{"t":"beam","a":[0,0,8],"b":[1.5,0,16],"w":0.8,"color":"$bronze"}]}
+]}

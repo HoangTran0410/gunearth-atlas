@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "mitad-del-mundo",
+  "name": "Middle of the World Monument",
+  "facts": {"en": ["The monument near Quito was built between 1979 and 1982 to mark the equator.", "It is 30 m tall and carries a globe about 4.5 m across.", "Modern satellite measurements put the true equator a few hundred metres away."], "vi": ["Đài gần Quito được xây từ 1979 đến 1982 để đánh dấu đường xích đạo.", "Đài cao 30 m, đỉnh đặt quả địa cầu đường kính khoảng 4,5 m.", "Đo đạc vệ tinh ngày nay cho thấy xích đạo thật cách đó vài trăm mét."]},
+  "size": [16, 70],
+  "height": 30.9,
+  "colors": {"stone": "#b0957a", "dark": "#7d6a58", "trim": "#dcd2be", "door": "#3f342a", "globe": "#9aa4ae", "yellow": "#e9c236"},
+  "parts": [
+    {"t":"box","at":[0,0,0],"size":[14,14,1.2],"color":"$dark","mat":"stone"},
+    {"t":"box","at":[0,0,1.2],"size":[10,10,22],"color":"$stone","mat":"stone","taper":0.72},
+    {"t":"box","at":[0,0,23.2],"size":[8.6,8.6,2],"color":"$dark","mat":"stone"},
+    {"t":"cyl","at":[0,0,25.2],"r":1.2,"h":1.2,"color":"$dark"},
+    {"t":"dome","at":[0,0,28.6],"r":2.3,"h":2.3,"color":"$globe","mat":"metal"},
+    {"t":"lathe","at":[0,0,26.3],"profile":[[0.05,0],[1.6,0.6],[2.3,2.3]],"color":"$globe","mat":"metal"},
+    {"t":"cyl","at":[0,0,28.4],"r":2.5,"h":0.4,"color":"$yellow"},
+    {"t":"box","at":[0,21,0],"size":[1.1,28,0.25],"color":"$yellow"},
+    {"t":"box","at":[0,-21,0],"size":[1.1,28,0.25],"color":"$yellow"},
+    {"t":"group","turn":0,"parts":[{"t":"box","at":[0,4.55,1.2],"size":[2.6,0.5,4],"color":"$door"},{"t":"box","at":[0,3.9,17],"size":[2.2,0.4,2.2],"color":"$trim"}]},
+    {"t":"group","turn":90,"parts":[{"t":"box","at":[0,4.55,1.2],"size":[2.6,0.5,4],"color":"$door"},{"t":"box","at":[0,3.9,17],"size":[2.2,0.4,2.2],"color":"$trim"}]},
+    {"t":"group","turn":180,"parts":[{"t":"box","at":[0,4.55,1.2],"size":[2.6,0.5,4],"color":"$door"},{"t":"box","at":[0,3.9,17],"size":[2.2,0.4,2.2],"color":"$trim"}]},
+    {"t":"group","turn":270,"parts":[{"t":"box","at":[0,4.55,1.2],"size":[2.6,0.5,4],"color":"$door"},{"t":"box","at":[0,3.9,17],"size":[2.2,0.4,2.2],"color":"$trim"}]}
+  ]
+}

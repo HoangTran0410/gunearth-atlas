@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "id": "vostok-station",
+  "name": "Vostok Station",
+  "facts": {
+    "en": [
+      "The Soviet Union founded this station deep inland in 1957.",
+      "On 21 July 1983 the air here fell to -89.2 C, a record for a weather station.",
+      "Far below the ice lies Lake Vostok, a huge lake sealed off for millions of years."
+    ],
+    "vi": [
+      "Liên Xô lập trạm sâu trong lục địa này năm 1957.",
+      "Ngày 21/7/1983, nhiệt độ ở đây xuống -89,2 độ C, kỷ lục của một trạm khí tượng.",
+      "Sâu dưới lớp băng là hồ Vostok, một hồ lớn bị bịt kín hàng triệu năm."
+    ]
+  },
+  "size": [
+    122,
+    17
+  ],
+  "height": 22.5,
+  "colors": {
+    "white": "#e9edf0",
+    "red": "#c23a30",
+    "blue": "#31598c",
+    "glass": "#22303e",
+    "dark": "#666d73",
+    "brown": "#8a5a3c"
+  },
+  "parts": [
+    {"t": "box", "at": [-55, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-55, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-45, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-45, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-35, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-35, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-25, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-25, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-15, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-15, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-5, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-5, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [5, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [5, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [15, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [15, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [25, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [25, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [35, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [35, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [45, -6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [45, 6, 0], "size": [1.6, 1.6, 5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-48, 0, 5], "size": [22, 16, 8], "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [-48, 0, 13], "size": [22, 16, 1.2], "taper": 0.92, "color": "$blue", "mat": "metal"},
+    {"t": "box", "at": [-48, 8, 8], "size": [17, 0.4, 1.8], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-48, 8, 6], "size": [22, 0.5, 1], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [-25, 0, 5], "size": [22, 16, 8], "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [-25, 0, 13], "size": [22, 16, 1.2], "taper": 0.92, "color": "$blue", "mat": "metal"},
+    {"t": "box", "at": [-25, 8, 8], "size": [17, 0.4, 1.8], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-25, 8, 6], "size": [22, 0.5, 1], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [-2, 0, 5], "size": [22, 16, 8], "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [-2, 0, 13], "size": [22, 16, 1.2], "taper": 0.92, "color": "$blue", "mat": "metal"},
+    {"t": "box", "at": [-2, 8, 8], "size": [17, 0.4, 1.8], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-2, 8, 6], "size": [22, 0.5, 1], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [21, 0, 5], "size": [22, 16, 8], "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [21, 0, 13], "size": [22, 16, 1.2], "taper": 0.92, "color": "$blue", "mat": "metal"},
+    {"t": "box", "at": [21, 8, 8], "size": [17, 0.4, 1.8], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [21, 8, 6], "size": [22, 0.5, 1], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [41, 0, 5], "size": [14, 14, 9], "color": "$red", "mat": "metal"},
+    {"t": "dome", "at": [41, 0, 14], "r": 4, "h": 4, "color": "$white"},
+    {"t": "box", "at": [56, 0, 0], "size": [9, 9, 4], "color": "$brown", "mat": "wood"},
+    {"t": "box", "at": [56, 0, 4], "size": [8, 8, 17], "taper": 0.35, "color": "$brown", "mat": "metal"},
+    {"t": "box", "at": [56, 0, 21], "size": [3, 3, 1.5], "color": "$red"}
+  ]
+}

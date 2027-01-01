@@ -40,12 +40,12 @@
     ],
     "yard": [{"kind": "banana", "w": 3}, {"kind": "waterJar", "w": 3}, {"kind": "satelliteDish", "w": 1}],
     "crops": [{"kind": "cornStalks", "w": 6}, {"kind": "banana", "w": 2}],
-    "wild": [{"kind": "acacia", "w": 3}, {"kind": "baobab", "w": 0.6}],
+    "wild": [{"kind": "acacia", "w": 3}, {"kind": "baobab", "w": 0.6}, {"kind": "termiteMound", "w": 0.6}],
     "pole": {"kind": "utilityPole", "w": 2}
   },
   "local": {
     "street": [{"kind": "phoneCreditStand", "w": 3}, {"kind": "drumGrill", "w": 2}, {"kind": "jerrycanCart", "w": 1}],
-    "yard": [{"kind": "jerrycanCart", "w": 2}, {"kind": "drumGrill", "w": 1}],
-    "market": ["phoneCreditStand", "drumGrill", "jerrycanCart"]
+    "yard": [{"kind": "jerrycanCart", "w": 2}, {"kind": "drumGrill", "w": 1}, {"kind": "mortarPestle", "w": 1.5}, {"kind": "mudGranary", "w": 0.8}],
+    "market": ["phoneCreditStand","drumGrill","jerrycanCart"]
   }
 }

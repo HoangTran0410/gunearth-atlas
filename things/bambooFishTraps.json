@@ -1,0 +1,17 @@
+{
+  "id": "bambooFishTraps",
+  "name": "Bamboo fish traps",
+  "vi": "Đó bắt cá",
+  "group": "yard",
+  "size": [
+    1.8,
+    1.8,
+    0.5
+  ],
+  "colors": [
+    "#c9a45c"
+  ],
+  "look": "long woven bamboo cone traps lying side by side",
+  "above": "three pointed straw coloured cones",
+  "rank": 2
+}

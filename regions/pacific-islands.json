@@ -54,5 +54,11 @@
     {"kind": "floorCushions", "room": "living", "w": 2},
     {"kind": "bench", "room": "living", "w": 2}
   ],
-  "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Samoa", "https://unesdoc.unesco.org/ark:/48223/pf0000139897", "https://en.wikipedia.org/wiki/Beach_fale"]
+  "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Samoa", "https://unesdoc.unesco.org/ark:/48223/pf0000139897", "https://en.wikipedia.org/wiki/Beach_fale"],
+  "local": {
+    "street": [{"kind": "surfboardRack", "w": 2}],
+    "park": [{"kind": "publicBarbecue", "w": 2}, {"kind": "surfboardRack", "w": 2}, {"kind": "picnicTable", "w": 8}, {"kind": "tiki", "w": 2}, {"kind": "bench", "w": 3}],
+    "market": ["flowerBarrow","surfboardRack"],
+    "yard": [{"kind": "tiki", "w": 0.7}, {"kind": "earthOven", "w": 1.5}, {"kind": "banana", "w": 3}, {"kind": "woodPile", "w": 2}]
+  }
 }

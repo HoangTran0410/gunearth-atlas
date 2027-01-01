@@ -1,0 +1,4 @@
+[
+{"id":"castle-of-good-hope","name":"Castle of Good Hope","vi":"Lâu đài Mũi Hảo Vọng","lat":-33.9259,"lon":18.4278,"model":"castle-of-good-hope","size":[186.3,194.5],"turn":0,"h":19.6,"look":"A five-pointed stone star fort with yellow buildings inside, in the middle of Cape Town.","use":"museum"},
+{"id":"green-point-lighthouse","name":"Green Point Lighthouse, Cape Town","vi":"Hải đăng Green Point, Cape Town","lat":-33.90141,"lon":18.39994,"model":"green-point-lighthouse","size":[19,19],"turn":180,"h":16,"look":"A short square lighthouse painted with slanting red and white stripes.","use":"civic"}
+]

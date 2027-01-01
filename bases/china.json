@@ -36,8 +36,8 @@
     "pole": {"kind": "utilityPole", "w": 2}
   },
   "local": {
-    "street": [{"kind": "steamerStall", "w": 3}],
-    "park": [{"kind": "xiangqiTable", "w": 2}, {"kind": "exerciseBars", "w": 2}],
+    "street": [{"kind": "steamerStall", "w": 3}, {"kind": "jossFurnace", "w": 0.5}],
+    "park": [{"kind": "xiangqiTable", "w": 2}, {"kind": "exerciseBars", "w": 2}, {"kind": "stoneLion", "w": 1}],
     "market": ["steamerStall"]
   }
 }

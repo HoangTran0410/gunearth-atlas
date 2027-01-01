@@ -1,0 +1,13 @@
+{"format":1,"id":"tomb-of-cyrus","name":"Tomb of Cyrus","note":"Small gabled stone house on top of six giant steps, alone on a plain","facts":{"en":["It is held to be the grave of Cyrus the Great, who founded the Persian Empire.","The stone chamber sits on six large steps at Pasargadae.","It has stood for about 2,500 years."],"vi":["Người ta cho rằng đây là mộ của Cyrus Đại đế, người lập ra Đế chế Ba Tư.","Gian mộ bằng đá đặt trên sáu bậc lớn ở Pasargadae.","Lăng đã đứng đó khoảng 2.500 năm."]},"size":[13.4,12.2],"height":11,"colors":{"stone":"#dccba6","shade":"#c2ae86","dark":"#5c4c38"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[13.4,12.2,1.6],"color":"$stone","mat":"stone","top":"$stone"},
+{"t":"box","at":[0,0,1.6],"size":[11.8,10.6,1.05],"color":"$shade","mat":"stone","top":"$stone"},
+{"t":"box","at":[0,0,2.65],"size":[10.2,9,1.05],"color":"$stone","mat":"stone","top":"$stone"},
+{"t":"box","at":[0,0,3.7],"size":[9,7.8,0.6],"color":"$shade","mat":"stone","top":"$stone"},
+{"t":"box","at":[0,0,4.3],"size":[8,6.8,0.6],"color":"$stone","mat":"stone","top":"$stone"},
+{"t":"box","at":[0,0,4.9],"size":[7.2,6,0.6],"color":"$shade","mat":"stone","top":"$stone"},
+{"t":"box","at":[0,0,5.5],"size":[6.4,5.3,3],"color":"$stone","mat":"stone"},
+{"t":"box","at":[0,0,8.5],"size":[6.8,5.7,0.4],"color":"$shade"},
+{"t":"group","at":[0,0,8.9],"turn":90,"parts":[{"t":"roof","at":[0,0,0],"size":[5.7,6.6],"h":2.1,"kind":"gable","color":"$shade","gable":"$stone"}]},
+{"t":"box","at":[0,2.7,5.5],"size":[1,0.2,1.7],"color":"$dark"}
+]}

@@ -1,3 +1,4 @@
 [
-{"id":"freedom-monument-riga","name":"Freedom Monument","vi":"Tượng đài Tự do Riga","lat":56.95151,"lon":24.113351,"model":"freedom-monument-riga","family":"family-column","size":[34.6,28.4],"turn":310.5,"h":42,"wall":"#d8d0bc","roof":"#5c8c78","open":true,"look":"Slim granite column with a green woman holding three gold stars over a carved base","use":"museum"}
+{"id":"freedom-monument-riga","name":"Freedom Monument","vi":"Tượng đài Tự do Riga","lat":56.95151,"lon":24.113351,"model":"freedom-monument-riga","family":"family-column","size":[34.6,28.4],"turn":310.5,"h":42,"wall":"#d8d0bc","roof":"#5c8c78","open":true,"look":"Slim granite column with a green woman holding three gold stars over a carved base","use":"museum"},
+{"id":"house-of-blackheads","name":"House of the Blackheads","vi":"Nhà Đầu Đen ở Riga","lat":56.94714,"lon":24.10692,"model":"house-of-blackheads","size":[34,20],"turn":250,"h":30.6,"wall":"#a84a38","roof":"#55595c","look":"Two tall ornate red-brick gable fronts side by side with white stone bands, gilded statues and a big clock","use":"museum"}
 ]

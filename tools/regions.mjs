@@ -25,7 +25,7 @@ const SKINS = ['plaster', 'brick', 'boards', 'stone', 'panel', 'glass', 'mud', '
 const SHAPES = ['gable', 'hip', 'pyramid', 'sweep', 'mansard', 'flat', 'shed', 'cone', 'vault', 'dome'];
 const WHERE = ['walk', 'lane', 'square', 'seafront', 'yard'];
 const ROOMS = ['living', 'bed', 'kitchen', 'bath', 'any'];
-const KEYS = 'format id name vi base area tell paves kerb roads walls roofs homes windows trees shrubs street yard crops home above always local sources note'.split(' ');
+const KEYS = 'format id name vi base area tell paves kerb roads walls roofs homes windows trees shrubs street yard crops home above always local ice sources note'.split(' ');
 const used = new Set();
 let bad = 0;
 const report = (kind, id, errs) => {

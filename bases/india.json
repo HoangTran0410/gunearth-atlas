@@ -49,5 +49,9 @@
     "wild": [{"kind": "banyan", "w": 0.3}, {"kind": "banana", "w": 1}, {"kind": "acacia", "w": 1}],
     "pole": {"kind": "tangledPole", "w": 4}
   },
-  "local": {"street": [{"kind": "chaiStall", "w": 3}, {"kind": "sugarcanePress", "w": 2}], "market": ["chaiStall", "sugarcanePress"]}
+  "local": {
+    "street": [{"kind": "chaiStall", "w": 3}, {"kind": "sugarcanePress", "w": 2}],
+    "market": ["chaiStall","sugarcanePress"],
+    "yard": [{"kind": "tulsiPlanter", "w": 2}, {"kind": "waterJar", "w": 3}, {"kind": "banana", "w": 2}]
+  }
 }

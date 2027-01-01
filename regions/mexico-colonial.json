@@ -31,8 +31,7 @@
   "trees": [
     {"kind": "tree", "w": 4},
     {"kind": "jacaranda", "w": 3},
-    {"kind": "palm", "w": 1}
-  ],
+    {"kind": "palm", "w": 1}, {"kind": "ceibaTree", "w": 0.5}],
   "shrubs": [
     {"kind": "bougainvillea", "w": 4},
     {"kind": "planter", "w": 3}
@@ -55,9 +54,9 @@
     {"kind": "wardrobe", "room": "bed", "w": 2}
   ],
   "local": {
-    "street": [{"kind": "cornCart", "w": 2}, {"kind": "paletaCart", "w": 2}],
+    "street": [{"kind": "cornCart", "w": 2}, {"kind": "paletaCart", "w": 2}, {"kind": "pinataStand", "w": 1}],
     "park": [{"kind": "paletaCart", "w": 1}],
-    "market": ["cornCart", "textileStall"],
+    "market": ["cornCart","textileStall","pinataStand"],
     "lamp": {"kind": "lanternPost", "share": 0.55}
   },
   "sources": ["https://www.lonelyplanet.com/articles/guide-to-san-miguel-de-allende", "https://www.mexicotravelandleisure.com/blog/colonial-mexico-travel-guide/", "https://en.wikipedia.org/wiki/Guanajuato_City"]

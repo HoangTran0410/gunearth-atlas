@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "emperor",
+  "name": "Emperor penguin",
+  "vi": "Chim cánh cụt hoàng đế",
+  "lives": [
+    {"area": [[[-90, -180], [-90, 180], [-60, 180], [-60, -180]]], "habitats": ["shore", "wild"], "w": 4},
+    {"area": [[[-90, -180], [-90, 180], [-60, 180], [-60, -180]]], "habitats": ["wood", "park", "farm", "town", "village"], "w": 0.5}
+  ]
+}

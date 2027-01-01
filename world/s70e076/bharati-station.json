@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "bharati-station",
+  "name": "Bharati Station",
+  "facts": {
+    "en": [
+      "India opened Bharati in 2012 in the Larsemann Hills.",
+      "Its frame is made from shipping containers wrapped in an insulated shell."
+    ],
+    "vi": [
+      "Ấn Độ mở trạm Bharati năm 2012 ở vùng đồi Larsemann.",
+      "Khung trạm ghép từ các thùng container, bọc trong lớp vỏ cách nhiệt."
+    ]
+  },
+  "size": [
+    62,
+    29
+  ],
+  "height": 24,
+  "colors": {
+    "silver": "#b9c3cc",
+    "glass": "#1e3548",
+    "orange": "#e8842c",
+    "dark": "#555d66",
+    "white": "#f1f3f5"
+  },
+  "parts": [
+    {"t": "cyl", "at": [-20, -10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-20, 10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-7, -10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-7, 10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [7, -10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [7, 10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [20, -10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [20, 10, 0], "r": 0.8, "h": 4.5, "sides": 8, "color": "$dark", "mat": "metal"},
+    {"t": "slab", "at": [0, 0, 0], "d": 28, "pts": [[-25, 4], [25, 4], [31, 9], [27, 14], [-22, 14], [-28, 9]], "color": "$silver", "mat": "metal"},
+    {"t": "box", "at": [29.2, 0, 7.5], "size": [1, 24, 3], "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [0, 14, 8], "size": [44, 0.4, 2.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [0, 14, 11.4], "size": [44, 0.5, 0.8], "mirror": "y", "color": "$orange"},
+    {"t": "box", "at": [-4, 0, 14], "size": [28, 17, 3], "taper": 0.88, "color": "$silver", "mat": "metal"},
+    {"t": "dome", "at": [-12, 0, 17], "r": 3, "h": 3, "color": "$white"},
+    {"t": "dome", "at": [3, 0, 17], "r": 2, "h": 2, "color": "$white"},
+    {"t": "beam", "a": [10, 0, 17], "b": [10, 0, 24], "w": 0.6, "color": "$dark", "mat": "metal"}
+  ]
+}

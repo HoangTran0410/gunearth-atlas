@@ -1,0 +1,18 @@
+{
+  "id": "snowBlocks",
+  "name": "Snow blocks",
+  "vi": "Tường khối tuyết",
+  "group": "yard",
+  "size": [
+    2.8,
+    0.8,
+    1.2
+  ],
+  "colors": [
+    "#eef4fa",
+    "#c9d9e8"
+  ],
+  "look": "windbreak of cut snow blocks",
+  "above": "curved row of white blocks",
+  "rank": 2
+}

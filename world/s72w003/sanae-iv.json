@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "id": "sanae-iv",
+  "name": "SANAE IV Station",
+  "facts": {
+    "en": [
+      "South Africa's station sits on a flat-topped crag that sticks out of the ice.",
+      "It was finished in 1997 and raised on stilts so snow can blow through.",
+      "The crag is called Vesleskarvet and lies in Queen Maud Land."
+    ],
+    "vi": [
+      "Trạm của Nam Phi nằm trên một mỏm đá phẳng nhô lên khỏi băng.",
+      "Trạm hoàn thành năm 1997, kê cao trên cột để tuyết thổi qua bên dưới.",
+      "Mỏm đá tên Vesleskarvet, thuộc vùng Queen Maud Land."
+    ]
+  },
+  "size": [
+    180,
+    44
+  ],
+  "height": 28,
+  "colors": {
+    "sand": "#d9b06a",
+    "white": "#e8ecee",
+    "red": "#b8432e",
+    "rock": "#6f5a49",
+    "rocktop": "#8a7564",
+    "glass": "#243644",
+    "dark": "#555c62"
+  },
+  "parts": [
+    {"t": "poly", "at": [0, 0, 0], "pts": [[-86, -12], [-60, -22], [20, -18], [80, -22], [90, 0], [60, 20], [-30, 16], [-80, 20]], "h": 7, "taper": 0.86, "top": "$rocktop", "color": "$rock", "mat": "stone"},
+    {"t": "box", "at": [-66, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-66, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-55, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-55, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-45, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-45, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-34, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-34, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-50, 0, 11.5], "size": [42, 15, 8], "color": "$sand", "mat": "metal"},
+    {"t": "box", "at": [-50, 0, 19.5], "size": [42, 15, 1], "taper": 0.92, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [-50, 7.6, 13.5], "size": [36, 0.4, 1.8], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [-50, 7.6, 16.5], "size": [36, 0.4, 1.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-16, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-16, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-5, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-5, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [5, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [5, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [16, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [16, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [0, 0, 11.5], "size": [42, 15, 8], "color": "$sand", "mat": "metal"},
+    {"t": "box", "at": [0, 0, 19.5], "size": [42, 15, 1], "taper": 0.92, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [0, 7.6, 13.5], "size": [36, 0.4, 1.8], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [0, 7.6, 16.5], "size": [36, 0.4, 1.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [34, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [34, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [45, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [45, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [55, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [55, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [66, -6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [66, 6, 7], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [50, 0, 11.5], "size": [42, 15, 8], "color": "$sand", "mat": "metal"},
+    {"t": "box", "at": [50, 0, 19.5], "size": [42, 15, 1], "taper": 0.92, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [50, 7.6, 13.5], "size": [36, 0.4, 1.8], "mirror": "y", "color": "$red"},
+    {"t": "box", "at": [50, 7.6, 16.5], "size": [36, 0.4, 1.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-25, 0, 13], "size": [9, 5, 4], "mirror": "x", "color": "$red", "mat": "metal"},
+    {"t": "dome", "at": [-55, 0, 20.5], "r": 4, "h": 4, "color": "$white"},
+    {"t": "box", "at": [40, 0, 20.5], "size": [14, 9, 2], "color": "$red", "mat": "metal"},
+    {"t": "beam", "a": [62, 0, 20], "b": [62, 0, 28], "w": 0.7, "color": "$dark", "mat": "metal"}
+  ]
+}

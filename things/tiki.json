@@ -1,0 +1,17 @@
+{
+  "id": "tiki",
+  "name": "Tiki",
+  "vi": "Tượng tiki",
+  "group": "yard",
+  "size": [
+    0.9,
+    0.9,
+    1.9
+  ],
+  "colors": [
+    "#9a6a38"
+  ],
+  "look": "squat carved wooden figure with a huge head",
+  "above": "brown face with wide eyes and teeth",
+  "rank": 2
+}

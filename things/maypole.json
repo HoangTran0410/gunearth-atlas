@@ -1,0 +1,18 @@
+{
+  "id": "maypole",
+  "name": "Maypole",
+  "vi": "Cột hội mùa xuân",
+  "group": "street",
+  "size": [
+    3.2,
+    3.2,
+    5
+  ],
+  "colors": [
+    "#3f7a3a",
+    "#2f6fc0"
+  ],
+  "look": "tall blue and white pole with a green wreath and ribbons",
+  "above": "green ring with coloured dots and crossing ribbons",
+  "rank": 2
+}

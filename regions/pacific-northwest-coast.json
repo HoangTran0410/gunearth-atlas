@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "pacific-northwest-coast",
+  "name": "Pacific Northwest coast",
+  "vi": "Bờ biển tây bắc Bắc Mỹ",
+  "base": "usWest",
+  "area": [[[46.0, -124.8], [46.0, -122.0], [52.0, -122.5], [59.0, -133.0], [61.0, -146.0], [58.0, -152.0], [54.0, -135.0]]],
+  "tell": ["carved cedar totem poles", "wood stacked by the house", "dark conifer shores"],
+  "yard": [{"kind": "woodPile", "w": 4}, {"kind": "picnicTable", "w": 1}, {"kind": "totemPole", "w": 0.4}],
+  "sources": ["https://en.wikipedia.org/wiki/Totem_pole"],
+  "local": {
+    "park": [{"kind": "totemPole", "w": 1}, {"kind": "bench", "w": 3}, {"kind": "picnicTable", "w": 2}],
+    "yard": [{"kind": "totemPole", "w": 0.4}, {"kind": "woodPile", "w": 4}]
+  }
+}

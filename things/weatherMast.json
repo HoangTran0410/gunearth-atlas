@@ -1,0 +1,18 @@
+{
+  "id": "weatherMast",
+  "name": "Weather mast",
+  "vi": "Cột đo thời tiết",
+  "group": "yard",
+  "size": [
+    2.4,
+    2.4,
+    3.4
+  ],
+  "colors": [
+    "#c2c8cc",
+    "#c0392b"
+  ],
+  "look": "thin mast with wind cups, an arrow and a red lamp",
+  "above": "cross of arms with cups and guy wires",
+  "rank": 2
+}

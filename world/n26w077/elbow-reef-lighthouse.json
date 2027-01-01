@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "elbow-reef-lighthouse",
+  "name": "Elbow Reef Lighthouse, Hope Town",
+  "facts": {"en": ["The striped tower was built in the early 1860s.", "It is one of the last lighthouses in the world still worked by hand.", "Keepers wind a clockwork and burn kerosene to make the light."], "vi": ["Ngọn tháp sọc được xây vào đầu những năm 1860.", "Đây là một trong những hải đăng cuối cùng trên thế giới còn vận hành bằng tay.", "Người gác đèn lên dây cót và đốt dầu hỏa để tạo ánh sáng."]},
+  "size": [15, 15],
+  "height": 27,
+  "colors": {"red": "#c5352c", "white": "#f3f0e8", "rail": "#8e2a24", "door": "#3a2a22"},
+  "parts": [
+    {"t":"cyl","at":[0,0,0],"r":5.2,"h":1.2,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,1.2],"r":4.1,"r2":3.82,"h":4.1,"color":"$red","mat":"plain","sides":16},
+    {"t":"cyl","at":[0,0,5.3],"r":3.82,"r2":3.54,"h":4.1,"color":"$white","mat":"plain","sides":16},
+    {"t":"cyl","at":[0,0,9.4],"r":3.54,"r2":3.26,"h":4.1,"color":"$red","mat":"plain","sides":16},
+    {"t":"cyl","at":[0,0,13.5],"r":3.26,"r2":2.98,"h":4.1,"color":"$white","mat":"plain","sides":16},
+    {"t":"cyl","at":[0,0,17.6],"r":2.98,"r2":2.7,"h":4.1,"color":"$red","mat":"plain","sides":16},
+    {"t":"cyl","at":[0,0,21.7],"r":3.19,"h":0.5,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,22.2],"r":2.97,"r2":2.97,"h":0.9,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,23.1],"r":2.2,"h":2.42,"color":"#3d5a6c","mat":"glass","sides":12},
+    {"t":"dome","at":[0,0,25.52],"r":2.46,"h":1.76,"color":"$red"},
+    {"t":"cyl","at":[0,0,27.28],"r":0.18,"h":1.2,"color":"$rail","sides":6},
+    {"t":"box","at":[0,3.9,1.2],"size":[1.4,0.8,2.4],"color":"$door"}
+  ]
+}

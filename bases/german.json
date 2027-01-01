@@ -30,7 +30,8 @@
   },
   "local": {
     "street": [{"kind": "pretzelCart", "w": 2}, {"kind": "flowerBarrow", "w": 1}],
-    "market": ["pretzelCart", "flowerBarrow", "hotDogStand"],
-    "lamp": {"kind": "lanternPost", "share": 0.55}
+    "market": ["pretzelCart","flowerBarrow","hotDogStand"],
+    "lamp": {"kind": "lanternPost", "share": 0.55},
+    "park": [{"kind": "maypole", "w": 0.5}, {"kind": "bench", "w": 4}]
   }
 }

@@ -1,0 +1,13 @@
+{"format":1,"id":"minar-e-pakistan","name":"Minar-e-Pakistan","note":"Tall tapering white tower rising out of a flower of petals on a star-shaped base, small dome on top","facts":{"en":["It marks where the Lahore Resolution for a separate Muslim homeland was passed in 1940.","It was completed in 1968 and stands about 70 metres tall.","Its base opens like the petals of a flower."],"vi":["Tháp đánh dấu nơi thông qua Nghị quyết Lahore năm 1940 đòi một quê hương riêng cho người Hồi giáo.","Tháp hoàn thành năm 1968, cao khoảng 70 mét.","Phần đế xòe ra như những cánh hoa."]},"size":[60,57],"height":70.4,"colors":{"white":"#eee9dc","stone":"#b9ad97","dark":"#6a5f50","metal":"#b8c2c6"},
+"parts":[
+{"t":"poly","at":[0,0,0],"pts":[[30,0],[20.9,6.8],[24.3,17.6],[12.9,17.8],[9.3,28.5],[0,22],[-9.3,28.5],[-12.9,17.8],[-24.3,17.6],[-20.9,6.8],[-30,0],[-20.9,-6.8],[-24.3,-17.6],[-12.9,-17.8],[-9.3,-28.5],[0,-22],[9.3,-28.5],[12.9,-17.8],[24.3,-17.6],[20.9,-6.8]],"h":4,"color":"$stone","mat":"stone"},
+{"t":"cyl","at":[0,0,4],"r":17,"h":4,"color":"$white","sides":10,"mat":"stone"},
+{"t":"group","repeat":{"ring":8},"parts":[{"t":"slab","at":[0,12,8],"pts":[[-4.6,0],[-4,7],[0,14],[4,7],[4.6,0]],"d":2.4,"color":"$white"}]},
+{"t":"cyl","at":[0,0,8],"r":9,"h":12,"color":"$white","r2":6.5,"sides":10},
+{"t":"cyl","at":[0,0,20],"r":5.6,"h":38,"color":"$white","r2":3.6,"sides":10,"mat":"stone"},
+{"t":"group","repeat":{"ring":10},"parts":[{"t":"beam","a":[5.6,0,20],"b":[3.6,0,58],"w":1,"color":"$stone"}]},
+{"t":"cyl","at":[0,0,58],"r":5.4,"h":1.4,"color":"$stone","sides":10},
+{"t":"cyl","at":[0,0,59.4],"r":3,"h":4.6,"color":"$dark","sides":10},
+{"t":"dome","at":[0,0,64],"r":3.6,"h":4.4,"color":"$metal","kind":"bell","sides":12,"mat":"metal"},
+{"t":"cyl","at":[0,0,68],"r":0.3,"h":2.4,"color":"$dark","r2":0.1}
+]}

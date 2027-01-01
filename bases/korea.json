@@ -49,8 +49,9 @@
   },
   "local": {
     "street": [{"kind": "pojangmacha", "w": 3}, {"kind": "sortingBins", "w": 2}],
-    "park": [{"kind": "exerciseBars", "w": 1}],
+    "park": [{"kind": "exerciseBars", "w": 1}, {"kind": "jangseung", "w": 1}, {"kind": "bench", "w": 3}],
     "market": ["pojangmacha"],
-    "drop": ["trashCan"]
+    "drop": ["trashCan"],
+    "yard": [{"kind": "onggiTerrace", "w": 2}, {"kind": "woodPile", "w": 2}]
   }
 }

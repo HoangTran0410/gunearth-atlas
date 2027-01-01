@@ -1,0 +1,23 @@
+{"format":1,"id":"monte-carlo-casino","name":"Casino de Monte-Carlo","facts":{"en":["The casino opened in this spot in the 1860s, and the building was enlarged many times.","Charles Garnier, architect of the Paris Opera, designed its opera hall.","Citizens of Monaco are not allowed to gamble there."],"vi":["Sòng bạc mở cửa tại đây từ những năm 1860 và tòa nhà được mở rộng nhiều lần.","Charles Garnier, kiến trúc sư Nhà hát Opera Paris, thiết kế khán phòng opera.","Công dân Monaco không được phép đánh bạc ở đây."]},"size":[72,36],"height":37,"colors":{"cream":"#efe4c8","trim":"#d9c394","copper":"#6fa595","gold":"#d9ab3c","glass":"#5d7482"},
+"parts":[
+{"t":"box","at":[0,-4,0],"size":[60,30,15],"color":"$cream","mat":"windows"},
+{"t":"box","at":[0,-4,15],"size":[61,31,1],"color":"$trim","mat":"stone"},
+{"t":"roof","at":[0,-4,16],"size":[58,28],"h":6,"kind":"hip","mat":"metal","color":"$copper"},
+{"t":"box","at":[0,8,0],"size":[24,10,17],"color":"$cream","mat":"windows"},
+{"t":"arch","at":[0,14.5,0],"size":[22,3,9],"open":[5,7],"count":3,"color":"$trim","mat":"stone"},
+{"t":"slab","pts":[[-9,17],[9,17],[8,21],[3,25],[-3,25],[-8,21]],"d":3,"at":[0,11.5,0],"color":"$trim","mat":"stone"},
+{"t":"cyl","at":[0,13.2,19],"r":2,"h":0.6,"sides":12,"color":"$gold","mat":"gold"},
+{"t":"box","at":[-15,10,0],"size":[8,8,23],"color":"$cream","mat":"windows"},
+{"t":"box","at":[-15,10,23],"size":[9,9,1],"color":"$trim","mat":"stone"},
+{"t":"cyl","at":[-15,10,24],"r":3.2,"h":4,"sides":8,"color":"$cream","mat":"windows"},
+{"t":"dome","at":[-15,10,28],"r":3.8,"h":6,"kind":"bell","sides":8,"color":"$copper","mat":"metal"},
+{"t":"cyl","at":[-15,10,33.5],"r":0.35,"h":3.5,"sides":5,"color":"$gold","mat":"gold"},
+{"t":"box","at":[15,10,0],"size":[8,8,23],"color":"$cream","mat":"windows"},
+{"t":"box","at":[15,10,23],"size":[9,9,1],"color":"$trim","mat":"stone"},
+{"t":"cyl","at":[15,10,24],"r":3.2,"h":4,"sides":8,"color":"$cream","mat":"windows"},
+{"t":"dome","at":[15,10,28],"r":3.8,"h":6,"kind":"bell","sides":8,"color":"$copper","mat":"metal"},
+{"t":"cyl","at":[15,10,33.5],"r":0.35,"h":3.5,"sides":5,"color":"$gold","mat":"gold"},
+{"t":"box","at":[32,-4,0],"size":[8,24,11],"mirror":"x","color":"$cream","mat":"windows"},
+{"t":"dome","at":[32,-4,11],"r":4,"h":4,"mirror":"x","sides":10,"color":"$copper","mat":"metal"},
+{"t":"dome","at":[0,-10,20],"r":8,"h":6,"sides":4,"color":"$copper","mat":"metal"}
+]}

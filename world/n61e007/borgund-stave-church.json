@@ -1,0 +1,21 @@
+{"format":1,"id":"borgund-stave-church","name":"Borgund Stave Church","facts":{"en":["It was built around 1200.","It is one of the best preserved of the Norwegian stave churches.","The tar on its wood protects it from the weather."],"vi":["Nhà thờ được dựng vào khoảng năm 1200.","Đây là một trong những nhà thờ cột gỗ còn nguyên vẹn nhất ở Na Uy.","Lớp hắc ín trên gỗ giúp công trình chống chọi mưa nắng."]},"size":[18,14],"height":19,"colors":{"wood":"#8a5630","shingle":"#5e4230","dark":"#2c1e14","stone":"#8c857a"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[15,12,0.6],"color":"$stone","mat":"stone"},
+{"t":"box","at":[0,0,0.6],"size":[15,12,2.4],"color":"$wood","mat":"wood"},
+{"t":"roof","at":[0,0,3],"size":[16.6,13.6],"h":3,"kind":"hip","ridge":0.5,"color":"$shingle","mat":"tiles"},
+{"t":"box","at":[0,0,3],"size":[11,8.4,3.4],"color":"$wood","mat":"wood"},
+{"t":"roof","at":[0,0,6.4],"size":[12.6,10],"h":4.4,"kind":"gable","gable":"$wood","color":"$shingle","mat":"tiles"},
+{"t":"box","at":[0,0,9],"size":[6,4.4,2],"color":"$wood","mat":"wood"},
+{"t":"roof","at":[0,0,11],"size":[7.6,6],"h":3,"kind":"gable","gable":"$wood","color":"$shingle","mat":"tiles"},
+{"t":"box","at":[0,0,12.5],"size":[2.4,2.4,3],"color":"$wood","mat":"wood"},
+{"t":"roof","at":[0,0,15.5],"size":[3.4,3.4],"h":1.4,"kind":"pyramid","color":"$shingle","mat":"tiles"},
+{"t":"cyl","at":[0,0,16.4],"r":0.7,"h":2.6,"r2":0.05,"sides":6,"color":"$dark","mat":"wood"},
+{"t":"cyl","at":[8,0,0],"r":2.6,"h":3.6,"sides":8,"color":"$wood","mat":"wood"},
+{"t":"cyl","at":[8,0,3.6],"r":3,"h":2.6,"r2":0.2,"sides":8,"color":"$shingle","mat":"tiles"},
+{"t":"box","at":[-8,0,0.6],"size":[2.6,3.4,2.8],"color":"$wood","mat":"wood"},
+{"t":"roof","at":[-8,0,3.4],"size":[3.4,4.2],"h":2,"kind":"gable","gable":"$wood","mat":"tiles","color":"$shingle"},
+{"t":"tube","path":[[6.2,0,10.6],[7.4,0,11.4],[7.6,0,12.6],[8.4,0,12.8]],"r":[0.3,0.26,0.2,0.05],"sides":5,"color":"$dark"},
+{"t":"tube","path":[[-6.2,0,10.6],[-7.4,0,11.4],[-7.6,0,12.6],[-8.4,0,12.8]],"r":[0.3,0.26,0.2,0.05],"sides":5,"color":"$dark"},
+{"t":"tube","path":[[3.6,0,14],[4.8,0,14.8],[5,0,16],[5.8,0,16.2]],"r":[0.3,0.26,0.2,0.05],"sides":5,"color":"$dark"},
+{"t":"tube","path":[[-3.6,0,14],[-4.8,0,14.8],[-5,0,16],[-5.8,0,16.2]],"r":[0.3,0.26,0.2,0.05],"sides":5,"color":"$dark"}
+]}

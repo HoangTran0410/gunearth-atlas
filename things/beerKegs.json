@@ -1,0 +1,17 @@
+{
+  "id": "beerKegs",
+  "name": "Beer kegs",
+  "vi": "Thùng bia",
+  "group": "street",
+  "size": [
+    1.8,
+    1,
+    1.2
+  ],
+  "colors": [
+    "#c2c8cc"
+  ],
+  "look": "steel beer kegs stacked two high",
+  "above": "steel discs in two rows",
+  "rank": 2
+}

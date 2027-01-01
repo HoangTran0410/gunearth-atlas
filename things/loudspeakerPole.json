@@ -1,0 +1,17 @@
+{
+  "id": "loudspeakerPole",
+  "name": "Loudspeaker pole",
+  "vi": "Loa phường",
+  "group": "street",
+  "size": [
+    1.4,
+    1.4,
+    4.2
+  ],
+  "colors": [
+    "#b9c0c4"
+  ],
+  "look": "pole with three horn loudspeakers",
+  "above": "three grey horns round a post",
+  "rank": 2
+}

@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "lofotr-viking-longhouse",
+  "name": "Lofotr Viking Longhouse",
+  "facts": {
+    "en": [
+      "It is a full-size rebuilding of a chieftain's hall found at Borg.",
+      "At about 83 metres it matches the largest Viking-age house known in Norway.",
+      "Inside, guides in period dress cook, craft and tell sagas."
+    ],
+    "vi": [
+      "Đây là bản dựng lại đúng cỡ sảnh đường của một thủ lĩnh, khai quật ở Borg.",
+      "Dài khoảng 83 mét, bằng ngôi nhà thời Viking lớn nhất từng thấy ở Na Uy.",
+      "Bên trong, hướng dẫn viên mặc đồ xưa nấu ăn, làm nghề và kể chuyện saga."
+    ]
+  },
+  "size": [
+    85,
+    17.5
+  ],
+  "height": 10.4,
+  "colors": {
+    "walls": "#8a6540",
+    "roofing": "#5f5240",
+    "beam": "#c09a66"
+  },
+  "parts": [
+    {"t": "poly", "at": [0, 0, 0], "pts": [[-41.5, -4.4], [-30, -6], [-15, -6.9], [0, -7.2], [15, -6.9], [30, -6], [41.5, -4.4], [41.5, 4.4], [30, 6], [15, 6.9], [0, 7.2], [-15, 6.9], [-30, 6], [-41.5, 4.4]], "h": 2.4, "color": "$walls", "mat": "wood"},
+    {"t": "mesh", "verts": [[-41.5, -5, 2.2], [-41.5, 0, 9], [-41.5, 5, 2.2], [-30, -6.6, 2.2], [-30, 0, 8.4], [-30, 6.6, 2.2], [-15, -7.6, 2.2], [-15, 0, 8], [-15, 7.6, 2.2], [0, -8, 2.2], [0, 0, 7.8], [0, 8, 2.2], [15, -7.6, 2.2], [15, 0, 8], [15, 7.6, 2.2], [30, -6.6, 2.2], [30, 0, 8.4], [30, 6.6, 2.2], [41.5, -5, 2.2], [41.5, 0, 9], [41.5, 5, 2.2]], "faces": [[2, 1, 4, 5], [3, 4, 1, 0], [5, 4, 7, 8], [6, 7, 4, 3], [8, 7, 10, 11], [9, 10, 7, 6], [11, 10, 13, 14], [12, 13, 10, 9], [14, 13, 16, 17], [15, 16, 13, 12], [17, 16, 19, 20], [18, 19, 16, 15], [0, 1, 2], [20, 19, 18]], "color": "$roofing", "mat": "wood"},
+    {"t": "beam", "a": [-41.5, -2.2, 6], "b": [-41.5, 1.6, 10.4], "w": 0.45, "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [-41.5, 2.2, 6], "b": [-41.5, -1.6, 10.4], "w": 0.45, "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [41.5, -2.2, 6], "b": [41.5, 1.6, 10.4], "w": 0.45, "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [41.5, 2.2, 6], "b": [41.5, -1.6, 10.4], "w": 0.45, "color": "$beam", "mat": "wood"},
+    {"t": "box", "at": [-18, 7.1, 0], "size": [2.2, 0.5, 2.6], "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "box", "at": [14, 7.1, 0], "size": [2.2, 0.5, 2.6], "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [-30, 8.6, 0], "b": [-30, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [-20, 8.6, 0], "b": [-20, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [-10, 8.6, 0], "b": [-10, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [0, 8.6, 0], "b": [0, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [10, 8.6, 0], "b": [10, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [20, 8.6, 0], "b": [20, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "beam", "a": [30, 8.6, 0], "b": [30, 6.4, 3.6], "w": 0.4, "mirror": "y", "color": "$beam", "mat": "wood"},
+    {"t": "box", "at": [-10, 0, 7.2], "size": [2.4, 1.6, 1.4], "color": "$beam", "mat": "wood"},
+    {"t": "box", "at": [10, 0, 7.2], "size": [2.4, 1.6, 1.4], "color": "$beam", "mat": "wood"}
+  ]
+}

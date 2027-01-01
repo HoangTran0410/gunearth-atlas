@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "la-mano-punta-del-este",
+  "name": "La Mano (The Hand), Punta del Este",
+  "facts": {"en": ["Chilean artist Mario Irarrázabal made the sculpture in 1982.", "It shows the fingers of a drowning man rising from the sand.", "It is on Brava Beach and is a symbol of Punta del Este."], "vi": ["Nghệ sĩ người Chile Mario Irarrázabal tạc tác phẩm này năm 1982.", "Tượng thể hiện những ngón tay của người đuối nước nhô lên khỏi cát.", "Tượng nằm ở bãi biển Brava và là biểu tượng của Punta del Este."]},
+  "size": [12, 8],
+  "height": 3.7,
+  "colors": {"skin": "#b7a78b", "crease": "#8d7f68", "nail": "#d8ccb2", "sand": "#dcc795"},
+  "parts": [
+    {"t":"poly","at":[0,0,0],"pts":[[5.6,0.0],[5.17,1.38],[3.96,2.55],[2.14,3.33],[0.0,3.6],[-2.14,3.33],[-3.96,2.55],[-5.17,1.38],[-5.6,0.0],[-5.17,-1.38],[-3.96,-2.55],[-2.14,-3.33],[-0.0,-3.6],[2.14,-3.33],[3.96,-2.55],[5.17,-1.38]],"h":0.15,"color":"$sand"},
+    {"t":"tube","path":[[-3.6,0.8,0],[-3.92,0.8,0.95],[-4.23,1.05,1.56],[-4.37,1.5,1.58]],"r":[0.6669999999999999,0.58,0.5916,0.4755999999999999],"sides":8,"smooth":3,"color":"$skin"},
+    {"t":"tube","path":[[-3.92,0.79,0.89],[-3.9,0.8,1.03]],"r":0.6206,"sides":8,"smooth":1,"color":"$crease"},
+    {"t":"dome","at":[-4.37,1.5,1.58],"r":0.48,"h":0.36,"color":"$nail"},
+    {"t":"tube","path":[[-1.8,-0.3,0],[-1.92,-0.3,1.45],[-2.04,-0.05,2.38],[-2.1,0.4,2.6]],"r":[0.6325,0.55,0.561,0.451],"sides":8,"smooth":3,"color":"$skin"},
+    {"t":"tube","path":[[-1.92,-0.31,1.39],[-1.9,-0.3,1.53]],"r":0.5885000000000001,"sides":8,"smooth":1,"color":"$crease"},
+    {"t":"dome","at":[-2.1,0.4,2.6],"r":0.45,"h":0.34,"color":"$nail"},
+    {"t":"tube","path":[[0,-0.5,0],[0.0,-0.5,1.7],[0.0,-0.25,2.79],[0.0,0.2,3.09]],"r":[0.644,0.56,0.5712,0.4592],"sides":8,"smooth":3,"color":"$skin"},
+    {"t":"tube","path":[[0.0,-0.51,1.64],[0.02,-0.5,1.78]],"r":0.5992000000000001,"sides":8,"smooth":1,"color":"$crease"},
+    {"t":"dome","at":[0.0,0.2,3.09],"r":0.46,"h":0.35,"color":"$nail"},
+    {"t":"tube","path":[[1.8,-0.3,0],[1.91,-0.3,1.5],[2.01,-0.05,2.46],[2.06,0.4,2.7]],"r":[0.621,0.54,0.5508000000000001,0.4428],"sides":8,"smooth":3,"color":"$skin"},
+    {"t":"tube","path":[[1.91,-0.31,1.44],[1.93,-0.3,1.58]],"r":0.5778000000000001,"sides":8,"smooth":1,"color":"$crease"},
+    {"t":"dome","at":[2.06,0.4,2.7],"r":0.44,"h":0.33,"color":"$nail"},
+    {"t":"tube","path":[[3.4,0.2,0],[3.59,0.2,1.15],[3.79,0.45,1.89],[3.87,0.9,2.04]],"r":[0.5519999999999999,0.48,0.4896,0.39359999999999995],"sides":8,"smooth":3,"color":"$skin"},
+    {"t":"tube","path":[[3.59,0.19,1.09],[3.61,0.2,1.23]],"r":0.5136000000000001,"sides":8,"smooth":1,"color":"$crease"},
+    {"t":"dome","at":[3.87,0.9,2.04],"r":0.39,"h":0.3,"color":"$nail"}
+  ]
+}

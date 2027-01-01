@@ -1,0 +1,17 @@
+{
+  "id": "whaleBones",
+  "name": "Whale bones",
+  "vi": "Cổng xương cá voi",
+  "group": "yard",
+  "size": [
+    4,
+    0.8,
+    3
+  ],
+  "colors": [
+    "#e8e2cf"
+  ],
+  "look": "two whale jaw bones set up as an arch",
+  "above": "two curved pale bones meeting",
+  "rank": 2
+}

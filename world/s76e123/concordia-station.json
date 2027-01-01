@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "id": "concordia-station",
+  "name": "Concordia Station",
+  "facts": {
+    "en": [
+      "France and Italy run this station together on a high ice dome called Dome C.",
+      "In winter a crew of about a dozen is cut off for months in cold that can pass -80 C.",
+      "Space agencies study the crew to prepare for long trips to other planets."
+    ],
+    "vi": [
+      "Pháp và Ý cùng vận hành trạm này trên một vòm băng cao tên Dome C.",
+      "Mùa đông, khoảng chục người bị cô lập nhiều tháng trong cái lạnh có thể dưới -80 độ C.",
+      "Cơ quan vũ trụ theo dõi đội trạm để chuẩn bị cho những chuyến bay dài đến hành tinh khác."
+    ]
+  },
+  "size": [
+    48,
+    19
+  ],
+  "height": 22,
+  "colors": {
+    "white": "#e8ecee",
+    "orange": "#e0762c",
+    "dark": "#59616a"
+  },
+  "parts": [
+    {"t": "cyl", "at": [-14, 0, 4], "r": 9.2, "h": 10.5, "sides": 16, "storey": 3.5, "color": "$white", "mat": "windows"},
+    {"t": "cyl", "at": [-14, 0, 3.2], "r": 9.5, "h": 0.8, "sides": 16, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-14, 0, 14.5], "r": 9.6, "h": 0.9, "sides": 16, "color": "$orange", "mat": "metal"},
+    {"t": "cyl", "at": [-14, 0, 15.4], "r": 8, "h": 0.8, "sides": 16, "color": "$white", "mat": "plain"},
+    {"t": "cyl", "at": [-6.8, 0.0, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-10.399999999999999, 6.235382907247958, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-17.599999999999998, 6.235382907247959, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-21.2, 8.817456953860943e-16, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-17.6, -6.235382907247956, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-10.399999999999999, -6.235382907247958, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [14, 0, 4], "r": 9.2, "h": 10.5, "sides": 16, "storey": 3.5, "color": "$white", "mat": "windows"},
+    {"t": "cyl", "at": [14, 0, 3.2], "r": 9.5, "h": 0.8, "sides": 16, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [14, 0, 14.5], "r": 9.6, "h": 0.9, "sides": 16, "color": "$orange", "mat": "metal"},
+    {"t": "cyl", "at": [14, 0, 15.4], "r": 8, "h": 0.8, "sides": 16, "color": "$white", "mat": "plain"},
+    {"t": "cyl", "at": [21.2, 0.0, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [17.6, 6.235382907247958, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [10.400000000000002, 6.235382907247959, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [6.8, 8.817456953860943e-16, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [10.399999999999997, -6.235382907247956, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [17.6, -6.235382907247958, 0], "r": 0.7, "h": 3.4, "sides": 6, "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [0, 0, 7.5], "size": [10.5, 3.4, 3.4], "color": "$orange", "mat": "metal"},
+    {"t": "box", "at": [-14, 0, 16.2], "size": [4, 4, 2.4], "color": "$dark", "mat": "metal"},
+    {"t": "beam", "a": [14, 0, 16], "b": [14, 0, 22], "w": 0.6, "color": "$dark", "mat": "metal"},
+    {"t": "dome", "at": [17, -2, 16.2], "r": 2, "h": 2, "color": "$white"}
+  ]
+}

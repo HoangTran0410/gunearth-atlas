@@ -57,5 +57,9 @@
     "crops": [{"kind": "ricePaddy", "w": 8}, {"kind": "cornStalks", "w": 1}, {"kind": "banana", "w": 1}],
     "wild": [{"kind": "banana", "w": 2}, {"kind": "bamboo", "w": 2}, {"kind": "arecaPalm", "w": 1}],
     "pole": {"kind": "tangledPole", "w": 3}
+  },
+  "local": {
+    "street": [{"kind": "loudspeakerPole", "w": 1}, {"kind": "jossFurnace", "w": 0.4}, {"kind": "motorbike", "w": 6}, {"kind": "trashCan", "w": 2}],
+    "yard": [{"kind": "bambooFishTraps", "w": 0.6}, {"kind": "waterJar", "w": 4}, {"kind": "woodPile", "w": 3}]
   }
 }

@@ -1,3 +1,4 @@
 [
-{"id":"alexander-nevsky-sofia","name":"Alexander Nevsky Cathedral","vi":"Nhà thờ Alexander Nevsky","lat":42.695816,"lon":23.332802,"model":"alexander-nevsky-sofia","family":"family-domed-church","size":[71.6,55.7],"turn":189.5,"h":53,"wall":"#e8e0cc","roof":"#5a9a7c","look":"Gold central dome over cascading green copper domes, gilded bell tower","use":"worship"}
+{"id":"alexander-nevsky-sofia","name":"Alexander Nevsky Cathedral","vi":"Nhà thờ Alexander Nevsky","lat":42.695816,"lon":23.332802,"model":"alexander-nevsky-sofia","family":"family-domed-church","size":[71.6,55.7],"turn":189.5,"h":53,"wall":"#e8e0cc","roof":"#5a9a7c","look":"Gold central dome over cascading green copper domes, gilded bell tower","use":"worship"},
+{"id":"rila-monastery","name":"Rila Monastery","vi":"Tu viện Rila","lat":42.13344,"lon":23.34028,"model":"rila-monastery","size":[102,93],"turn":346,"h":25,"wall":"#e8e0d0","roof":"#a8503a","look":"Ring of tall arcaded wings with black-and-white arches around a court holding a striped domed church and a stone tower","use":"worship"}
 ]

@@ -1,0 +1,4 @@
+[
+{"id":"alyosha-murmansk","name":"Alyosha Monument","vi":"Tượng đài Alyosha ở Murmansk","lat":68.9931,"lon":33.0717,"model":"alyosha-murmansk","size":[30,22],"turn":0,"h":41,"wall":"#b7b4ad","roof":"#9d9a93","look":"A giant grey soldier in a long cape with a rifle on his back, on a low stone plinth on a hill","use":"civic"},
+{"id":"icebreaker-lenin","name":"Icebreaker Lenin","vi":"Tàu phá băng Lenin","lat":68.9747,"lon":33.0595,"model":"icebreaker-lenin","size":[134,27.6],"turn":2,"h":40,"wall":"#23272c","roof":"#b0362c","look":"A long black ship with a red bottom, white decks, a thick funnel and two masts, moored as a museum","use":"museum","bare":true}
+]

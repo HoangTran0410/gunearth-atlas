@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "bettys-hope-windmills",
+  "name": "Betty's Hope Sugar Mill",
+  "facts": {"en": ["Betty's Hope was one of the first large sugar plantations on Antigua, started in the 1650s.", "The estate had two wind-driven mills for crushing cane.", "One mill has been restored with sails."], "vi": ["Betty’s Hope là một trong những đồn điền mía lớn đầu tiên ở Antigua, lập từ thập niên 1650.", "Đồn điền có hai cối xay chạy bằng sức gió để ép mía.", "Một cối xay đã được phục dựng đủ cánh quạt."]},
+  "size": [36, 18],
+  "height": 19,
+  "colors": {"stone": "#c3a887", "stoned": "#a68c6e", "wood": "#7a5238", "woodd": "#5c3d2a", "sail": "#ece4d0", "dark": "#3a2e24"},
+  "parts": [
+    {"t":"cyl","at":[-10,0,0],"r":6,"r2":4.2,"h":10.5,"color":"$stone","mat":"stone","sides":14},
+    {"t":"cyl","at":[-10,0,10.5],"r":4.5,"h":0.6,"color":"$stoned","sides":14},
+    {"t":"box","at":[-10,5.4,0],"size":[2.4,0.8,3.2],"color":"$dark"},
+    {"t":"box","at":[-10,4.5,6],"size":[1.2,0.8,1.6],"color":"$dark"},
+    {"t":"cyl","at":[-10,0,11.1],"r":4.1,"r2":0.6,"h":3.6,"color":"$wood","mat":"wood","sides":10},
+    {"t":"beam","a":[-10,2.5,12],"b":[-10,5.2,12],"w":1,"color":"$woodd"},
+    {"t":"beam","a":[-10,5.2,12],"b":[-3.28,5.4,18.72],"w":0.45,"color":"$woodd"},
+    {"t":"slab","at":[-10,5.5,0],"pts":[[1.77,13.77],[6.72,18.72],[5.3,20.13],[0.35,15.18]],"d":0.15,"color":"$sail"},
+    {"t":"beam","a":[-10,5.2,12],"b":[-16.72,5.4,18.72],"w":0.45,"color":"$woodd"},
+    {"t":"slab","at":[-10,5.5,0],"pts":[[-1.77,13.77],[-6.72,18.72],[-8.13,17.3],[-3.18,12.35]],"d":0.15,"color":"$sail"},
+    {"t":"beam","a":[-10,5.2,12],"b":[-16.72,5.4,5.28],"w":0.45,"color":"$woodd"},
+    {"t":"slab","at":[-10,5.5,0],"pts":[[-1.77,10.23],[-6.72,5.28],[-5.3,3.87],[-0.35,8.82]],"d":0.15,"color":"$sail"},
+    {"t":"beam","a":[-10,5.2,12],"b":[-3.28,5.4,5.28],"w":0.45,"color":"$woodd"},
+    {"t":"slab","at":[-10,5.5,0],"pts":[[1.77,10.23],[6.72,5.28],[8.13,6.7],[3.18,11.65]],"d":0.15,"color":"$sail"},
+    {"t":"beam","a":[-10,-2,11.5],"b":[-10,-11,0.4],"w":0.5,"color":"$woodd"},
+    {"t":"cyl","at":[10,0,0],"r":6,"r2":4.2,"h":10.5,"color":"$stone","mat":"stone","sides":14},
+    {"t":"cyl","at":[10,0,10.5],"r":4.5,"h":0.6,"color":"$stoned","sides":14},
+    {"t":"box","at":[10,5.4,0],"size":[2.4,0.8,3.2],"color":"$dark"},
+    {"t":"box","at":[10,4.5,6],"size":[1.2,0.8,1.6],"color":"$dark"}
+  ]
+}

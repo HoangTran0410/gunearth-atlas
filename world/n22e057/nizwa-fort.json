@@ -1,0 +1,17 @@
+{"format":1,"id":"nizwa-fort","name":"Nizwa Fort","note":"Huge round sand-coloured drum tower with a toothed parapet beside a square walled keep","facts":{"en":["Its great round tower is about 36 metres across.","The tower was built in the 17th century to withstand cannon fire.","It guarded a crossing of caravan routes in inner Oman."],"vi":["Tháp tròn lớn của pháo đài rộng khoảng 36 mét.","Tháp được xây vào thế kỷ 17 để chịu được đạn đại bác.","Pháo đài canh giữ ngã đường của các đoàn buôn trong nội địa Oman."]},"size":[75.7,36],"height":30,"colors":{"sand":"#cda877","shade":"#b08c5e","dark":"#5b4330","light":"#dfc398"},
+"parts":[
+{"t":"cyl","at":[8,0,0],"r":18,"h":26,"color":"$sand","r2":17,"sides":28,"mat":"stone"},
+{"t":"cyl","at":[8,0,26],"r":17.4,"h":0.6,"color":"$light","sides":28},
+{"t":"group","at":[8,0,26.6],"parts":[{"t":"group","repeat":{"ring":24},"parts":[{"t":"box","at":[16.6,0,0],"size":[1.2,2.6,3.4],"color":"$sand"}]}]},
+{"t":"cyl","at":[8,0,26.6],"r":6,"h":2.4,"color":"$shade","sides":12},
+{"t":"slab","at":[-2,14.239382009062048,17],"pts":[[-0.7,0],[-0.7,1.7],[-0.65,1.97],[-0.49,2.19],[-0.27,2.35],[0,2.4],[0.27,2.35],[0.49,2.19],[0.65,1.97],[0.7,1.7],[0.7,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[3,16.666133324799723,17],"pts":[[-0.7,0],[-0.7,1.7],[-0.65,1.97],[-0.49,2.19],[-0.27,2.35],[0,2.4],[0.27,2.35],[0.49,2.19],[0.65,1.97],[0.7,1.7],[0.7,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[8,17.4,17],"pts":[[-0.7,0],[-0.7,1.7],[-0.65,1.97],[-0.49,2.19],[-0.27,2.35],[0,2.4],[0.27,2.35],[0.49,2.19],[0.65,1.97],[0.7,1.7],[0.7,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[13,16.666133324799723,17],"pts":[[-0.7,0],[-0.7,1.7],[-0.65,1.97],[-0.49,2.19],[-0.27,2.35],[0,2.4],[0.27,2.35],[0.49,2.19],[0.65,1.97],[0.7,1.7],[0.7,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[18,14.239382009062048,17],"pts":[[-0.7,0],[-0.7,1.7],[-0.65,1.97],[-0.49,2.19],[-0.27,2.35],[0,2.4],[0.27,2.35],[0.49,2.19],[0.65,1.97],[0.7,1.7],[0.7,0]],"d":0.4,"color":"$dark"},
+{"t":"box","at":[-22,2,0],"size":[24,30,15],"color":"$sand","mat":"stone","top":"$light"},
+{"t":"group","at":[-22,16.4,15],"repeat":{"grid":[6,1],"step":[4.4,1]},"parts":[{"t":"box","at":[0,0,0],"size":[2.2,1.2,2],"color":"$sand"}]},
+{"t":"group","at":[-33.4,2,15],"repeat":{"grid":[1,7],"step":[1,4.4]},"parts":[{"t":"box","at":[0,0,0],"size":[1.2,2.2,2],"color":"$sand"}]},
+{"t":"slab","at":[-22,17.1,0],"pts":[[-2.5,0],[-2.5,4],[-2.12,5.38],[-1.12,6.38],[0,7],[1.13,6.38],[2.13,5.38],[2.5,4],[2.5,0]],"d":0.4,"color":"$dark"},
+{"t":"cyl","at":[-33,-13,0],"r":5,"h":19,"color":"$shade","sides":14,"mat":"stone"}
+]}

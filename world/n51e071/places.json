@@ -1,3 +1,4 @@
 [
-{"id":"bayterek","name":"Baiterek Tower","vi":"Tháp Baiterek","lat":51.128286,"lon":71.430457,"model":"bayterek","size":[21.7,21.6],"turn":14,"h":97,"wall":"#f0f0f0","roof":"#d9a62e","open":true,"look":"White lattice trunk holding a golden glass sphere like an egg in a tree.","use":"museum"}
+{"id":"bayterek","name":"Baiterek Tower","vi":"Tháp Baiterek","lat":51.128286,"lon":71.430457,"model":"bayterek","size":[21.7,21.6],"turn":14,"h":97,"wall":"#f0f0f0","roof":"#d9a62e","open":true,"look":"White lattice trunk holding a golden glass sphere like an egg in a tree.","use":"museum"},
+{"id":"khan-shatyr","name":"Khan Shatyr","vi":"Lều Khan Shatyr","lat":51.1326,"lon":71.404,"model":"khan-shatyr","size":[200.7,164.9],"turn":0,"h":150.3,"wall":"#dfe6e6","roof":"#eef2f2","look":"Giant leaning see-through tent held up by one mast, a shopping centre inside","use":"civic"}
 ]

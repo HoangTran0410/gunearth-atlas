@@ -1,0 +1,18 @@
+{"format":1,"id":"maidens-tower-istanbul","name":"Maiden's Tower, Istanbul","note":"Little white tower with a grey cupola on a tiny islet with a low walled platform","facts":{"en":["It stands on a small islet at the southern mouth of the Bosphorus.","Over the centuries it served as a customs post, lighthouse and quarantine station.","The tower seen today dates mostly from the 18th and 19th centuries."],"vi":["Tháp nằm trên một đảo nhỏ ở cửa phía nam eo Bosphorus.","Qua nhiều thế kỷ tháp từng là trạm thuế, hải đăng và trạm cách ly.","Dáng tháp ngày nay chủ yếu có từ thế kỷ 18 và 19."]},"size":[44,24],"height":23,"colors":{"white":"#eee6d6","rock":"#a99f8c","lead":"#7f8b92","red":"#a9503c","dark":"#4a4038"},
+"parts":[
+{"t":"poly","at":[0,0,0],"pts":[[-22,-6],[-12,-12],[14,-11],[22,-2],[18,9],[-4,12],[-19,7]],"h":3,"color":"$rock","mat":"stone"},
+{"t":"box","at":[7,0,3],"size":[20,13,5],"color":"$white","mat":"stone"},
+{"t":"roof","at":[7,0,8],"size":[21,14],"h":3,"kind":"hip","color":"$red","mat":"tiles"},
+{"t":"box","at":[-9,0,3],"size":[9,9,9],"color":"$white","mat":"stone"},
+{"t":"cyl","at":[-9,0,12],"r":5.2,"h":0.8,"color":"$rock","sides":8},
+{"t":"cyl","at":[-9,0,12.8],"r":3.6,"h":4,"color":"$white","sides":8},
+{"t":"cyl","at":[-9,0,16.8],"r":4.2,"h":0.5,"color":"$rock","sides":8},
+{"t":"dome","at":[-9,0,17.3],"r":3.2,"h":3.4,"color":"$lead","sides":8,"mat":"metal"},
+{"t":"cyl","at":[-9,0,20.5],"r":0.2,"h":2.5,"color":"$dark","r2":0.1},
+{"t":"slab","at":[-11,4.6,5],"pts":[[-0.6,0],[-0.6,2],[-0.55,2.23],[-0.42,2.42],[-0.23,2.55],[0,2.6],[0.23,2.55],[0.42,2.42],[0.55,2.23],[0.6,2],[0.6,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[-7,4.6,5],"pts":[[-0.6,0],[-0.6,2],[-0.55,2.23],[-0.42,2.42],[-0.23,2.55],[0,2.6],[0.23,2.55],[0.42,2.42],[0.55,2.23],[0.6,2],[0.6,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[-9,3.6,13.4],"pts":[[-0.6,0],[-0.6,1.8],[-0.55,2.03],[-0.42,2.22],[-0.23,2.35],[0,2.4],[0.23,2.35],[0.42,2.22],[0.55,2.03],[0.6,1.8],[0.6,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[2,6.6,3.5],"pts":[[-0.8,0],[-0.8,2.2],[-0.74,2.51],[-0.57,2.77],[-0.31,2.94],[0,3],[0.31,2.94],[0.57,2.77],[0.74,2.51],[0.8,2.2],[0.8,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[7,6.6,3.5],"pts":[[-0.8,0],[-0.8,2.2],[-0.74,2.51],[-0.57,2.77],[-0.31,2.94],[0,3],[0.31,2.94],[0.57,2.77],[0.74,2.51],[0.8,2.2],[0.8,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[12,6.6,3.5],"pts":[[-0.8,0],[-0.8,2.2],[-0.74,2.51],[-0.57,2.77],[-0.31,2.94],[0,3],[0.31,2.94],[0.57,2.77],[0.74,2.51],[0.8,2.2],[0.8,0]],"d":0.4,"color":"$dark"}
+]}

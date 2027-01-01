@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "djoser-pyramid",
+  "name": "Step Pyramid of Djoser",
+  "facts": {"en":["It was built at Saqqara in the 27th century BC for King Djoser.","It is the oldest of the great Egyptian pyramids.","Six flat tombs of decreasing size are stacked to make about 60 m.","The architect credited with it is Imhotep."],"vi":["Công trình được xây ở Saqqara vào thế kỷ 27 trước Công nguyên cho vua Djoser.","Đây là kim tự tháp lớn cổ nhất Ai Cập.","Sáu tầng mộ phẳng nhỏ dần chồng lên nhau, cao khoảng 60 m.","Kiến trúc sư được ghi công là Imhotep."]},
+  "size": [121,127],
+  "height": 62.5,
+  "colors": {"sand":"#c9a872","light":"#d8ba86","deep":"#a8895a"},
+  "parts": [
+    {"t":"box","at":[0,0,0],"size":[121,109,11.5],"color":"$sand","taper":[0.9421487603305785,0.9357798165137615],"mat":"stone","top":"#c6a878"},
+    {"t":"box","at":[0,0,11.5],"size":[104,92,10.2],"color":"$light","taper":[0.9326923076923077,0.9239130434782609],"mat":"stone","top":"#c6a878"},
+    {"t":"box","at":[0,0,21.7],"size":[87,75,10.2],"color":"$sand","taper":[0.9195402298850575,0.9066666666666666],"mat":"stone","top":"#c6a878"},
+    {"t":"box","at":[0,0,31.9],"size":[72,60,10.2],"color":"$light","taper":[0.9027777777777778,0.8833333333333333],"mat":"stone","top":"#c6a878"},
+    {"t":"box","at":[0,0,42.099999999999994],"size":[57,45,10.2],"color":"$sand","taper":[0.8771929824561403,0.8444444444444444],"mat":"stone","top":"#c6a878"},
+    {"t":"box","at":[0,0,52.3],"size":[43,31,10.2],"color":"$light","taper":[0.8372093023255814,0.7741935483870968],"mat":"stone","top":"#c6a878"},
+    {"t":"box","at":[0,-59,0],"size":[14,9,4],"color":"$deep"},
+    {"t":"box","at":[0,-60,4],"size":[8,6,2],"color":"$sand"}
+  ]
+}

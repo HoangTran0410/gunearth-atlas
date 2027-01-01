@@ -1,0 +1,16 @@
+{"format":1,"id":"yasawi-mausoleum","name":"Mausoleum of Khoja Ahmed Yasawi","note":"Vast brick block with a giant arched portal between two round towers and turquoise ribbed domes","facts":{"en":["Timur ordered it in the late 14th century over the grave of a Sufi poet.","The front portal was left unfinished when Timur died.","It stands in the city of Turkistan in Kazakhstan."],"vi":["Timur cho xây cuối thế kỷ 14 trên mộ một nhà thơ Sufi.","Cổng vòm mặt trước còn dang dở khi Timur qua đời.","Lăng nằm ở thành phố Turkistan, Kazakhstan."]},"size":[52.6,65],"height":39,"colors":{"brick":"#caa074","shade":"#a67c52","blue":"#2e9db3","dark":"#4e3826","deep":"#1f6f86"},
+"parts":[
+{"t":"box","at":[0,-6,0],"size":[46,52,18],"color":"$brick","mat":"brick","top":"$shade"},
+{"t":"box","at":[0,-6,17],"size":[47,53,1.4],"color":"$deep","top":"$shade"},
+{"t":"box","at":[0,22,0],"size":[36,9,34],"color":"$brick","mat":"brick"},
+{"t":"slab","at":[0,26.8,0],"pts":[[-9,0],[-9,18.2],[-7.65,23.15],[-4.05,26.75],[0,29],[4.05,26.75],[7.65,23.15],[9,18.2],[9,0]],"d":0.4,"color":"$shade"},
+{"t":"slab","at":[0,27.1,0],"pts":[[-6.5,0],[-6.5,15.2],[-5.52,18.77],[-2.92,21.38],[0,23],[2.93,21.38],[5.53,18.77],[6.5,15.2],[6.5,0]],"d":0.4,"color":"$dark"},
+{"t":"box","at":[0,26.6,31],"size":[30,0.6,1.6],"color":"$blue"},
+{"t":"group","at":[20,23,0],"mirror":"x","parts":[{"t":"cyl","at":[0,0,0],"r":6,"h":37,"color":"$brick","sides":14,"mat":"brick"},{"t":"cyl","at":[0,0,37],"r":6.4,"h":2,"color":"$shade","sides":14}]},
+{"t":"cyl","at":[0,0,18.4],"r":10.5,"h":6,"color":"$deep","sides":24,"mat":"tiles"},
+{"t":"dome","at":[0,0,24.4],"r":11,"h":13,"color":"$blue","kind":"pointed","sides":24,"mat":"tiles"},
+{"t":"cyl","at":[0,0,36.5],"r":0.5,"h":2.5,"color":"$shade","r2":0.1},
+{"t":"cyl","at":[0,-24,18.4],"r":5.5,"h":9,"color":"$brick","sides":16,"mat":"brick"},
+{"t":"dome","at":[0,-24,27.4],"r":6.4,"h":8,"color":"$blue","kind":"onion","sides":20,"mat":"tiles"},
+{"t":"group","at":[0,-6,4],"turn":90,"mirror":"x","parts":[{"t":"slab","at":[0,26.1,0],"pts":[[-2,0],[-2,6.6],[-1.7,7.7],[-0.9,8.5],[0,9],[0.9,8.5],[1.7,7.7],[2,6.6],[2,0]],"d":0.4,"color":"$dark"}]}
+]}

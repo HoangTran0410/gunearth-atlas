@@ -1,4 +1,6 @@
 [
 {"id":"christ-the-redeemer","name":"Christ the Redeemer","vi":"Tượng Chúa Cứu Thế","lat":-22.95192,"lon":-43.21049,"model":"christ-the-redeemer","size":[28,10],"turn":90,"h":38,"wall":"#d8dcd4","roof":"#c4c8c0","bare":true,"open":true,"look":"Pale soapstone figure with arms stretched straight out on a dark pedestal atop a peak","use":"worship"},
-{"id":"maracana","name":"Maracanã Stadium","vi":"Sân vận động Maracanã","lat":-22.912155,"lon":-43.230184,"model":"maracana","family":"family-arena","size":[481.9,332.8],"turn":63,"h":32,"wall":"#d8d4cc","roof":"#f0f0ec","look":"Huge oval bowl with a white ring roof","use":"civic"}
+{"id":"maracana","name":"Maracanã Stadium","vi":"Sân vận động Maracanã","lat":-22.912155,"lon":-43.230184,"model":"maracana","family":"family-arena","size":[481.9,332.8],"turn":63,"h":32,"wall":"#d8d4cc","roof":"#f0f0ec","look":"Huge oval bowl with a white ring roof","use":"civic"},
+{"id":"niteroi-contemporary-art-museum","name":"Niterói Contemporary Art Museum","vi":"Bảo tàng Nghệ thuật Đương đại Niterói","lat":-22.90793,"lon":-43.12586,"model":"niteroi-contemporary-art-museum","size":[62,62],"turn":0,"h":17,"look":"White flying saucer on a single stem with a dark window band and a winding red ramp","use":"museum"},
+{"id":"sugarloaf-mountain","name":"Sugarloaf Mountain","vi":"Núi Sugarloaf (Pão de Açúcar)","lat":-22.94948,"lon":-43.15615,"model":"sugarloaf-mountain","size":[500,290],"turn":340,"h":403,"look":"Tall rounded grey granite peak with a cable car from a lower green hill","use":"civic","bare":true}
 ]

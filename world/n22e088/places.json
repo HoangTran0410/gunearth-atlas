@@ -1,0 +1,3 @@
+[
+{"id":"howrah-bridge","name":"Howrah Bridge","vi":"Cầu Howrah","lat":22.5851,"lon":88.3468,"model":"howrah-bridge","size":[590,33],"turn":15,"h":83.5,"wall":"#a9b4ba","roof":"#8a969d","open":true,"look":"Silver-grey steel cantilever bridge with two tall portal towers and zigzag trusses over a wide river","use":"civic"}
+]

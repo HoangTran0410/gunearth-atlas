@@ -1,0 +1,17 @@
+{
+  "id": "stoneLion",
+  "name": "Stone lion",
+  "vi": "Sư tử đá",
+  "group": "street",
+  "size": [
+    1.1,
+    1.3,
+    1.8
+  ],
+  "colors": [
+    "#b5b1a6"
+  ],
+  "look": "seated stone guardian lion on a plinth",
+  "above": "curled mane round a pale head on a grey block",
+  "rank": 2
+}

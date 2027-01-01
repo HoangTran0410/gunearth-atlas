@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "anteater",
+  "name": "Giant anteater",
+  "vi": "Thú ăn kiến lớn",
+  "lives": [
+    {"area": [[[12, -72], [5, -50], [-8, -35], [-30, -50], [-30, -65], [-15, -68], [2, -77]]], "habitats": ["wild", "wood"], "w": 0.6}
+  ]
+}

@@ -41,5 +41,9 @@
     "wild": [{"kind": "bamboo", "w": 2}, {"kind": "sakura", "w": 1}],
     "pole": {"kind": "utilityPole", "w": 5}
   },
-  "local": {"street": [{"kind": "sortingBins", "w": 1}, {"kind": "vending", "w": 2}], "drop": ["trashCan"]}
+  "local": {
+    "street": [{"kind": "sortingBins", "w": 1}, {"kind": "vending", "w": 2}, {"kind": "jizoStatue", "w": 0.6}],
+    "drop": ["trashCan"],
+    "park": [{"kind": "jizoStatue", "w": 1}, {"kind": "sakeBarrels", "w": 0.8}, {"kind": "bench", "w": 4}]
+  }
 }

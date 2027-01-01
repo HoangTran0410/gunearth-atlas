@@ -49,6 +49,7 @@
     "street": [{"kind": "parasolTable", "w": 3}, {"kind": "gelatoCart", "w": 1}],
     "park": [{"kind": "parasolTable", "w": 1}],
     "market": ["gelatoCart"],
-    "drop": ["cafeTable"]
+    "drop": ["cafeTable"],
+    "yard": [{"kind": "amphoraStack", "w": 1.5}, {"kind": "waterJar", "w": 3}, {"kind": "woodPile", "w": 2}]
   }
 }

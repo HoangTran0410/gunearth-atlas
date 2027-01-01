@@ -61,6 +61,10 @@
     {"kind": "rug", "room": "bed", "w": 4},
     {"kind": "hookah", "room": "living", "w": 1}
   ],
-  "local": {"street": [{"kind": "samovarStall", "w": 2}, {"kind": "juiceCart", "w": 2}], "market": ["samovarStall", "juiceCart"]},
+  "local": {
+    "street": [{"kind": "samovarStall", "w": 2}, {"kind": "juiceCart", "w": 2}],
+    "market": ["samovarStall","juiceCart"],
+    "yard": [{"kind": "dovecote", "w": 0.8}, {"kind": "waterJar", "w": 4}]
+  },
   "sources": ["https://www.tehrantimes.com/news/530775/", "https://blog.ferrovial.com/en/2024/05/windcatchers/", "https://www.al-monitor.com/originals/2023/07/irans-ancient-wind-catchers-beat-heat-naturally"]
 }

@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "victoria-clock-tower",
+  "name": "Victoria Clock Tower, Seychelles",
+  "facts": {"en":["This little silver clock tower marks the centre of Victoria, the capital of Seychelles.","It was put up in 1903 in memory of Queen Victoria.","It is modelled on a small clock tower near Victoria station in London."],"vi":["Tháp đồng hồ nhỏ màu bạc đánh dấu trung tâm Victoria, thủ đô Seychelles.","Tháp được dựng năm 1903 để tưởng nhớ Nữ hoàng Victoria.","Tháp mô phỏng một tháp đồng hồ nhỏ gần ga Victoria ở London."]},
+  "size": [7.4,7.4],
+  "height": 12.6,
+  "colors": {"silver":"#c4c8cc","trim":"#e6e8ea","face":"#f8f6ee","dark":"#33383e","pave":"#b8b0a2"},
+  "parts": [
+    {"t":"cyl","at":[0,0,0],"r":4,"h":0.5,"color":"$pave","sides":8},
+    {"t":"cyl","at":[0,0,0.5],"r":2.6,"h":0.6,"color":"$dark","sides":8},
+    {"t":"box","at":[0,0,1.1],"size":[2.2,2.2,1.6],"color":"$silver","mat":"metal"},
+    {"t":"box","at":[0,0,2.7],"size":[2.6,2.6,0.3],"color":"$trim"},
+    {"t":"cyl","at":[0,0,3],"r":0.65,"h":4,"color":"$silver","sides":8,"mat":"metal"},
+    {"t":"box","at":[0,0,7],"size":[2,2,0.3],"color":"$trim"},
+    {"t":"box","at":[0,0,7.3],"size":[1.9,1.9,1.9],"color":"$silver","mat":"metal"},
+    {"t":"box","at":[0,0,9.2],"size":[2.3,2.3,0.3],"color":"$trim"},
+    {"t":"roof","at":[0,0,9.5],"size":[2.2,2.2],"h":1.4,"kind":"pyramid","color":"$silver","mat":"metal"},
+    {"t":"beam","a":[0,0,10.8],"b":[0,0,12.6],"w":0.15,"color":"$dark"},
+    {"t":"dome","at":[0,0,11.3],"r":0.3,"h":0.5,"color":"$trim"},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,0.99,7.45],"pts":[[0.8,0.8],[0.65,1.27],[0.25,1.56],[-0.25,1.56],[-0.65,1.27],[-0.8,0.8],[-0.65,0.33],[-0.25,0.04],[0.25,0.04],[0.65,0.33]],"d":0.12,"color":"$face"},{"t":"box","at":[0,1.08,8.2],"size":[0.1,0.05,0.55],"color":"$dark"},{"t":"box","at":[0.2,1.08,8.2],"size":[0.45,0.05,0.1],"color":"$dark"}],"turn":0},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,0.99,7.45],"pts":[[0.8,0.8],[0.65,1.27],[0.25,1.56],[-0.25,1.56],[-0.65,1.27],[-0.8,0.8],[-0.65,0.33],[-0.25,0.04],[0.25,0.04],[0.65,0.33]],"d":0.12,"color":"$face"},{"t":"box","at":[0,1.08,8.2],"size":[0.1,0.05,0.55],"color":"$dark"},{"t":"box","at":[0.2,1.08,8.2],"size":[0.45,0.05,0.1],"color":"$dark"}],"turn":90},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,0.99,7.45],"pts":[[0.8,0.8],[0.65,1.27],[0.25,1.56],[-0.25,1.56],[-0.65,1.27],[-0.8,0.8],[-0.65,0.33],[-0.25,0.04],[0.25,0.04],[0.65,0.33]],"d":0.12,"color":"$face"},{"t":"box","at":[0,1.08,8.2],"size":[0.1,0.05,0.55],"color":"$dark"},{"t":"box","at":[0.2,1.08,8.2],"size":[0.45,0.05,0.1],"color":"$dark"}],"turn":180},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,0.99,7.45],"pts":[[0.8,0.8],[0.65,1.27],[0.25,1.56],[-0.25,1.56],[-0.65,1.27],[-0.8,0.8],[-0.65,0.33],[-0.25,0.04],[0.25,0.04],[0.65,0.33]],"d":0.12,"color":"$face"},{"t":"box","at":[0,1.08,8.2],"size":[0.1,0.05,0.55],"color":"$dark"},{"t":"box","at":[0.2,1.08,8.2],"size":[0.45,0.05,0.1],"color":"$dark"}],"turn":270}
+  ]
+}

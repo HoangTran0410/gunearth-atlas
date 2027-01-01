@@ -32,9 +32,7 @@
     {"kind": "datePalm", "w": 1},
     {"kind": "tree", "w": 2}
   ],
-  "shrubs": [
-    {"kind": "bush", "w": 3}
-  ],
+  "shrubs": [{"kind": "bush", "w": 3}, {"kind": "termiteMound", "w": 0.8}],
   "street": [
     {"kind": "motorbike", "w": 4},
     {"kind": "spiceStall", "w": 2},

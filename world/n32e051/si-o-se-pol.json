@@ -1,0 +1,12 @@
+{"format":1,"id":"si-o-se-pol","name":"Si-o-se-pol","note":"Very long low brick bridge with two storeys of thirty-three pointed arches","facts":{"en":["Its name means \"thirty-three bridge\", after its arches.","It crosses the Zayandeh River in Isfahan and is about 300 metres long.","It was built around 1600 under Shah Abbas I."],"vi":["Tên cầu nghĩa là \"cầu ba mươi ba\", đặt theo số nhịp vòm.","Cầu bắc qua sông Zayandeh ở Isfahan, dài khoảng 300 mét.","Cầu được xây khoảng năm 1600 dưới thời Shah Abbas I."]},"size":[302.3,19.3],"height":12,"open":true,"colors":{"brick":"#d2ac77","shade":"#a98256","dark":"#6b4c32","deck":"#e3caa0"},"solids":[{"pts":[[-149,-7],[149,-7],[149,-5],[-149,-5]]},{"pts":[[-149,5],[149,5],[149,7],[-149,7]]}],
+"parts":[
+{"t":"group","mirror":"y","parts":[{"t":"arch","at":[0,6,0],"size":[297,2,6],"open":[6.4,4.8],"count":33,"color":"$brick","mat":"brick"}]},
+{"t":"box","at":[0,0,6],"size":[297,14,0.8],"color":"$shade","top":"$deck"},
+{"t":"group","mirror":"xy","parts":[{"t":"arch","at":[74.25,6.3,6.8],"size":[148.5,0.9,4.6],"open":[3.4,3.6],"flat":true,"count":33,"color":"$brick","mat":"brick"}]},
+{"t":"group","mirror":"y","parts":[{"t":"box","at":[0,6.3,11.4],"size":[297,1.4,0.6],"color":"$deck"}]},
+{"t":"group","at":[-148,6.5,0],"mirror":"y","parts":[{"t":"cyl","at":[0,0,0],"r":3.2,"h":11.4,"color":"$brick","sides":8,"mat":"brick"},{"t":"cyl","at":[0,0,11.4],"r":3.4,"h":0.6,"color":"$deck","sides":8}]},
+{"t":"group","at":[-74,6.5,0],"mirror":"y","parts":[{"t":"cyl","at":[0,0,0],"r":3.2,"h":11.4,"color":"$brick","sides":8,"mat":"brick"},{"t":"cyl","at":[0,0,11.4],"r":3.4,"h":0.6,"color":"$deck","sides":8}]},
+{"t":"group","at":[0,6.5,0],"mirror":"y","parts":[{"t":"cyl","at":[0,0,0],"r":3.2,"h":11.4,"color":"$brick","sides":8,"mat":"brick"},{"t":"cyl","at":[0,0,11.4],"r":3.4,"h":0.6,"color":"$deck","sides":8}]},
+{"t":"group","at":[74,6.5,0],"mirror":"y","parts":[{"t":"cyl","at":[0,0,0],"r":3.2,"h":11.4,"color":"$brick","sides":8,"mat":"brick"},{"t":"cyl","at":[0,0,11.4],"r":3.4,"h":0.6,"color":"$deck","sides":8}]},
+{"t":"group","at":[148,6.5,0],"mirror":"y","parts":[{"t":"cyl","at":[0,0,0],"r":3.2,"h":11.4,"color":"$brick","sides":8,"mat":"brick"},{"t":"cyl","at":[0,0,11.4],"r":3.4,"h":0.6,"color":"$deck","sides":8}]}
+]}

@@ -1,0 +1,18 @@
+{
+  "id": "earthOven",
+  "name": "Earth oven",
+  "vi": "Lò đá dưới đất",
+  "group": "yard",
+  "size": [
+    1.8,
+    1.8,
+    0.4
+  ],
+  "colors": [
+    "#6d6a64",
+    "#3f7a34"
+  ],
+  "look": "pit of hot stones covered with green leaves",
+  "above": "ring of grey stones with leaves in the middle",
+  "rank": 2
+}

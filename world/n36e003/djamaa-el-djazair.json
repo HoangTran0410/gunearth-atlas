@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "djamaa-el-djazair",
+  "name": "Great Mosque of Algiers",
+  "facts": {"en":["Its minaret, 265 m tall, is the tallest in the world.","It is one of the largest mosques in the world, after those of Mecca and Medina.","It opened in 2019 near the Bay of Algiers."],"vi":["Tháp cầu nguyện cao 265 m, là tháp thánh đường cao nhất thế giới.","Đây là một trong những thánh đường lớn nhất thế giới, sau các thánh đường ở Mecca và Medina.","Công trình mở cửa năm 2019 gần vịnh Algiers."]},
+  "size": [270,150],
+  "height": 265,
+  "colors": {"stone":"#e6dcc6","trim":"#cbb894","glass":"#6a8c96","gold":"#d4aa48","roofc":"#d8cdb4"},
+  "parts": [
+    {"t":"group","at":[-120,0,0],"parts":[{"t":"box","at":[0,0,0],"size":[30,30,12],"color":"$stone","mat":"stone"},{"t":"box","at":[0,0,12],"size":[26,26,200],"color":"$stone","mat":"windows","storey":6},{"t":"box","at":[0,13,12],"size":[5,1,200],"color":"$glass","mat":"glass","mirror":"y"},{"t":"box","at":[13,0,12],"size":[1,5,200],"color":"$glass","mat":"glass","mirror":"x"},{"t":"box","at":[12.6,12.6,12],"size":[2.2,2.2,202],"color":"$trim","mirror":"xy"},{"t":"box","at":[0,0,212],"size":[28,28,4],"color":"$trim"},{"t":"box","at":[0,0,216],"size":[19,19,26],"color":"$glass","mat":"glass"},{"t":"box","at":[0,0,242],"size":[21,21,3],"color":"$trim"},{"t":"box","at":[0,0,245],"size":[11,11,9],"color":"$stone"},{"t":"beam","a":[0,0,254],"b":[0,0,265],"w":1.6,"color":"$gold"},{"t":"dome","at":[0,0,257],"r":1.6,"h":3.2,"color":"$gold"}]},
+    {"t":"box","at":[60,0,0],"size":[150,150,3],"color":"$trim"},
+    {"t":"box","at":[60,0,3],"size":[120,120,6],"color":"$stone"},
+    {"t":"box","at":[60,66,3],"size":[130,6,2],"color":"$trim","mirror":"y"},
+    {"t":"cyl","at":[60,63,3],"r":2,"h":22,"color":"$stone","repeat":{"grid":[10,1],"step":[11.5,1]},"sides":8},
+    {"t":"cyl","at":[60,-63,3],"r":2,"h":22,"color":"$stone","repeat":{"grid":[10,1],"step":[11.5,1]},"sides":8},
+    {"t":"cyl","at":[123,0,3],"r":2,"h":22,"color":"$stone","repeat":{"grid":[1,10],"step":[1,11.5]},"sides":8},
+    {"t":"cyl","at":[-3,0,3],"r":2,"h":22,"color":"$stone","repeat":{"grid":[1,10],"step":[1,11.5]},"sides":8},
+    {"t":"box","at":[60,63,25],"size":[132,6,3],"color":"$trim"},
+    {"t":"box","at":[60,-63,25],"size":[132,6,3],"color":"$trim"},
+    {"t":"box","at":[123,0,25],"size":[6,120,3],"color":"$trim"},
+    {"t":"box","at":[-3,0,25],"size":[6,120,3],"color":"$trim"},
+    {"t":"box","at":[60,0,9],"size":[100,100,20],"color":"$stone","mat":"windows","storey":10},
+    {"t":"box","at":[60,0,29],"size":[104,104,2],"color":"$trim"},
+    {"t":"box","at":[60,0,31],"size":[62,62,15],"color":"$stone","mat":"windows","storey":7},
+    {"t":"box","at":[60,0,46],"size":[66,66,2],"color":"$trim"},
+    {"t":"cyl","at":[60,0,48],"r":27,"h":8,"color":"$trim","sides":24},
+    {"t":"dome","at":[60,0,56],"r":25,"h":22,"color":"$roofc","sides":24},
+    {"t":"beam","a":[60,0,77],"b":[60,0,85],"w":1.4,"color":"$gold"}
+  ]
+}

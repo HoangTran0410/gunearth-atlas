@@ -34,7 +34,11 @@
     ],
     "yard": [{"kind": "hedge", "w": 5}, {"kind": "wheelieBin", "w": 3}, {"kind": "picnicTable", "w": 1}],
     "crops": [{"kind": "wheat", "w": 5}, {"kind": "haybale", "w": 2}, {"kind": "cornStalks", "w": 1}],
-    "wild": [{"kind": "fern", "w": 1}]
+    "wild": [{"kind": "fern", "w": 1}, {"kind": "standingStone", "w": 0.15}]
   },
-  "local": {"street": [{"kind": "flowerBarrow", "w": 2}], "market": ["flowerBarrow", "hotDogStand"], "lamp": {"kind": "lanternPost", "share": 0.55}}
+  "local": {
+    "street": [{"kind": "flowerBarrow", "w": 2}, {"kind": "beerKegs", "w": 0.6}],
+    "market": ["flowerBarrow","hotDogStand"],
+    "lamp": {"kind": "lanternPost", "share": 0.55}
+  }
 }

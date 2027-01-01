@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "id": "trinity-church-antarctica",
+  "name": "Trinity Church, Antarctica",
+  "facts": {
+    "en": [
+      "This Russian Orthodox church on King George Island was consecrated in 2004.",
+      "It was built of Siberian timber in Russia, taken apart and shipped south.",
+      "A priest serves here for a season among scientists of several countries."
+    ],
+    "vi": [
+      "Nhà thờ Chính thống giáo Nga trên đảo King George được cung hiến năm 2004.",
+      "Nó được dựng bằng gỗ Siberia tại Nga, rồi tháo ra chở xuống phương nam.",
+      "Mỗi mùa có một linh mục phục vụ giữa các nhà khoa học nhiều nước."
+    ]
+  },
+  "size": [
+    20,
+    16
+  ],
+  "height": 18.2,
+  "colors": {
+    "wood": "#b9803f",
+    "roofing": "#6d4a2c",
+    "gold": "#e8b838",
+    "dark": "#3a2a1c",
+    "rock": "#6d6760"
+  },
+  "parts": [
+    {"t": "poly", "at": [0, 0, 0], "pts": [[-9, -6], [-4, -8], [7, -7], [10, 0], [6, 7], [-7, 7]], "h": 1.5, "taper": 0.85, "color": "$rock", "mat": "stone"},
+    {"t": "box", "at": [-1, 0, 1.5], "size": [7.6, 7.6, 5.4], "color": "$wood", "mat": "wood"},
+    {"t": "roof", "at": [-1, 0, 6.9], "size": [8.8, 8.8], "h": 2, "kind": "pyramid", "color": "$roofing", "mat": "wood"},
+    {"t": "cyl", "at": [-1, 0, 7.8], "r": 2.6, "h": 2.2, "sides": 8, "color": "$wood", "mat": "wood"},
+    {"t": "lathe", "at": [-1, 0, 10], "profile": [[3.1, 0], [0.5, 4.2]], "sides": 8, "color": "$roofing", "mat": "wood"},
+    {"t": "cyl", "at": [-1, 0, 13.8], "r": 0.5, "h": 0.8, "sides": 8, "color": "$wood", "mat": "wood"},
+    {"t": "dome", "at": [-1, 0, 14.5], "r": 1.2, "h": 2.2, "kind": "onion", "color": "$gold", "mat": "gold"},
+    {"t": "box", "at": [-1, 0, 16.6], "size": [0.2, 0.2, 1.6], "color": "$gold", "mat": "gold"},
+    {"t": "box", "at": [-1, 0, 17.4], "size": [0.9, 0.2, 0.2], "color": "$gold", "mat": "gold"},
+    {"t": "box", "at": [5, 0, 1.5], "size": [4.6, 4.6, 6.6], "color": "$wood", "mat": "wood"},
+    {"t": "box", "at": [5, 2.35, 5.6], "size": [1.6, 0.2, 1.7], "mirror": "y", "color": "$dark"},
+    {"t": "box", "at": [7.35, 0, 5.6], "size": [0.2, 1.6, 1.7], "color": "$dark"},
+    {"t": "lathe", "at": [5, 0, 8.1], "profile": [[3.1, 0], [0.4, 3]], "sides": 8, "color": "$roofing", "mat": "wood"},
+    {"t": "dome", "at": [5, 0, 11], "r": 0.8, "h": 1.6, "kind": "onion", "color": "$gold", "mat": "gold"},
+    {"t": "box", "at": [-6, 0, 1.5], "size": [2.6, 4.4, 3.8], "color": "$wood", "mat": "wood"},
+    {"t": "box", "at": [7.4, 0, 1.5], "size": [0.3, 1.6, 2.8], "color": "$dark", "mat": "wood"},
+    {"t": "beam", "a": [-1, 0, 11], "b": [-10, -7, 0.5], "w": 0.14, "color": "$dark", "mat": "metal"},
+    {"t": "beam", "a": [-1, 0, 11], "b": [-10, 7, 0.5], "w": 0.14, "color": "$dark", "mat": "metal"},
+    {"t": "beam", "a": [-1, 0, 11], "b": [8, -8, 0.5], "w": 0.14, "color": "$dark", "mat": "metal"},
+    {"t": "beam", "a": [-1, 0, 11], "b": [8, 8, 0.5], "w": 0.14, "color": "$dark", "mat": "metal"}
+  ]
+}

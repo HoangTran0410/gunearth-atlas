@@ -1,3 +1,4 @@
 [
-{"id":"flame-towers","name":"Flame Towers","vi":"Tháp Ngọn Lửa Baku","lat":40.35989,"lon":49.826306,"model":"flame-towers","size":[170,230],"turn":0,"h":182,"wall":"#5888b0","roof":"#88b8d8","open":true,"look":"Three curved glass towers shaped like flames.","use":"hotel"}
+{"id":"flame-towers","name":"Flame Towers","vi":"Tháp Ngọn Lửa Baku","lat":40.35989,"lon":49.826306,"model":"flame-towers","size":[170,230],"turn":0,"h":182,"wall":"#5888b0","roof":"#88b8d8","open":true,"look":"Three curved glass towers shaped like flames.","use":"hotel"},
+{"id":"maiden-tower-baku","name":"Maiden Tower, Baku","vi":"Tháp Trinh Nữ ở Baku","lat":40.3661,"lon":49.8372,"model":"maiden-tower-baku","size":[34,17.4],"turn":37,"h":30.2,"wall":"#c9ab7e","roof":"#b79a70","look":"Massive ribbed round stone tower with a long buttress sticking out to one side","use":"museum"}
 ]

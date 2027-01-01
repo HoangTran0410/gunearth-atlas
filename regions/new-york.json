@@ -36,8 +36,7 @@
     {"kind": "streetLight", "w": 3},
     {"kind": "blueMailbox", "w": 2},
     {"kind": "streetFood", "w": 2},
-    {"kind": "streetSign", "w": 2}
-  ],
+    {"kind": "streetSign", "w": 2}, {"kind": "newsRacks", "w": 1.5}],
   "home": [
     {"kind": "sofa", "room": "living", "w": 5},
     {"kind": "bookcase", "room": "living", "w": 4},

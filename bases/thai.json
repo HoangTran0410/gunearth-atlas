@@ -33,5 +33,8 @@
     "crops": [{"kind": "ricePaddy", "w": 8}, {"kind": "cornStalks", "w": 1}, {"kind": "banana", "w": 1}],
     "wild": [{"kind": "banana", "w": 2}, {"kind": "bamboo", "w": 2}, {"kind": "palm", "w": 1}],
     "pole": {"kind": "tangledPole", "w": 2}
+  },
+  "local": {
+    "yard": [{"kind": "bambooFishTraps", "w": 1}, {"kind": "waterJar", "w": 5}, {"kind": "banana", "w": 3}]
   }
 }

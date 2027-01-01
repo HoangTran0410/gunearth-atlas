@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "agostinho-neto-mausoleum",
+  "name": "Agostinho Neto Mausoleum",
+  "facts": {"en":["It holds the remains of Agostinho Neto, the first president of Angola.","Neto was also a well-known poet.","Its spire is about 120 m tall and can be seen across Luanda."],"vi":["Đây là nơi an nghỉ của Agostinho Neto, tổng thống đầu tiên của Angola.","Neto cũng là nhà thơ nổi tiếng.","Ngọn tháp cao khoảng 120 m, nhìn thấy từ nhiều nơi ở Luanda."]},
+  "size": [70,70],
+  "height": 120,
+  "colors": {"conc":"#cfc8ba","light":"#e2ddd0","dark":"#6e6a66","pave":"#b8b0a0"},
+  "parts": [
+    {"t":"box","at":[0,0,0],"size":[70,70,2],"color":"$pave"},
+    {"t":"box","at":[0,0,2],"size":[44,44,4],"color":"$conc"},
+    {"t":"box","at":[0,0,6],"size":[30,30,3],"color":"$dark"},
+    {"t":"box","at":[0,0,9],"size":[13,13,45],"color":"$conc","taper":0.6},
+    {"t":"box","at":[0,0,54],"size":[7.8,7.8,42],"color":"$conc","taper":0.45},
+    {"t":"box","at":[0,0,96],"size":[3.5,3.5,22],"color":"$light","taper":0.1},
+    {"t":"beam","a":[0,0,116],"b":[0,0,120],"w":0.4,"color":"$dark"},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,6,9],"pts":[[-1,0],[1,0],[0.6,40],[-0.6,40]],"d":0.5,"color":"$dark"},{"t":"mesh","verts":[[-2.2,6,9],[2.2,6,9],[0,20,9],[0,4,44]],"faces":[[0,2,3],[2,1,3],[1,0,3],[0,1,2]],"color":"$light"}],"turn":0},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,6,9],"pts":[[-1,0],[1,0],[0.6,40],[-0.6,40]],"d":0.5,"color":"$dark"},{"t":"mesh","verts":[[-2.2,6,9],[2.2,6,9],[0,20,9],[0,4,44]],"faces":[[0,2,3],[2,1,3],[1,0,3],[0,1,2]],"color":"$light"}],"turn":90},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,6,9],"pts":[[-1,0],[1,0],[0.6,40],[-0.6,40]],"d":0.5,"color":"$dark"},{"t":"mesh","verts":[[-2.2,6,9],[2.2,6,9],[0,20,9],[0,4,44]],"faces":[[0,2,3],[2,1,3],[1,0,3],[0,1,2]],"color":"$light"}],"turn":180},
+    {"t":"group","at":[0,0,0],"parts":[{"t":"slab","at":[0,6,9],"pts":[[-1,0],[1,0],[0.6,40],[-0.6,40]],"d":0.5,"color":"$dark"},{"t":"mesh","verts":[[-2.2,6,9],[2.2,6,9],[0,20,9],[0,4,44]],"faces":[[0,2,3],[2,1,3],[1,0,3],[0,1,2]],"color":"$light"}],"turn":270}
+  ]
+}

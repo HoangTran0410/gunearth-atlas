@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "nuuk-cathedral",
+  "name": "Nuuk Cathedral",
+  "facts": {
+    "en": [
+      "The red church by the old harbour was consecrated in 1849.",
+      "It is the main church of the Lutheran diocese of Greenland.",
+      "A statue of the missionary Hans Egede stands on the hill beside it."
+    ],
+    "vi": [
+      "Ngôi nhà thờ đỏ cạnh cảng cũ được cung hiến năm 1849.",
+      "Đây là nhà thờ chính của giáo phận Luther ở Greenland.",
+      "Trên ngọn đồi bên cạnh có tượng nhà truyền giáo Hans Egede."
+    ]
+  },
+  "size": [
+    25,
+    12
+  ],
+  "height": 24.2,
+  "colors": {
+    "red": "#b4362c",
+    "roofing": "#34383d",
+    "white": "#f1efe9",
+    "glass": "#2a3b4c",
+    "stone": "#8d8983"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [24, 12, 1], "color": "$stone", "mat": "stone"},
+    {"t": "box", "at": [1.5, 0, 1], "size": [19, 10.5, 5.6], "color": "$red", "mat": "wood"},
+    {"t": "roof", "at": [1.5, 0, 6.6], "size": [20, 12], "h": 4.6, "kind": "gable", "gable": "$red", "color": "$roofing", "mat": "tiles"},
+    {"t": "box", "at": [-4, 5.25, 2.2], "size": [1.6, 0.3, 3], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-0.5, 5.25, 2.2], "size": [1.6, 0.3, 3], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [3, 5.25, 2.2], "size": [1.6, 0.3, 3], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [6.5, 5.25, 2.2], "size": [1.6, 0.3, 3], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [9, 5.25, 2.2], "size": [1.6, 0.3, 3], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-4, 5.35, 2.5], "size": [1, 0.3, 2.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-0.5, 5.35, 2.5], "size": [1, 0.3, 2.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [3, 5.35, 2.5], "size": [1, 0.3, 2.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [6.5, 5.35, 2.5], "size": [1, 0.3, 2.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [9, 5.35, 2.5], "size": [1, 0.3, 2.4], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-9.5, 0, 1], "size": [5.4, 5.4, 12], "color": "$red", "mat": "wood"},
+    {"t": "box", "at": [-9.5, 0, 13], "size": [6, 6, 0.5], "color": "$white"},
+    {"t": "box", "at": [-9.5, 2.75, 10.4], "size": [1.9, 0.3, 1.9], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-12.25, 0, 10.4], "size": [0.3, 1.9, 1.9], "color": "$white"},
+    {"t": "box", "at": [-9.5, 0, 13.5], "size": [3.8, 3.8, 2.6], "color": "$red", "mat": "wood"},
+    {"t": "box", "at": [-9.5, 1.95, 14], "size": [1.4, 0.2, 1.6], "mirror": "y", "color": "$white"},
+    {"t": "lathe", "at": [-9.5, 0, 16.1], "profile": [[2.9, 0], [1.2, 2.2], [0, 7]], "sides": 8, "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [-9.5, 0, 22.8], "size": [0.2, 0.2, 1.4], "color": "$white"},
+    {"t": "box", "at": [-9.5, 0, 23.5], "size": [0.8, 0.2, 0.2], "color": "$white"},
+    {"t": "box", "at": [-12.3, 0, 1], "size": [0.3, 2, 3], "color": "$white", "mat": "wood"}
+  ]
+}

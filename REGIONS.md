@@ -100,7 +100,9 @@ The layers, the later one winning: `plainAbove` of `bases/common.json`, `above` 
 
 `always` (also in region files): like `above`, but it wins over the areas and the region's roofs.
 
-`local` (also in region files): street things that are typical of a place and take the place of part of the common ones (`localShare` of them), so no street gets fuller. `street`, `yard`, `park`: lists of `kind` and `w`. `market`: stalls of a marketplace. `lamp`: `{"kind", "share"}` of the lamps. `drop`: common things the local ones stand in for. A region without `local` takes its base's.
+`ice: true`: an ice cap. Nothing grows there, nobody keeps a shop, a stall, a street garden or street furniture, and few people are out; only what its `local` lists name stands there.
+
+`local` (also in region files): street things that are typical of a place and take the place of part of the common ones (`localShare` of them), so no street gets fuller. `street`, `yard`, `park`: lists of `kind` and `w`. `market`: stalls of a marketplace. `camp`: what a camp in the open country is pitched with (the first kind always, three of the others by chance). `lamp`: `{"kind", "share"}` of the lamps. `drop`: common things the local ones stand in for. A region without `local` takes its base's.
 
 ### Add an area near you
 

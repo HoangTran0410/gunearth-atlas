@@ -1,0 +1,18 @@
+{
+  "id": "jossFurnace",
+  "name": "Joss furnace",
+  "vi": "Lò đốt vàng mã",
+  "group": "street",
+  "size": [
+    1.2,
+    1.2,
+    1.9
+  ],
+  "colors": [
+    "#c0392b",
+    "#4f5a52"
+  ],
+  "look": "small red iron tower where paper offerings are burned",
+  "above": "red ring with a six sided cap and a glowing mouth",
+  "rank": 2
+}

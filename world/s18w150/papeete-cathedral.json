@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "papeete-cathedral",
+  "name": "Notre-Dame Cathedral of Papeete",
+  "facts": {
+    "en": [
+      "This Catholic cathedral in the centre of Papeete was finished in 1875.",
+      "It is among the oldest buildings still in use in the Tahitian capital.",
+      "Inside, the Way of the Cross is painted with Polynesian settings."
+    ],
+    "vi": [
+      "Nhà thờ chính tòa Công giáo giữa Papeete hoàn thành năm 1875.",
+      "Đây là một trong những công trình cổ nhất còn dùng ở thủ phủ Tahiti.",
+      "Bên trong, chặng đàng Thánh giá được vẽ theo khung cảnh Polynesia."
+    ]
+  },
+  "size": [
+    41,
+    24
+  ],
+  "height": 35.4,
+  "front": "+x",
+  "colors": {
+    "yellow": "#f0d67a",
+    "roofing": "#b23a2e",
+    "white": "#f6f3ea",
+    "glass": "#34506a",
+    "wood": "#6e4a30"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [34, 15, 8], "color": "$yellow", "mat": "plain"},
+    {"t": "roof", "at": [0, 0, 8], "size": [35, 17], "h": 6, "kind": "gable", "gable": "$yellow", "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [-11, 7.5, 2], "size": [2.2, 0.3, 4.2], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-5.5, 7.5, 2], "size": [2.2, 0.3, 4.2], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [0, 7.5, 2], "size": [2.2, 0.3, 4.2], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [5.5, 7.5, 2], "size": [2.2, 0.3, 4.2], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [11, 7.5, 2], "size": [2.2, 0.3, 4.2], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-11, 7.6, 2.3], "size": [1.4, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-5.5, 7.6, 2.3], "size": [1.4, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [0, 7.6, 2.3], "size": [1.4, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [5.5, 7.6, 2.3], "size": [1.4, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [11, 7.6, 2.3], "size": [1.4, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [19, 0, 0], "size": [6.5, 6.5, 17], "color": "$yellow"},
+    {"t": "box", "at": [19, 0, 17], "size": [7.2, 7.2, 0.6], "color": "$white"},
+    {"t": "box", "at": [19, 0, 17.6], "size": [5, 5, 3.6], "color": "$white"},
+    {"t": "box", "at": [19, 2.6, 18.2], "size": [1.6, 0.2, 2.2], "mirror": "y", "color": "$glass"},
+    {"t": "box", "at": [21.6, 0, 18.2], "size": [0.2, 1.6, 2.2], "color": "$glass"},
+    {"t": "lathe", "at": [19, 0, 21.2], "profile": [[3.8, 0], [0, 12]], "sides": 8, "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [19, 0, 33], "size": [0.3, 0.3, 2.4], "color": "$white"},
+    {"t": "box", "at": [19, 0, 34.2], "size": [0.3, 1.2, 0.3], "color": "$white"},
+    {"t": "box", "at": [22.3, 0, 0], "size": [0.3, 2.6, 4.4], "color": "$wood", "mat": "wood"},
+    {"t": "box", "at": [22.35, 0, 8.5], "size": [0.3, 1.6, 3], "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-6, 0, 0], "size": [7, 24, 6.5], "color": "$yellow"},
+    {"t": "group", "parts": [{"t": "roof", "at": [0, 0, 6.5], "size": [25, 8], "h": 3.4, "kind": "gable", "gable": "$yellow", "color": "$roofing", "mat": "metal"}], "at": [-6, 0, 0], "turn": 90}
+  ]
+}

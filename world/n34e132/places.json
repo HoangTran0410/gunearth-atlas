@@ -1,3 +1,4 @@
 [
-{"id":"itsukushima-torii","name":"Itsukushima Torii","vi":"Cổng Torii Miyajima","lat":34.2971,"lon":132.3183,"model":"itsukushima-torii","size":[24,6],"turn":0,"h":17,"wall":"#d8421f","roof":"#b5361c","bare":true,"open":true,"look":"Huge vermilion torii gate standing alone in the sea.","use":"museum"}
+{"id":"itsukushima-torii","name":"Itsukushima Torii","vi":"Cổng Torii Miyajima","lat":34.2971,"lon":132.3183,"model":"itsukushima-torii","size":[24,6],"turn":0,"h":17,"wall":"#d8421f","roof":"#b5361c","bare":true,"open":true,"look":"Huge vermilion torii gate standing alone in the sea.","use":"museum"},
+{"id":"atomic-bomb-dome","name":"Atomic Bomb Dome","vi":"Mái vòm Bom nguyên tử Hiroshima","lat":34.395471,"lon":132.45358,"model":"atomic-bomb-dome","size":[46,24],"turn":90,"h":25.2,"wall":"#b9ab94","roof":"#6a4f42","look":"Gutted brick-and-stone shell with empty windows and the bare iron frame of a dome on top","use":"museum"}
 ]

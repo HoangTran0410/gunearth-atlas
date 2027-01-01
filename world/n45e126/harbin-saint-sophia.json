@@ -1,0 +1,17 @@
+{"format":1,"id":"harbin-saint-sophia","name":"Saint Sophia Cathedral, Harbin","note":"Red-brick Russian cathedral with a big green onion dome, a tented bell tower and small green onion domes","facts":{"en":["Russian residents built the present brick church between 1923 and 1932.","It now houses a museum about the history of Harbin.","Its green dome is the city's best-known sight."],"vi":["Cộng đồng người Nga xây nhà thờ gạch hiện nay từ 1923 đến 1932.","Nay bên trong là bảo tàng về lịch sử Cáp Nhĩ Tân.","Mái vòm xanh là hình ảnh quen thuộc nhất của thành phố."]},"size":[32.6,46],"height":53,"colors":{"brick":"#a8503a","trim":"#e0d3bc","green":"#3f7f5e","gold":"#d9a827","dark":"#3c2a24"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[22,34,15],"color":"$brick","mat":"brick"},
+{"t":"box","at":[0,-2,0],"size":[32,18,15],"color":"$brick","mat":"brick"},
+{"t":"roof","at":[0,-2,15],"size":[32.6,12],"h":4,"kind":"gable","color":"$green","gable":"$brick"},
+{"t":"cyl","at":[0,-2,15],"r":10,"h":13,"color":"$brick","sides":16,"mat":"brick"},
+{"t":"cyl","at":[0,-2,28],"r":10.6,"h":1.2,"color":"$trim","sides":16},
+{"t":"group","at":[0,-2,0],"parts":[{"t":"group","repeat":{"ring":12},"parts":[{"t":"slab","at":[0,9.9,18],"pts":[[-1,0],[-1,6.5],[-0.92,6.88],[-0.71,7.21],[-0.38,7.42],[0,7.5],[0.38,7.42],[0.71,7.21],[0.92,6.88],[1,6.5],[1,0]],"d":0.4,"color":"$dark"}]}]},
+{"t":"dome","at":[0,-2,29.2],"r":10.4,"h":17,"color":"$green","kind":"onion","sides":24,"mat":"metal"},
+{"t":"cyl","at":[0,-2,45.5],"r":1,"h":3,"color":"$gold","mat":"gold"},
+{"t":"box","at":[0,-2,48.5],"size":[0.4,0.4,4.5],"color":"$gold"},
+{"t":"box","at":[0,-2,51],"size":[2.4,0.4,0.4],"color":"$gold"},
+{"t":"group","at":[0,18,0],"parts":[{"t":"box","at":[0,0,0],"size":[11,9,22],"color":"$brick","mat":"brick"},{"t":"cyl","at":[0,0,22],"r":4.6,"h":6,"color":"$brick","sides":8},{"t":"cyl","at":[0,0,28],"r":5.4,"h":10,"color":"$green","r2":0.8,"sides":8,"mat":"metal"},{"t":"dome","at":[0,0,37.5],"r":1.8,"h":3.4,"color":"$green","kind":"onion","sides":10},{"t":"cyl","at":[0,0,40.5],"r":0.2,"h":2,"color":"$gold"},{"t":"slab","at":[0,4.7,0],"pts":[[-2.5,0],[-2.5,6.5],[-2.31,7.46],[-1.77,8.27],[-0.96,8.81],[0,9],[0.96,8.81],[1.77,8.27],[2.31,7.46],[2.5,6.5],[2.5,0]],"d":0.4,"color":"$dark"},{"t":"slab","at":[0,4.7,13],"pts":[[-1.2,0],[-1.2,4.3],[-1.11,4.76],[-0.85,5.15],[-0.46,5.41],[0,5.5],[0.46,5.41],[0.85,5.15],[1.11,4.76],[1.2,4.3],[1.2,0]],"d":0.4,"color":"$dark"}]},
+{"t":"group","at":[12.5,-2,15],"mirror":"x","parts":[{"t":"cyl","at":[0,0,0],"r":3,"h":6,"color":"$brick","sides":8},{"t":"dome","at":[0,0,6],"r":3.4,"h":6,"color":"$green","kind":"onion","sides":12},{"t":"cyl","at":[0,0,11.5],"r":0.2,"h":2,"color":"$gold"}]},
+{"t":"group","at":[0,-2,0],"turn":90,"mirror":"x","parts":[{"t":"slab","at":[0,16.1,3],"pts":[[-2,0],[-2,7],[-1.85,7.77],[-1.41,8.41],[-0.77,8.85],[0,9],[0.77,8.85],[1.41,8.41],[1.85,7.77],[2,7],[2,0]],"d":0.4,"color":"$dark"}]},
+{"t":"slab","at":[0,7.2,15],"pts":[[-8,0],[-6,4],[0,6],[6,4],[8,0]],"d":1,"color":"$trim"}
+]}

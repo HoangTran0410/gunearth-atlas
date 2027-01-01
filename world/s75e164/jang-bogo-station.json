@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "id": "jang-bogo-station",
+  "name": "Jang Bogo Station",
+  "facts": {
+    "en": [
+      "South Korea opened the station at Terra Nova Bay in 2014.",
+      "Its three wings help it stand up to fierce winds.",
+      "It is named after a sea trader and commander of ninth-century Korea."
+    ],
+    "vi": [
+      "Hàn Quốc mở trạm ở vịnh Terra Nova năm 2014.",
+      "Ba cánh nhà giúp trạm chịu được gió rất mạnh.",
+      "Trạm mang tên một thương nhân, tướng thủy quân Hàn Quốc thế kỷ 9."
+    ]
+  },
+  "size": [
+    88,
+    86
+  ],
+  "height": 20.7,
+  "colors": {
+    "white": "#e9eef2",
+    "blue": "#2f6aa8",
+    "glass": "#20364a",
+    "orange": "#e27a30",
+    "dark": "#5d656d"
+  },
+  "parts": [
+    {"t": "group", "parts": [{"t": "box", "at": [12, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [12, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [24, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [24, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [36, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [36, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "poly", "at": [0, 0, 4.5], "pts": [[0, -8], [40, -8], [46, -3], [46, 3], [40, 8], [0, 8]], "h": 7, "color": "$white", "mat": "metal"}, {"t": "box", "at": [23, 8, 6.8], "size": [36, 0.4, 2], "mirror": "y", "color": "$glass", "mat": "glass"}, {"t": "poly", "at": [0, 0, 11.5], "pts": [[0, -8], [40, -8], [46, -3], [46, 3], [40, 8], [0, 8]], "h": 2.2, "taper": 0.94, "color": "$blue", "mat": "metal"}, {"t": "box", "at": [45.4, 0, 6], "size": [1.4, 6, 4], "color": "$orange", "mat": "metal"}], "turn": 90},
+    {"t": "group", "parts": [{"t": "box", "at": [12, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [12, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [24, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [24, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [36, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [36, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "poly", "at": [0, 0, 4.5], "pts": [[0, -8], [40, -8], [46, -3], [46, 3], [40, 8], [0, 8]], "h": 7, "color": "$white", "mat": "metal"}, {"t": "box", "at": [23, 8, 6.8], "size": [36, 0.4, 2], "mirror": "y", "color": "$glass", "mat": "glass"}, {"t": "poly", "at": [0, 0, 11.5], "pts": [[0, -8], [40, -8], [46, -3], [46, 3], [40, 8], [0, 8]], "h": 2.2, "taper": 0.94, "color": "$blue", "mat": "metal"}, {"t": "box", "at": [45.4, 0, 6], "size": [1.4, 6, 4], "color": "$orange", "mat": "metal"}], "turn": 210},
+    {"t": "group", "parts": [{"t": "box", "at": [12, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [12, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [24, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [24, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [36, -5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "box", "at": [36, 5, 0], "size": [1.6, 1.6, 4.5], "color": "$dark", "mat": "metal"}, {"t": "poly", "at": [0, 0, 4.5], "pts": [[0, -8], [40, -8], [46, -3], [46, 3], [40, 8], [0, 8]], "h": 7, "color": "$white", "mat": "metal"}, {"t": "box", "at": [23, 8, 6.8], "size": [36, 0.4, 2], "mirror": "y", "color": "$glass", "mat": "glass"}, {"t": "poly", "at": [0, 0, 11.5], "pts": [[0, -8], [40, -8], [46, -3], [46, 3], [40, 8], [0, 8]], "h": 2.2, "taper": 0.94, "color": "$blue", "mat": "metal"}, {"t": "box", "at": [45.4, 0, 6], "size": [1.4, 6, 4], "color": "$orange", "mat": "metal"}], "turn": 330},
+    {"t": "cyl", "at": [0, 0, 4.5], "r": 10, "h": 11, "sides": 12, "storey": 3.6, "color": "$white", "mat": "windows"},
+    {"t": "cyl", "at": [0, 0, 15.5], "r": 10.4, "h": 1.2, "sides": 12, "color": "$blue", "mat": "metal"},
+    {"t": "dome", "at": [0, 0, 16.7], "r": 4, "h": 4, "color": "$white"}
+  ]
+}

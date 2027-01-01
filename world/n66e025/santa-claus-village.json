@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "santa-claus-village",
+  "name": "Santa Claus Village",
+  "facts": {
+    "en": [
+      "This theme village near Rovaniemi opened in 1985.",
+      "The Arctic Circle runs through it, marked by a line visitors like to step across.",
+      "You can meet Santa and post cards from his office all year."
+    ],
+    "vi": [
+      "Ngôi làng chủ đề gần Rovaniemi mở cửa năm 1985.",
+      "Vòng Bắc Cực chạy qua làng, được vạch thành đường để du khách bước qua.",
+      "Quanh năm đều gặp được Ông già Noel và gửi thiệp từ bưu điện của ông."
+    ]
+  },
+  "size": [
+    47,
+    28
+  ],
+  "height": 25.4,
+  "colors": {
+    "wood": "#a5673a",
+    "roofing": "#3f5a4a",
+    "red": "#c33a30",
+    "light": "#f4cf6a",
+    "stone": "#8e8880",
+    "white": "#f3f2ee",
+    "line": "#eef4ff"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [30, 14, 5], "color": "$wood", "mat": "wood"},
+    {"t": "roof", "at": [0, 0, 5], "size": [32, 17], "h": 7, "kind": "gable", "gable": "$wood", "color": "$roofing", "mat": "tiles"},
+    {"t": "cyl", "at": [-17, 0, 0], "r": 6, "h": 7, "sides": 8, "color": "$wood", "mat": "wood"},
+    {"t": "lathe", "at": [-17, 0, 7], "profile": [[7.4, 0], [3.4, 6], [0, 17]], "sides": 8, "color": "$roofing", "mat": "tiles"},
+    {"t": "box", "at": [12, 3, 0], "size": [9, 12, 5], "color": "$wood", "mat": "wood"},
+    {"t": "group", "parts": [{"t": "roof", "at": [0, 0, 5], "size": [13, 11], "h": 5.4, "kind": "gable", "gable": "$wood", "color": "$roofing", "mat": "tiles"}], "at": [12, 3, 0], "turn": 90},
+    {"t": "box", "at": [-7, 7, 1.4], "size": [2.4, 0.3, 2.2], "color": "$light", "mat": "glass"},
+    {"t": "box", "at": [-3, 7, 1.4], "size": [2.4, 0.3, 2.2], "color": "$light", "mat": "glass"},
+    {"t": "box", "at": [1, 7, 1.4], "size": [2.4, 0.3, 2.2], "color": "$light", "mat": "glass"},
+    {"t": "box", "at": [5, 7, 1.4], "size": [2.4, 0.3, 2.2], "color": "$light", "mat": "glass"},
+    {"t": "box", "at": [12, 9.05, 0], "size": [2.8, 0.3, 3.4], "color": "$red", "mat": "wood"},
+    {"t": "box", "at": [-6, -3, 10], "size": [1.6, 1.6, 4], "color": "$stone", "mat": "stone"},
+    {"t": "box", "at": [4, -3, 10], "size": [1.6, 1.6, 4], "color": "$stone", "mat": "stone"},
+    {"t": "box", "at": [-17, 0, 23.8], "size": [0.3, 0.3, 1.6], "color": "$red"},
+    {"t": "box", "at": [3, 13, 0], "size": [28, 0.8, 0.15], "color": "$line"},
+    {"t": "cyl", "at": [-4, 13, 0], "r": 0.4, "h": 4.5, "sides": 8, "color": "$white"},
+    {"t": "cyl", "at": [-4, 13, 1.4], "r": 0.45, "h": 0.8, "sides": 8, "color": "$red"},
+    {"t": "cyl", "at": [-4, 13, 3], "r": 0.45, "h": 0.8, "sides": 8, "color": "$red"},
+    {"t": "cyl", "at": [20, 13, 0], "r": 0.4, "h": 4.5, "sides": 8, "color": "$white"},
+    {"t": "cyl", "at": [20, 13, 1.4], "r": 0.45, "h": 0.8, "sides": 8, "color": "$red"},
+    {"t": "cyl", "at": [20, 13, 3], "r": 0.45, "h": 0.8, "sides": 8, "color": "$red"}
+  ]
+}

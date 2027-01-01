@@ -1,0 +1,18 @@
+{
+  "id": "skinFrame",
+  "name": "Skin frame",
+  "vi": "Khung căng da thú",
+  "group": "yard",
+  "size": [
+    2,
+    1.6,
+    1.6
+  ],
+  "colors": [
+    "#b58a5c",
+    "#9a6a38"
+  ],
+  "look": "animal hide laced inside a square pole frame",
+  "above": "brown hide in a wooden square",
+  "rank": 2
+}

@@ -1,0 +1,19 @@
+{"format":1,"id":"bahrain-world-trade-center","name":"Bahrain World Trade Center","note":"Two pointed sail-shaped glass towers joined by three bridges, each with a big wind turbine","facts":{"en":["Three wind turbines sit on the bridges between its two towers.","The sail shape of the towers funnels the sea breeze onto the turbines.","It was completed in 2008 in Manama."],"vi":["Ba tuabin gió nằm trên ba cây cầu nối giữa hai tòa tháp.","Dáng cánh buồm của hai tháp dồn gió biển vào các tuabin.","Công trình ở Manama hoàn thành năm 2008."]},"size":[88,34],"height":240,"colors":{"glass":"#7fa9c4","white":"#e8eef2","dark":"#3f5260"},
+"parts":[
+{"t":"group","at":[30,0,0],"mirror":"x","parts":[{"t":"lathe","at":[0,0,0],"profile":[[1,0],[1,0.1]],"color":"$dark","sides":8},{"t":"poly","at":[0,0,0],"pts":[[0,-17],[9,-13],[14,-4],[14,6],[8,14],[0,17],[-4,6],[-5,-5]],"h":224,"color":"$glass","taper":0.22,"mat":"glass","top":"$white"},{"t":"beam","a":[0,0,200],"b":[0,0,240],"w":1.6,"color":"$white"}]},
+{"t":"box","at":[0,0,58.5],"size":[60,3.5,3],"color":"$white","mat":"metal"},
+{"t":"cyl","at":[0,2.6,58],"r":2,"h":4,"color":"$dark"},
+{"t":"slab","at":[0,5,60],"pts":[[-1,0],[2.4,0],[1,14.5]],"d":0.6,"color":"$white"},
+{"t":"slab","at":[0,5,60],"pts":[[0.5,0.9],[-1.2,-2.1],[-13,-7]],"d":0.6,"color":"$white"},
+{"t":"slab","at":[0,5,60],"pts":[[0.5,-0.9],[-1.2,2.1],[13,-7]],"d":0.6,"color":"$white"},
+{"t":"box","at":[0,0,96.5],"size":[57,3.5,3],"color":"$white","mat":"metal"},
+{"t":"cyl","at":[0,2.6,96],"r":2,"h":4,"color":"$dark"},
+{"t":"slab","at":[0,5,98],"pts":[[-1,0],[2.4,0],[1,14.5]],"d":0.6,"color":"$white"},
+{"t":"slab","at":[0,5,98],"pts":[[0.5,0.9],[-1.2,-2.1],[-13,-7]],"d":0.6,"color":"$white"},
+{"t":"slab","at":[0,5,98],"pts":[[0.5,-0.9],[-1.2,2.1],[13,-7]],"d":0.6,"color":"$white"},
+{"t":"box","at":[0,0,134.5],"size":[54,3.5,3],"color":"$white","mat":"metal"},
+{"t":"cyl","at":[0,2.6,134],"r":2,"h":4,"color":"$dark"},
+{"t":"slab","at":[0,5,136],"pts":[[-1,0],[2.4,0],[1,14.5]],"d":0.6,"color":"$white"},
+{"t":"slab","at":[0,5,136],"pts":[[0.5,0.9],[-1.2,-2.1],[-13,-7]],"d":0.6,"color":"$white"},
+{"t":"slab","at":[0,5,136],"pts":[[0.5,-0.9],[-1.2,2.1],[13,-7]],"d":0.6,"color":"$white"}
+]}

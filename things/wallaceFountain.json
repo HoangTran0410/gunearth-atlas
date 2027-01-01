@@ -1,0 +1,17 @@
+{
+  "id": "wallaceFountain",
+  "name": "Wallace fountain",
+  "vi": "Vòi nước công cộng Paris",
+  "group": "street",
+  "size": [
+    0.9,
+    0.9,
+    2.7
+  ],
+  "colors": [
+    "#2f6a52"
+  ],
+  "look": "dark green cast iron drinking fountain with four figures and a dome",
+  "above": "green scaled dome on an eight sided foot",
+  "rank": 2
+}

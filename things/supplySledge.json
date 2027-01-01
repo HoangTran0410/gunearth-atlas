@@ -1,0 +1,18 @@
+{
+  "id": "supplySledge",
+  "name": "Supply sledge",
+  "vi": "Xe trượt chở hàng",
+  "group": "yard",
+  "size": [
+    3,
+    1.2,
+    1.1
+  ],
+  "colors": [
+    "#9a6a38",
+    "#f07a24"
+  ],
+  "look": "wooden sledge loaded with strapped crates",
+  "above": "two runners with boxes between",
+  "rank": 2
+}

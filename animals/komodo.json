@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "komodo",
+  "name": "Komodo dragon",
+  "vi": "Rồng Komodo",
+  "lives": [
+    {"area": [[[-9.2, 118.8], [-9.2, 123], [-8, 123], [-8, 118.8]]], "habitats": ["wild", "wood", "shore"], "w": 3}
+  ]
+}

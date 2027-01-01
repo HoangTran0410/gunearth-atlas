@@ -47,5 +47,10 @@
     {"kind": "table", "room": "kitchen", "w": 4},
     {"kind": "tv", "room": "living", "w": 3}
   ],
-  "sources": ["https://visitgreenland.com/activities/architecture/", "https://explorersweb.com/greenlands-color-coded-houses/", "https://www.nationalgeographic.com/travel/article/what-its-like-to-live-in-greenland"]
+  "sources": ["https://visitgreenland.com/activities/architecture/", "https://explorersweb.com/greenlands-color-coded-houses/", "https://www.nationalgeographic.com/travel/article/what-its-like-to-live-in-greenland"],
+  "local": {
+    "camp": [{"kind": "polarTent", "w": 1}, {"kind": "supplySledge", "w": 1}, {"kind": "inuksuk", "w": 1}, {"kind": "skinFrame", "w": 1}, {"kind": "whaleBones", "w": 1}, {"kind": "kayakRack", "w": 1}],
+    "yard": [{"kind": "skinFrame", "w": 1}, {"kind": "kayakRack", "w": 1}, {"kind": "whaleBones", "w": 0.5}, {"kind": "woodPile", "w": 2}],
+    "street": [{"kind": "inuksuk", "w": 1}, {"kind": "streetSign", "w": 2}, {"kind": "trashCan", "w": 2}]
+  }
 }

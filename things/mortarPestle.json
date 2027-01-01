@@ -1,0 +1,18 @@
+{
+  "id": "mortarPestle",
+  "name": "Mortar pestle",
+  "vi": "Cối giã",
+  "group": "yard",
+  "size": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "colors": [
+    "#9a6a38",
+    "#d9b95c"
+  ],
+  "look": "deep wooden mortar with grain and a long pestle",
+  "above": "brown ring of yellow grain with a stick across",
+  "rank": 2
+}

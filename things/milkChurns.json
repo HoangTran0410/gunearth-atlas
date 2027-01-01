@@ -1,0 +1,18 @@
+{
+  "id": "milkChurns",
+  "name": "Milk churns",
+  "vi": "Can sữa",
+  "group": "yard",
+  "size": [
+    1.5,
+    1,
+    1.2
+  ],
+  "colors": [
+    "#c2c8cc",
+    "#9a6a38"
+  ],
+  "look": "steel milk cans on a wooden stand",
+  "above": "four round steel lids",
+  "rank": 2
+}

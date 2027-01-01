@@ -1,3 +1,4 @@
 [
-{"id":"maqam-echahid","name":"Maqam Echahid","vi":"Đài tưởng niệm Liệt sĩ Algiers","lat":36.7457,"lon":3.0697,"model":"maqam-echahid","family":"family-column","size":[40,40],"turn":289,"h":92,"wall":"#d8d4cc","roof":"#b8b4ac","open":true,"look":"Three huge concrete palm fronds leaning together over a flame.","use":"museum"}
+{"id":"maqam-echahid","name":"Martyrs' Memorial, Algiers","vi":"Đài tưởng niệm Liệt sĩ Algiers","lat":36.74571,"lon":3.06973,"model":"maqam-echahid","size":[59.5,59.5],"turn":0,"h":92,"open":true,"look":"Three tall concrete palm fronds leaning together around a flame, with a small turret near the top.","use":"museum"},
+{"id":"djamaa-el-djazair","name":"Great Mosque of Algiers","vi":"Đại Thánh đường Algiers","lat":36.735505,"lon":3.139255,"model":"djamaa-el-djazair","size":[270,150],"turn":15,"h":265,"look":"The tallest minaret in the world, square and slim, next to a huge square prayer hall with one dome.","use":"worship"}
 ]

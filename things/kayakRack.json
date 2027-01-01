@@ -1,0 +1,18 @@
+{
+  "id": "kayakRack",
+  "name": "Kayak rack",
+  "vi": "Giá để thuyền kayak",
+  "group": "yard",
+  "size": [
+    5,
+    1.6,
+    1.6
+  ],
+  "colors": [
+    "#d8c49a",
+    "#6f4a2c"
+  ],
+  "look": "two skin kayaks upside down on a high rack",
+  "above": "two long pointed hulls side by side",
+  "rank": 2
+}

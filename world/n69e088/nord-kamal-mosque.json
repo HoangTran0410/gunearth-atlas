@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "nord-kamal-mosque",
+  "name": "Nord Kamal Mosque",
+  "facts": {
+    "en": [
+      "Opened in 1998 in Norilsk, it is one of the northernmost mosques in the world.",
+      "Norilsk is built on permafrost and has long, bitterly cold winters.",
+      "A Tatar businessman built it and named it after his parents."
+    ],
+    "vi": [
+      "Mở cửa năm 1998 ở Norilsk, đây là một trong những thánh đường Hồi giáo cực bắc thế giới.",
+      "Norilsk xây trên đất đóng băng vĩnh cửu, mùa đông dài và rét buốt.",
+      "Một thương gia người Tatar xây thánh đường và đặt tên theo cha mẹ mình."
+    ]
+  },
+  "size": [
+    23,
+    14
+  ],
+  "height": 31,
+  "colors": {
+    "walls": "#e6dcc4",
+    "dome": "#2a9d9a",
+    "trim": "#3c7a62",
+    "gold": "#e6b93c",
+    "glass": "#2c4156",
+    "base": "#8b8680"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [16, 14, 2], "color": "$base", "mat": "stone"},
+    {"t": "box", "at": [0, 0, 2], "size": [13, 12, 8], "color": "$walls", "mat": "brick"},
+    {"t": "box", "at": [0, 0, 10], "size": [14, 13, 0.6], "color": "$trim"},
+    {"t": "cyl", "at": [0, 0, 10.6], "r": 4.4, "h": 3, "sides": 8, "color": "$walls", "mat": "brick"},
+    {"t": "dome", "at": [0, 0, 13.6], "r": 4.8, "h": 6, "kind": "onion", "color": "$dome", "mat": "metal"},
+    {"t": "box", "at": [0, 0, 19.4], "size": [0.25, 0.25, 2], "color": "$gold", "mat": "gold"},
+    {"t": "box", "at": [-4, 6.05, 4], "size": [1.5, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [4, 6.05, 4], "size": [1.5, 0.3, 3.6], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [0, 6.1, 2], "size": [2.6, 0.3, 4.2], "color": "$trim", "mat": "wood"},
+    {"t": "cyl", "at": [9, 5, 0], "r": 2, "h": 19, "sides": 8, "color": "$walls", "mat": "brick"},
+    {"t": "cyl", "at": [9, 5, 19], "r": 2.8, "h": 0.8, "sides": 8, "color": "$trim"},
+    {"t": "cyl", "at": [9, 5, 19.8], "r": 1.5, "h": 4.2, "sides": 8, "color": "$walls", "mat": "brick"},
+    {"t": "cyl", "at": [9, 5, 24], "r": 2, "h": 0.5, "sides": 8, "color": "$trim"},
+    {"t": "lathe", "at": [9, 5, 24.5], "profile": [[1.8, 0], [0, 5.5]], "sides": 8, "color": "$dome", "mat": "metal"},
+    {"t": "box", "at": [9, 5, 29.6], "size": [0.2, 0.2, 1.4], "color": "$gold", "mat": "gold"}
+  ]
+}

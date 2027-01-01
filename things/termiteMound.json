@@ -1,0 +1,17 @@
+{
+  "id": "termiteMound",
+  "name": "Termite mound",
+  "vi": "Gò mối",
+  "group": "shrub",
+  "size": [
+    2,
+    2,
+    2.4
+  ],
+  "colors": [
+    "#a8663f"
+  ],
+  "look": "red earth tower of termites with smaller spires",
+  "above": "lumpy red brown mound",
+  "rank": 2
+}

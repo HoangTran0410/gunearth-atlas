@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "id": "avarua-church",
+  "name": "Cook Islands Christian Church, Avarua",
+  "facts": {
+    "en": [
+      "The church was built in 1853 with thick walls of coral limestone.",
+      "Albert Henry, the first Premier of the Cook Islands, is buried at the church."
+    ],
+    "vi": [
+      "Nhà thờ xây năm 1853 với tường dày bằng đá vôi san hô.",
+      "Albert Henry, Thủ hiến đầu tiên của Quần đảo Cook, được chôn cất tại nhà thờ."
+    ]
+  },
+  "size": [
+    40,
+    15
+  ],
+  "height": 13.9,
+  "front": "+x",
+  "colors": {
+    "white": "#f4f2ea",
+    "roofing": "#b4432f",
+    "frame": "#d8d2c2",
+    "glass": "#3a5a74",
+    "wood": "#7a5232"
+  },
+  "parts": [
+    {"t": "box", "at": [0, 0, 0], "size": [32, 13, 6.6], "color": "$white", "mat": "stone"},
+    {"t": "roof", "at": [0, 0, 6.6], "size": [33.4, 14.6], "h": 5, "kind": "gable", "gable": "$white", "color": "$roofing", "mat": "metal"},
+    {"t": "box", "at": [-12, 6.5, 1.5], "size": [1.8, 0.3, 3], "mirror": "y", "color": "$frame"},
+    {"t": "box", "at": [-7.5, 6.5, 1.5], "size": [1.8, 0.3, 3], "mirror": "y", "color": "$frame"},
+    {"t": "box", "at": [-3, 6.5, 1.5], "size": [1.8, 0.3, 3], "mirror": "y", "color": "$frame"},
+    {"t": "box", "at": [1.5, 6.5, 1.5], "size": [1.8, 0.3, 3], "mirror": "y", "color": "$frame"},
+    {"t": "box", "at": [6, 6.5, 1.5], "size": [1.8, 0.3, 3], "mirror": "y", "color": "$frame"},
+    {"t": "box", "at": [10.5, 6.5, 1.5], "size": [1.8, 0.3, 3], "mirror": "y", "color": "$frame"},
+    {"t": "cyl", "at": [-12, 6.5, 4.5], "r": 0.9, "h": 0.3, "sides": 10, "mirror": "y", "color": "$frame"},
+    {"t": "cyl", "at": [-7.5, 6.5, 4.5], "r": 0.9, "h": 0.3, "sides": 10, "mirror": "y", "color": "$frame"},
+    {"t": "cyl", "at": [-3, 6.5, 4.5], "r": 0.9, "h": 0.3, "sides": 10, "mirror": "y", "color": "$frame"},
+    {"t": "cyl", "at": [1.5, 6.5, 4.5], "r": 0.9, "h": 0.3, "sides": 10, "mirror": "y", "color": "$frame"},
+    {"t": "cyl", "at": [6, 6.5, 4.5], "r": 0.9, "h": 0.3, "sides": 10, "mirror": "y", "color": "$frame"},
+    {"t": "cyl", "at": [10.5, 6.5, 4.5], "r": 0.9, "h": 0.3, "sides": 10, "mirror": "y", "color": "$frame"},
+    {"t": "box", "at": [-12, 6.6, 1.5], "size": [1.2, 0.3, 3.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-7.5, 6.6, 1.5], "size": [1.2, 0.3, 3.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-3, 6.6, 1.5], "size": [1.2, 0.3, 3.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [1.5, 6.6, 1.5], "size": [1.2, 0.3, 3.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [6, 6.6, 1.5], "size": [1.2, 0.3, 3.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [10.5, 6.6, 1.5], "size": [1.2, 0.3, 3.2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [-14.5, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [-9.7, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [-5.2, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [-0.7, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [3.8, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [8.3, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [13, 6.8, 0], "size": [0.9, 0.9, 6], "mirror": "y", "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [18, 0, 0], "size": [4.6, 6.6, 12.5], "color": "$white", "mat": "stone"},
+    {"t": "box", "at": [20.4, 0, 0], "size": [0.3, 2.4, 4], "color": "$wood", "mat": "wood"},
+    {"t": "box", "at": [20.4, 0, 7], "size": [0.3, 1.6, 2.4], "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [16.3, -2.8, 12.5], "size": [1.1, 1.1, 1.4], "color": "$white"},
+    {"t": "box", "at": [16.3, 2.8, 12.5], "size": [1.1, 1.1, 1.4], "color": "$white"},
+    {"t": "box", "at": [18, -2.8, 12.5], "size": [1.1, 1.1, 1.4], "color": "$white"},
+    {"t": "box", "at": [18, 2.8, 12.5], "size": [1.1, 1.1, 1.4], "color": "$white"},
+    {"t": "box", "at": [19.7, -2.8, 12.5], "size": [1.1, 1.1, 1.4], "color": "$white"},
+    {"t": "box", "at": [19.7, 2.8, 12.5], "size": [1.1, 1.1, 1.4], "color": "$white"},
+    {"t": "box", "at": [19.7, 0, 12.5], "size": [1.1, 1.4, 1.4], "color": "$white"}
+  ]
+}

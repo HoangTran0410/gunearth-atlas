@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "les-eclaireurs-lighthouse",
+  "name": "Les Éclaireurs Lighthouse",
+  "facts": {"en": ["It stands on a rocky islet in the Beagle Channel near Ushuaia.", "The tower is about 11 m tall and was first lit in 1920.", "It works by itself and no keeper lives there."], "vi": ["Hải đăng đứng trên một đảo đá trong eo biển Beagle gần Ushuaia.", "Tháp cao khoảng 11 m, thắp đèn lần đầu năm 1920.", "Đèn hoạt động tự động, không có người gác sống ở đó."]},
+  "size": [28, 20],
+  "height": 15,
+  "colors": {"red": "#bb3a2c", "white": "#f2efe8", "rock": "#5d5850", "rockl": "#79736a", "rail": "#33363a", "dark": "#2f3236"},
+  "parts": [
+    {"t":"poly","at":[0,0,0],"pts":[[14.0,0.0],[12.68,5.82],[5.01,7.83],[-2.34,11.63],[-7.55,6.22],[-15.38,3.22],[-12.29,-2.58],[-9.25,-7.63],[-2.13,-10.58],[5.04,-7.89],[13.81,-6.34]],"h":1.6,"color":"$rock","taper":0.85},
+    {"t":"poly","at":[0,0,1.6],"pts":[[9.2,0.0],[5.75,3.62],[1.25,5.33],[-4.58,5.94],[-7.35,2.01],[-6.57,-1.79],[-4.51,-5.85],[1.42,-6.03],[5.25,-3.3]],"h":1.2,"color":"$rockl","taper":0.75},
+    {"t":"cyl","at":[0,0,2.8],"r":2.6,"r2":2.4,"h":2.5,"color":"$red","mat":"brick","sides":16},
+    {"t":"cyl","at":[0,0,5.3],"r":2.4,"r2":2.2,"h":2.5,"color":"$white","mat":"brick","sides":16},
+    {"t":"cyl","at":[0,0,7.8],"r":2.2,"r2":2.0,"h":2.5,"color":"$red","mat":"brick","sides":16},
+    {"t":"cyl","at":[0,0,10.3],"r":2.17,"h":0.5,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,10.8],"r":2.03,"r2":2.03,"h":0.9,"color":"$rail","sides":16},
+    {"t":"cyl","at":[0,0,11.7],"r":1.5,"h":1.65,"color":"#3d5a6c","mat":"glass","sides":12},
+    {"t":"dome","at":[0,0,13.35],"r":1.68,"h":1.2,"color":"$dark"},
+    {"t":"cyl","at":[0,0,14.55],"r":0.18,"h":1.2,"color":"$rail","sides":6},
+    {"t":"box","at":[0,2.55,2.8],"size":[1,0.4,2],"color":"$dark"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "onggiTerrace",
+  "name": "Onggi terrace",
+  "vi": "Sân chum tương",
+  "group": "yard",
+  "size": [
+    2.5,
+    2.5,
+    1.1
+  ],
+  "colors": [
+    "#5a3322",
+    "#8d8a80"
+  ],
+  "look": "brown glazed crocks of sauce and paste on a low stone step",
+  "above": "four dark round lids on a grey square",
+  "rank": 2
+}

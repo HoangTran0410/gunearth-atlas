@@ -1,0 +1,17 @@
+{
+  "id": "radarDome",
+  "name": "Radar dome",
+  "vi": "Vòm ra đa",
+  "group": "yard",
+  "size": [
+    4,
+    4,
+    3.6
+  ],
+  "colors": [
+    "#dfe4e6"
+  ],
+  "look": "white faceted dome on a low ring",
+  "above": "white ball of triangles",
+  "rank": 2
+}

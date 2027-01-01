@@ -1,0 +1,18 @@
+{
+  "id": "propaneTank",
+  "name": "Propane tank",
+  "vi": "Bồn ga",
+  "group": "yard",
+  "size": [
+    2.4,
+    1.1,
+    1.4
+  ],
+  "colors": [
+    "#dfe4e6",
+    "#c0392b"
+  ],
+  "look": "white gas tank on two saddles",
+  "above": "white capsule with a red cap",
+  "rank": 2
+}

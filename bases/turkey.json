@@ -26,7 +26,7 @@
     "pole": {"kind": "utilityPole", "w": 1}
   },
   "local": {
-    "street": [{"kind": "juiceCart", "w": 2}, {"kind": "sabilFountain", "w": 1}, {"kind": "pretzelCart", "w": 2}, {"kind": "samovarStall", "w": 1}],
-    "market": ["pretzelCart", "juiceCart", "samovarStall"]
+    "street": [{"kind": "juiceCart", "w": 2}, {"kind": "sabilFountain", "w": 1}, {"kind": "pretzelCart", "w": 2}, {"kind": "samovarStall", "w": 1}, {"kind": "simitCart", "w": 2}],
+    "market": ["pretzelCart","juiceCart","samovarStall","simitCart"]
   }
 }

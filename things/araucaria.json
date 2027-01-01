@@ -1,0 +1,17 @@
+{
+  "id": "araucaria",
+  "name": "Araucaria",
+  "vi": "Thông araucaria",
+  "group": "tree",
+  "size": [
+    6,
+    6,
+    8
+  ],
+  "colors": [
+    "#2f5a30"
+  ],
+  "look": "flat wheel of bare arms ending in spiny tufts",
+  "above": "spoked wheel of dark green tufts",
+  "rank": 2
+}

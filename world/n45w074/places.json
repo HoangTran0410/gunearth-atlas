@@ -1,3 +1,5 @@
 [
-{"id":"notre-dame-montreal","name":"Notre-Dame Basilica of Montreal","vi":"Nhà thờ Đức Bà Montréal","lat":45.504411,"lon":-73.555992,"model":"notre-dame-montreal","family":"family-cathedral","size":[109.9,46.6],"turn":206.5,"h":69,"wall":"#a8a498","roof":"#6c7478","look":"Grey stone gothic revival front with two square pinnacled towers","use":"worship"}
+{"id":"notre-dame-montreal","name":"Notre-Dame Basilica of Montreal","vi":"Nhà thờ Đức Bà Montréal","lat":45.504411,"lon":-73.555992,"model":"notre-dame-montreal","family":"family-cathedral","size":[109.9,46.6],"turn":206.5,"h":69,"wall":"#a8a498","roof":"#6c7478","look":"Grey stone gothic revival front with two square pinnacled towers","use":"worship"},
+{"id":"montreal-biosphere","name":"Montreal Biosphere","vi":"Sinh quyển Montreal","lat":45.51409,"lon":-73.53142,"model":"montreal-biosphere","size":[76,76],"turn":0,"h":62,"look":"Huge see-through geodesic steel ball with a small building inside","use":"museum"},
+{"id":"montreal-olympic-stadium","name":"Olympic Stadium, Montreal","vi":"Sân vận động Olympic Montreal","lat":45.55816,"lon":-73.55172,"model":"montreal-olympic-stadium","size":[360,240],"turn":258,"h":171,"look":"Oval ribbed concrete stadium with a tall curved tower leaning over its roof on cables","use":"civic"}
 ]

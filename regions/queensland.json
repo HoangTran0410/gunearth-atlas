@@ -33,11 +33,7 @@
     {"kind": "palm", "w": 3},
     {"kind": "frangipani", "w": 2}
   ],
-  "shrubs": [
-    {"kind": "banana", "w": 2},
-    {"kind": "bougainvillea", "w": 2},
-    {"kind": "fern", "w": 1}
-  ],
+  "shrubs": [{"kind": "banana", "w": 2}, {"kind": "bougainvillea", "w": 2}, {"kind": "fern", "w": 1}, {"kind": "grassTree", "w": 1}],
   "yard": [
     {"kind": "hillsHoist", "w": 5},
     {"kind": "waterTank", "w": 3}

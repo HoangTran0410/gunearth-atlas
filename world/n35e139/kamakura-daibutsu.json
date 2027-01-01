@@ -1,0 +1,16 @@
+{"format":1,"id":"kamakura-daibutsu","name":"Great Buddha of Kamakura","note":"Green-bronze Buddha sitting cross-legged in the open on a stone plinth","facts":{"en":["The bronze figure was cast from about 1252.","A hall once covered it, but storms and a tsunami destroyed the buildings.","Visitors can step inside the hollow statue."],"vi":["Tượng đồng được đúc từ khoảng năm 1252.","Xưa tượng có điện che, nhưng bão và sóng thần đã phá hỏng.","Khách có thể chui vào bên trong lòng tượng rỗng."]},"size":[13,12],"height":13.4,"colors":{"bronze":"#6c9186","dark":"#4d6e66","light":"#86a89c","stone":"#bdb6a6"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[13,12,0.7],"color":"$stone","mat":"stone"},
+{"t":"box","at":[0,0,0.7],"size":[11.4,10.4,1.3],"color":"$stone","mat":"stone"},
+{"t":"lathe","at":[0,0,2],"profile":[[4.8,0],[5.2,0.9],[4.4,1.8],[2.6,2.3],[0,2.4]],"color":"$dark","sides":16,"scale":[1,0.85,1]},
+{"t":"tube","path":[[-4.6,1.6,3.2],[-1,3.4,3],[2.4,3.8,3]],"r":[1.3,1.2,0.8],"color":"$bronze"},
+{"t":"tube","path":[[4.6,1.6,3.2],[1,3.6,3.6],[-2.4,4,3.6]],"r":[1.3,1.2,0.8],"color":"$bronze"},
+{"t":"lathe","at":[0,-0.4,3],"profile":[[3,0],[2.4,1.6],[2.7,3.4],[2.9,4.4],[2,5.2],[0.9,5.6]],"color":"$bronze","sides":14,"scale":[1,0.75,1]},
+{"t":"group","mirror":"x","parts":[{"t":"tube","path":[[2.6,-0.4,7.4],[3.5,0.6,5.2],[2.6,2.4,4.6],[0.6,3.1,4.8]],"r":[1,0.95,0.8,0.7],"color":"$bronze"}]},
+{"t":"box","at":[0,3,4.4],"size":[1.8,1,1.1],"color":"$light"},
+{"t":"lathe","at":[0,0,8.4],"profile":[[0.9,0],[1.6,0.8],[1.8,2],[1.5,3],[0,3.2]],"color":"$light","sides":14},
+{"t":"lathe","at":[0,-0.2,11],"profile":[[1.7,0],[1.4,0.8],[0.8,1.1],[0.75,1.9],[0,2.4]],"color":"$dark","sides":12},
+{"t":"group","at":[1.95,0.1,9],"mirror":"x","parts":[{"t":"box","at":[0,0,0],"size":[0.35,0.5,1.8],"color":"$bronze"}]},
+{"t":"box","at":[0,1.75,10.4],"size":[1.7,0.2,0.2],"color":"$dark"},
+{"t":"group","mirror":"x","parts":[{"t":"tube","path":[[0,1.9,8.2],[1.6,1.7,6.6],[0,2.2,4.8]],"r":0.18,"color":"$dark"}]}
+]}

@@ -30,13 +30,7 @@
     {"kind": "block", "w": 1, "lot": [12, 22, 12, 18], "floors": [3, 8], "gap": 3, "look": "city block"}
   ],
   "windows": ["wide", "plain", "small"],
-  "trees": [
-    {"kind": "jacaranda", "w": 3},
-    {"kind": "acacia", "w": 5},
-    {"kind": "tree", "w": 3},
-    {"kind": "eucalyptus", "w": 1},
-    {"kind": "baobab", "w": 0.5}
-  ],
+  "trees": [{"kind": "jacaranda", "w": 3}, {"kind": "acacia", "w": 5}, {"kind": "tree", "w": 3}, {"kind": "eucalyptus", "w": 1}, {"kind": "baobab", "w": 0.5}, {"kind": "quiverTree", "w": 0.6}],
   "shrubs": [
     {"kind": "agave", "w": 2},
     {"kind": "bush", "w": 3},

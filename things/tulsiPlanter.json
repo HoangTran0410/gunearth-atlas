@@ -1,0 +1,18 @@
+{
+  "id": "tulsiPlanter",
+  "name": "Tulsi planter",
+  "vi": "Bệ trồng húng quế",
+  "group": "yard",
+  "size": [
+    0.8,
+    0.8,
+    1.4
+  ],
+  "colors": [
+    "#e8dcc0",
+    "#4f8a3c"
+  ],
+  "look": "painted pedestal with a holy basil bush and a lamp niche",
+  "above": "square pale pedestal with a green tuft",
+  "rank": 2
+}

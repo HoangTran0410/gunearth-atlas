@@ -69,5 +69,11 @@
     {"kind": "wardrobe", "room": "bed", "w": 3},
     {"kind": "tv", "room": "living", "w": 2}
   ],
-  "sources": ["https://archis.org/volume/a-ring-road-with-a-view-cairos-red-brick-neighborhoods/", "https://www.scientificamerican.com/article/nile-river-delta-under-threat-from-illegal-building/", "https://escholarship.org/uc/item/23v065j5"]
+  "sources": ["https://archis.org/volume/a-ring-road-with-a-view-cairos-red-brick-neighborhoods/", "https://www.scientificamerican.com/article/nile-river-delta-under-threat-from-illegal-building/", "https://escholarship.org/uc/item/23v065j5"],
+  "local": {
+    "street": [{"kind": "juiceCart", "w": 3}, {"kind": "sabilFountain", "w": 1}],
+    "market": ["juiceCart"],
+    "drop": ["fountain"],
+    "yard": [{"kind": "dovecote", "w": 1}, {"kind": "waterJar", "w": 4}]
+  }
 }

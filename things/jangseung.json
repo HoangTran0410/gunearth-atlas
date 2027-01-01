@@ -1,0 +1,18 @@
+{
+  "id": "jangseung",
+  "name": "Jangseung",
+  "vi": "Cột gỗ canh làng",
+  "group": "street",
+  "size": [
+    0.7,
+    0.7,
+    2.4
+  ],
+  "colors": [
+    "#8a5c33",
+    "#26242a"
+  ],
+  "look": "carved wooden village guardian with a fierce face and a black hat",
+  "above": "brown post with a black hat and two white eyes",
+  "rank": 2
+}

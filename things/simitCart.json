@@ -1,0 +1,18 @@
+{
+  "id": "simitCart",
+  "name": "Simit cart",
+  "vi": "Xe bánh mè vòng",
+  "group": "street",
+  "size": [
+    1.6,
+    1,
+    1.9
+  ],
+  "colors": [
+    "#c0392b",
+    "#b9742e"
+  ],
+  "look": "red glazed cart full of sesame bread rings",
+  "above": "red cart with rows of brown rings",
+  "rank": 2
+}

@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "id": "uss-arizona-memorial",
+  "name": "USS Arizona Memorial",
+  "facts": {
+    "en": [
+      "It spans the sunken battleship Arizona at Pearl Harbor without touching it.",
+      "1,177 of the ship's crew died in the attack of 7 December 1941.",
+      "The memorial was dedicated in 1962, and its sagging middle rises toward both ends."
+    ],
+    "vi": [
+      "Đài bắc ngang xác thiết giáp hạm Arizona ở Trân Châu Cảng mà không chạm vào tàu.",
+      "1.177 thủy thủ của tàu đã chết trong trận tập kích ngày 7/12/1941.",
+      "Đài khánh thành năm 1962, giữa trũng xuống rồi vươn cao về hai đầu."
+    ]
+  },
+  "size": [
+    58,
+    18
+  ],
+  "height": 13,
+  "colors": {
+    "white": "#f4f3ee",
+    "deck": "#b8b4a8",
+    "rust": "#8a4a2e",
+    "pole": "#c8ccd0",
+    "flag": "#b8323a"
+  },
+  "parts": [
+    {"t": "slab", "at": [0, 0, 0], "d": 11, "pts": [[-28.0, 6.6], [-24.5, 6.5], [-21.0, 6.22], [-17.5, 5.8], [-14.0, 5.3], [-10.5, 4.8], [-7.0, 4.38], [-3.5, 4.1], [0.0, 4.0], [3.5, 4.1], [7.0, 4.38], [10.5, 4.8], [14.0, 5.3], [17.5, 5.8], [21.0, 6.22], [24.5, 6.5], [28.0, 6.6], [28.0, 7.6], [24.5, 7.5], [21.0, 7.22], [17.5, 6.8], [14.0, 6.3], [10.5, 5.8], [7.0, 5.38], [3.5, 5.1], [0.0, 5.0], [-3.5, 5.1], [-7.0, 5.38], [-10.5, 5.8], [-14.0, 6.3], [-17.5, 6.8], [-21.0, 7.22], [-24.5, 7.5], [-28.0, 7.6]], "color": "$white", "mat": "plain"},
+    {"t": "box", "at": [0, 0, 0], "size": [52, 10, 1.4], "color": "$white"},
+    {"t": "box", "at": [-24.0, 4.8, 1.4], "size": [1.1, 1.2, 5.17], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-20.57, 4.8, 1.4], "size": [1.1, 1.2, 4.87], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-17.14, 4.8, 1.4], "size": [1.1, 1.2, 4.45], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-13.71, 4.8, 1.4], "size": [1.1, 1.2, 3.96], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-10.29, 4.8, 1.4], "size": [1.1, 1.2, 3.47], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-6.86, 4.8, 1.4], "size": [1.1, 1.2, 3.07], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-3.43, 4.8, 1.4], "size": [1.1, 1.2, 2.8], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [0.0, 4.8, 1.4], "size": [1.1, 1.2, 2.7], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [3.43, 4.8, 1.4], "size": [1.1, 1.2, 2.8], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [6.86, 4.8, 1.4], "size": [1.1, 1.2, 3.07], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [10.29, 4.8, 1.4], "size": [1.1, 1.2, 3.47], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [13.71, 4.8, 1.4], "size": [1.1, 1.2, 3.96], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [17.14, 4.8, 1.4], "size": [1.1, 1.2, 4.45], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [20.57, 4.8, 1.4], "size": [1.1, 1.2, 4.87], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [24.0, 4.8, 1.4], "size": [1.1, 1.2, 5.17], "mirror": "y", "color": "$white"},
+    {"t": "box", "at": [-25, 0, 1.4], "size": [6, 10.6, 4.6], "color": "$white"},
+    {"t": "box", "at": [25, 0, 1.4], "size": [6, 10.6, 4.6], "color": "$white"},
+    {"t": "box", "at": [0, 0, 1.4], "size": [44, 7, 0.2], "color": "$deck"},
+    {"t": "cyl", "at": [0, 0, 4], "r": 0.18, "h": 9, "sides": 6, "color": "$pole", "mat": "metal"},
+    {"t": "box", "at": [1.7, 0, 11], "size": [3.2, 0.15, 2], "color": "$flag"},
+    {"t": "cyl", "at": [-8, 8.5, 0], "r": 3, "h": 3, "sides": 14, "color": "$rust", "mat": "metal"},
+    {"t": "cyl", "at": [-8, 8.5, 3], "r": 2.4, "h": 0.3, "sides": 14, "color": "$rust", "mat": "metal"}
+  ]
+}

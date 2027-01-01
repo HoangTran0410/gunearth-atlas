@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "icebreaker-lenin",
+  "name": "Icebreaker Lenin",
+  "facts": {
+    "en": [
+      "Launched in 1957, it was the world's first nuclear-powered icebreaker.",
+      "It opened lanes through the ice of the Northern Sea Route for about 30 years.",
+      "It is now a museum moored in Murmansk."
+    ],
+    "vi": [
+      "Hạ thủy năm 1957, đây là tàu phá băng chạy hạt nhân đầu tiên trên thế giới.",
+      "Tàu mở đường qua băng trên Tuyến hàng hải phương Bắc khoảng 30 năm.",
+      "Nay tàu neo ở Murmansk làm bảo tàng."
+    ]
+  },
+  "size": [
+    134,
+    27.6
+  ],
+  "height": 40,
+  "colors": {
+    "black": "#23272c",
+    "red": "#b0362c",
+    "white": "#eef0f0",
+    "deck": "#8a6a4e",
+    "funnel": "#d9a23a"
+  },
+  "parts": [
+    {"t": "poly", "at": [0, 0, 0], "pts": [[-63.65, -8.37], [-57.0, -11.16], [-33.25, -12.83], [19.0, -12.83], [45.6, -9.3], [63.65, 0.0], [45.6, 9.3], [19.0, 12.83], [-33.25, 12.83], [-57.0, 11.16], [-63.65, 8.37]], "h": 4.5, "color": "$red", "mat": "metal"},
+    {"t": "poly", "at": [0, 0, 4.5], "pts": [[-67, -9], [-60, -12], [-35, -13.8], [20, -13.8], [48, -10], [67, 0], [48, 10], [20, 13.8], [-35, 13.8], [-60, 12], [-67, 9]], "h": 6, "top": "$deck", "color": "$black", "mat": "metal"},
+    {"t": "box", "at": [-8, 0, 10.5], "size": [66, 20, 5], "storey": 2.5, "color": "$white", "mat": "windows"},
+    {"t": "box", "at": [-4, 0, 15.5], "size": [46, 17, 4], "storey": 2, "color": "$white", "mat": "windows"},
+    {"t": "box", "at": [12, 0, 19.5], "size": [13, 20, 3.4], "storey": 3.4, "color": "$white", "mat": "windows"},
+    {"t": "box", "at": [12, 0, 22.9], "size": [14, 21, 0.6], "color": "$white", "mat": "metal"},
+    {"t": "cyl", "at": [-8, 0, 19.5], "r": 4, "h": 8, "sides": 14, "color": "$funnel", "mat": "metal"},
+    {"t": "cyl", "at": [-8, 0, 25.5], "r": 4.1, "h": 2, "sides": 14, "color": "$black", "mat": "metal"},
+    {"t": "beam", "a": [24, 0, 10], "b": [24, 0, 40], "w": 1, "color": "$funnel", "mat": "metal"},
+    {"t": "beam", "a": [24, -5, 33], "b": [24, 5, 33], "w": 0.4, "color": "$funnel", "mat": "metal"},
+    {"t": "beam", "a": [-24, 0, 19], "b": [-24, 0, 38], "w": 1, "color": "$funnel", "mat": "metal"},
+    {"t": "beam", "a": [-24, -4, 32], "b": [-24, 4, 32], "w": 0.4, "color": "$funnel", "mat": "metal"},
+    {"t": "box", "at": [46, 0, 10.5], "size": [8, 8, 2], "color": "$white"},
+    {"t": "box", "at": [-50, 0, 10.5], "size": [16, 17, 0.4], "color": "$deck"},
+    {"t": "box", "at": [-30, 9, 19.5], "size": [8, 2.4, 2], "mirror": "y", "color": "$red"}
+  ]
+}

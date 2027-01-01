@@ -1,3 +1,4 @@
 [
-{"id":"et-hem-bey-mosque","name":"Et'hem Bey Mosque","vi":"Nhà thờ Hồi giáo Et'hem Bey","lat":41.3278,"lon":19.81933,"model":"et-hem-bey-mosque","family":"family-mosque","size":[22,20],"turn":84,"h":35,"wall":"#e8dfc4","roof":"#8a9498","look":"Small painted mosque with one dome, arcaded porch and one slim minaret beside a clock tower","use":"worship"}
+{"id":"et-hem-bey-mosque","name":"Et'hem Bey Mosque","vi":"Nhà thờ Hồi giáo Et'hem Bey","lat":41.3278,"lon":19.81933,"model":"et-hem-bey-mosque","family":"family-mosque","size":[22,20],"turn":84,"h":35,"wall":"#e8dfc4","roof":"#8a9498","look":"Small painted mosque with one dome, arcaded porch and one slim minaret beside a clock tower","use":"worship"},
+{"id":"pyramid-of-tirana","name":"Pyramid of Tirana","vi":"Kim tự tháp Tirana","lat":41.32302,"lon":19.82159,"model":"pyramid-of-tirana","size":[92,92],"turn":0,"h":23,"wall":"#c9c6bc","roof":"#b9b6ac","look":"Low concrete pyramid with sloping ribs all around, a glass cap, and small brightly coloured boxes on its sides","use":"civic"}
 ]

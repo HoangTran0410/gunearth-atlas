@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "id": "princess-elisabeth-station",
+  "name": "Princess Elisabeth Station",
+  "facts": {
+    "en": [
+      "Belgium opened the station in 2009 in the mountains of Queen Maud Land.",
+      "It was designed as the first polar research station with zero emissions.",
+      "Wind turbines and solar panels give it most of its power."
+    ],
+    "vi": [
+      "Bỉ mở trạm năm 2009 giữa vùng núi Queen Maud Land.",
+      "Trạm được thiết kế là trạm nghiên cứu vùng cực đầu tiên không phát thải.",
+      "Tua-bin gió và pin mặt trời cung cấp phần lớn điện cho trạm."
+    ]
+  },
+  "size": [
+    70,
+    32
+  ],
+  "height": 25,
+  "colors": {
+    "silver": "#c3ccd4",
+    "rock": "#7d6c5c",
+    "dark": "#4f565e",
+    "glass": "#263a4c",
+    "panel": "#1f2f55",
+    "white": "#f2f4f6"
+  },
+  "parts": [
+    {"t": "poly", "at": [0, 0, 0], "pts": [[-34, -8], [-18, -16], [20, -14], [36, -3], [24, 13], [-6, 16], [-30, 9]], "h": 3, "taper": 0.8, "color": "$rock", "mat": "stone"},
+    {"t": "box", "at": [-7, -6, 3], "size": [1.4, 1.4, 4], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [-7, 6, 3], "size": [1.4, 1.4, 4], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [7, -6, 3], "size": [1.4, 1.4, 4], "color": "$dark", "mat": "metal"},
+    {"t": "box", "at": [7, 6, 3], "size": [1.4, 1.4, 4], "color": "$dark", "mat": "metal"},
+    {"t": "poly", "at": [0, 0, 7], "pts": [[-11.479999999999999, -4.1], [-5.739999999999999, -9.02], [5.739999999999999, -9.02], [11.479999999999999, -4.1], [11.479999999999999, 4.1], [5.739999999999999, 9.02], [-5.739999999999999, 9.02], [-11.479999999999999, 4.1]], "h": 3, "taper": 1.22, "color": "$silver", "mat": "metal"},
+    {"t": "poly", "at": [0, 0, 10], "pts": [[-14, -5], [-7, -11], [7, -11], [14, -5], [14, 5], [7, 11], [-7, 11], [-14, 5]], "h": 3.4, "color": "$silver", "mat": "metal"},
+    {"t": "poly", "at": [0, 0, 13.4], "pts": [[-14, -5], [-7, -11], [7, -11], [14, -5], [14, 5], [7, 11], [-7, 11], [-14, 5]], "h": 3.2, "taper": 0.66, "color": "$silver", "mat": "metal"},
+    {"t": "box", "at": [0, 10.8, 10.6], "size": [11, 0.6, 2], "mirror": "y", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [13.9, 0, 10.6], "size": [0.6, 7, 2], "mirror": "x", "color": "$glass", "mat": "glass"},
+    {"t": "box", "at": [0, 0, 16.6], "size": [11, 9, 0.5], "color": "$panel", "mat": "glass"},
+    {"t": "box", "at": [20, 0, 3], "size": [14, 7, 4], "color": "$dark", "mat": "metal"},
+    {"t": "cyl", "at": [-27, -3, 3], "r": 0.45, "h": 17, "sides": 6, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [-27, -3, 19.6], "size": [1.4, 1.4, 1.2], "color": "$white"},
+    {"t": "beam", "a": [-27, -2.1, 20.2], "b": [-27.0, -2.1, 24.7], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "beam", "a": [-27, -2.1, 20.2], "b": [-30.897114317029974, -2.1, 17.95], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "beam", "a": [-27, -2.1, 20.2], "b": [-23.102885682970026, -2.1, 17.949999999999996], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "cyl", "at": [-19, -12, 3], "r": 0.45, "h": 17, "sides": 6, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [-19, -12, 19.6], "size": [1.4, 1.4, 1.2], "color": "$white"},
+    {"t": "beam", "a": [-19, -11.1, 20.2], "b": [-19.0, -11.1, 24.7], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "beam", "a": [-19, -11.1, 20.2], "b": [-22.897114317029974, -11.1, 17.95], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "beam", "a": [-19, -11.1, 20.2], "b": [-15.102885682970028, -11.1, 17.949999999999996], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "cyl", "at": [27, -7, 3], "r": 0.45, "h": 17, "sides": 6, "color": "$white", "mat": "metal"},
+    {"t": "box", "at": [27, -7, 19.6], "size": [1.4, 1.4, 1.2], "color": "$white"},
+    {"t": "beam", "a": [27, -6.1, 20.2], "b": [27.0, -6.1, 24.7], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "beam", "a": [27, -6.1, 20.2], "b": [23.102885682970026, -6.1, 17.95], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"},
+    {"t": "beam", "a": [27, -6.1, 20.2], "b": [30.897114317029974, -6.1, 17.949999999999996], "w": 0.7, "w2": 0.25, "color": "$white", "mat": "metal"}
+  ]
+}

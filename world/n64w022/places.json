@@ -1,3 +1,4 @@
 [
-{"id":"hallgrimskirkja","name":"Hallgrímskirkja","vi":"Nhà thờ Hallgrímskirkja","lat":64.141744,"lon":-21.926635,"model":"hallgrimskirkja","size":[70,35],"turn":58.5,"h":75,"wall":"#d4d2cc","roof":"#8a8e90","look":"Pale concrete tower shaped like rising basalt columns, stepped wings sweeping down both sides","use":"worship"}
+{"id":"hallgrimskirkja","name":"Hallgrímskirkja","vi":"Nhà thờ Hallgrímskirkja","lat":64.141744,"lon":-21.926635,"model":"hallgrimskirkja","size":[70,35],"turn":58.5,"h":75,"wall":"#d4d2cc","roof":"#8a8e90","look":"Pale concrete tower shaped like rising basalt columns, stepped wings sweeping down both sides","use":"worship"},
+{"id":"harpa","name":"Harpa Concert Hall","vi":"Nhà hát Harpa","lat":64.15043,"lon":-21.93285,"model":"harpa","size":[88,56],"turn":346,"h":43,"wall":"#33495e","roof":"#2a3a4c","look":"Dark glass block with slanted faces covered in a honeycomb-like steel grid with a few coloured panes, at the harbour","use":"civic"}
 ]

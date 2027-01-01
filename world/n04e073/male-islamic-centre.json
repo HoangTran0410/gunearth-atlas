@@ -1,0 +1,17 @@
+{"format":1,"id":"male-islamic-centre","name":"Islamic Centre of Malé","note":"White stepped mosque with a large golden dome and one slim minaret with a gold tip","facts":{"en":["Its golden dome is the best-known mark on the skyline of Malé.","The centre opened in 1984 and holds the Grand Friday Mosque.","The mosque can take about 5,000 worshippers."],"vi":["Mái vòm vàng là dấu hiệu dễ nhận nhất trên đường chân trời Malé.","Trung tâm mở cửa năm 1984, bên trong có Đại Thánh đường Thứ Sáu.","Thánh đường chứa được khoảng 5.000 người hành lễ."]},"size":[45.2,36],"height":45,"colors":{"white":"#f4f1e8","shade":"#d9d3c4","gold":"#e3ab2a","dark":"#5a6e78"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[44,36,4],"color":"$shade","mat":"stone","top":"$white"},
+{"t":"box","at":[0,0,4],"size":[36,28,9],"color":"$white","mat":"stone"},
+{"t":"box","at":[0,0,13],"size":[26,22,4],"color":"$white","top":"$shade"},
+{"t":"cyl","at":[0,0,17],"r":9,"h":4,"color":"$white","sides":16},
+{"t":"dome","at":[0,0,21],"r":9.5,"h":12,"color":"$gold","kind":"pointed","sides":20,"mat":"gold"},
+{"t":"cyl","at":[0,0,32.5],"r":0.4,"h":4,"color":"$gold","r2":0.1,"mat":"gold"},
+{"t":"slab","at":[-13.5,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[-9,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[-4.5,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[0,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[4.5,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[9,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"slab","at":[13.5,14.1,4],"pts":[[-1.4,0],[-1.4,4.82],[-1.19,5.59],[-0.63,6.15],[0,6.5],[0.63,6.15],[1.19,5.59],[1.4,4.82],[1.4,0]],"d":0.4,"color":"$dark"},
+{"t":"group","at":[19.5,13,4],"parts":[{"t":"cyl","at":[0,0,0],"r":2.2,"h":29,"color":"$white","mat":"stone"},{"t":"cyl","at":[0,0,29],"r":3.2,"h":1.2,"color":"$shade"},{"t":"cyl","at":[0,0,30.2],"r":1.6,"h":5,"color":"$white"},{"t":"dome","at":[0,0,35.2],"r":2,"h":3.6,"color":"$gold","kind":"pointed","mat":"gold"},{"t":"cyl","at":[0,0,38.5],"r":0.25,"h":2.5,"color":"$gold","r2":0.05}]}
+]}

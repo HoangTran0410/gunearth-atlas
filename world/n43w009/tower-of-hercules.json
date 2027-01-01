@@ -1,0 +1,21 @@
+{"format":1,"id":"tower-of-hercules","name":"Tower of Hercules","facts":{"en":["The Romans built it as a lighthouse around the 1st century, and it still works.","Its outer stone shell was added in the late 18th century.","It is about 55 metres tall."],"vi":["Người La Mã dựng nó làm hải đăng khoảng thế kỷ 1 và đến nay đèn vẫn sáng.","Lớp vỏ đá bên ngoài được bọc thêm vào cuối thế kỷ 18.","Tháp cao khoảng 55 mét."]},"size":[20,20],"height":55,"colors":{"base":"#a89d88","granite":"#cfc0a0","trim":"#a5967c","glass":"#4f7488","lead":"#707880","dark":"#4e4638"},
+"parts":[
+{"t":"box","at":[0,0,0],"size":[20,20,3],"color":"$base","mat":"stone"},
+{"t":"box","at":[0,0,3],"size":[12,12,34],"color":"$granite","mat":"stone"},
+{"t":"box","at":[0,0,37],"size":[13,13,1.2],"color":"$trim","mat":"stone"},
+{"t":"box","at":[0,0,38.2],"size":[9,9,9],"color":"$granite","mat":"stone"},
+{"t":"box","at":[0,0,47.2],"size":[10,10,0.8],"color":"$trim","mat":"stone"},
+{"t":"cyl","at":[0,0,48],"r":3.4,"h":2.5,"sides":8,"color":"$granite","mat":"stone"},
+{"t":"cyl","at":[0,0,50.5],"r":2.4,"h":2.6,"sides":8,"color":"$glass","mat":"glass"},
+{"t":"dome","at":[0,0,53.1],"r":2.7,"h":1.9,"sides":8,"color":"$lead","mat":"metal"},
+{"t":"beam","a":[-6,6.15,5],"b":[6,6.15,12.5],"w":0.9,"color":"$trim","mat":"stone"},
+{"t":"beam","a":[6.15,6,12.5],"b":[6.15,-6,20],"w":0.9,"color":"$trim","mat":"stone"},
+{"t":"beam","a":[6,-6.15,20],"b":[-6,-6.15,27.5],"w":0.9,"color":"$trim","mat":"stone"},
+{"t":"beam","a":[-6.15,-6,27.5],"b":[-6.15,6,35],"w":0.9,"color":"$trim","mat":"stone"},
+{"t":"box","at":[0,0,12],"size":[12.3,2,2.2],"color":"$dark"},
+{"t":"box","at":[0,0,12],"size":[2,12.3,2.2],"color":"$dark"},
+{"t":"box","at":[0,0,21],"size":[12.3,2,2.2],"color":"$dark"},
+{"t":"box","at":[0,0,21],"size":[2,12.3,2.2],"color":"$dark"},
+{"t":"box","at":[0,0,30],"size":[12.3,2,2.2],"color":"$dark"},
+{"t":"box","at":[0,0,30],"size":[2,12.3,2.2],"color":"$dark"}
+]}

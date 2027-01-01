@@ -72,8 +72,8 @@ function homes(file, at, above) {
   }
 }
 function local(file, l) {
-  keys(file, 'local', l, ['street', 'yard', 'park', 'market', 'lamp', 'drop']);
-  for (const k of ['street', 'yard', 'park']) if (l[k]) listed(file, `local.${k}`, l[k], PROPS, 'thing');
+  keys(file, 'local', l, ['street', 'yard', 'park', 'market', 'camp', 'lamp', 'drop']);
+  for (const k of ['street', 'yard', 'park', 'camp']) if (l[k]) listed(file, `local.${k}`, l[k], PROPS, 'thing');
   for (const k of ['market', 'drop']) for (const t of l[k] ?? []) PROPS.has(t) || report(file, `local.${k}: unknown thing "${t}"`);
   if (l.lamp && !(PROPS.has(l.lamp.kind) && l.lamp.share > 0 && l.lamp.share <= 1)) report(file, 'local.lamp: a known kind and a share up to 1');
 }

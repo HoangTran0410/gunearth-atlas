@@ -1,0 +1,18 @@
+{
+  "id": "ceibaTree",
+  "name": "Ceiba tree",
+  "vi": "Cây gòn khổng lồ",
+  "group": "tree",
+  "size": [
+    12,
+    12,
+    14
+  ],
+  "colors": [
+    "#3f7a34",
+    "#a8a392"
+  ],
+  "look": "huge tree with buttress roots and a very wide flat crown",
+  "above": "six large leaf clumps on pale limbs",
+  "rank": 2
+}

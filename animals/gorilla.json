@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "gorilla",
+  "name": "Gorilla",
+  "vi": "Khỉ đột",
+  "lives": [
+    {"area": [[[-6, 8], [-6, 30], [7, 30], [7, 8]]], "habitats": ["wood"], "w": 1.2}
+  ]
+}
