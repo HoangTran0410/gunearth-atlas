@@ -6,7 +6,8 @@ import { dirname, join } from 'node:path';
 import { compile } from '../lib/compile.js';
 import { validate } from '../lib/validate.js';
 import { sheet } from '../lib/draw.js';
-import { ROOT, load, modelPath } from './files.mjs';
+import { existsSync } from 'node:fs';
+import { ROOT, load, modelPath, structurePath } from './files.mjs';
 
 const crcT = Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
 const crc = (b) => { let c = 0xffffffff; for (const v of b) c = crcT[(c ^ v) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
@@ -19,7 +20,7 @@ function png(img, w, h) {
 }
 const [id, to] = process.argv.slice(2);
 if (!id || !/^[a-z0-9-]+$/.test(id)) { console.error('usage: node tools/shot.mjs <id> [out.png]'); process.exit(1); }
-const m = load(modelPath(id));
+const m = load(existsSync(structurePath(id)) ? structurePath(id) : modelPath(id));
 const e = validate(m, id);
 if (e.length) { console.error(e.join('\n')); process.exit(1); }
 const g = compile(m, { wall: '#d8cfbd', roof: '#a5533c' });

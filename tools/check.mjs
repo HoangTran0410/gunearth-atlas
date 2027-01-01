@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { atlasIndex } from './atlas.mjs';
 import { join } from 'node:path';
 import { factsError, validate } from '../lib/validate.js';
+import { checkStructures } from './structures.mjs';
 import { compile, MAX_BYTES } from '../lib/compile.js';
 import { ROOT, bytes, load, modelIds, modelPath, scan } from './files.mjs';
 import { cellOf } from '../lib/cell.js';
@@ -14,7 +15,8 @@ const say = (f, e) => { bad += e.length; for (const x of e) console.log(`FAIL ${
 const tree = scan();
 say('layout', tree.errors);
 const ids = new Set(modelIds());
-for (const id of only.length ? only : ids) {
+const built = checkStructures(only, ids, say);
+for (const id of only.length ? only.filter((i) => !built.has(i)) : ids) {
   const f = tree.models.get(id) ?? `models/${id}.json`;
   try {
     const m = load(modelPath(id));
@@ -89,5 +91,5 @@ if (!only.length)
   try {
     for (const [file, text] of Object.entries(atlasIndex())) if (!existsSync(join(ROOT, file)) || readFileSync(join(ROOT, file), 'utf8') !== text) say(file, ['is not up to date: npm run index']);
   } catch (e) { say('index', [`cannot be built: ${e.message}`]); }
-if (!only.length) console.log(`${ids.size} models, ${seen.size} places, ${wanted} places still wait for a model of their own`);
+if (!only.length) console.log(`${built.size} structures, ${ids.size} models, ${seen.size} places, ${wanted} places still wait for a model of their own`);
 process.exit(bad ? 1 : 0);

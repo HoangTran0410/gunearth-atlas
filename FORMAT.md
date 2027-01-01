@@ -62,6 +62,12 @@ Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gol
 
 9,000 triangles, 64 kB, 1,500 parts. Most models need 300 to 3,000 triangles.
 
+## Structures
+
+`structures/<id>.json` holds ordinary big things that stand anywhere (a water tower, a crane, a ferris wheel). They are not landmarks: no row in any `places.json`, no list, no `facts`. The format is the one above plus `"prop"` (the game's name for the thing; the id is the same in kebab-case). Limits: 250 parts (copies counted), 4,000 triangles, 3 kB gzipped, and the parts fill `size`.
+
+What moves is a `group` of its own, marked in `note`, with `at` at the point it turns about. `rotor` is a wheel, sails, a canopy or a jib: one per structure, turning about the upright axis. `rotor lean=<degrees>` is a wheel or sails: its axle lies along y (upright wheel at `lean=0`) and is tipped up by that much, so that it reads as a circle from above; the points inside are written already leaned. `period=<seconds>` is one full turn; a rotor without it stands still; `shadowless` after it leaves what turns out of the shadow on the ground (thin sails: a still shadow under turning sails looks wrong). `gondola` goes round with the rotor but stays upright; its `at` is the point of the wheel it hangs from.
+
 ## Places
 
 `world/<cell>/places.json` lists where models stand. A cell is a 1 x 1 degree square, named after its south-west corner like SRTM tiles: `n16e108` holds latitudes 16 to 17 and longitudes 108 to 109, `s34w059` holds -34 to -33 and -59 to -58 (both numbers are rounded down). `lib/cell.js` is the exact rule, `npm run where -- <lat> <lon>` prints the folder. Two places with the same model within 1 km are taken for the same place.

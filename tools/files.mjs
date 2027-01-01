@@ -52,3 +52,7 @@ export function scan() {
 const { models } = scan();
 export const modelIds = () => [...models.keys()].sort((a, b) => (`${a}.json` < `${b}.json` ? -1 : 1));
 export const modelPath = (id) => join(ROOT, models.get(id) ?? `models/${id}.json`);
+
+/** structures/<id>.json: ordinary big things (FORMAT.md). No place uses them and no list holds them. */
+export const structurePath = (id) => join(ROOT, 'structures', `${id}.json`);
+export const structureNames = () => list('structures').map((d) => d.name);
