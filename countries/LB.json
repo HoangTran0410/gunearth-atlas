@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "LB",
+  "name": "Lebanon",
+  "baseByPlace": ["arab"],
+  "regions": ["levant"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 7, "colors": ["#d8d0bc", "#bcb4a4"]}, {"kind": "hip", "w": 2, "colors": ["#c4503a"]}],
+      "things": [{"kind": "tankBlack", "w": 4}, {"kind": "solarHeater", "w": 3}, {"kind": "dish", "w": 2}]
+    }
+  }
+}

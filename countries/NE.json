@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "NE",
+  "name": "Niger",
+  "baseByPlace": ["africa", "arab"],
+  "regions": ["sahel"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 7, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "court", "w": 2, "colors": ["#c4825c", "#b26f4c", "#d09670"]}
+      ],
+      "walls": [
+        {"color": "#c88860", "skin": "mud"},
+        {"color": "#b87650", "skin": "mud"},
+        {"color": "#d8a078", "skin": "mud"},
+        {"color": "#cc946c", "skin": "mud"}
+      ]
+    }
+  }
+}

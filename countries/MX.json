@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "MX",
+  "name": "Mexico",
+  "baseByPlace": ["latin", "usSuburb", "usWest"],
+  "regions": ["mexico", "mexico-colonial", "desert-southwest"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#c4604a", "#b8b0a0", "#d09060", "#9c9890"]},
+        {"kind": "court", "w": 1, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]},
+        {"kind": "dome", "w": 0.4, "colors": ["#d88c3c", "#c84830"]}
+      ],
+      "walls": [
+        {"color": "#e8a25c", "skin": "plaster"},
+        {"color": "#54a8ae", "skin": "plaster"},
+        {"color": "#e8d26c", "skin": "plaster"},
+        {"color": "#d86c66", "skin": "plaster"},
+        {"color": "#8ab86c", "skin": "plaster"},
+        {"color": "#f2e8d2", "skin": "plaster"},
+        {"color": "#c87498", "skin": "plaster"}
+      ],
+      "things": [{"kind": "tankBlack", "w": 6}, {"kind": "laundry", "w": 2}, {"kind": "ac", "w": 1}, {"kind": "stair", "w": 1}],
+      "per": 2
+    }
+  }
+}

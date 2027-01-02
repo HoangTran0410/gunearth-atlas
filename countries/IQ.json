@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "IQ",
+  "name": "Iraq",
+  "baseByPlace": ["arab", "turkey", "gulf"],
+  "regions": ["iran"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 9, "colors": ["#cbb286", "#b8a47c"]}, {"kind": "court", "w": 1, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]}],
+      "walls": [{"color": "#d0ac74", "skin": "brick"}, {"color": "#bc9460", "skin": "brick"}, {"color": "#dcc090", "skin": "brick"}],
+      "things": [{"kind": "tank", "w": 4}, {"kind": "ac", "w": 3}, {"kind": "dish", "w": 2}]
+    }
+  }
+}

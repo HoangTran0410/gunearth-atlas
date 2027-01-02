@@ -1,3 +1,3 @@
 [
-{"id":"citadelle-laferriere","name":"Citadelle Laferrière","vi":"Pháo đài Laferrière","lat":19.57358,"lon":-72.243015,"model":"citadelle-laferriere","size":[139,150],"turn":0,"h":40,"wall":"#a09080","roof":"#8c5c48","look":"Mountaintop fortress with a sharp prow-like wall","use":"museum"}
+{"id":"citadelle-laferriere","name":"Citadelle Laferrière","vi":"Pháo đài Laferrière","lat":19.57358,"lon":-72.243015,"model":"citadelle-laferriere","size":[139,150],"turn":0,"h":79.2,"wall":"#a09080","roof":"#8c5c48","look":"Mountaintop fortress with a sharp prow-like wall","use":"museum"}
 ]

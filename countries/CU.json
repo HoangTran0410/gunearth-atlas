@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "CU",
+  "name": "Cuba",
+  "baseByPlace": ["latin"],
+  "regions": ["caribbean"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 7, "colors": ["#b8684c", "#a8a498", "#c47c5c"]},
+        {"kind": "court", "w": 1.5, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]},
+        {"kind": "gable", "w": 2, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"}
+      ],
+      "walls": [
+        {"color": "#e8a25c", "skin": "plaster"},
+        {"color": "#54a8ae", "skin": "plaster"},
+        {"color": "#e8d26c", "skin": "plaster"},
+        {"color": "#d86c66", "skin": "plaster"},
+        {"color": "#8ab86c", "skin": "plaster"},
+        {"color": "#f2e8d2", "skin": "plaster"},
+        {"color": "#c87498", "skin": "plaster"}
+      ],
+      "things": [{"kind": "tankBlack", "w": 2}, {"kind": "tank", "w": 1}, {"kind": "laundry", "w": 3}],
+      "per": 1.6
+    }
+  }
+}

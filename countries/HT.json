@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "HT",
+  "name": "Haiti",
+  "baseByPlace": ["latin"],
+  "regions": ["caribbean"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 5, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]},
+        {"kind": "gable", "w": 5, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "walls": [
+        {"color": "#e8a25c", "skin": "plaster"},
+        {"color": "#54a8ae", "skin": "plaster"},
+        {"color": "#e8d26c", "skin": "plaster"},
+        {"color": "#d86c66", "skin": "plaster"},
+        {"color": "#8ab86c", "skin": "plaster"},
+        {"color": "#f2e8d2", "skin": "plaster"},
+        {"color": "#c87498", "skin": "plaster"}
+      ]
+    }
+  }
+}

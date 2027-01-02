@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "BF",
+  "name": "Burkina Faso",
+  "baseByPlace": ["africa"],
+  "regions": ["sahel"]
+}

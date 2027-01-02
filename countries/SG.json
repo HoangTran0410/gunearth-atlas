@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "SG",
+  "name": "Singapore",
+  "baseByPlace": ["thai"],
+  "regions": ["straits-shophouses"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 4, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]},
+        {"kind": "flat", "w": 5, "colors": ["#b8c0b8", "#8c9c94", "#c87c5c"]}
+      ],
+      "things": [{"kind": "ac", "w": 3}, {"kind": "solar", "w": 3}, {"kind": "stair", "w": 1}, {"kind": "vent", "w": 1}]
+    }
+  },
+  "road": {"mid": "#d4d4cd"}
+}

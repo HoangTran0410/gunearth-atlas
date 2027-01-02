@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "AU",
+  "name": "Australia",
+  "baseByPlace": ["oceania"],
+  "regions": ["queensland", "australia-terraces"]
+}

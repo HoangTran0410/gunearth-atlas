@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "SD",
+  "name": "Sudan",
+  "baseByPlace": ["arab", "africa"],
+  "regions": ["sahel"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "court", "w": 3, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]},
+        {"kind": "flat", "w": 6, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]},
+        {"kind": "gable", "w": 1, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "walls": [
+        {"color": "#c88860", "skin": "mud"},
+        {"color": "#b87650", "skin": "mud"},
+        {"color": "#d8a078", "skin": "mud"},
+        {"color": "#cc946c", "skin": "mud"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "BA",
+  "name": "Bosnia & Herzegovina",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "hip", "w": 7, "colors": ["#b8522f", "#9c4029"]}, {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}]
+    }
+  }
+}

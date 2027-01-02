@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "PT",
+  "name": "Portugal",
+  "baseByPlace": ["mediterranean", "arab"],
+  "regions": ["portugal"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 7, "colors": ["#cc5c34", "#b84e2c", "#d87444"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 1, "colors": ["#d8d0c0"]}
+      ],
+      "walls": [
+        {"color": "#f6f2e8", "skin": "plaster"},
+        {"color": "#f0d488", "skin": "plaster"},
+        {"color": "#e8b0a0", "skin": "plaster"},
+        {"color": "#8cb4d0", "skin": "tiles"},
+        {"color": "#7ca890", "skin": "tiles"}
+      ]
+    }
+  }
+}

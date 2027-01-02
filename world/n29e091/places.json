@@ -1,3 +1,3 @@
 [
-{"id":"potala-palace","name":"Potala Palace","vi":"Cung điện Potala","lat":29.658029,"lon":91.117468,"model":"potala-palace","size":[380,104],"turn":349.5,"h":117,"wall":"#efe9dc","roof":"#8c2f22","look":"Massive hillside fortress-palace of white sloped walls with a dark red central block and golden roofs.","use":"worship"}
+{"id":"potala-palace","name":"Potala Palace","vi":"Cung điện Potala","lat":29.658029,"lon":91.117468,"model":"potala-palace","size":[380,104],"turn":349.5,"h":77,"wall":"#efe9dc","roof":"#8c2f22","look":"Massive hillside fortress-palace of white sloped walls with a dark red central block and golden roofs.","use":"worship"}
 ]

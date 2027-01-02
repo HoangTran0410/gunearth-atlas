@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "CM",
+  "name": "Cameroon",
+  "baseByPlace": ["africa"],
+  "regions": ["west-africa-coast", "sahel"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#8c4c34", "#a4aaac"], "cover": "metalSheet", "slope": 0.45},
+        {"kind": "gable", "w": 5, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ]
+    }
+  }
+}

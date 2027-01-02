@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "NZ",
+  "name": "New Zealand",
+  "baseByPlace": ["oceania"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#9c3c30", "#3f6c54", "#4a525c", "#c8ccce"], "cover": "metalSheet", "slope": 0.6},
+        {"kind": "hip", "w": 4, "colors": ["#c8ccce", "#525c66", "#9a3f30", "#8a9a8c"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ],
+      "walls": [
+        {"color": "#eeeae0", "skin": "boards"},
+        {"color": "#c8d8dc", "skin": "boards"},
+        {"color": "#d8c8a0", "skin": "boards"},
+        {"color": "#9cac9c", "skin": "boards"}
+      ]
+    }
+  }
+}

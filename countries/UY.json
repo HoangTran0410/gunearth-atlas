@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "UY",
+  "name": "Uruguay",
+  "baseByPlace": ["latin"],
+  "regions": ["argentina"]
+}

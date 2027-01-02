@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "CZ",
+  "name": "Czechia",
+  "baseByPlace": ["german"],
+  "regions": ["berlin-prague", "poland"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#c0472a", "#ac3a22", "#d05a34"], "slope": 1},
+        {"kind": "hip", "w": 2, "colors": ["#b44028"]},
+        {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ]
+    }
+  }
+}

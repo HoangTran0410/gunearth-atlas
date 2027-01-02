@@ -5,6 +5,9 @@
   "facts": {"en": ["The tower rises about 264 m from its base in Wyoming.", "Its sides are giant columns that formed as molten rock cooled.", "In 1906 it became the first national monument of the United States."], "vi": ["Khối đá cao khoảng 264 m tính từ chân, nằm ở bang Wyoming.", "Vách của nó là những cột đá khổng lồ hình thành khi đá nóng chảy nguội đi.", "Năm 1906 nó trở thành di tích quốc gia đầu tiên của Mỹ."]},
   "size": [400, 370],
   "height": 266,
+  "level": 61,
+  "open": true,
+  "solids": [{"pts":[[-193.5,-64.9],[-95.6,-152.6],[-35.7,-186.6],[95.8,-152.8],[157.4,-121.7],[190,0],[193.9,65],[95.2,151.8],[35.8,187.1],[-95.3,152.1],[-157.9,122],[-191,0]]}],
   "colors": {"stone": "#c2b291", "stoned": "#a8987a", "top": "#8f8a66", "talus": "#8a7a60", "talusd": "#9c8b6e"},
   "parts": [
     {"t":"poly","at":[0,0,0],"pts":[[190.0,0.0],[193.95,65.02],[132.86,102.68],[95.16,151.81],[35.81,187.07],[-30.09,157.18],[-95.32,152.06],[-157.86,122.0],[-162.69,54.54],[-190.96,0.0],[-193.48,-64.86],[-132.52,-102.42],[-95.64,-152.57],[-35.72,-186.6],[30.02,-156.79],[95.8,-152.83],[157.45,-121.69],[162.3,-54.41]],"h":30,"color":"$talus","taper":0.82},

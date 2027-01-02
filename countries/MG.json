@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "MG",
+  "name": "Madagascar",
+  "baseByPlace": ["africa"],
+  "regions": ["madagascar"]
+}

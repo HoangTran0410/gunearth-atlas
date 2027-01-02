@@ -27,6 +27,9 @@ Units are **metres**. `x` runs along the building, `y` across it (**+y points do
 | `colors` | names for colours, used as `"$name"`. `$wall` and `$roof` are filled in by the place (family models use them). |
 | `open` | people walk under or through it (arches, towers on legs, statues on a square). Then list `solids`. |
 | `solids` | what blocks a person: `{ "pts": [[x, y], ...] }` or `{ "at": [x, y], "r": n }`. Without it the whole footprint does. |
+| `level` | only for what fills a valley (dams) or stands where the height tiles already show part of it (a rock, a cliff, a building on a slope): the height of the model, in metres, that is level with the highest ground under it. The model's `z = 0` lies that far below it. |
+| `tall` | the real height people know, in metres, when the model is lower because the land already holds the rest (a palace on its hill), or higher because it steps down a slope (a wall over a ridge). Pages tell this one. |
+| `face` | `true` for what is carved into a cliff and looks out of it (+y): the land before it is kept below its foot. Needs `level`. |
 | `footprint` | outline `[[x, y], ...]` when it is not a rectangle. |
 | `author`, `source`, `note` | plain text. |
 | `facts` | things worth knowing about the real place: `{ "en": ["..."], "vi": ["..."] }`, 1 to 6 short sentences, the same ones in both languages, in your own words and checked. A place that stands in a `family-*` model has its `facts` in its row of `places.json`. |
@@ -56,7 +59,16 @@ Every part may have `at: [x, y, z]`, `turn` (degrees, clockwise on the screen), 
 
 Materials: `plain`, `stone`, `brick`, `tiles`, `windows`, `glass`, `metal`, `gold`, `wood`, `grass`, `water`. `grass` is only for the pitch of a stadium (`"note": "pitch"`); `water` only for a basin that is built into the landmark.
 
-**Only the landmark itself.** No trees, bushes, hedges, flowers, lawns, ponds, rivers, boats, cars, people or neighbours: the map around it draws those in its own style. A hill or rock that carries the building may stay, in the colour of rock or earth.
+**Only the landmark itself.** No trees, bushes, hedges, flowers, lawns, ponds, rivers, boats, cars, people or neighbours: the map around it draws those in its own style.
+
+**The land is real.** The game and the 3D view stand every model on the real heights of the Earth, so a model never brings its own ground:
+
+- No base plate, plaza, lawn, hill or cliff under the building. At most 35 % of the footprint may be low and flat (`npm run check` counts it); steps, a podium and a paved court that are part of the building are fine.
+- `z = 0` is the floor at the main door. On a slope the game draws the foundation down to the land on the low side; on a site that is flat in reality it levels the plot.
+- On a real slope of more than about 12 m the parts stand at their own heights, stepped as in reality, below `z = 0` too.
+- What follows the land (a wall, a dam, a crest, a cliff front) is drawn along its true curve, never inside a rectangle that is filled up.
+- A rock that is itself the landmark, and too steep for the 30 m heights, may be drawn. Give it `level`, so that its top ends at the true summit and its foot sinks into the land.
+- No neighbours and no rooms that were made up to fill the foot of it.
 
 ## Limits
 

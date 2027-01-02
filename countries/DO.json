@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "DO",
+  "name": "Dominican Republic",
+  "baseByPlace": ["latin"],
+  "regions": ["caribbean"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 6, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]},
+        {"kind": "gable", "w": 4, "colors": ["#3f8c8c", "#b84434", "#c4c8c8"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "walls": [
+        {"color": "#e8a25c", "skin": "plaster"},
+        {"color": "#54a8ae", "skin": "plaster"},
+        {"color": "#e8d26c", "skin": "plaster"},
+        {"color": "#d86c66", "skin": "plaster"},
+        {"color": "#8ab86c", "skin": "plaster"},
+        {"color": "#f2e8d2", "skin": "plaster"},
+        {"color": "#c87498", "skin": "plaster"}
+      ]
+    }
+  }
+}

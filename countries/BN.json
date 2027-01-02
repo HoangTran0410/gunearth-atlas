@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "BN",
+  "name": "Brunei",
+  "baseByPlace": ["thai"],
+  "regions": ["java-nusantara"],
+  "road": {"mid": "#d4d4cd"}
+}

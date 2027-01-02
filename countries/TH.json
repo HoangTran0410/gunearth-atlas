@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "TH",
+  "name": "Thailand",
+  "baseByPlace": ["thai", "vietnam"],
+  "regions": ["myanmar-mekong", "java-nusantara"]
+}

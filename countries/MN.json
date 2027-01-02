@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "MN",
+  "name": "Mongolia",
+  "baseByPlace": ["china", "soviet"],
+  "regions": ["mongolia"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#b44030", "#3f6ca8", "#4f8c5c"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "NP",
+  "name": "Nepal",
+  "baseByPlace": ["china", "india"],
+  "regions": ["nepal", "ganges-plain"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 7, "colors": ["#cdbb9c", "#bfa888", "#dccdb0", "#b07058"]},
+        {"kind": "gable", "w": 2, "colors": ["#b56a48", "#9c5a40", "#c4845c"]},
+        {"kind": "gable", "w": 1, "colors": ["#2f6cae", "#3f80b8"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "walls": [{"color": "#b8543c", "skin": "brick"}, {"color": "#a84834", "skin": "brick"}, {"color": "#c86c50", "skin": "brick"}],
+      "things": [{"kind": "tankBlack", "w": 3}, {"kind": "solarHeater", "w": 3}, {"kind": "stair", "w": 1}, {"kind": "laundry", "w": 1}]
+    }
+  }
+}

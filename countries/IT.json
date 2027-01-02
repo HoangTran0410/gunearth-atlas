@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "IT",
+  "name": "Italy",
+  "baseByPlace": ["mediterranean", "alpine", "arab"],
+  "regions": ["italy-central"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 6, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 3, "colors": ["#b56a48", "#9c5a40", "#c4845c"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 1, "colors": ["#b47860"]}
+      ]
+    }
+  }
+}

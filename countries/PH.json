@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "PH",
+  "name": "Philippines",
+  "baseByPlace": ["thai"],
+  "regions": ["philippines"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#3f7cb0", "#b8443a", "#3f8c60", "#c4c8c8"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 3, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ],
+      "things": [{"kind": "tank", "w": 2}, {"kind": "tankBlue", "w": 1}, {"kind": "dish", "w": 1}, {"kind": "laundry", "w": 1}],
+      "per": 1.5
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "AT",
+  "name": "Austria",
+  "baseByPlace": ["german", "alpine"],
+  "regions": ["austria"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#9c3c2c", "#b45034"]},
+        {"kind": "hip", "w": 3, "colors": ["#54504c"]},
+        {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ]
+    }
+  }
+}

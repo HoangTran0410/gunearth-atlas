@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "DM",
+  "name": "Dominica",
+  "baseByPlace": ["latin"],
+  "regions": ["caribbean"]
+}

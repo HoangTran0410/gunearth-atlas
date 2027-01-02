@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "CA",
+  "name": "Canada",
+  "baseByPlace": ["usSuburb", "usEast", "usWest"],
+  "regions": ["quebec"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#505257", "#6e5a4a", "#46505c", "#7e5844", "#5e6468"], "slope": 0.85},
+        {"kind": "hip", "w": 2, "colors": ["#505257", "#6e5a4a", "#46505c", "#7e5844", "#5e6468"]},
+        {"kind": "flat", "w": 1.5, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "walls": [
+        {"color": "#dcd8cc", "skin": "boards"},
+        {"color": "#8c9cac", "skin": "boards"},
+        {"color": "#a43c30", "skin": "boards"},
+        {"color": "#c8b490", "skin": "boards"},
+        {"color": "#9c5440", "skin": "brick"}
+      ]
+    }
+  },
+  "road": {"mid": "#e2b53c"}
+}

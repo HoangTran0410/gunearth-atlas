@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "NU",
+  "name": "Niue",
+  "baseByPlace": ["usSuburb"],
+  "regions": ["pacific-islands"]
+}

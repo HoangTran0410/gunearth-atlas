@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "FR",
+  "name": "France",
+  "baseByPlace": ["paris", "mediterranean", "alpine", "usSuburb", "german"],
+  "regions": ["france-rural", "brittany-normandy", "provence"]
+}

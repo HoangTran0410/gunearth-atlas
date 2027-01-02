@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "MR",
+  "name": "Mauritania",
+  "baseByPlace": ["arab"],
+  "regions": ["sahel"]
+}

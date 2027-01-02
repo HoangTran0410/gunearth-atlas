@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "SM",
+  "name": "San Marino",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["italy-central"]
+}

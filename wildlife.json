@@ -1,0 +1,333 @@
+{
+  "format": 1,
+  "groups": {
+    "vietnam": {
+      "pets": [{"kind": "dog", "w": 5}, {"kind": "cat", "w": 3}, {"kind": "pigeon", "w": 2}, {"kind": "rat", "w": 2}, {"kind": "hen", "w": 1}],
+      "yard": [{"kind": "hen", "w": 6}, {"kind": "rooster", "w": 2}, {"kind": "pig", "w": 2}, {"kind": "duck", "w": 2}, {"kind": "goose", "w": 1}],
+      "farm": [
+        {"kind": "waterbuffalo", "w": 6},
+        {"kind": "yellowcow", "w": 5},
+        {"kind": "duck", "w": 5},
+        {"kind": "hen", "w": 2},
+        {"kind": "goose", "w": 1},
+        {"kind": "pig", "w": 1}
+      ],
+      "wood": [
+        {"kind": "monkey", "w": 3},
+        {"kind": "snake", "w": 1},
+        {"kind": "sikadeer", "w": 2},
+        {"kind": "warthog", "w": 1},
+        {"kind": "squirrel", "w": 2}
+      ],
+      "wild": [
+        {"kind": "waterbuffalo", "w": 2},
+        {"kind": "yellowcow", "w": 2},
+        {"kind": "rabbit", "w": 1},
+        {"kind": "sikadeer", "w": 1},
+        {"kind": "snake", "w": 1},
+        {"kind": "frog", "w": 2}
+      ]
+    },
+    "thai": {
+      "pets": [{"kind": "dog", "w": 4}, {"kind": "cat", "w": 4}, {"kind": "pigeon", "w": 3}, {"kind": "rat", "w": 2}],
+      "yard": [{"kind": "hen", "w": 5}, {"kind": "rooster", "w": 3}, {"kind": "pig", "w": 2}, {"kind": "duck", "w": 2}],
+      "farm": [{"kind": "waterbuffalo", "w": 5}, {"kind": "yellowcow", "w": 3}, {"kind": "duck", "w": 4}, {"kind": "hen", "w": 2}],
+      "wood": [
+        {"kind": "monkey", "w": 5},
+        {"kind": "elephant", "w": 1.5},
+        {"kind": "peacock", "w": 1},
+        {"kind": "snake", "w": 1},
+        {"kind": "squirrel", "w": 2}
+      ],
+      "wild": [
+        {"kind": "waterbuffalo", "w": 2},
+        {"kind": "monkey", "w": 2},
+        {"kind": "elephant", "w": 0.6},
+        {"kind": "snake", "w": 1},
+        {"kind": "frog", "w": 2}
+      ]
+    },
+    "china": {
+      "pets": [{"kind": "dog", "w": 3}, {"kind": "cat", "w": 4}, {"kind": "pigeon", "w": 4}, {"kind": "rat", "w": 2}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "rooster", "w": 2}, {"kind": "pig", "w": 3}, {"kind": "duck", "w": 2}],
+      "farm": [
+        {"kind": "pig", "w": 4},
+        {"kind": "waterbuffalo", "w": 3},
+        {"kind": "yellowcow", "w": 3},
+        {"kind": "duck", "w": 3},
+        {"kind": "sheep", "w": 1},
+        {"kind": "goose", "w": 1}
+      ],
+      "wood": [{"kind": "panda", "w": 1.5}, {"kind": "monkey", "w": 3}, {"kind": "sikadeer", "w": 3}, {"kind": "squirrel", "w": 2}],
+      "wild": [
+        {"kind": "sikadeer", "w": 3},
+        {"kind": "rabbit", "w": 2},
+        {"kind": "crow", "w": 1},
+        {"kind": "yellowcow", "w": 1},
+        {"kind": "classic", "w": 1}
+      ]
+    },
+    "japan": {
+      "pets": [{"kind": "shiba", "w": 4}, {"kind": "cat", "w": 5}, {"kind": "pigeon", "w": 3}, {"kind": "crow", "w": 2}],
+      "yard": [{"kind": "hen", "w": 3}, {"kind": "rooster", "w": 1}, {"kind": "cat", "w": 1}],
+      "farm": [{"kind": "hen", "w": 3}, {"kind": "dairycow", "w": 2}, {"kind": "horse", "w": 1}, {"kind": "duck", "w": 3}],
+      "wood": [{"kind": "monkey", "w": 3}, {"kind": "sikadeer", "w": 4}, {"kind": "warthog", "w": 1}, {"kind": "classic", "w": 1}],
+      "wild": [{"kind": "sikadeer", "w": 4}, {"kind": "rabbit", "w": 2}, {"kind": "crow", "w": 2}],
+      "park": [{"kind": "sikadeer", "w": 3}]
+    },
+    "korea": {
+      "pets": [{"kind": "shiba", "w": 4}, {"kind": "dog", "w": 1}, {"kind": "cat", "w": 4}, {"kind": "pigeon", "w": 4}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "rooster", "w": 1}, {"kind": "pig", "w": 1}],
+      "farm": [{"kind": "yellowcow", "w": 4}, {"kind": "pig", "w": 3}, {"kind": "hen", "w": 2}, {"kind": "duck", "w": 2}],
+      "wood": [{"kind": "sikadeer", "w": 3}, {"kind": "squirrel", "w": 3}, {"kind": "classic", "w": 1.5}],
+      "wild": [{"kind": "sikadeer", "w": 3}, {"kind": "rabbit", "w": 2}, {"kind": "crow", "w": 2}]
+    },
+    "india": {
+      "pets": [{"kind": "dog", "w": 4}, {"kind": "cat", "w": 1}, {"kind": "pigeon", "w": 5}, {"kind": "rat", "w": 2}, {"kind": "zebu", "w": 2}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "zebu", "w": 3}, {"kind": "peacock", "w": 1}, {"kind": "donkey", "w": 1}],
+      "farm": [
+        {"kind": "zebu", "w": 4},
+        {"kind": "waterbuffalo", "w": 4},
+        {"kind": "peacock", "w": 2},
+        {"kind": "donkey", "w": 1},
+        {"kind": "hen", "w": 1}
+      ],
+      "wood": [{"kind": "monkey", "w": 5}, {"kind": "peacock", "w": 3}, {"kind": "elephant", "w": 1}, {"kind": "sikadeer", "w": 2}],
+      "wild": [
+        {"kind": "peacock", "w": 3},
+        {"kind": "monkey", "w": 2},
+        {"kind": "zebu", "w": 2},
+        {"kind": "elephant", "w": 0.5},
+        {"kind": "snake", "w": 1}
+      ],
+      "park": [{"kind": "peacock", "w": 2}, {"kind": "squirrel", "w": 3}]
+    },
+    "arab": {
+      "pets": [{"kind": "cat", "w": 6}, {"kind": "dog", "w": 1}, {"kind": "pigeon", "w": 4}],
+      "yard": [{"kind": "hen", "w": 3}, {"kind": "donkey", "w": 3}, {"kind": "sheep", "w": 2}],
+      "farm": [{"kind": "sheep", "w": 5}, {"kind": "donkey", "w": 3}, {"kind": "dromedary", "w": 2}, {"kind": "horse", "w": 1}],
+      "wood": [{"kind": "donkey", "w": 2}, {"kind": "hyena", "w": 1}, {"kind": "rabbit", "w": 2}],
+      "wild": [
+        {"kind": "dromedary", "w": 4},
+        {"kind": "donkey", "w": 1},
+        {"kind": "snake", "w": 1},
+        {"kind": "scorpion", "w": 1},
+        {"kind": "hyena", "w": 0.5}
+      ]
+    },
+    "turkey": {
+      "pets": [{"kind": "cat", "w": 7}, {"kind": "dog", "w": 3}, {"kind": "pigeon", "w": 4}, {"kind": "gull", "w": 1}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "sheep", "w": 2}, {"kind": "donkey", "w": 1}],
+      "farm": [{"kind": "sheep", "w": 6}, {"kind": "donkey", "w": 2}, {"kind": "dairycow", "w": 2}, {"kind": "horse", "w": 1}],
+      "wood": [{"kind": "deer", "w": 3}, {"kind": "rabbit", "w": 2}, {"kind": "classic", "w": 2}],
+      "wild": [{"kind": "sheep", "w": 2}, {"kind": "donkey", "w": 1}, {"kind": "rabbit", "w": 2}, {"kind": "classic", "w": 1}]
+    },
+    "mediterranean": {
+      "base": "europe",
+      "pets": [{"kind": "cat", "w": 6}, {"kind": "dog", "w": 3}, {"kind": "pigeon", "w": 5}, {"kind": "gull", "w": 1}],
+      "farm": [{"kind": "sheep", "w": 6}, {"kind": "donkey", "w": 3}, {"kind": "horse", "w": 1}, {"kind": "hen", "w": 1}],
+      "wild": [
+        {"kind": "rabbit", "w": 3},
+        {"kind": "sheep", "w": 2},
+        {"kind": "donkey", "w": 1},
+        {"kind": "crow", "w": 1},
+        {"kind": "classic", "w": 0.5}
+      ]
+    },
+    "europe": {
+      "pets": [{"kind": "shepherd", "w": 3}, {"kind": "dog", "w": 1}, {"kind": "cat", "w": 4}, {"kind": "pigeon", "w": 5}, {"kind": "rat", "w": 1}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "rooster", "w": 1}, {"kind": "goose", "w": 2}],
+      "farm": [{"kind": "dairycow", "w": 4}, {"kind": "sheep", "w": 4}, {"kind": "horse", "w": 2}, {"kind": "pig", "w": 2}, {"kind": "goose", "w": 1}],
+      "wood": [
+        {"kind": "deer", "w": 4},
+        {"kind": "rabbit", "w": 3},
+        {"kind": "squirrel", "w": 3},
+        {"kind": "crow", "w": 1},
+        {"kind": "classic", "w": 1.5}
+      ],
+      "wild": [{"kind": "deer", "w": 3}, {"kind": "rabbit", "w": 4}, {"kind": "crow", "w": 2}, {"kind": "sheep", "w": 1}, {"kind": "classic", "w": 1}]
+    },
+    "alpine": {
+      "base": "europe",
+      "farm": [{"kind": "dairycow", "w": 7}, {"kind": "sheep", "w": 2}, {"kind": "horse", "w": 1}],
+      "wood": [{"kind": "deer", "w": 4}, {"kind": "goat", "w": 2}, {"kind": "squirrel", "w": 2}, {"kind": "classic", "w": 2}],
+      "wild": [{"kind": "goat", "w": 4}, {"kind": "dairycow", "w": 2}, {"kind": "deer", "w": 2}]
+    },
+    "nordic": {
+      "base": "europe",
+      "pets": [{"kind": "husky", "w": 4}, {"kind": "cat", "w": 3}, {"kind": "gull", "w": 3}, {"kind": "pigeon", "w": 2}],
+      "wood": [{"kind": "moose", "w": 2}, {"kind": "reindeer", "w": 3}, {"kind": "squirrel", "w": 2}, {"kind": "classic", "w": 2}],
+      "wild": [{"kind": "reindeer", "w": 4}, {"kind": "moose", "w": 1.5}, {"kind": "rabbit", "w": 2}, {"kind": "classic", "w": 1}],
+      "shore": [{"kind": "seal", "w": 3}]
+    },
+    "soviet": {
+      "pets": [{"kind": "husky", "w": 2}, {"kind": "dog", "w": 3}, {"kind": "cat", "w": 4}, {"kind": "pigeon", "w": 5}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "goose", "w": 3}],
+      "farm": [{"kind": "dairycow", "w": 4}, {"kind": "horse", "w": 3}, {"kind": "sheep", "w": 2}, {"kind": "goose", "w": 2}, {"kind": "pig", "w": 2}],
+      "wood": [{"kind": "moose", "w": 2}, {"kind": "deer", "w": 3}, {"kind": "squirrel", "w": 3}, {"kind": "classic", "w": 2.5}],
+      "wild": [{"kind": "horse", "w": 2}, {"kind": "deer", "w": 2}, {"kind": "moose", "w": 1}, {"kind": "classic", "w": 1.5}]
+    },
+    "namerica": {
+      "pets": [
+        {"kind": "dog", "w": 2},
+        {"kind": "shepherd", "w": 3},
+        {"kind": "cat", "w": 3},
+        {"kind": "pigeon", "w": 3},
+        {"kind": "squirrel", "w": 2}
+      ],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "rooster", "w": 1}, {"kind": "raccoon", "w": 1}],
+      "farm": [{"kind": "dairycow", "w": 4}, {"kind": "horse", "w": 3}, {"kind": "pig", "w": 2}, {"kind": "hen", "w": 2}],
+      "wood": [
+        {"kind": "deer", "w": 4},
+        {"kind": "raccoon", "w": 3},
+        {"kind": "squirrel", "w": 4},
+        {"kind": "rabbit", "w": 2},
+        {"kind": "classic", "w": 2}
+      ],
+      "wild": [
+        {"kind": "deer", "w": 3},
+        {"kind": "rabbit", "w": 3},
+        {"kind": "crow", "w": 2},
+        {"kind": "buffalo", "w": 1},
+        {"kind": "raccoon", "w": 1},
+        {"kind": "classic", "w": 1}
+      ],
+      "park": [{"kind": "squirrel", "w": 6}, {"kind": "raccoon", "w": 1}]
+    },
+    "latin": {
+      "pets": [{"kind": "dog", "w": 5}, {"kind": "cat", "w": 3}, {"kind": "pigeon", "w": 4}],
+      "yard": [{"kind": "hen", "w": 5}, {"kind": "rooster", "w": 2}, {"kind": "pig", "w": 2}, {"kind": "donkey", "w": 1}],
+      "farm": [
+        {"kind": "dairycow", "w": 3},
+        {"kind": "horse", "w": 3},
+        {"kind": "donkey", "w": 2},
+        {"kind": "llama", "w": 3},
+        {"kind": "pig", "w": 1},
+        {"kind": "hen", "w": 1}
+      ],
+      "wood": [{"kind": "monkey", "w": 4}, {"kind": "capybara", "w": 2}, {"kind": "snake", "w": 1}, {"kind": "squirrel", "w": 1}],
+      "wild": [
+        {"kind": "llama", "w": 3},
+        {"kind": "capybara", "w": 2},
+        {"kind": "horse", "w": 1},
+        {"kind": "rabbit", "w": 1},
+        {"kind": "snake", "w": 1}
+      ],
+      "shore": [{"kind": "capybara", "w": 4}, {"kind": "flamingo", "w": 2}]
+    },
+    "africa": {
+      "pets": [{"kind": "dog", "w": 4}, {"kind": "cat", "w": 2}, {"kind": "hen", "w": 2}, {"kind": "pigeon", "w": 2}],
+      "yard": [{"kind": "hen", "w": 5}, {"kind": "donkey", "w": 2}, {"kind": "sheep", "w": 1}],
+      "farm": [{"kind": "zebu", "w": 4}, {"kind": "donkey", "w": 3}, {"kind": "sheep", "w": 3}],
+      "wood": [{"kind": "monkey", "w": 4}, {"kind": "elephant", "w": 2}, {"kind": "warthog", "w": 2}, {"kind": "giraffe", "w": 1}],
+      "wild": [
+        {"kind": "zebra", "w": 4},
+        {"kind": "giraffe", "w": 2},
+        {"kind": "elephant", "w": 1.5},
+        {"kind": "lion", "w": 1},
+        {"kind": "warthog", "w": 2},
+        {"kind": "buffalo", "w": 1.5},
+        {"kind": "hyena", "w": 0.7}
+      ],
+      "shore": [{"kind": "flamingo", "w": 3}]
+    },
+    "oceania": {
+      "pets": [{"kind": "dog", "w": 3}, {"kind": "shepherd", "w": 2}, {"kind": "cat", "w": 3}, {"kind": "pigeon", "w": 3}, {"kind": "gull", "w": 2}],
+      "yard": [{"kind": "hen", "w": 4}, {"kind": "rooster", "w": 1}],
+      "farm": [{"kind": "sheep", "w": 7}, {"kind": "dairycow", "w": 2}, {"kind": "horse", "w": 2}],
+      "wood": [{"kind": "koala", "w": 3}, {"kind": "kangaroo", "w": 3}, {"kind": "emu", "w": 1}],
+      "wild": [{"kind": "kangaroo", "w": 5}, {"kind": "emu", "w": 3}, {"kind": "rabbit", "w": 2}, {"kind": "sheep", "w": 1}],
+      "park": [{"kind": "koala", "w": 1}]
+    },
+    "polar": {
+      "pets": [{"kind": "husky", "w": 6}, {"kind": "gull", "w": 2}],
+      "yard": [{"kind": "husky", "w": 4}],
+      "farm": [{"kind": "reindeer", "w": 5}],
+      "wood": [{"kind": "reindeer", "w": 3}, {"kind": "arcticfox", "w": 2}],
+      "wild": [{"kind": "reindeer", "w": 4}, {"kind": "polarbear", "w": 0.6}, {"kind": "arcticfox", "w": 2}, {"kind": "seal", "w": 1}],
+      "shore": [{"kind": "seal", "w": 5}]
+    }
+  },
+  "of": {
+    "vietnam": "vietnam",
+    "thai": "thai",
+    "japan": "japan",
+    "korea": "korea",
+    "china": "china",
+    "india": "india",
+    "arab": "arab",
+    "gulf": "arab",
+    "turkey": "turkey",
+    "mediterranean": "mediterranean",
+    "greek": "mediterranean",
+    "paris": "europe",
+    "britain": "europe",
+    "dutch": "europe",
+    "german": "europe",
+    "alpine": "alpine",
+    "nordic": "nordic",
+    "soviet": "soviet",
+    "usEast": "namerica",
+    "usSuburb": "namerica",
+    "usWest": "namerica",
+    "latin": "latin",
+    "africa": "africa",
+    "oceania": "oceania",
+    "polar": "polar"
+  },
+  "waterside": [{"kind": "duck", "w": 4}, {"kind": "goose", "w": 1.5}, {"kind": "gull", "w": 3}],
+  "frozenWaterside": [{"kind": "gull", "w": 3}],
+  "park": [{"kind": "pigeon", "w": 4}, {"kind": "duck", "w": 2}, {"kind": "squirrel", "w": 2}],
+  "climate": [
+    {
+      "letters": "DW",
+      "in": ["namerica", "latin"],
+      "wild": [{"kind": "snake", "w": 2}, {"kind": "scorpion", "w": 2}, {"kind": "vulture", "w": 1}, {"kind": "rabbit", "w": 2}],
+      "wood": [{"kind": "rabbit", "w": 2}, {"kind": "snake", "w": 1}]
+    },
+    {
+      "letters": "DW",
+      "in": ["oceania"],
+      "wild": [{"kind": "kangaroo", "w": 4}, {"kind": "emu", "w": 3}, {"kind": "dromedary", "w": 1}, {"kind": "snake", "w": 1}]
+    },
+    {
+      "letters": "W",
+      "notIn": ["arab", "africa"],
+      "note": "cold deserts: two humps",
+      "wild": [{"kind": "camel", "w": 4}, {"kind": "snake", "w": 1}, {"kind": "scorpion", "w": 1}, {"kind": "donkey", "w": 1}],
+      "farm": [{"kind": "camel", "w": 3}, {"kind": "sheep", "w": 4}, {"kind": "donkey", "w": 2}]
+    },
+    {
+      "letters": "DW",
+      "note": "hot deserts: one hump",
+      "wild": [{"kind": "dromedary", "w": 4}, {"kind": "snake", "w": 1}, {"kind": "scorpion", "w": 1}, {"kind": "donkey", "w": 1}],
+      "farm": [{"kind": "dromedary", "w": 3}, {"kind": "sheep", "w": 4}, {"kind": "donkey", "w": 2}]
+    },
+    {
+      "letters": "NI",
+      "notIn": ["alpine"],
+      "half": "south",
+      "wild": [{"kind": "penguin", "w": 5}, {"kind": "seal", "w": 2}],
+      "shore": [{"kind": "penguin", "w": 5}, {"kind": "seal", "w": 3}]
+    },
+    {
+      "letters": "NI",
+      "notIn": ["alpine"],
+      "wild": [{"kind": "reindeer", "w": 4}, {"kind": "polarbear", "w": 0.6}, {"kind": "arcticfox", "w": 2}, {"kind": "seal", "w": 1}],
+      "wood": [{"kind": "reindeer", "w": 3}, {"kind": "arcticfox", "w": 2}]
+    },
+    {
+      "letters": "R",
+      "in": ["africa"],
+      "wild": [{"kind": "monkey", "w": 4}, {"kind": "elephant", "w": 1}, {"kind": "warthog", "w": 2}, {"kind": "snake", "w": 1}]
+    },
+    {"notLetters": "C", "in": ["china"], "wood": [{"kind": "sikadeer", "w": 3}, {"kind": "squirrel", "w": 2}, {"kind": "classic", "w": 1.5}]}
+  ],
+  "swamp": {
+    "latin": {"R": ["croc", "piranha"], "S": ["croc"]},
+    "africa": {"R": ["croc"], "S": ["croc"]},
+    "oceania": {"R": ["croc"], "S": ["croc"]},
+    "india": {"R": ["croc"], "S": ["croc"]},
+    "thai": {"R": ["croc"], "S": ["croc"]}
+  }
+}

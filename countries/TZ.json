@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "TZ",
+  "name": "Tanzania",
+  "baseByPlace": ["africa"],
+  "regions": ["east-africa-highlands", "southern-africa", "swahili-coast"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#a4a8a8", "#9c4c34"], "cover": "metalSheet", "slope": 0.4},
+        {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}

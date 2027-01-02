@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "KE",
+  "name": "Kenya",
+  "baseByPlace": ["africa"],
+  "regions": ["east-africa-highlands", "swahili-coast"]
+}

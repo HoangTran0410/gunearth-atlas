@@ -35,7 +35,7 @@
 ["bangui-cathedral","Bangui Cathedral","Nhà thờ chính tòa Bangui",4.36994,18.578,39,"bangui-cathedral"]
 ],
 "n04e073":[
-["male-islamic-centre","Islamic Centre of Malé","Trung tâm Hồi giáo Malé",4.177427,73.512505,45,"male-islamic-centre"]
+["male-islamic-centre","Islamic Centre of Malé","Trung tâm Hồi giáo Malé",4.178441,73.510596,45,"male-islamic-centre"]
 ],
 "n04e114":[
 ["omar-ali-saifuddien-mosque","Omar Ali Saifuddien Mosque","Thánh đường Omar Ali Saifuddien",4.889402,114.939203,52,"omar-ali-saifuddien-mosque"]
@@ -77,7 +77,7 @@
 ["piedra-del-penol","El Peñol Rock, Guatapé","Tảng đá El Peñol ở Guatapé",6.22002,-75.17943,225.6,"piedra-del-penol"]
 ],
 "n07e080":[
-["sigiriya","Sigiriya Lion Rock","Pháo đài đá Sư Tử Sigiriya",7.956663,80.75993,185,"sigiriya"]
+["sigiriya","Sigiriya Lion Rock","Pháo đài đá Sư Tử Sigiriya",7.956663,80.75993,145,"sigiriya"]
 ],
 "n07e134":[
 ["palau-capitol","Palau Capitol Building","Trụ sở chính phủ Palau ở Ngerulmud",7.5006,134.6242,33,"palau-capitol"]
@@ -160,7 +160,7 @@
 ["thap-tram-huong","Tháp Trầm Hương","",12.24055,109.19693,30,"thap-tram-huong"]
 ],
 "n12w062":[
-["fort-george-grenada","Fort George, St. George's","Pháo đài George ở St. George's",12.04927,-61.75397,23,"fort-george-grenada"]
+["fort-george-grenada","Fort George, St. George's","Pháo đài George ở St. George's",12.04927,-61.75397,19,"fort-george-grenada"]
 ],
 "n12w069":[
 ["willemstad-handelskade","Handelskade, Willemstad","Dãy phố Handelskade ở Willemstad",12.1061,-68.9344,20.7,"willemstad-handelskade"]
@@ -191,7 +191,7 @@
 ["bridgetown-parliament","Parliament Buildings Bridgetown","Tòa nhà Quốc hội Barbados",13.0972,-59.6146,30,0]
 ],
 "n13w062":[
-["fort-charlotte-kingstown","Fort Charlotte, Kingstown","Pháo đài Charlotte ở Kingstown",13.15795,-61.24223,23,"fort-charlotte-kingstown"]
+["fort-charlotte-kingstown","Fort Charlotte, Kingstown","Pháo đài Charlotte ở Kingstown",13.15795,-61.24223,14,"fort-charlotte-kingstown"]
 ],
 "n13w090":[
 ["san-salvador-cathedral","San Salvador Cathedral","Nhà thờ chính tòa San Salvador",13.698519,-89.19108,45,"san-salvador-cathedral"]
@@ -213,7 +213,7 @@
 ["african-renaissance-monument","African Renaissance Monument","Tượng đài Phục hưng châu Phi",14.72214,-17.494985,52,"african-renaissance-monument"]
 ],
 "n14w024":[
-["sao-filipe-fort-cape-verde","Royal Fort of Saint Philip, Cidade Velha","Pháo đài São Filipe, Cidade Velha",14.916,-23.6019,16.4,"sao-filipe-fort-cape-verde"]
+["sao-filipe-fort-cape-verde","Royal Fort of Saint Philip, Cidade Velha","Pháo đài São Filipe, Cidade Velha",14.916,-23.6019,13.4,"sao-filipe-fort-cape-verde"]
 ],
 "n14w061":[
 ["fort-rodney","Fort Rodney, Pigeon Island","Pháo đài Rodney trên đảo Pigeon",14.09127,-60.96658,26.4,"fort-rodney"]
@@ -234,7 +234,7 @@
 ["shibam-towers","Old Walled City of Shibam","Thành cổ nhà cao tầng Shibam",15.9269,48.6267,30,"shibam-towers"]
 ],
 "n15e107":[
-["cau-vang","Cầu Vàng","",15.995,107.9965,20,"cau-vang"]
+["cau-vang","Cầu Vàng","",15.995002,107.996242,20,"cau-vang"]
 ],
 "n15e108":[
 ["chua-cau-hoi-an","Chùa Cầu","",15.87713,108.32602,7,"chua-cau-hoi-an"],
@@ -281,7 +281,7 @@
 ["bettys-hope-windmills","Betty's Hope Sugar Mill","Cối xay mía Betty’s Hope",17.08079,-61.7457,19,"bettys-hope-windmills"]
 ],
 "n17w063":[
-["brimstone-hill-fortress","Brimstone Hill Fortress","Pháo đài Brimstone Hill",17.34686,-62.83703,33,"brimstone-hill-fortress"]
+["brimstone-hill-fortress","Brimstone Hill Fortress","Pháo đài Brimstone Hill",17.34686,-62.83703,18,"brimstone-hill-fortress"]
 ],
 "n17w088":[
 ["great-blue-hole","Great Blue Hole","Hố Xanh Lớn ở Belize",17.3153,-87.5344,1.8,"great-blue-hole"]
@@ -304,7 +304,7 @@
 ["wat-chedi-luang","Wat Chedi Luang","Chùa Chedi Luang",18.787,98.9865,60,0]
 ],
 "n18w067":[
-["el-morro-san-juan","Castillo San Felipe del Morro","Pháo đài El Morro",18.470767,-66.12417,30,"el-morro-san-juan"]
+["el-morro-san-juan","Castillo San Felipe del Morro","Pháo đài El Morro",18.470767,-66.12417,43.4,"el-morro-san-juan"]
 ],
 "n18w070":[
 ["alcazar-de-colon","Alcázar de Colón","Cung điện Columbus",18.477422,-69.882712,14,0],
@@ -320,7 +320,7 @@
 ["wat-xieng-thong","Wat Xieng Thong","Chùa Xieng Thong",19.897522,102.143107,15,0]
 ],
 "n19w073":[
-["citadelle-laferriere","Citadelle Laferrière","Pháo đài Laferrière",19.57358,-72.243015,40,"citadelle-laferriere"]
+["citadelle-laferriere","Citadelle Laferrière","Pháo đài Laferrière",19.57358,-72.243015,79.2,"citadelle-laferriere"]
 ],
 "n19w099":[
 ["pyramid-of-the-sun","Pyramid of the Sun","Kim tự tháp Mặt Trời",19.692421,-98.843592,65,"pyramid-of-the-sun"]
@@ -364,7 +364,7 @@
 ["nha-hat-lon-ha-noi","Nhà hát Lớn Hà Nội","",21.02423,105.85764,34,"nha-hat-lon-ha-noi"],
 ["nha-tho-lon-ha-noi","Nhà thờ Lớn Hà Nội","",21.028636,105.848834,31,"nha-tho-lon-ha-noi"],
 ["chua-tran-quoc","Chùa Trấn Quốc","",21.04789,105.83685,15,"chua-tran-quoc"],
-["keangnam-landmark-72","Keangnam Landmark 72","",21.01668,105.78386,329,"keangnam-landmark-72"],
+["keangnam-landmark-72","Keangnam Landmark 72","",21.016799,105.784179,329,"keangnam-landmark-72"],
 ["lotte-center-ha-noi","Lotte Center Hà Nội","",21.032168,105.812681,272,"lotte-center-ha-noi"],
 ["cau-long-bien","Long Bien Bridge","Cầu Long Biên",21.043093,105.85802,22,"cau-long-bien"]
 ],
@@ -423,7 +423,7 @@
 ["kingdom-centre","Kingdom Centre","Tháp Kingdom",24.711346,46.67441,302,"kingdom-centre"]
 ],
 "n24e054":[
-["sheikh-zayed-mosque","Sheikh Zayed Grand Mosque","Đại thánh đường Sheikh Zayed",24.4128,54.475,107,"sheikh-zayed-mosque"]
+["sheikh-zayed-mosque","Sheikh Zayed Grand Mosque","Đại thánh đường Sheikh Zayed",24.412416,54.474908,107,"sheikh-zayed-mosque"]
 ],
 "n25e032":[
 ["karnak","Karnak Temple","Đền Karnak",25.71848,32.65787,24,"karnak"],
@@ -448,7 +448,7 @@
 ["qasr-al-farid","Qasr al-Farid, Hegra","Lăng đá Qasr al-Farid ở Hegra",26.773985,37.961205,22,"qasr-al-farid"]
 ],
 "n26e050":[
-["bahrain-world-trade-center","Bahrain World Trade Center","Trung tâm Thương mại Thế giới Bahrain",26.239693,50.581385,240,"bahrain-world-trade-center"]
+["bahrain-world-trade-center","Bahrain World Trade Center","Trung tâm Thương mại Thế giới Bahrain",26.239663,50.581394,240,"bahrain-world-trade-center"]
 ],
 "n26e075":[
 ["hawa-mahal","Hawa Mahal","Cung điện Gió",26.9239,75.8267,15,"hawa-mahal"],
@@ -468,7 +468,7 @@
 ["mount-everest","Mount Everest","Đỉnh Everest",27.9881,86.925,104,"mount-everest"]
 ],
 "n27e089":[
-["paro-taktsang","Paro Taktsang","Tu viện Hang Cọp",27.4919,89.3635,20,"paro-taktsang"]
+["paro-taktsang","Paro Taktsang","Tu viện Hang Cọp",27.4919,89.3635,33.5,"paro-taktsang"]
 ],
 "n28e077":[
 ["red-fort","Red Fort Lahori Gate","Pháo đài Đỏ",28.6559,77.23873,33,"red-fort"],
@@ -486,10 +486,10 @@
 ["kuwait-towers","Kuwait Towers","Tháp Kuwait",29.38987,48.00329,187,"kuwait-towers"]
 ],
 "n29e052":[
-["persepolis","Persepolis (Apadana)","Thành cổ Persepolis",29.93517,52.8904,20,0]
+["persepolis","Persepolis (Apadana)","Thành cổ Persepolis",29.93514,52.889509,20,0]
 ],
 "n29e091":[
-["potala-palace","Potala Palace","Cung điện Potala",29.658029,91.117468,117,"potala-palace"]
+["potala-palace","Potala Palace","Cung điện Potala",29.658029,91.117468,77,"potala-palace"]
 ],
 "n29e103":[
 ["leshan-giant-buddha","Leshan Giant Buddha","Lạc Sơn Đại Phật",29.546917,103.769314,71,"leshan-giant-buddha"]
@@ -536,7 +536,7 @@
 ],
 "n31w008":[
 ["koutoubia","Koutoubia Mosque","Thánh đường Koutoubia",31.62374,-7.993584,77,0],
-["ait-benhaddou","Ksar of Ait Benhaddou","Làng cổ Aït Benhaddou",31.04711,-7.12924,30,"ait-benhaddou"]
+["ait-benhaddou","Ksar of Ait Benhaddou","Làng cổ Aït Benhaddou",31.04711,-7.12924,45,"ait-benhaddou"]
 ],
 "n32e012":[
 ["sabratha-theatre","Theatre of Sabratha","Nhà hát La Mã Sabratha",32.805275,12.4852,22,"sabratha-theatre"]
@@ -561,7 +561,7 @@
 ["faisal-mosque","Faisal Mosque","Thánh đường Faisal",33.7299,73.0372,90,0]
 ],
 "n33w008":[
-["hassan-ii-mosque","Hassan II Mosque","Thánh đường Hassan II",33.6084,-7.6326,210,"hassan-ii-mosque"]
+["hassan-ii-mosque","Hassan II Mosque","Thánh đường Hassan II",33.608472,-7.632729,210,"hassan-ii-mosque"]
 ],
 "n34e032":[
 ["kolossi-castle","Kolossi Castle","Lâu đài Kolossi",34.665241,32.934117,21,"kolossi-castle"]
@@ -597,7 +597,7 @@
 "n34w119":[
 ["griffith-observatory","Griffith Observatory","Đài thiên văn Griffith",34.118213,-118.300371,27,"griffith-observatory"],
 ["walt-disney-concert-hall","Walt Disney Concert Hall","Nhà hát Walt Disney",34.055424,-118.249883,40,"walt-disney-concert-hall"],
-["hollywood-sign","Hollywood Sign","Bảng chữ Hollywood",34.134099,-118.321652,12,"hollywood-sign"]
+["hollywood-sign","Hollywood Sign","Bảng chữ Hollywood",34.134099,-118.321652,38,"hollywood-sign"]
 ],
 "n35e010":[
 ["el-jem","Amphitheatre of El Jem","Đấu trường El Jem",35.296421,10.706955,36,"el-jem"],
@@ -645,7 +645,7 @@
 ["grand-canyon","Grand Canyon","Hẻm núi Grand Canyon",36.0975,-112.0953,47,"grand-canyon"]
 ],
 "n36w115":[
-["hoover-dam","Hoover Dam","Đập Hoover",36.01572,-114.7379,222,"hoover-dam"]
+["hoover-dam","Hoover Dam","Đập Hoover",36.01552,-114.73798,222,"hoover-dam"]
 ],
 "n36w116":[
 ["las-vegas-stratosphere","The STRAT Tower","Tháp STRAT Las Vegas",36.147409,-115.15552,350,"las-vegas-stratosphere"]
@@ -673,7 +673,7 @@
 ["lotte-world-tower","Lotte World Tower","Tháp Lotte Seoul",37.512544,127.102661,555,"lotte-world-tower"]
 ],
 "n37w004":[
-["alhambra","Alhambra, Nasrid Palaces","Cung điện Alhambra",37.17731,-3.58986,30,"alhambra"]
+["alhambra","Alhambra, Nasrid Palaces","Cung điện Alhambra",37.17731,-3.58986,63.4,"alhambra"]
 ],
 "n37w006":[
 ["seville-cathedral","Seville Cathedral and Giralda","Nhà thờ chính tòa Sevilla",37.385917,-5.993149,104,"seville-cathedral"]
@@ -710,7 +710,7 @@
 ["delicate-arch","Delicate Arch","Vòm đá Delicate Arch",38.74347,-109.4993,16,"delicate-arch"]
 ],
 "n39e032":[
-["anitkabir","Anıtkabir","Lăng Atatürk",39.92501,32.8369,21,0]
+["anitkabir","Anıtkabir","Lăng Atatürk",39.925636,32.838013,21,0]
 ],
 "n39e064":[
 ["kalyan-minaret","Kalyan Minaret","Tháp Kalyan ở Bukhara",39.775684,64.41501,46.1,"kalyan-minaret"]
@@ -746,11 +746,11 @@
 ["maiden-tower-baku","Maiden Tower, Baku","Tháp Trinh Nữ ở Baku",40.3661,49.8372,30.2,"maiden-tower-baku"]
 ],
 "n40e116":[
-["great-wall-badaling","Great Wall at Badaling","Vạn Lý Trường Thành (Bát Đạt Lĩnh)",40.3585,116.014,18,"great-wall-badaling"]
+["great-wall-badaling","Great Wall at Badaling","Vạn Lý Trường Thành (Bát Đạt Lĩnh)",40.358662,116.013764,130.1,"great-wall-badaling"]
 ],
 "n40w004":[
 ["royal-palace-madrid","Royal Palace of Madrid","Cung điện Hoàng gia Madrid",40.41795,-3.71431,34,"royal-palace-madrid"],
-["puerta-de-alcala","Puerta de Alcalá","",40.42,-3.68869,22,0]
+["puerta-de-alcala","Puerta de Alcalá","",40.419976,-3.688728,22,0]
 ],
 "n40w005":[
 ["segovia-aqueduct","Aqueduct of Segovia","Cầu dẫn nước Segovia",40.94789,-4.11785,28.5,"segovia-aqueduct"]
@@ -848,7 +848,7 @@
 ["florence-cathedral","Florence Cathedral","Nhà thờ chính tòa Firenze",43.773123,11.256576,114,"florence-cathedral"]
 ],
 "n43e012":[
-["guaita-tower","Guaita Tower","Tháp Guaita",43.93508,12.44788,38,"guaita-tower"]
+["guaita-tower","Guaita Tower","Tháp Guaita",43.93508,12.44788,26,"guaita-tower"]
 ],
 "n43e017":[
 ["stari-most","Stari Most","Cầu Cổ Mostar",43.33726,17.81504,22,"stari-most"]
@@ -932,10 +932,10 @@
 ["grossmunster","Grossmünster","Nhà thờ Grossmünster",47.370099,8.544015,63,0]
 ],
 "n47e009":[
-["vaduz-castle","Vaduz Castle","Lâu đài Vaduz",47.13957,9.52452,38,"vaduz-castle"]
+["vaduz-castle","Vaduz Castle","Lâu đài Vaduz",47.13957,9.52452,31,"vaduz-castle"]
 ],
 "n47e010":[
-["neuschwanstein","Neuschwanstein Castle","Lâu đài Neuschwanstein",47.55757,10.7498,80,"neuschwanstein"]
+["neuschwanstein","Neuschwanstein Castle","Lâu đài Neuschwanstein",47.55757,10.7498,71,"neuschwanstein"]
 ],
 "n47e019":[
 ["hungarian-parliament","Hungarian Parliament","Tòa nhà Quốc hội Hungary",47.507071,19.045922,96,"hungarian-parliament"],
@@ -1019,7 +1019,7 @@
 ["london-eye","London Eye","",51.50332,-0.11956,135,"london-eye"],
 ["st-pauls-cathedral","St Paul's Cathedral","Nhà thờ St Paul",51.513792,-0.098444,111,"st-pauls-cathedral"],
 ["buckingham-palace","Buckingham Palace","Cung điện Buckingham",51.500892,-0.142504,24,"buckingham-palace"],
-["the-shard","The Shard","",51.5045,-0.0865,310,"the-shard"],
+["the-shard","The Shard","",51.5044,-0.086345,310,"the-shard"],
 ["windsor-castle","Windsor Castle","Lâu đài Windsor",51.4839,-0.6044,45,"windsor-castle"],
 ["the-gherkin","30 St Mary Axe (The Gherkin)","Tòa nhà Gherkin",51.514475,-0.080333,180,"the-gherkin"]
 ],
@@ -1126,7 +1126,7 @@
 ["orbis-et-globus","Orbis et Globus","Quả cầu vòng Bắc Cực Grímsey",66.5597,-18.0111,3,"orbis-et-globus"]
 ],
 "n68e013":[
-["lofotr-viking-longhouse","Lofotr Viking Longhouse","Nhà dài Viking Lofotr",68.244,13.7566,10.4,"lofotr-viking-longhouse"]
+["lofotr-viking-longhouse","Lofotr Viking Longhouse","Nhà dài Viking Lofotr",68.244553,13.758464,10.4,"lofotr-viking-longhouse"]
 ],
 "n68e033":[
 ["alyosha-murmansk","Alyosha Monument","Tượng đài Alyosha ở Murmansk",68.9931,33.0717,41,"alyosha-murmansk"],
@@ -1139,7 +1139,7 @@
 ["arctic-cathedral","Arctic Cathedral","Nhà thờ Bắc Cực Tromsø",69.6485,18.9882,35,"arctic-cathedral"]
 ],
 "n69e088":[
-["nord-kamal-mosque","Nord Kamal Mosque","Thánh đường Nord Kamal",69.3409,88.2007,31,"nord-kamal-mosque"]
+["nord-kamal-mosque","Nord Kamal Mosque","Thánh đường Nord Kamal",69.340943,88.200692,31,"nord-kamal-mosque"]
 ],
 "n69w052":[
 ["ilulissat-zion-church","Zion's Church, Ilulissat","Nhà thờ Zion Ilulissat",69.2198,-51.1097,17,"ilulissat-zion-church"]
@@ -1303,7 +1303,7 @@
 ["uluru","Uluru","Núi đá Uluru",-25.345,131.0361,31,"uluru"]
 ],
 "s26w055":[
-["itaipu-dam","Itaipu Dam","Đập Itaipu",-25.4082,-54.5889,210.5,"itaipu-dam"],
+["itaipu-dam","Itaipu Dam","Đập Itaipu",-25.40791,-54.58864,210.5,"itaipu-dam"],
 ["iguazu-devils-throat","Devil's Throat, Iguazu Falls","Họng Quỷ, thác Iguazu",-25.6957,-54.4361,50.5,"iguazu-devils-throat"]
 ],
 "s26w058":[
@@ -1313,13 +1313,13 @@
 ["soccer-city","FNB Stadium (Soccer City)","Sân vận động FNB (Soccer City)",-26.23471,27.98264,46,"soccer-city"]
 ],
 "s27e031":[
-["sibebe-rock","Sibebe Rock","Núi đá Sibebe",-26.26258,31.17251,190,"sibebe-rock"]
+["sibebe-rock","Sibebe Rock","Núi đá Sibebe",-26.26258,31.17251,146,"sibebe-rock"]
 ],
 "s28w110":[
 ["moai-ahu-tongariki","Moai of Ahu Tongariki","Tượng Moai Ahu Tongariki",-27.125788,-109.276965,16,"moai-ahu-tongariki"]
 ],
 "s30e027":[
-["qiloane","Qiloane","Núi Qiloane",-29.3482,27.68618,180,"qiloane"]
+["qiloane","Qiloane","Núi Qiloane",-29.3482,27.68618,142,"qiloane"]
 ],
 "s30e031":[
 ["moses-mabhida-stadium","Moses Mabhida Stadium","Sân vận động Moses Mabhida",-29.829,31.0303,107.9,"moses-mabhida-stadium"]

@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "CN",
+  "name": "China",
+  "baseByPlace": ["china", "thai", "japan", "vietnam", "soviet", "korea", "usSuburb"],
+  "regions": ["north-china", "lingnan-hong-kong", "tibet", "jiangnan", "central-asia", "myanmar-mekong"]
+}

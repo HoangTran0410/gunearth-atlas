@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "BR",
+  "name": "Brazil",
+  "baseByPlace": ["latin"],
+  "regions": ["brazil", "amazon", "brazil-colonial", "rio-de-janeiro", "sao-paulo"]
+}

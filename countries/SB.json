@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "SB",
+  "name": "Solomon Islands",
+  "baseByPlace": ["usSuburb"],
+  "regions": ["pacific-islands"]
+}

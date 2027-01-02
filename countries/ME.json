@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "ME",
+  "name": "Montenegro",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 6, "colors": ["#c85c38"]},
+        {"kind": "gable", "w": 2, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]},
+        {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}

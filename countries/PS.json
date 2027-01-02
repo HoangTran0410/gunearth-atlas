@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "PS",
+  "name": "Palestinian Territories",
+  "baseByPlace": ["arab"],
+  "regions": ["levant"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#d8ccb0", "#c8bc9c"]}],
+      "walls": [{"color": "#e0d0a8", "skin": "stone"}, {"color": "#d0bc90", "skin": "stone"}],
+      "things": [{"kind": "tankBlack", "w": 4}, {"kind": "solarHeater", "w": 3}, {"kind": "dish", "w": 1}]
+    }
+  }
+}

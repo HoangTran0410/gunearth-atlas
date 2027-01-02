@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "SA",
+  "name": "Saudi Arabia",
+  "baseByPlace": ["arab", "gulf"],
+  "regions": ["levant", "yemen"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 9, "colors": ["#e0d4b4", "#d4c4a0", "#c8c4b8"]}, {"kind": "dome", "w": 0.5, "colors": ["#4c9a6c"]}],
+      "things": [{"kind": "ac", "w": 5}, {"kind": "tank", "w": 2}, {"kind": "dish", "w": 2}]
+    }
+  }
+}

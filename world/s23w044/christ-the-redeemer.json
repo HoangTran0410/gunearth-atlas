@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "christ-the-redeemer",
-  "name": "Christ the Redeemer",
+  "name": "Christ the Redeemer", "note": "The pedestal and the small terrace are level on the summit of Corcovado; the fall in the 30 m heights is the peak dropping round them, so nothing is stepped.",
   "open": true,
   "solids": [{"pts": [[-4, -3.6], [4, -3.6], [4, 3.6], [-4, 3.6]]}],
   "size": [28, 10],

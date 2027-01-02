@@ -1,3 +1,3 @@
 [
-{"id":"sigiriya","name":"Sigiriya Lion Rock","vi":"Pháo đài đá Sư Tử Sigiriya","lat":7.956663,"lon":80.75993,"model":"sigiriya","size":[260,203.2],"turn":180,"h":185,"wall":"#a86f4a","roof":"#8a8a62","bare":true,"look":"Huge flat-topped reddish rock with sheer sides, brick ruins on top and a pair of giant lion paws at the stair","use":"museum"}
+{"id":"sigiriya","name":"Sigiriya Lion Rock","vi":"Pháo đài đá Sư Tử Sigiriya","lat":7.956663,"lon":80.75993,"model":"sigiriya","size":[260,203.2],"turn":180,"h":145,"wall":"#a86f4a","roof":"#8a8a62","bare":true,"look":"Huge flat-topped reddish rock with sheer sides, brick ruins on top and a pair of giant lion paws at the stair","use":"museum"}
 ]

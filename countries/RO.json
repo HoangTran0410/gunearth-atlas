@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "RO",
+  "name": "Romania",
+  "base": "german",
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#9c3c2c", "#7c3428", "#b45434"]},
+        {"kind": "gable", "w": 3, "colors": ["#8c3a2c"]},
+        {"kind": "gable", "w": 1.5, "colors": ["#8c969c", "#4f7c62"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 1.5, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ],
+      "walls": [
+        {"color": "#e8d0a0", "skin": "plaster"},
+        {"color": "#c8d8c4", "skin": "plaster"},
+        {"color": "#f0e8d8", "skin": "plaster"},
+        {"color": "#d8a890", "skin": "plaster"},
+        {"color": "#b8c8d8", "skin": "plaster"}
+      ]
+    }
+  }
+}

@@ -1,4 +1,4 @@
 [
-{"id":"itaipu-dam","name":"Itaipu Dam","vi":"Đập Itaipu","lat":-25.4082,"lon":-54.5889,"model":"itaipu-dam","size":[570,150],"turn":20,"h":210.5,"look":"Very long high concrete dam with rows of buttresses, giant white pipes and a power house at the foot","use":"civic"},
+{"id":"itaipu-dam","name":"Itaipu Dam","vi":"Đập Itaipu","lat":-25.40791,"lon":-54.58864,"model":"itaipu-dam","size":[600,300],"turn":11.5,"h":210.5,"look":"Very long high concrete dam with rows of buttresses, giant white pipes and a power house at the foot","use":"civic"},
 {"id":"iguazu-devils-throat","name":"Devil's Throat, Iguazu Falls","vi":"Họng Quỷ, thác Iguazu","lat":-25.6957,"lon":-54.4361,"model":"iguazu-devils-throat","size":[210,182],"turn":0,"h":50.5,"globe":true,"open":true,"bare":true,"look":"A long narrow U of brown-white water dropping on three sides into a pit of mist, in jungle.","use":"civic"}
 ]

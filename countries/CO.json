@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "CO",
+  "name": "Colombia",
+  "baseByPlace": ["latin"],
+  "regions": ["colombia", "amazon", "caribbean"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#c06438", "#ac5430"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 4, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]}
+      ],
+      "walls": [
+        {"color": "#b86040", "skin": "brick"},
+        {"color": "#a45438", "skin": "brick"},
+        {"color": "#f2eee0", "skin": "plaster"},
+        {"color": "#e8b860", "skin": "plaster"}
+      ]
+    }
+  }
+}

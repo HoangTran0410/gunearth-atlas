@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "XK",
+  "name": "Kosovo",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "hip", "w": 6, "colors": ["#c46238"]}, {"kind": "flat", "w": 3, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}],
+      "things": [{"kind": "tank", "w": 1}, {"kind": "dish", "w": 1}]
+    }
+  }
+}

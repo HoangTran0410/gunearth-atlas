@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "FJ",
+  "name": "Fiji",
+  "baseByPlace": ["oceania"],
+  "regions": ["pacific-islands"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 7, "colors": ["#b44034", "#3f8c6c", "#3f74b0", "#c4c8c8"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ],
+      "walls": [
+        {"color": "#e8a25c", "skin": "plaster"},
+        {"color": "#54a8ae", "skin": "plaster"},
+        {"color": "#e8d26c", "skin": "plaster"},
+        {"color": "#d86c66", "skin": "plaster"},
+        {"color": "#8ab86c", "skin": "plaster"},
+        {"color": "#f2e8d2", "skin": "plaster"},
+        {"color": "#c87498", "skin": "plaster"}
+      ]
+    }
+  }
+}

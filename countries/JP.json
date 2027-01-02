@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "JP",
+  "name": "Japan",
+  "baseByPlace": ["japan"],
+  "regions": ["hokkaido", "okinawa", "japan-old-towns"]
+}

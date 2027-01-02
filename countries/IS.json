@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "IS",
+  "name": "Iceland",
+  "baseByPlace": ["polar"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 8, "colors": ["#b4342a", "#2c6c9c", "#3c7c54", "#34383e", "#c8ccd0"], "cover": "metalSheet", "slope": 0.7},
+        {"kind": "flat", "w": 1, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "walls": [
+        {"color": "#d8dcdc", "skin": "metal"},
+        {"color": "#b8402c", "skin": "metal"},
+        {"color": "#3c6c98", "skin": "metal"},
+        {"color": "#e0b040", "skin": "metal"},
+        {"color": "#4c5054", "skin": "metal"}
+      ]
+    }
+  }
+}

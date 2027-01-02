@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "LK",
+  "name": "Sri Lanka",
+  "baseByPlace": ["india"],
+  "regions": ["kerala-sri-lanka"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 6, "colors": ["#bc5c3c", "#9c4c34"]},
+        {"kind": "gable", "w": 3, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}

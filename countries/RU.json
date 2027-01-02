@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "RU",
+  "name": "Russia",
+  "baseByPlace": ["soviet", "nordic", "japan", "polar", "german", "china"],
+  "regions": ["russia-wooden", "ukraine"]
+}

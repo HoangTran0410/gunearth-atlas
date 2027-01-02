@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "MZ",
+  "name": "Mozambique",
+  "baseByPlace": ["africa"],
+  "regions": ["southern-africa", "swahili-coast"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 5, "colors": ["#c86e50", "#5f9ab4", "#d9ac60", "#84a870", "#b6ac9c", "#d6d4cc"]},
+        {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ]
+    }
+  }
+}

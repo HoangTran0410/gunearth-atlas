@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "BO",
+  "name": "Bolivia",
+  "baseByPlace": ["latin"],
+  "regions": ["andes", "argentina", "brazil"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 4, "colors": ["#b04c34", "#aab0b0"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 4, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]},
+        {"kind": "gable", "w": 2, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"}
+      ],
+      "walls": [
+        {"color": "#b4603e", "skin": "brick"},
+        {"color": "#a4563a", "skin": "brick"},
+        {"color": "#c0946c", "skin": "mud"},
+        {"color": "#e8e4d8", "skin": "plaster"}
+      ]
+    }
+  }
+}

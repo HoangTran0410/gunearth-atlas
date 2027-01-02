@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "DE",
+  "name": "Germany",
+  "baseByPlace": ["german", "dutch", "paris"],
+  "regions": ["germany-timber", "berlin-prague", "france-rural", "poland"]
+}

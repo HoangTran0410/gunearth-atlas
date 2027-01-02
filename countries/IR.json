@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "IR",
+  "name": "Iran",
+  "baseByPlace": ["arab", "gulf", "turkey", "usSuburb"],
+  "regions": ["iran", "central-asia", "caucasus"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 9, "colors": ["#bfa47c", "#a89478", "#cbb48c", "#9c9a92"]},
+        {"kind": "dome", "w": 1.2, "colors": ["#3a9ca0", "#c8ac80"]}
+      ],
+      "walls": [{"color": "#d0a870", "skin": "brick"}, {"color": "#c09058", "skin": "brick"}, {"color": "#c8a478", "skin": "mud"}],
+      "things": [{"kind": "ac", "w": 5}, {"kind": "vent", "w": 2}, {"kind": "tank", "w": 1}]
+    }
+  }
+}

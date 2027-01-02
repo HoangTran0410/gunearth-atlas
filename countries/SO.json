@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "SO",
+  "name": "Somalia",
+  "baseByPlace": ["africa"],
+  "regions": ["swahili-coast"]
+}

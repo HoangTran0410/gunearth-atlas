@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "TM",
+  "name": "Turkmenistan",
+  "baseByPlace": ["arab", "soviet", "usSuburb"],
+  "regions": ["central-asia"]
+}

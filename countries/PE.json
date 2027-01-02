@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "PE",
+  "name": "Peru",
+  "baseByPlace": ["latin"],
+  "regions": ["peru-coast", "andes", "amazon"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#b4785c", "#a89c88", "#c0a488"]},
+        {"kind": "gable", "w": 1, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"}
+      ],
+      "walls": [
+        {"color": "#b4603e", "skin": "brick"},
+        {"color": "#a4563a", "skin": "brick"},
+        {"color": "#c0946c", "skin": "mud"},
+        {"color": "#e8e4d8", "skin": "plaster"}
+      ],
+      "things": [{"kind": "tankBlack", "w": 3}, {"kind": "laundry", "w": 2}, {"kind": "stair", "w": 2}, {"kind": "dish", "w": 1}],
+      "per": 2
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "GB",
+  "name": "United Kingdom",
+  "baseByPlace": ["britain"],
+  "regions": ["england-north", "scotland"]
+}

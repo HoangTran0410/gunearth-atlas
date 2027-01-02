@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "LY",
+  "name": "Libya",
+  "baseByPlace": ["arab"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 9, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]},
+        {"kind": "court", "w": 1, "colors": ["#d9bd8a", "#cdab76", "#e4cb9c"]}
+      ]
+    }
+  }
+}

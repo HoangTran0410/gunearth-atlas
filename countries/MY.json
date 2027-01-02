@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "MY",
+  "name": "Malaysia",
+  "baseByPlace": ["thai"],
+  "regions": ["java-nusantara", "straits-shophouses"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 3, "colors": ["#bc4c30", "#2f6c8c", "#3f7c5c"]},
+        {"kind": "gable", "w": 3, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]},
+        {"kind": "flat", "w": 3, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ],
+      "things": [{"kind": "tankBlue", "w": 2}, {"kind": "ac", "w": 3}, {"kind": "dish", "w": 1}],
+      "per": 1.5
+    }
+  },
+  "road": {"mid": "#d4d4cd"}
+}

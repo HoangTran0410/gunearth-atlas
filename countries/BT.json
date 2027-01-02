@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "BT",
+  "name": "Bhutan",
+  "baseByPlace": ["china"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "hip", "w": 8, "colors": ["#9c3428", "#3f7048"], "cover": "metalSheet", "slope": 0.4}],
+      "walls": [{"color": "#f4f0e4", "skin": "plaster"}, {"color": "#ece4d0", "skin": "plaster"}]
+    }
+  }
+}

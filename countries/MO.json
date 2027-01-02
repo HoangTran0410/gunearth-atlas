@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "MO",
+  "name": "Macao SAR China",
+  "baseByPlace": ["china"],
+  "regions": ["lingnan-hong-kong"]
+}

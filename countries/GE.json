@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "GE",
+  "name": "Georgia",
+  "baseByPlace": ["turkey", "soviet"],
+  "regions": ["caucasus"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 6, "colors": ["#9c4a38", "#8c9498"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 3, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ]
+    }
+  }
+}

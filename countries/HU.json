@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "HU",
+  "name": "Hungary",
+  "baseByPlace": ["german"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#b85432", "#c86a3e"]},
+        {"kind": "gable", "w": 4, "colors": ["#a44a30"]},
+        {"kind": "flat", "w": 2, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ],
+      "walls": [
+        {"color": "#f0d070", "skin": "plaster"},
+        {"color": "#e8c48c", "skin": "plaster"},
+        {"color": "#d8d8c4", "skin": "plaster"},
+        {"color": "#e8a880", "skin": "plaster"}
+      ]
+    }
+  }
+}

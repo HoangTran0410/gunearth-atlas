@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "UZ",
+  "name": "Uzbekistan",
+  "baseByPlace": ["soviet", "usSuburb", "arab"],
+  "regions": ["central-asia"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 5, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "gable", "w": 4, "colors": ["#b8bcbc", "#9ca4a8"], "cover": "slate"},
+        {"kind": "dome", "w": 0.8, "colors": ["#2f9ca8"]}
+      ],
+      "walls": [
+        {"color": "#e2cda2", "skin": "plaster"},
+        {"color": "#d5bc8e", "skin": "plaster"},
+        {"color": "#ecdcbc", "skin": "plaster"},
+        {"color": "#c7a676", "skin": "plaster"}
+      ],
+      "things": [{"kind": "dish", "w": 1}, {"kind": "tank", "w": 1}]
+    }
+  }
+}

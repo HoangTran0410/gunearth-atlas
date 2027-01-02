@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "GD",
+  "name": "Grenada",
+  "baseByPlace": ["latin"],
+  "regions": ["caribbean"]
+}

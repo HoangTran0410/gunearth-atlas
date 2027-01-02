@@ -1,3 +1,3 @@
 [
-{"id":"great-wall-badaling","name":"Great Wall at Badaling","vi":"Vạn Lý Trường Thành (Bát Đạt Lĩnh)","lat":40.3585,"lon":116.014,"model":"great-wall-badaling","family":"family-fort","size":[420,185],"turn":306,"h":18,"wall":"#b0a48c","roof":"#8a8272","bare":true,"open":true,"look":"Winding grey stone wall with crenels on both sides and square watchtowers along a green ridge","use":"museum"}
+{"id":"great-wall-badaling","name":"Great Wall at Badaling","vi":"Vạn Lý Trường Thành (Bát Đạt Lĩnh)","lat":40.358662,"lon":116.013764,"model":"great-wall-badaling","family":"family-fort","size":[385,525],"turn":0,"h":130.1,"wall":"#b0a48c","roof":"#8a8272","bare":true,"open":true,"look":"Winding grey stone wall with crenels on both sides and square watchtowers along a green ridge","use":"museum"}
 ]

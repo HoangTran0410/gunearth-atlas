@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "MT",
+  "name": "Malta",
+  "baseByPlace": ["arab"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#dcc492", "#e6d0a0"]}],
+      "walls": [{"color": "#e0c286", "skin": "stone"}, {"color": "#d4b478", "skin": "stone"}],
+      "things": [{"kind": "tank", "w": 4}, {"kind": "solar", "w": 1}, {"kind": "ac", "w": 1}, {"kind": "laundry", "w": 1}]
+    }
+  }
+}

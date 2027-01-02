@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "UG",
+  "name": "Uganda",
+  "baseByPlace": ["africa"],
+  "regions": ["east-africa-highlands"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 5, "colors": ["#9c3c2c", "#3f6c50", "#aab0b0"], "cover": "metalSheet", "slope": 0.4},
+        {"kind": "gable", "w": 4, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ]
+    }
+  }
+}

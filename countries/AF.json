@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "id": "AF",
+  "name": "Afghanistan",
+  "baseByPlace": ["india", "arab", "usSuburb"],
+  "regions": ["central-asia"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "court", "w": 2, "colors": ["#c4825c", "#b26f4c", "#d09670"]}
+      ],
+      "walls": [
+        {"color": "#c88860", "skin": "mud"},
+        {"color": "#b87650", "skin": "mud"},
+        {"color": "#d8a078", "skin": "mud"},
+        {"color": "#cc946c", "skin": "mud"}
+      ],
+      "things": [{"kind": "laundry", "w": 1}, {"kind": "dish", "w": 1}]
+    },
+    "village": {
+      "roofs": [
+        {"kind": "court", "w": 3, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "flat", "w": 7, "colors": ["#c4825c", "#b26f4c", "#d09670"]}
+      ],
+      "walls": [
+        {"color": "#c88860", "skin": "mud"},
+        {"color": "#b87650", "skin": "mud"},
+        {"color": "#d8a078", "skin": "mud"},
+        {"color": "#cc946c", "skin": "mud"}
+      ]
+    }
+  }
+}

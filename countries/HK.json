@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "HK",
+  "name": "Hong Kong SAR China",
+  "baseByPlace": ["china"],
+  "regions": ["lingnan-hong-kong"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#8a9490", "#6c8c80", "#9c9c94"]}],
+      "things": [{"kind": "ac", "w": 4}, {"kind": "tank", "w": 2}, {"kind": "vent", "w": 1}, {"kind": "stair", "w": 1}, {"kind": "laundry", "w": 1}],
+      "per": 2.2
+    }
+  },
+  "road": {"mid": "#d4d4cd"}
+}

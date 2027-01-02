@@ -2,7 +2,7 @@
  "format": 1,
  "id": "pena-palace",
  "name": "Pena Palace",
- "note": "Hilltop romanticist castle: yellow clock tower, red palace section, ribbed domes, crenellated terraces on grey rock.",
+ "note": "Hilltop romanticist castle on grey rock: yellow clock tower, red palace, ribbed domes, crenellated terraces. The 6 m rock is the crag under its own terraces, finer than the 30 m heights.",
  "facts": {"en": ["The palace crowns a hilltop in the Sintra Mountains above the town of Sintra.", "On a clear day you can easily spot it from Lisbon.", "It is one of the great works of 19th-century Romanticism.", "Portugal's president still uses it for some state occasions."], "vi": ["Cung điện nằm trên đỉnh đồi trong dãy núi Sintra, nhìn xuống thị trấn cùng tên.", "Ngày trời quang, từ Lisbon cũng dễ dàng trông thấy nơi này.", "Đây là một trong những tác phẩm lớn của chủ nghĩa Lãng mạn thế kỷ 19.", "Tổng thống Bồ Đào Nha còn dùng cung điện cho một số nghi lễ quốc gia."]}, "size": [90,50],
  "height": 40,
  "colors": {"yellow":"#eab42c","yellowdk":"#c8921f","red":"#b4483a","reddk":"#8f3a30","rock":"#7f7b6c","stone":"#d8cbae","white":"#efe6d2","tile":"#6b6f86","terra":"#c0603f","glass":"#3c3338","gold":"#d9a83c"},

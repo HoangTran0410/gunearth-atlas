@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "BY",
+  "name": "Belarus",
+  "baseByPlace": ["soviet", "nordic", "german"],
+  "regions": ["ukraine"],
+  "above": {
+    "town": {
+      "walls": [
+        {"color": "#dcd8c8", "skin": "panel"},
+        {"color": "#b8c8b8", "skin": "panel"},
+        {"color": "#d8c8a8", "skin": "panel"},
+        {"color": "#c8b8b8", "skin": "panel"}
+      ]
+    }
+  }
+}

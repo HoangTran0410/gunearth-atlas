@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "BG",
+  "name": "Bulgaria",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "hip", "w": 6, "colors": ["#b45838", "#9c4830"]}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}],
+      "things": [{"kind": "solarHeater", "w": 2}, {"kind": "chimney", "w": 1}, {"kind": "dish", "w": 1}, {"kind": "ac", "w": 1}]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "AL",
+  "name": "Albania",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 4, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]},
+        {"kind": "hip", "w": 6, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]}
+      ],
+      "things": [{"kind": "tank", "w": 4}, {"kind": "solarHeater", "w": 3}, {"kind": "dish", "w": 1}]
+    }
+  }
+}

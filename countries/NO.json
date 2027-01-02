@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "id": "NO",
+  "name": "Norway",
+  "baseByPlace": ["nordic", "polar"],
+  "regions": ["nordic-red"],
+  "above": {
+    "town": {
+      "walls": [
+        {"color": "#a83426", "skin": "boards"},
+        {"color": "#e8e4da", "skin": "boards"},
+        {"color": "#d8a038", "skin": "boards"},
+        {"color": "#3c5c74", "skin": "boards"},
+        {"color": "#8a2c20", "skin": "boards"}
+      ]
+    }
+  },
+  "road": {"mid": "#e2b53c"}
+}

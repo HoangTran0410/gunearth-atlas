@@ -1,4 +1,12 @@
-{"format": 1, "id": "lang-khai-dinh", "name": "Lăng Khải Định", "size": [48, 110], "height": 30, "author": "Tessrift landmarks", "note": "The whole stair and terrace axis; the road side is +y.", "colors": {"dwall": "#4a4742", "floor": "#a29b8c", "floorb": "#857f73", "step": "#aaa293", "trim": "#8d867a", "roofb": "#6a4a3c", "dark": "#262421", "stone": "#6f6a61", "gold": "#c59a3e", "inlay": "#a7865a", "body": "#6d6a62", "tile": "#3f4348"},
+{"format":1,
+"id":"lang-khai-dinh",
+"name":"Lăng Khải Định",
+"size":[48,110],
+"height":30,
+"author":"Tessrift landmarks",
+"note":"The whole stair and terrace axis; the road side is +y. A real hillside: the terraces climb it as built, 23 m of ground from the road to the back; level puts the foot of the first stair on the low side (floor about 3 m over the lowest ground).",
+"colors":{"dwall":"#4a4742","floor":"#a29b8c","floorb":"#857f73","step":"#aaa293","trim":"#8d867a","roofb":"#6a4a3c","dark":"#262421","stone":"#6f6a61","gold":"#c59a3e","inlay":"#a7865a","body":"#6d6a62","tile":"#3f4348"},
+"level":20.42,
 "parts":[
 {"t":"box","at":[0,29,0],"size":[47,20,5],"top":"$floor","color":"$body","mat":"stone"},
 {"t":"box","at":[0,0,0],"size":[42,18,10],"top":"$floorb","color":"$body","mat":"stone"},

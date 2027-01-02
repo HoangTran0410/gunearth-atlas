@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "TO",
+  "name": "Tonga",
+  "baseByPlace": ["usSuburb"],
+  "regions": ["pacific-islands"]
+}

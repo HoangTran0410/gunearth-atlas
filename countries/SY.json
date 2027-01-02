@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "SY",
+  "name": "Syria",
+  "baseByPlace": ["arab", "turkey"],
+  "regions": ["levant"],
+  "above": {"town": {"things": [{"kind": "dish", "w": 5}, {"kind": "tank", "w": 3}, {"kind": "tankBlack", "w": 1}, {"kind": "laundry", "w": 1}]}}
+}

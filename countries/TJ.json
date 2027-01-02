@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "TJ",
+  "name": "Tajikistan",
+  "baseByPlace": ["usSuburb", "soviet"],
+  "regions": ["central-asia"]
+}

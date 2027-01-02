@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "NA",
+  "name": "Namibia",
+  "baseByPlace": ["africa"],
+  "regions": ["southern-africa"],
+  "road": {"gutter": {"color": "#d8b83c", "width": 1.8, "lines": 1}}
+}

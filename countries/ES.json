@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "ES",
+  "name": "Spain",
+  "baseByPlace": ["mediterranean", "arab", "paris", "usSuburb"],
+  "regions": ["castile", "andalusia", "barcelona", "morocco"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"},
+        {"kind": "flat", "w": 3, "colors": ["#b8684c", "#c47a5a"]},
+        {"kind": "court", "w": 1, "colors": ["#c8b8a0"]}
+      ]
+    }
+  }
+}

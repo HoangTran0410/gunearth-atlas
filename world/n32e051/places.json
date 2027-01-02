@@ -1,4 +1,4 @@
 [
 {"id":"shah-mosque-isfahan","name":"Shah Mosque","vi":"Thánh đường Shah Isfahan","lat":32.6545,"lon":51.6775,"model":"shah-mosque-isfahan","family":"family-mosque","size":[110,90],"turn":40,"h":52,"wall":"#c8a878","roof":"#2a7ac0","look":"Turquoise tiled dome and four minarets, turned at an angle from the square gateway.","use":"worship"},
-{"id":"si-o-se-pol","name":"Si-o-se-pol","vi":"Cầu 33 nhịp Si-o-se-pol","lat":32.644587,"lon":51.667514,"model":"si-o-se-pol","size":[302.3,19.3],"turn":-90,"h":12,"wall":"#c9a574","roof":"#b08a5c","open":true,"look":"Very long low brick bridge with two storeys of thirty-three pointed arches","use":"civic"}
+{"id":"si-o-se-pol","name":"Si-o-se-pol","vi":"Cầu 33 nhịp Si-o-se-pol","lat":32.644587,"lon":51.667514,"model":"si-o-se-pol","size":[302.3,19.3],"turn":-84,"h":12,"wall":"#c9a574","roof":"#b08a5c","open":true,"look":"Very long low brick bridge with two storeys of thirty-three pointed arches","use":"civic"}
 ]

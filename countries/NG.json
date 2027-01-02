@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "NG",
+  "name": "Nigeria",
+  "baseByPlace": ["africa"],
+  "regions": ["west-africa-coast", "sahel"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 6, "colors": ["#9c5438", "#8c3c2c", "#aeb2b4", "#6e4434"], "cover": "metalSheet", "slope": 0.4},
+        {"kind": "gable", "w": 3, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 1, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ],
+      "walls": [
+        {"color": "#e8d8b0", "skin": "plaster"},
+        {"color": "#d8b890", "skin": "plaster"},
+        {"color": "#c8ccc0", "skin": "plaster"},
+        {"color": "#e0c8c0", "skin": "plaster"}
+      ]
+    }
+  }
+}

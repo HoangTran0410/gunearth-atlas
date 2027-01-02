@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "IE",
+  "name": "Ireland",
+  "baseByPlace": ["britain"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 9, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate", "slope": 0.8},
+        {"kind": "flat", "w": 1, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "walls": [
+        {"color": "#eeeae0", "skin": "plaster"},
+        {"color": "#d8d4c8", "skin": "plaster"},
+        {"color": "#e8c870", "skin": "plaster"},
+        {"color": "#a8c0c8", "skin": "plaster"},
+        {"color": "#c86c5c", "skin": "plaster"}
+      ]
+    }
+  },
+  "road": {"gutter": {"color": "#d8b83c", "width": 1.8, "lines": 1}}
+}

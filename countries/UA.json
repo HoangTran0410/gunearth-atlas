@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "UA",
+  "name": "Ukraine",
+  "baseByPlace": ["soviet", "german"],
+  "regions": ["ukraine"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 3, "colors": ["#8a4034", "#3f7a5c"], "cover": "metalSheet"},
+        {"kind": "gable", "w": 3, "colors": ["#3f6a92", "#8a4034"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ],
+      "walls": [
+        {"color": "#f0ece0", "skin": "plaster"},
+        {"color": "#e8d498", "skin": "plaster"},
+        {"color": "#c89c74", "skin": "brick"},
+        {"color": "#c8ccc8", "skin": "panel"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "LT",
+  "name": "Lithuania",
+  "baseByPlace": ["nordic", "german"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "gable", "w": 6, "colors": ["#a84430", "#6c3428"]}, {"kind": "flat", "w": 4, "colors": ["#52565c", "#60615d", "#494c50"]}]
+    }
+  }
+}

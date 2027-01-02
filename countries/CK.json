@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "CK",
+  "name": "Cook Islands",
+  "baseByPlace": ["usSuburb"],
+  "regions": ["pacific-islands"]
+}

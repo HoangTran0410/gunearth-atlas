@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "US",
+  "name": "United States",
+  "baseByPlace": ["usSuburb", "usWest", "usEast"],
+  "regions": ["desert-southwest", "mexico", "pacific-islands", "miami", "new-orleans", "new-york", "san-francisco"]
+}

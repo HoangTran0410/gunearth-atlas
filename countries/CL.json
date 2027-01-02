@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "CL",
+  "name": "Chile",
+  "baseByPlace": ["latin"],
+  "regions": ["peru-coast"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#5c6870", "#a84434", "#3f6c54", "#aab0b4"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 3, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ],
+      "walls": [
+        {"color": "#3c7ca4", "skin": "metal"},
+        {"color": "#c4443c", "skin": "metal"},
+        {"color": "#e0b040", "skin": "metal"},
+        {"color": "#5c9c70", "skin": "metal"},
+        {"color": "#e8e0d0", "skin": "plaster"}
+      ]
+    }
+  },
+  "road": {"mid": "#d4d4cd"}
+}

@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "MD",
+  "name": "Moldova",
+  "baseByPlace": ["soviet"],
+  "regions": ["ukraine"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#8c969c", "#8a4034"], "cover": "metalSheet"},
+        {"kind": "gable", "w": 3, "colors": ["#9c9c96"], "cover": "slate"},
+        {"kind": "flat", "w": 3, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ],
+      "walls": [{"color": "#e8ecf0", "skin": "plaster"}, {"color": "#c8dce8", "skin": "plaster"}, {"color": "#f0e8d0", "skin": "plaster"}]
+    }
+  }
+}

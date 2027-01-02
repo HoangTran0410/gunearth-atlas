@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "HR",
+  "name": "Croatia",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {"roofs": [{"kind": "gable", "w": 6, "colors": ["#d06438", "#bc5230"]}, {"kind": "hip", "w": 3, "colors": ["#d06438", "#c45a34"]}]}
+  }
+}

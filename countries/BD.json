@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "BD",
+  "name": "Bangladesh",
+  "baseByPlace": ["india", "thai"],
+  "regions": ["bengal"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 6, "colors": ["#b8b0a0", "#9c9890", "#ac6450"]},
+        {"kind": "gable", "w": 4, "colors": ["#aab4bc", "#3f74a8", "#a04c38"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "things": [{"kind": "tankBlack", "w": 4}, {"kind": "laundry", "w": 3}, {"kind": "stair", "w": 2}]
+    }
+  }
+}

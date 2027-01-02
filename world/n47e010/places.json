@@ -1,3 +1,3 @@
 [
-{"id":"neuschwanstein","name":"Neuschwanstein Castle","vi":"Lâu đài Neuschwanstein","lat":47.55757,"lon":10.7498,"model":"neuschwanstein","size":[135,40],"turn":337,"h":80,"wall":"#eeece4","roof":"#4a5a74","look":"White fairytale castle stretched along a ridge, slender round towers with blue cone roofs, red gatehouse","use":"museum"}
+{"id":"neuschwanstein","name":"Neuschwanstein Castle","vi":"Lâu đài Neuschwanstein","lat":47.55757,"lon":10.7498,"model":"neuschwanstein","size":[135,40],"turn":337,"h":71,"wall":"#eeece4","roof":"#4a5a74","look":"White fairytale castle stretched along a ridge, slender round towers with blue cone roofs, red gatehouse","use":"museum"}
 ]

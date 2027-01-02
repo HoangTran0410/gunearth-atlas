@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "DK",
+  "name": "Denmark",
+  "base": "dutch",
+  "regions": ["nordic-red"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 8, "colors": ["#b4462c", "#c4582f", "#34383e"], "slope": 1},
+        {"kind": "flat", "w": 1.5, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ],
+      "walls": [
+        {"color": "#b8583c", "skin": "brick"},
+        {"color": "#9c4632", "skin": "brick"},
+        {"color": "#e8c060", "skin": "plaster"},
+        {"color": "#f0ece0", "skin": "plaster"}
+      ]
+    }
+  }
+}

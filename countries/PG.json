@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "PG",
+  "name": "Papua New Guinea",
+  "baseByPlace": ["usSuburb"],
+  "regions": ["pacific-islands"]
+}

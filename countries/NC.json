@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "NC",
+  "name": "New Caledonia",
+  "baseByPlace": ["oceania"],
+  "regions": ["pacific-islands"]
+}

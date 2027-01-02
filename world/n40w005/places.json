@@ -1,3 +1,3 @@
 [
-{"id":"segovia-aqueduct","name":"Aqueduct of Segovia","vi":"Cầu dẫn nước Segovia","lat":40.94789,"lon":-4.11785,"model":"segovia-aqueduct","size":[252,5.4],"turn":333,"h":28.5,"wall":"#b8ab94","roof":"#a89b84","open":true,"look":"Two tiers of slender grey granite arches marching across the city","use":"civic"}
+{"id":"segovia-aqueduct","name":"Aqueduct of Segovia","vi":"Cầu dẫn nước Segovia","lat":40.94789,"lon":-4.11785,"model":"segovia-aqueduct","size":[252,5.4],"turn":239,"h":28.5,"wall":"#b8ab94","roof":"#a89b84","open":true,"look":"Two tiers of slender grey granite arches marching across the city","use":"civic"}
 ]

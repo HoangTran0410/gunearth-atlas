@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "RS",
+  "name": "Serbia",
+  "baseByPlace": ["mediterranean", "german"],
+  "regions": ["balkans"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 5, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]},
+        {"kind": "gable", "w": 3, "colors": ["#a85038"]},
+        {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "VA",
+  "name": "Vatican City",
+  "baseByPlace": ["mediterranean"],
+  "regions": ["italy-central"]
+}

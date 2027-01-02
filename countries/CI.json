@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "CI",
+  "name": "Côte d’Ivoire",
+  "baseByPlace": ["africa"],
+  "regions": ["west-africa-coast", "sahel"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 6, "colors": ["#8c4434", "#9ca4a4"], "cover": "metalSheet", "slope": 0.4},
+        {"kind": "flat", "w": 3, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}

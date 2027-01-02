@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "CH",
+  "name": "Switzerland",
+  "baseByPlace": ["alpine"],
+  "regions": ["france-rural"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#8c4434", "#5c4438"]},
+        {"kind": "hip", "w": 3, "colors": ["#6e3c30"]},
+        {"kind": "flat", "w": 3, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ]
+    }
+  }
+}

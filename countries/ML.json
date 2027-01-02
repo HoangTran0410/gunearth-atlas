@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "ML",
+  "name": "Mali",
+  "baseByPlace": ["africa", "arab"],
+  "regions": ["sahel"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 6, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "court", "w": 3, "colors": ["#c4825c", "#b26f4c", "#d09670"]},
+        {"kind": "gable", "w": 1, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "walls": [
+        {"color": "#c88860", "skin": "mud"},
+        {"color": "#b87650", "skin": "mud"},
+        {"color": "#d8a078", "skin": "mud"},
+        {"color": "#cc946c", "skin": "mud"}
+      ]
+    }
+  }
+}

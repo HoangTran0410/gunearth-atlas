@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "VN",
+  "name": "Vietnam",
+  "baseByPlace": ["vietnam"],
+  "regions": ["mekong-delta", "vietnam-highlands", "northern-vietnam", "hoi-an-hue", "saigon"]
+}

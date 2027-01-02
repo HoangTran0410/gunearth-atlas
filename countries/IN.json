@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "IN",
+  "name": "India",
+  "baseByPlace": ["india", "china", "thai"],
+  "regions": ["ganges-plain", "rajasthan", "bengal", "kerala-sri-lanka", "nepal"]
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "MM",
+  "name": "Myanmar (Burma)",
+  "baseByPlace": ["thai"],
+  "regions": ["myanmar-mekong"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#8c5c44", "#aab0b0", "#6c8c8c", "#9c3c2c"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}

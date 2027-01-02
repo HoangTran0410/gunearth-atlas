@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "GR",
+  "name": "Greece",
+  "baseByPlace": ["mediterranean", "greek", "turkey"],
+  "regions": ["balkans"]
+}

@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "MW",
+  "name": "Malawi",
+  "baseByPlace": ["africa"],
+  "regions": ["southern-africa"]
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "SK",
+  "name": "Slovakia",
+  "baseByPlace": ["german"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#b8442c", "#6c3830"]},
+        {"kind": "hip", "w": 3, "colors": ["#8c3c30"]},
+        {"kind": "flat", "w": 2, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ]
+    }
+  }
+}

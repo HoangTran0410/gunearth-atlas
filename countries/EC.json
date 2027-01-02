@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "EC",
+  "name": "Ecuador",
+  "baseByPlace": ["latin"],
+  "regions": ["andes"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 5, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]},
+        {"kind": "gable", "w": 3, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"], "cover": "roundTiles"},
+        {"kind": "gable", "w": 2, "colors": ["#bfc3c4", "#9c5438", "#8d9497", "#5a7f9e", "#93382a"], "cover": "metalSheet", "slope": 0.35}
+      ],
+      "walls": [
+        {"color": "#b4603e", "skin": "brick"},
+        {"color": "#a4563a", "skin": "brick"},
+        {"color": "#c0946c", "skin": "mud"},
+        {"color": "#e8e4d8", "skin": "plaster"}
+      ]
+    }
+  }
+}

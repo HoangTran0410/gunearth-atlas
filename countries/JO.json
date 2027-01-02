@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "JO",
+  "name": "Jordan",
+  "baseByPlace": ["arab"],
+  "regions": ["levant"],
+  "above": {
+    "town": {
+      "roofs": [{"kind": "flat", "w": 1, "colors": ["#e0d6bc", "#cfc4a8"]}],
+      "walls": [{"color": "#ece0c0", "skin": "stone"}, {"color": "#dcd0b0", "skin": "stone"}],
+      "things": [{"kind": "tank", "w": 4}, {"kind": "tankBlack", "w": 2}, {"kind": "solarHeater", "w": 3}, {"kind": "dish", "w": 3}]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "PK",
+  "name": "Pakistan",
+  "baseByPlace": ["india", "arab", "usSuburb"],
+  "regions": ["pakistan", "central-asia"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#c4a47c", "#b09478", "#d0b490"]},
+        {"kind": "court", "w": 1.5, "colors": ["#cdbb9c", "#bfa888", "#dccdb0", "#b07058"]}
+      ],
+      "walls": [{"color": "#c87c54", "skin": "brick"}, {"color": "#b46c48", "skin": "brick"}, {"color": "#d89c70", "skin": "brick"}],
+      "things": [
+        {"kind": "tank", "w": 3},
+        {"kind": "tankBlack", "w": 3},
+        {"kind": "solar", "w": 1},
+        {"kind": "laundry", "w": 1},
+        {"kind": "stair", "w": 1}
+      ]
+    }
+  }
+}

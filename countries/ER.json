@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "ER",
+  "name": "Eritrea",
+  "baseByPlace": ["arab"],
+  "regions": ["east-africa-highlands"]
+}

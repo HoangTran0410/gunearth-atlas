@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "IL",
+  "name": "Israel",
+  "baseByPlace": ["arab"],
+  "regions": ["levant"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "flat", "w": 8, "colors": ["#e4e0d4", "#d4d0c4"]},
+        {"kind": "hip", "w": 2, "colors": ["#c4643a", "#b5533a", "#d2774a", "#a84c32"]}
+      ],
+      "walls": [{"color": "#e8d8b0", "skin": "stone"}, {"color": "#dccaa0", "skin": "stone"}, {"color": "#f0e6cc", "skin": "stone"}],
+      "things": [{"kind": "solarHeater", "w": 8}, {"kind": "tank", "w": 2}, {"kind": "ac", "w": 1}]
+    }
+  }
+}

@@ -8,6 +8,7 @@ import { checkStructures } from './structures.mjs';
 import { compile, MAX_BYTES } from '../lib/compile.js';
 import { ROOT, bytes, load, modelIds, modelPath, scan } from './files.mjs';
 import { cellOf } from '../lib/cell.js';
+import { SLAB_MAX, ownGround } from './ownground.mjs';
 
 const only = process.argv.slice(2);
 let bad = 0;
@@ -15,6 +16,8 @@ const say = (f, e) => { bad += e.length; for (const x of e) console.log(`FAIL ${
 const tree = scan();
 say('layout', tree.errors);
 const ids = new Set(modelIds());
+// models from before the rule that bring their own ground along: this list only gets shorter
+const slabs = new Set(readFileSync(join(ROOT, 'tools/ground-known.txt'), 'utf8').split(/\s+/).filter(Boolean));
 const built = checkStructures(only, ids, say);
 for (const id of only.length ? only.filter((i) => !built.has(i)) : ids) {
   const f = tree.models.get(id) ?? `models/${id}.json`;
@@ -22,6 +25,11 @@ for (const id of only.length ? only.filter((i) => !built.has(i)) : ids) {
     const m = load(modelPath(id));
     const e = validate(m, id);
     if (bytes(modelPath(id)) > MAX_BYTES) e.push(`the file is over ${MAX_BYTES / 1000} kB`);
+    if (!e.length) {
+      const own = ownGround(m).slab;
+      if (own > SLAB_MAX && !slabs.has(id)) e.push(`${Math.round(own * 100)} % of the footprint is its own flat ground (${SLAB_MAX * 100} % at most): leave it out, the map draws it`);
+      if (own <= SLAB_MAX && slabs.has(id)) e.push('has no ground of its own any more: take it out of tools/ground-known.txt');
+    }
     say(f, e);
     if (only.length && !e.length) console.log(`ok   ${f}  ${compile(m).tris} triangles`);
   } catch (err) { say(f, [err.message]); }

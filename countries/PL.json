@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "PL",
+  "name": "Poland",
+  "base": "german",
+  "regions": ["poland"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 5, "colors": ["#b03c28", "#96301f"]},
+        {"kind": "gable", "w": 2, "colors": ["#5c646c", "#8c3428"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 3, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ]
+    }
+  }
+}

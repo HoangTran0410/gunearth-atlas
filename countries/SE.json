@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "SE",
+  "name": "Sweden",
+  "baseByPlace": ["nordic"],
+  "regions": ["nordic-red"],
+  "above": {
+    "town": {
+      "walls": [
+        {"color": "#a83426", "skin": "boards"},
+        {"color": "#9c2f24", "skin": "boards"},
+        {"color": "#962c20", "skin": "boards"},
+        {"color": "#e0a834", "skin": "boards"},
+        {"color": "#eeeade", "skin": "boards"}
+      ],
+      "roofs": [
+        {"kind": "gable", "w": 6, "colors": ["#2e3238", "#9c3b29", "#8a3426"], "slope": 0.9},
+        {"kind": "gable", "w": 2, "colors": ["#26292e"], "cover": "metalSheet", "slope": 0.7},
+        {"kind": "flat", "w": 1.5, "colors": ["#47474a", "#57544f", "#3b3d41", "#68665f"]}
+      ]
+    }
+  }
+}

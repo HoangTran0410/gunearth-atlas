@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "BJ",
+  "name": "Benin",
+  "baseByPlace": ["africa"],
+  "regions": ["west-africa-coast", "sahel"]
+}

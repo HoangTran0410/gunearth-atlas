@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "AM",
+  "name": "Armenia",
+  "baseByPlace": ["turkey"],
+  "regions": ["caucasus"],
+  "above": {
+    "town": {
+      "walls": [
+        {"color": "#d89c84", "skin": "stone"},
+        {"color": "#c88470", "skin": "stone"},
+        {"color": "#e0b098", "skin": "stone"},
+        {"color": "#a87c70", "skin": "stone"}
+      ],
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#8c9498", "#9c5440"], "cover": "metalSheet"},
+        {"kind": "flat", "w": 5, "colors": ["#52565c", "#60615d", "#494c50"]}
+      ]
+    }
+  }
+}

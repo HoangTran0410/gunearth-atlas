@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "ZA",
+  "name": "South Africa",
+  "baseByPlace": ["africa"],
+  "regions": ["southern-africa", "cape-town"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "hip", "w": 4, "colors": ["#8c3c30", "#5c6468", "#b4603e"]},
+        {"kind": "gable", "w": 4, "colors": ["#c8ccce", "#525c66", "#9a3f30", "#8a9a8c"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 2, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ],
+      "things": [{"kind": "solarHeater", "w": 3}, {"kind": "solar", "w": 1}, {"kind": "chimney", "w": 1}, {"kind": "dish", "w": 1}]
+    }
+  },
+  "road": {"gutter": {"color": "#d8b83c", "width": 1.8, "lines": 1}}
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "LU",
+  "name": "Luxembourg",
+  "baseByPlace": ["paris"],
+  "regions": ["france-rural"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 7, "colors": ["#454c58", "#525966", "#3c424c"], "cover": "slate", "slope": 0.8},
+        {"kind": "mansard", "w": 2, "colors": ["#454c58", "#525966", "#3c424c"]},
+        {"kind": "flat", "w": 1, "colors": ["#8d8b84", "#7c7b76", "#9a978e"]}
+      ]
+    }
+  }
+}

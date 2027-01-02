@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "WS",
+  "name": "Samoa",
+  "baseByPlace": ["usSuburb"],
+  "regions": ["pacific-islands"]
+}

@@ -10,6 +10,7 @@
     "index": "node tools/index.mjs",
     "where": "node tools/where.mjs",
     "osm": "node tools/osm.mjs",
+    "ground": "node tools/ground.mjs",
     "view": "node tools/serve.mjs"
   }
 }

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "KH",
+  "name": "Cambodia",
+  "baseByPlace": ["vietnam"],
+  "regions": ["myanmar-mekong"],
+  "above": {
+    "town": {
+      "roofs": [
+        {"kind": "gable", "w": 4, "colors": ["#c85c28", "#2f7c5c", "#a83c24"], "slope": 0.9},
+        {"kind": "gable", "w": 4, "colors": ["#3f74a8", "#aab4bc", "#9c4c34"], "cover": "metalSheet", "slope": 0.35},
+        {"kind": "flat", "w": 2, "colors": ["#a9a498", "#9c978c", "#b5b0a3"]}
+      ]
+    }
+  }
+}
